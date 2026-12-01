@@ -59,15 +59,15 @@ The Kumbyas and Gāthās aren't extant in their original forms, but were likely 
 
 यथा ऽयम् उपनीयमानेनोच्यमाने पक्षे- 
 
-<div class="js_include" includetitle="true" newlevelforh1="2" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/01_AgantrA_samaganmahi.md">
-<details open><summary><h2>०१ आगन्त्रा समगन्महि ...{Loading}...</h2></summary>
+<div class="js_include" includetitle="true" newlevelforh1="4" unfilled url="/vedAH_yajuH/taittirIyam/sUtram/ApastambaH/gRhyam/ekAgnikANDam/vishvAsa-prastutiH/2_03/01_AgantrA_samaganmahi.md">
+<details open><summary><h4>०१ आगन्त्रा समगन्महि ...{Loading}...</h4></summary>
 
 
 
-आ॒ग॒न्त्रा +++(छात्रेण)+++ सम॑गन्महि॒  
-प्र सु॑ मृ॒त्युं यु॑योतन+++(←यौतिः पृथग्भावे)+++ ।  
-अरि॑ष्टा॒स् सञ्च॑रेमहि स्व॒स्ति,  
-+++(ब्रह्मचर्यं)+++ च॑रताद् इ॒ह स्व॒स्त्या गृ॒हेभ्यः॑+++(→आगृहस्थाश्रमम्)+++ ।+++(५)+++  
+आगन्त्रा᳓ +++(छात्रेण)+++ **स᳓मगन्महि**  
+प्र᳓ सु मृत्युं᳓ **युयोतन**+++(←यौतिः पृथग्भावे)+++ ।  
+अ᳓रिष्टास् **स᳓ञ्चरेमहि** स्वस्ति᳓,  
++++(ब्रह्मचर्यं)+++ **चरताद्** इह᳓ स्वस्त्य् आ᳓ गृहे᳓भ्यः+++(→आगृहस्थाश्रमम्)+++ ।+++(५)+++  
 
 </details>
 </div> 
