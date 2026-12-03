@@ -1,5 +1,5 @@
 +++
-title = "+अशि-मीमांसम्"
+title = "+अधि-मीमांसम्"
 unicode_script = "devanagari"
 +++
 
