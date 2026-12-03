@@ -2,9 +2,7 @@ name: Build Android offline Hugo site
 
 on:
   push:
-    branches: [ '*' ]
-  pull_request:
-    branches: [ '*' ]
+    branches: [ master, content, static_files ]
   workflow_dispatch:
     inputs:
       logLevel:
