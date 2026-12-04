@@ -1750,38 +1750,287 @@ as centered on an existent reality, the Bhāṣya states that the hearer's desir
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-दर्शयतिच भगवान् बादरायणो जैमिनेरपि ब्रह्मतत्गुणाभ्युपगमं "साक्षादप्यविरोधं- जैमिनिः ।" " सम्पत्तेरिति जैमिनिस्तथाहि दर्शयति” “ मध्वादिष्वसम्भवादनधिकारं जैमिनिः " "अन्यातु जेमिनिः प्रश्नव्याख्यानाभ्या मपिचैव मेके" "परं जैमिनि मुंरख्यत्वात " "ब्राह्मण जैमिनि रुपन्यासादिभ्यः” इत्यादिषु । धर्मजैमिनि रत एव" " शेषत्वा पुरुषार्थवादो यथान्येष्विति जमिानः " इत्यादिषु काचित्क विसंवादानुवादस्वन्यपरोक्तिमूलकमंदमति माहशा त्यर्थः । अथवा परकलितसौधादि शेषपूरणवत विरुदै कदेशोद्धारेण संहितवपक्षेपि नाक्यविरोधः । कर्ड भेदस्तु न शास्त्रं भिन्द्यात् ।________________
+दर्शयतिच भगवान् बादरायणो जैमिनेरपि ब्रह्मतत्गुणाभ्युपगमं "साक्षादप्यविरोधं- जैमिनिः ।" " सम्पत्तेरिति जैमिनिस्तथाहि दर्शयति” “ मध्वादिष्वसम्भवादनधिकारं जैमिनिः " "अन्यातु जेमिनिः प्रश्नव्याख्यानाभ्या मपिचैव मेके" "परं जैमिनि मुंरख्यत्वात " "ब्राह्मण जैमिनि रुपन्यासादिभ्यः” इत्यादिषु । धर्मजैमिनि रत एव" " शेषत्वा पुरुषार्थवादो यथान्येष्विति जमिानः " इत्यादिषु काचित्क विसंवादानुवादस्वन्यपरोक्तिमूलकमंदमति माहशा त्यर्थः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-"When one asks how such Brahman is attained, texts such as 'The knower of Brahman attains the highest' and 'One should meditate on the self alone as the world' prescribe meditation, denoted by words of knowledge, as the means for attaining Brahman. Just as, on knowing from a sentence that there is treasure in one's own house, a person is not satisfied but proceeds to obtain it." Thus, throughout the earlier and later parts of the Veda, what is to be done has verbal primacy, while the established object is known as required for it. The deities, being established as givers of fruit when worshipped, are included under dharma as are substance, action, and quality, because in their enjoined form they are alike means to the good. The word jijñāsā means the wish to know. Since a wish is dependent on the person and cannot itself be directly enjoined, the knowledge sought by it is the principal object.
+"When one asks how such Brahman is attained, texts such as 'The knower of Brahman attains the highest' and 'One should meditate on the self alone as the world' prescribe meditation, denoted by words of knowledge, as the means for attaining Brahman. Just as, on knowing from a sentence that there is treasure in one's own house, a person is not satisfied but proceeds to obtain it." Thus, throughout the earlier and later parts of the Veda, what is to be done has verbal primacy, while the established object is known as required for it. The deities, being established as givers of fruit when worshipped, are included under dharma as are substance, action, and quality, because in their enjoined form they are alike means to the good.
 </details>
 
 <details><summary>मूलम्</summary>
 
-दर्शयतिच भगवान् बादरायणो जैमिनेरपि ब्रह्मतत्गुणाभ्युपगमं "साक्षादप्यविरोधं- जैमिनिः ।" " सम्पत्तेरिति जैमिनिस्तथाहि दर्शयति” “ मध्वादिष्वसम्भवादनधिकारं जैमिनिः " "अन्यातु जेमिनिः प्रश्नव्याख्यानाभ्या मपिचैव मेके" "परं जैमिनि मुंरख्यत्वात " "ब्राह्मण जैमिनि रुपन्यासादिभ्यः” इत्यादिषु । धर्मजैमिनि रत एव" " शेषत्वा पुरुषार्थवादो यथान्येष्विति जमिानः " इत्यादिषु काचित्क विसंवादानुवादस्वन्यपरोक्तिमूलकमंदमति माहशा त्यर्थः । अथवा परकलितसौधादि शेषपूरणवत विरुदै कदेशोद्धारेण संहितवपक्षेपि नाक्यविरोधः । कर्ड भेदस्तु न शास्त्रं भिन्द्यात् ।________________
+दर्शयतिच भगवान् बादरायणो जैमिनेरपि ब्रह्मतत्गुणाभ्युपगमं "साक्षादप्यविरोधं- जैमिनिः ।" " सम्पत्तेरिति जैमिनिस्तथाहि दर्शयति” “ मध्वादिष्वसम्भवादनधिकारं जैमिनिः " "अन्यातु जेमिनिः प्रश्नव्याख्यानाभ्या मपिचैव मेके" "परं जैमिनि मुंरख्यत्वात " "ब्राह्मण जैमिनि रुपन्यासादिभ्यः” इत्यादिषु । धर्मजैमिनि रत एव" " शेषत्वा पुरुषार्थवादो यथान्येष्विति जमिानः " इत्यादिषु काचित्क विसंवादानुवादस्वन्यपरोक्तिमूलकमंदमति माहशा त्यर्थः ।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सेश्वरमीमांसा । तदभेदश्च न तदेकीकुर्यात् । एककर्तृकानेकवदनेक कर्तृकैकदृष्टे लोंकसिद्धत्वात । परस्परसम्मत्या कृतशेषपूरणेनवा तात्पर्य परिशोधनपूर्वक तदेकदेश प्रवृत्युपपत्तेश्च । अतो विद्यास्थानान्तराननुवृत्ताव्यवहिता विरुद्ध परस्परसापेक्षांशव द्विषयायैक्या प्रबन्धैक्यंच सिद्धम् । कर्मादिकाण्डभेद व्यपदेशश्च तदैक्यं व्यनक्ति । एतौ राहुकच न्धमीमांसक पक्षौ प्रतिचिक्षिपाते । काण्डक्रमोप्यध्यायादि क्रमव दर्थ प्राप्तः । वेदप्रामाण्यमन्तरेण हि विचार स्सॉपि नसेत्स्यतीति प्रमाणलक्षणेन प्रागेव भाव्यम् । अथच कीपक्रमतया प्रायो वेदानां तदितिकर्तव्यताभागयोरपि सारस्वतांगन्यायेन मुख्पक्रमानुसारात् , अनाद्यभ्यस्तत्रिवर्गप्रथमप्रावण्यरूपार्थक्रमात् , अनन्तस्थिरफलापातप्रतीत्यादेचाभयत्रा विशेषात् , कर्ममात्रेणचामृतत्व सम्भावनायां "अकॅचेन्मधुविन्दत" इति न्यायात्, पदार्थवाक्यार्थभाव दृष्टान्तदाटीन्तिकभावादेच, पौर्वापर्य नियामकप्रमाणविशेषात् कर्मविचारः पूर्वभावी । तत्र भेदांगप्रयुक्ति क्रम कर्तृभिः सामान्यातिदेश विशेषाति देश तदनुबन्ध्यूहबाध तन्त्र प्रसक्तिभिश्च प्रकृतिविकृतिरूप कर्मचि न्तानुक्रमे नान्यावकाशः । तदुद्देश्यदेवताविषयतयातु संकर्षानन्तर्यसमुचितमेव । अथतु सर्वकर्मसमाराध्यं सर्वदेवतान्तर्यामि परदेवतं चिन्तयिष्यते।
+अथवा परकलितसौधादि शेषपूरणवत विरुदै कदेशोद्धारेण संहितवपक्षेपि नाक्यविरोधः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-The use of the desiderative form indicates that the inquiry arises from desire already present. After study with the limbs, the student has an initial awareness of the Vedic meaning useful to him; wishing to settle it, he naturally turns toward Mīmāṃsā. The sūtra removes the obstruction raised by the prima facie view and states that, after Vedic study and because of that study, inquiry into the meaning is to be undertaken. Here the Mīmāṃsā-śāstra itself is the subject under discussion: should it be begun, or should it not? The doubt arises because there may or may not be a proper occasion. If there is no occasion, the śāstra should not be begun. If there is an occasion, it should be begun. The prima facie view is as follows. Only one who has studied the Veda with its limbs is qualified for Mīmāṃsā; therefore there is no opportunity before study, nor simultaneously with study. After study, the rule of ritual bathing, "having studied, he should bathe and return," leaves no opportunity. Nor may one say that the grammatical rule speaks only of temporal priority, not immediacy; where no intervener is seen, the natural sense is immediate succession. The rules of the student do not allow every possible intervening act. Nor can Mīmāṃsā be inserted as required by the study injunction for understanding the meaning, for the study injunction ends with grasping the syllables; that is sufficient for recitation and related uses. If the meaning is said to be the fruit, the same difficulty arises, for that too is not directly enjoined by the study rule.
+The word jijñāsā means the wish to know. Since a wish is dependent on the person and cannot itself be directly enjoined,
 </details>
 
 <details><summary>मूलम्</summary>
 
-सेश्वरमीमांसा । तदभेदश्च न तदेकीकुर्यात् । एककर्तृकानेकवदनेक कर्तृकैकदृष्टे लोंकसिद्धत्वात । परस्परसम्मत्या कृतशेषपूरणेनवा तात्पर्य परिशोधनपूर्वक तदेकदेश प्रवृत्युपपत्तेश्च । अतो विद्यास्थानान्तराननुवृत्ताव्यवहिता विरुद्ध परस्परसापेक्षांशव द्विषयायैक्या प्रबन्धैक्यंच सिद्धम् । कर्मादिकाण्डभेद व्यपदेशश्च तदैक्यं व्यनक्ति । एतौ राहुकच न्धमीमांसक पक्षौ प्रतिचिक्षिपाते । काण्डक्रमोप्यध्यायादि क्रमव दर्थ प्राप्तः । वेदप्रामाण्यमन्तरेण हि विचार स्सॉपि नसेत्स्यतीति प्रमाणलक्षणेन प्रागेव भाव्यम् । अथच कीपक्रमतया प्रायो वेदानां तदितिकर्तव्यताभागयोरपि सारस्वतांगन्यायेन मुख्पक्रमानुसारात् , अनाद्यभ्यस्तत्रिवर्गप्रथमप्रावण्यरूपार्थक्रमात् , अनन्तस्थिरफलापातप्रतीत्यादेचाभयत्रा विशेषात् , कर्ममात्रेणचामृतत्व सम्भावनायां "अकॅचेन्मधुविन्दत" इति न्यायात्, पदार्थवाक्यार्थभाव दृष्टान्तदाटीन्तिकभावादेच, पौर्वापर्य नियामकप्रमाणविशेषात् कर्मविचारः पूर्वभावी । तत्र भेदांगप्रयुक्ति क्रम कर्तृभिः सामान्यातिदेश विशेषाति देश तदनुबन्ध्यूहबाध तन्त्र प्रसक्तिभिश्च प्रकृतिविकृतिरूप कर्मचि न्तानुक्रमे नान्यावकाशः । तदुद्देश्यदेवताविषयतयातु संकर्षानन्तर्यसमुचितमेव । अथतु सर्वकर्मसमाराध्यं सर्वदेवतान्तर्यामि परदेवतं चिन्तयिष्यते।
+अथवा परकलितसौधादि शेषपूरणवत विरुदै कदेशोद्धारेण संहितवपक्षेपि नाक्यविरोधः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कर्ड भेदस्तु न शास्त्रं भिन्द्यात् ।________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the knowledge sought by it is the principal object.
+</details>
+
+<details><summary>मूलम्</summary>
+
+कर्ड भेदस्तु न शास्त्रं भिन्द्यात् ।________________
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सेश्वरमीमांसा ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The use of the desiderative form indicates
+</details>
+
+<details><summary>मूलम्</summary>
+
+सेश्वरमीमांसा ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदभेदश्च न तदेकीकुर्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+that the inquiry arises from desire already present.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदभेदश्च न तदेकीकुर्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एककर्तृकानेकवदनेक कर्तृकैकदृष्टे लोंकसिद्धत्वात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+After study with the limbs, the student has an initial awareness of the Vedic meaning useful to him; wishing to settle it, he naturally turns toward Mīmāṃsā.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एककर्तृकानेकवदनेक कर्तृकैकदृष्टे लोंकसिद्धत्वात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+परस्परसम्मत्या कृतशेषपूरणेनवा तात्पर्य परिशोधनपूर्वक तदेकदेश प्रवृत्युपपत्तेश्च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The sūtra removes the obstruction raised by the prima facie view and states that, after Vedic study and because of that study, inquiry into the meaning is to be undertaken.
+</details>
+
+<details><summary>मूलम्</summary>
+
+परस्परसम्मत्या कृतशेषपूरणेनवा तात्पर्य परिशोधनपूर्वक तदेकदेश प्रवृत्युपपत्तेश्च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो विद्यास्थानान्तराननुवृत्ताव्यवहिता विरुद्ध परस्परसापेक्षांशव द्विषयायैक्या प्रबन्धैक्यंच सिद्धम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Here the Mīmāṃsā-śāstra itself is the subject under discussion: should it be begun, or should it not?
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो विद्यास्थानान्तराननुवृत्ताव्यवहिता विरुद्ध परस्परसापेक्षांशव द्विषयायैक्या प्रबन्धैक्यंच सिद्धम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कर्मादिकाण्डभेद व्यपदेशश्च तदैक्यं व्यनक्ति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The doubt arises because there may or may not be a proper occasion.
+</details>
+
+<details><summary>मूलम्</summary>
+
+कर्मादिकाण्डभेद व्यपदेशश्च तदैक्यं व्यनक्ति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतौ राहुकच न्धमीमांसक पक्षौ प्रतिचिक्षिपाते ।  
+काण्डक्रमोप्यध्यायादि क्रमव दर्थ प्राप्तः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If there is no occasion, the śāstra should not be begun. If there is an occasion, it should be begun. The prima facie view is as follows.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतौ राहुकच न्धमीमांसक पक्षौ प्रतिचिक्षिपाते ।  
+काण्डक्रमोप्यध्यायादि क्रमव दर्थ प्राप्तः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वेदप्रामाण्यमन्तरेण हि विचार स्सॉपि नसेत्स्यतीति प्रमाणलक्षणेन प्रागेव भाव्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Only one who has studied the Veda with its limbs is qualified for Mīmāṃsā; therefore there is no opportunity before study, nor simultaneously with study.
+</details>
+
+<details><summary>मूलम्</summary>
+
+वेदप्रामाण्यमन्तरेण हि विचार स्सॉपि नसेत्स्यतीति प्रमाणलक्षणेन प्रागेव भाव्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथच कीपक्रमतया प्रायो वेदानां तदितिकर्तव्यताभागयोरपि सारस्वतांगन्यायेन मुख्पक्रमानुसारात् , अनाद्यभ्यस्तत्रिवर्गप्रथमप्रावण्यरूपार्थक्रमात् , अनन्तस्थिरफलापातप्रतीत्यादेचाभयत्रा विशेषात् , कर्ममात्रेणचामृतत्व सम्भावनायां "अकॅचेन्मधुविन्दत" इति न्यायात्, पदार्थवाक्यार्थभाव दृष्टान्तदाटीन्तिकभावादेच, पौर्वापर्य नियामकप्रमाणविशेषात् कर्मविचारः पूर्वभावी ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+After study, the rule of ritual bathing, "having studied, he should bathe and return," leaves no opportunity. Nor may one say that the grammatical rule speaks only of temporal priority, not immediacy; where no intervener is seen, the natural sense is immediate succession.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथच कीपक्रमतया प्रायो वेदानां तदितिकर्तव्यताभागयोरपि सारस्वतांगन्यायेन मुख्पक्रमानुसारात् , अनाद्यभ्यस्तत्रिवर्गप्रथमप्रावण्यरूपार्थक्रमात् , अनन्तस्थिरफलापातप्रतीत्यादेचाभयत्रा विशेषात् , कर्ममात्रेणचामृतत्व सम्भावनायां "अकॅचेन्मधुविन्दत" इति न्यायात्, पदार्थवाक्यार्थभाव दृष्टान्तदाटीन्तिकभावादेच, पौर्वापर्य नियामकप्रमाणविशेषात् कर्मविचारः पूर्वभावी ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र भेदांगप्रयुक्ति क्रम कर्तृभिः सामान्यातिदेश विशेषाति देश तदनुबन्ध्यूहबाध तन्त्र प्रसक्तिभिश्च प्रकृतिविकृतिरूप कर्मचि न्तानुक्रमे नान्यावकाशः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The rules of the student do not allow every possible intervening act. Nor can Mīmāṃsā be inserted as required by the study injunction for understanding the meaning,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र भेदांगप्रयुक्ति क्रम कर्तृभिः सामान्यातिदेश विशेषाति देश तदनुबन्ध्यूहबाध तन्त्र प्रसक्तिभिश्च प्रकृतिविकृतिरूप कर्मचि न्तानुक्रमे नान्यावकाशः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदुद्देश्यदेवताविषयतयातु संकर्षानन्तर्यसमुचितमेव ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+for the study injunction ends with grasping the syllables; that is sufficient for recitation and related uses.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदुद्देश्यदेवताविषयतयातु संकर्षानन्तर्यसमुचितमेव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथतु सर्वकर्मसमाराध्यं सर्वदेवतान्तर्यामि परदेवतं चिन्तयिष्यते।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If the meaning is said to be the fruit, the same difficulty arises, for that too is not directly enjoined by the study rule.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथतु सर्वकर्मसमाराध्यं सर्वदेवतान्तर्यामि परदेवतं चिन्तयिष्यते।
 </details>
 
 </details>
@@ -1902,19 +2151,95 @@ Nor does the injunction to teach create a different difficulty. The passage pres
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-धर्मशब्दोत्र चोदनालक्षण श्रेयस्करवाची, तेनाजहदभीप्सित स्वार्थनाधादिरपि वृत्तो वेदार्थों लक्ष्यते । अत एवच सिद्धपरभा गार्थस्यापि संग्रहः । कोपाप्लनात्मकस्य धर्मस्य स्वरूपसाधनाधिका राराध्यसाध्यादिकंतथा । तद्गोचरजिज्ञासासामर्थ्याडा कृत्स्नसिद्धिः । उक्तंच शारीरकाये वेदस्य कार्यार्थत्वमन्वारुह्य भाष्यकारैः- “ उपास नविषयकार्याधिकृतफलस्वेन ब्रह्मविदाप्नोतिपर' मित्यादिभि ब्रह्म प्राप्तिश्यत इति ब्रह्मस्वरूप तद्विशेषणानां दुःखासंभिन्न देशविशेषस्वगादिवरात्रिसवप्रतिष्ठादिव दपगोरणशतयातनासाध्यसाधनभावबच्च का पोगितयैव सिद्धेः " इति । तथा तत्रैव- " धात्वर्थस्यच यागा________________
+धर्मशब्दोत्र चोदनालक्षण श्रेयस्करवाची, तेनाजहदभीप्सित स्वार्थनाधादिरपि वृत्तो वेदार्थों लक्ष्यते ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-No assignment of a thing to one purpose cancels its natural power in another field. The svādhyāya naturally reveals its meaning. If an apūrva produced by study were imagined, it would not explain the generation of meaning; if the text had no power to convey meaning, permission to know the meaning would be useless, and if it has that power, no further permission is needed. The sun does not wait for an injunction before illuminating the world. Thus the reasoning of others about a text whose meaning is intended rests on an imagined apūrva. Our own interpretation is indicated by the sūtra's reference to occasion through the word "now." Therefore the Mīmāṃsā should be undertaken by one who has studied the Veda with its limbs, before the full determination needed for action, and an unstudied person is not qualified for this inquiry. Sūtra 1.1.2 - codanā-lakṣaṇo'rtho dharmaḥ "Dharma is the beneficial object whose mark is command." The dharma intended as the object of inquiry is connected with the whole meaning of the Veda. Its examination is possible only after it is distinguished by some definition. It is not an object that is clear and undisputed like milk and water, so that no further mark would be needed to distinguish it from adharma.
+No assignment of a thing to one purpose cancels its natural power in another field. The svādhyāya naturally reveals its meaning. If an apūrva produced by study were imagined, it would not explain the generation of meaning; if the text had no power to convey meaning, permission to know the meaning would be useless, and if it has that power, no further permission is needed. The sun does not wait for an injunction before illuminating the world. Thus the reasoning of others about a text whose meaning is intended rests on an imagined apūrva. Our own interpretation is indicated by the sūtra's reference to occasion through the word "now."
 </details>
 
 <details><summary>मूलम्</summary>
 
-धर्मशब्दोत्र चोदनालक्षण श्रेयस्करवाची, तेनाजहदभीप्सित स्वार्थनाधादिरपि वृत्तो वेदार्थों लक्ष्यते । अत एवच सिद्धपरभा गार्थस्यापि संग्रहः । कोपाप्लनात्मकस्य धर्मस्य स्वरूपसाधनाधिका राराध्यसाध्यादिकंतथा । तद्गोचरजिज्ञासासामर्थ्याडा कृत्स्नसिद्धिः । उक्तंच शारीरकाये वेदस्य कार्यार्थत्वमन्वारुह्य भाष्यकारैः- “ उपास नविषयकार्याधिकृतफलस्वेन ब्रह्मविदाप्नोतिपर' मित्यादिभि ब्रह्म प्राप्तिश्यत इति ब्रह्मस्वरूप तद्विशेषणानां दुःखासंभिन्न देशविशेषस्वगादिवरात्रिसवप्रतिष्ठादिव दपगोरणशतयातनासाध्यसाधनभावबच्च का पोगितयैव सिद्धेः " इति । तथा तत्रैव- " धात्वर्थस्यच यागा________________
+धर्मशब्दोत्र चोदनालक्षण श्रेयस्करवाची, तेनाजहदभीप्सित स्वार्थनाधादिरपि वृत्तो वेदार्थों लक्ष्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत एवच सिद्धपरभा गार्थस्यापि संग्रहः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Therefore the Mīmāṃsā should be undertaken by one who has studied the Veda with its limbs,
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत एवच सिद्धपरभा गार्थस्यापि संग्रहः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कोपाप्लनात्मकस्य धर्मस्य स्वरूपसाधनाधिका राराध्यसाध्यादिकंतथा ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+before the full determination needed for action, and an unstudied person is not qualified for this inquiry. Sūtra 1.1.2 - codanā-lakṣaṇo'rtho dharmaḥ "Dharma is the beneficial object whose mark is command."
+</details>
+
+<details><summary>मूलम्</summary>
+
+कोपाप्लनात्मकस्य धर्मस्य स्वरूपसाधनाधिका राराध्यसाध्यादिकंतथा ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तद्गोचरजिज्ञासासामर्थ्याडा कृत्स्नसिद्धिः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The dharma intended as the object of inquiry is connected with the whole meaning of the Veda.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद्गोचरजिज्ञासासामर्थ्याडा कृत्स्नसिद्धिः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उक्तंच शारीरकाये वेदस्य कार्यार्थत्वमन्वारुह्य भाष्यकारैः- “ उपास नविषयकार्याधिकृतफलस्वेन ब्रह्मविदाप्नोतिपर' मित्यादिभि ब्रह्म प्राप्तिश्यत इति ब्रह्मस्वरूप तद्विशेषणानां दुःखासंभिन्न देशविशेषस्वगादिवरात्रिसवप्रतिष्ठादिव दपगोरणशतयातनासाध्यसाधनभावबच्च का पोगितयैव सिद्धेः " इति । तथा तत्रैव- " धात्वर्थस्यच यागा________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Its examination is possible only after it is distinguished by some definition. It is not an object that is clear and undisputed like milk and water, so that no further mark would be needed to distinguish it from adharma.
+</details>
+
+<details><summary>मूलम्</summary>
+
+उक्तंच शारीरकाये वेदस्य कार्यार्थत्वमन्वारुह्य भाष्यकारैः- “ उपास नविषयकार्याधिकृतफलस्वेन ब्रह्मविदाप्नोतिपर' मित्यादिभि ब्रह्म प्राप्तिश्यत इति ब्रह्मस्वरूप तद्विशेषणानां दुःखासंभिन्न देशविशेषस्वगादिवरात्रिसवप्रतिष्ठादिव दपगोरणशतयातनासाध्यसाधनभावबच्च का पोगितयैव सिद्धेः " इति । तथा तत्रैव- " धात्वर्थस्यच यागा________________
 </details>
 
 </details>
@@ -1959,19 +2284,124 @@ The Sāṅkhyas call a special modification of the inner organ dharma. The Buddh
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ननु " फलमतउपपत्तेः " " शूतत्वाच्च ” इतिसूत्राभ्यां परमपुरु पस्यैच विवर्गापवर्गरूपफलप्रदत्व मुपक्षिप्य, “ धर्मजैमिनिरतएव " इति तद्विरुद्धतया जमिनिमतमद्य," पूर्वतु बादरायणो हेतुव्यपदेशात्" इति पुनः परमपुरुषस्पैच फलप्रदत्वे स्वमततया सवितम् । एवमर्थमेवच तत्र भाष्यम् । अतः कथमिह “धर्मजिज्ञासे” ति जैमिनि बाक्ये जिज्ञासासामर्थ्यादिना धर्माराध्यत्वाद्याकारेण प्रमादिसिद्धि विवक्षितेत्युन्नीयते । मेवं , तत्रताव जैमिने ब्रह्मतगणाद्यभ्युपगम स्तोत्री दर्शितः । इयन कृत्रवेदार्थविचारप्रतिक्षा, अन्यथा 'अत' इति हेत्वनन्वयात । नहि बंदेकदेशार्थजिज्ञासायां कृत्ववेदाध्ययनं हेतुत योपादीयते । नचैकदेशाध्ययनं वृत्तं , साइसशिरस्कस्वाध्यायाध्ययनस्य विहितत्वात् । अतएव शास्त्रान्तरात् ब्रह्मभागविचार इति पक्षी पि निरस्तः । एवं च सति “धर्म जैमिनि रत एव" इत्यस्यायमभिप्रायः - क्षणिकक्रियायाः कालान्तरभाविस्वर्गसाधनत्व मनुषपनमिति वदतो नास्तिकस्य गूडाभिप्रायेण जेमिनिना मुखमापिहितम् । न तावत् कर्मणामव्यवधानेन फलप्रदत्वनियमः, लोके मर्दनादिषुकृप्यादिषुच साक्षादा परम्परयावा स्वयमेव फलप्रदत्वदर्शनात् , एवंच वपि यागादीनां साक्षात्फलसाधनत्वाभावेपि यत्किंचिदपूर्व द्वारीक स्य परम्परया फलसाधनत्वमुपपद्यते , तथासति यजेतस्वर्गकामद त्यादिशास्त्रं स्वर्गकामस्य कर्तव्यतया यागाद्यभिदध तदन्यथा नुपपत्या पूर्वद्वारेणेव फललाधनत्व मवगमयति , तच्चापूर्वमत्तीन्द्रिय रवानाध्यक्षबोध्यम् , अतो न शास्त्रप्रामाण्यविरोधइति । तदेतदनूद्यतस्पापि हगतस्वमतवमसरे दर्शयन् भगवान् चादरायण स्तदुक्तमा
+ननु " फलमतउपपत्तेः " " शूतत्वाच्च ” इतिसूत्राभ्यां परमपुरु पस्यैच विवर्गापवर्गरूपफलप्रदत्व मुपक्षिप्य, “ धर्मजैमिनिरतएव " इति तद्विरुद्धतया जमिनिमतमद्य," पूर्वतु बादरायणो हेतुव्यपदेशात्" इति पुनः परमपुरुषस्पैच फलप्रदत्वे स्वमततया सवितम् । एवमर्थमेवच तत्र भाष्यम् । अतः कथमिह “धर्मजिज्ञासे” ति जैमिनि बाक्ये जिज्ञासासामर्थ्यादिना धर्माराध्यत्वाद्याकारेण प्रमादिसिद्धि विवक्षितेत्युन्नीयते ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-The Vaiśeṣikas call dharma a special quality of the self produced by enjoined action. The word is even used conventionally for caitya-worship and the like in various communities. If inquiry into dharma were stated only in general, it would not be known what is to be examined. One might say that because the inquiry follows study, only Jyotiṣṭoma and the like are to be examined. That will not do, for first the meaning of the word dharma must be settled, and only then can the relevant prima facie view and conclusion be made. If the meaning is settled through that very examination, there is mutual dependence. Therefore a definition of dharma must be stated. The prima facie view says that no definition is possible. If one defines dharma as that which supports or sustains, then ordinary means of pleasure also become dharma. If one replies that those end in harm and are therefore adharma, that does not apply to what is neither enjoined nor prohibited, and it would make the śyena rite adharma in its very form. That is not acceptable, because what is adharma cannot be enjoined. If one takes established usage to mean "that which, while marked by command, is a means of delight," usage itself is known from actual usage, and actual usage is divided according to different doctrines across the world. Smṛti, custom, and Pāñcarātra dharmas rooted in the direct perception of the Lord would also be excluded.
+The Vaiśeṣikas call dharma a special quality of the self produced by enjoined action. The word is even used conventionally for caitya-worship and the like in various communities. If inquiry into dharma were stated only in general, it would not be known what is to be examined.
 </details>
 
 <details><summary>मूलम्</summary>
 
-ननु " फलमतउपपत्तेः " " शूतत्वाच्च ” इतिसूत्राभ्यां परमपुरु पस्यैच विवर्गापवर्गरूपफलप्रदत्व मुपक्षिप्य, “ धर्मजैमिनिरतएव " इति तद्विरुद्धतया जमिनिमतमद्य," पूर्वतु बादरायणो हेतुव्यपदेशात्" इति पुनः परमपुरुषस्पैच फलप्रदत्वे स्वमततया सवितम् । एवमर्थमेवच तत्र भाष्यम् । अतः कथमिह “धर्मजिज्ञासे” ति जैमिनि बाक्ये जिज्ञासासामर्थ्यादिना धर्माराध्यत्वाद्याकारेण प्रमादिसिद्धि विवक्षितेत्युन्नीयते । मेवं , तत्रताव जैमिने ब्रह्मतगणाद्यभ्युपगम स्तोत्री दर्शितः । इयन कृत्रवेदार्थविचारप्रतिक्षा, अन्यथा 'अत' इति हेत्वनन्वयात । नहि बंदेकदेशार्थजिज्ञासायां कृत्ववेदाध्ययनं हेतुत योपादीयते । नचैकदेशाध्ययनं वृत्तं , साइसशिरस्कस्वाध्यायाध्ययनस्य विहितत्वात् । अतएव शास्त्रान्तरात् ब्रह्मभागविचार इति पक्षी पि निरस्तः । एवं च सति “धर्म जैमिनि रत एव" इत्यस्यायमभिप्रायः - क्षणिकक्रियायाः कालान्तरभाविस्वर्गसाधनत्व मनुषपनमिति वदतो नास्तिकस्य गूडाभिप्रायेण जेमिनिना मुखमापिहितम् । न तावत् कर्मणामव्यवधानेन फलप्रदत्वनियमः, लोके मर्दनादिषुकृप्यादिषुच साक्षादा परम्परयावा स्वयमेव फलप्रदत्वदर्शनात् , एवंच वपि यागादीनां साक्षात्फलसाधनत्वाभावेपि यत्किंचिदपूर्व द्वारीक स्य परम्परया फलसाधनत्वमुपपद्यते , तथासति यजेतस्वर्गकामद त्यादिशास्त्रं स्वर्गकामस्य कर्तव्यतया यागाद्यभिदध तदन्यथा नुपपत्या पूर्वद्वारेणेव फललाधनत्व मवगमयति , तच्चापूर्वमत्तीन्द्रिय रवानाध्यक्षबोध्यम् , अतो न शास्त्रप्रामाण्यविरोधइति । तदेतदनूद्यतस्पापि हगतस्वमतवमसरे दर्शयन् भगवान् चादरायण स्तदुक्तमा
+ननु " फलमतउपपत्तेः " " शूतत्वाच्च ” इतिसूत्राभ्यां परमपुरु पस्यैच विवर्गापवर्गरूपफलप्रदत्व मुपक्षिप्य, “ धर्मजैमिनिरतएव " इति तद्विरुद्धतया जमिनिमतमद्य," पूर्वतु बादरायणो हेतुव्यपदेशात्" इति पुनः परमपुरुषस्पैच फलप्रदत्वे स्वमततया सवितम् । एवमर्थमेवच तत्र भाष्यम् । अतः कथमिह “धर्मजिज्ञासे” ति जैमिनि बाक्ये जिज्ञासासामर्थ्यादिना धर्माराध्यत्वाद्याकारेण प्रमादिसिद्धि विवक्षितेत्युन्नीयते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मेवं , तत्रताव जैमिने ब्रह्मतगणाद्यभ्युपगम स्तोत्री दर्शितः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+One might say that because the inquiry follows study, only Jyotiṣṭoma and the like are to be examined.
+</details>
+
+<details><summary>मूलम्</summary>
+
+मेवं , तत्रताव जैमिने ब्रह्मतगणाद्यभ्युपगम स्तोत्री दर्शितः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इयन कृत्रवेदार्थविचारप्रतिक्षा, अन्यथा 'अत' इति हेत्वनन्वयात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+That will not do, for first the meaning of the word dharma must be settled, and only then can the relevant prima facie view and conclusion be made.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इयन कृत्रवेदार्थविचारप्रतिक्षा, अन्यथा 'अत' इति हेत्वनन्वयात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नहि बंदेकदेशार्थजिज्ञासायां कृत्ववेदाध्ययनं हेतुत योपादीयते ।  
+नचैकदेशाध्ययनं वृत्तं , साइसशिरस्कस्वाध्यायाध्ययनस्य विहितत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If the meaning is settled through that very examination, there is mutual dependence. Therefore a definition of dharma must be stated. The prima facie view says that no definition is possible.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नहि बंदेकदेशार्थजिज्ञासायां कृत्ववेदाध्ययनं हेतुत योपादीयते ।  
+नचैकदेशाध्ययनं वृत्तं , साइसशिरस्कस्वाध्यायाध्ययनस्य विहितत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतएव शास्त्रान्तरात् ब्रह्मभागविचार इति पक्षी पि निरस्तः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If one defines dharma as that which supports or sustains, then ordinary means of pleasure also become dharma.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतएव शास्त्रान्तरात् ब्रह्मभागविचार इति पक्षी पि निरस्तः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं च सति “धर्म जैमिनि रत एव" इत्यस्यायमभिप्रायः - क्षणिकक्रियायाः कालान्तरभाविस्वर्गसाधनत्व मनुषपनमिति वदतो नास्तिकस्य गूडाभिप्रायेण जेमिनिना मुखमापिहितम् ।
+
+न तावत् कर्मणामव्यवधानेन फलप्रदत्वनियमः, लोके मर्दनादिषुकृप्यादिषुच साक्षादा परम्परयावा स्वयमेव फलप्रदत्वदर्शनात् , एवंच वपि यागादीनां साक्षात्फलसाधनत्वाभावेपि यत्किंचिदपूर्व द्वारीक स्य परम्परया फलसाधनत्वमुपपद्यते , तथासति यजेतस्वर्गकामद त्यादिशास्त्रं स्वर्गकामस्य कर्तव्यतया यागाद्यभिदध तदन्यथा नुपपत्या पूर्वद्वारेणेव फललाधनत्व मवगमयति , तच्चापूर्वमत्तीन्द्रिय रवानाध्यक्षबोध्यम् , अतो न शास्त्रप्रामाण्यविरोधइति ।
+
+तदेतदनूद्यतस्पापि हगतस्वमतवमसरे दर्शयन् भगवान् चादरायण स्तदुक्तमा
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If one replies that those end in harm and are therefore adharma, that does not apply to what is neither enjoined nor prohibited, and it would make the śyena rite adharma in its very form. That is not acceptable, because what is adharma cannot be enjoined. If one takes established usage to mean "that which, while marked by command, is a means of delight," usage itself is known from actual usage, and actual usage is divided according to different doctrines across the world. Smṛti, custom, and Pāñcarātra dharmas rooted in the direct perception of the Lord would also be excluded.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं च सति “धर्म जैमिनि रत एव" इत्यस्यायमभिप्रायः - क्षणिकक्रियायाः कालान्तरभाविस्वर्गसाधनत्व मनुषपनमिति वदतो नास्तिकस्य गूडाभिप्रायेण जेमिनिना मुखमापिहितम् ।
+
+न तावत् कर्मणामव्यवधानेन फलप्रदत्वनियमः, लोके मर्दनादिषुकृप्यादिषुच साक्षादा परम्परयावा स्वयमेव फलप्रदत्वदर्शनात् , एवंच वपि यागादीनां साक्षात्फलसाधनत्वाभावेपि यत्किंचिदपूर्व द्वारीक स्य परम्परया फलसाधनत्वमुपपद्यते , तथासति यजेतस्वर्गकामद त्यादिशास्त्रं स्वर्गकामस्य कर्तव्यतया यागाद्यभिदध तदन्यथा नुपपत्या पूर्वद्वारेणेव फललाधनत्व मवगमयति , तच्चापूर्वमत्तीन्द्रिय रवानाध्यक्षबोध्यम् , अतो न शास्त्रप्रामाण्यविरोधइति ।
+
+तदेतदनूद्यतस्पापि हगतस्वमतवमसरे दर्शयन् भगवान् चादरायण स्तदुक्तमा
 </details>
 
 </details>
@@ -2016,19 +2446,42 @@ Therefore, says the opponent, because no definition of dharma is possible, one c
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यद्यपि ब्रह्मस्वरूपपरवाक्यानि सिद्धप्रधानानि समन्वयसूत्रे समर्थयिष्यन्ते , तथाप्यन्ततो निधिसत्तादिवाक्येष्विव पुरुषस्य बुभुत्सा क्रमेणोपायविधायि वाक्यावधिविश्रमो भाष्योक्तः - "एवंभूतं ब्रह्म क थं प्राप्यत इत्यपेक्षायां " ब्रह्मविदाप्नोतिपरं " " आस्मानमेव लोकमु पासीत ” इति वेदनादिशब्दै रुपासनं ब्रह्मप्राप्युपायतया विधीयते । यथा स्ववेश्मनि निधिरस्तीति वाक्येन निधिसद्भावं ज्ञात्वा तृप्तस्सन् पश्चात्तदुपादाने प्रयतत" इति । अतः पूर्वोत्तरभागयो रनुवृत्तं कर्तव्यस्य शान्दं प्राधान्यं, सिद्धस्यतु पूर्वार्थसिद्धमिति सर्वभागानुवृत्तशाब्द प्राधान्यशालि कर्तव्य मुखेनोपलक्षण माक्षेपोवायुक्तः । देवतानांच फ लप्रदत्वं सिद्ध तासां द्रव्यक्रियागुणादिव धर्मतयव संग्रहः , चोदितरूपेण श्रयस्साधनत्वाविशेषात् । भगवद्गणदर्पणेहि फलोपायं प्रस्तुत्यो तं-"सच सिद्ध स्साध्यालम्बनरूपश्च । सिद्धस्त्वाराध्यमानतया फलप्रदादेवता" इत्यादि । एवमपि विंशतिलक्षण्यर्थसंग्रहः । यद्धा संगति विशेषवशा स्प्रथमप्राप्त विशेषप्रतिज्ञायामेव सामान्यप्रतिज्ञान मर्थसिद्धम् । तदनुगुणश्च सारग्रन्थः - “ अधीतवेदस्यहि पुरुषस्य कर्मप्रति पादनोपकमा वेदानां कर्मविचारः प्रथमं कर्तव्य इत्यथातो धर्मजिज्ञा से युक्तम् । कर्मणांच प्रकृतिविकृतिरूपाणां धर्मार्थकामरूपपुरुषार्थ साधनतानिश्चयः " प्रभुत्वादाविज्ग" मित्यन्तेन सूत्रकलापेन सङ्कर्षण कृत" इति । तत्पूर्वग्रन्थेतु कृत्स्नवेदार्थविषयोविचारप्रारम्भ स्सूचितः - " आरिप्सितस्य ब्रह्मज्ञानस्य वेदार्थविचारैकदेशत्वा" दिति । तथाभा प्येपि “ अध्ययनगृहीतस्ये” त्यारभ्य “ वेदवाक्यविचाररूपमीमांसाश्रवणे ऽ धीतवेदः पुरुष स्वयमेवप्रवर्तत" इति । यद्यपि ज्ञातुमिच्छा - जिज्ञासा , तथापिच पुरुषतन्त्रत्वा व स्वयं विधेया , ततश्वेष्यमाणं ज्ञान मर्थतः प्रधानमिति विचारारम्भसूत्रे तदेव विधयम् । तस्य________________
+यद्यपि ब्रह्मस्वरूपपरवाक्यानि सिद्धप्रधानानि समन्वयसूत्रे समर्थयिष्यन्ते , तथाप्यन्ततो निधिसत्तादिवाक्येष्विव पुरुषस्य बुभुत्सा क्रमेणोपायविधायि वाक्यावधिविश्रमो भाष्योक्तः - "एवंभूतं ब्रह्म क थं प्राप्यत इत्यपेक्षायां " ब्रह्मविदाप्नोतिपरं " " आस्मानमेव लोकमु पासीत ” इति वेदनादिशब्दै रुपासनं ब्रह्मप्राप्युपायतया विधीयते । यथा स्ववेश्मनि निधिरस्तीति वाक्येन निधिसद्भावं ज्ञात्वा तृप्तस्सन् पश्चात्तदुपादाने प्रयतत" इति । अतः पूर्वोत्तरभागयो रनुवृत्तं कर्तव्यस्य शान्दं प्राधान्यं, सिद्धस्यतु पूर्वार्थसिद्धमिति सर्वभागानुवृत्तशाब्द प्राधान्यशालि कर्तव्य मुखेनोपलक्षण माक्षेपोवायुक्तः । देवतानांच फ लप्रदत्वं सिद्ध तासां द्रव्यक्रियागुणादिव धर्मतयव संग्रहः , चोदितरूपेण श्रयस्साधनत्वाविशेषात् । भगवद्गणदर्पणेहि फलोपायं प्रस्तुत्यो तं-"सच सिद्ध स्साध्यालम्बनरूपश्च ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-The intended meaning is that being a means to the good, qualified by being marked by command, is the definition of dharma; and in that alone the word dharma has its established usage. The usage of outsiders in other things does not destroy that usage, just as the mistaken use of the word silver for nacre by confused people does not destroy the established meaning of silver. This will be secured by excluding other pramāṇas. Smṛti and the like are pramāṇas for dharma because their root in śruti is inferred; thus they too possess the character of being marked by command. Those Pāñcarātra dharmas whose root is the Lord's direct perception are also marked by command because they teach the meaning of śruti. Vyāsa says: "This great Upaniṣad, joined with the four Vedas, called Pāñcarātra together with Sāṅkhya, Yoga, and the final doctrine, is the good, this is Brahman, this is the unsurpassed benefit; it is honored by Ṛg, Yajus, Sāman, and Atharvāṅgiras; this instruction alone will be a pramāṇa." The same text says that its vow is recited in Vedic recitation and is very difficult to perform, and also that it is the great root of the great Vedic tree. Manu too, speaking of ritual sections including prohibitions, says that in śākhās, anuśākhās, niṣats, upaniṣats, and sāman chants they praise the true worker. Smṛti says, "In the absence of Vedic mantras, or by what is taught in the Pāñcarātra."
+The intended meaning is that being a means to the good, qualified by being marked by command, is the definition of dharma; and in that alone the word dharma has its established usage. The usage of outsiders in other things does not destroy that usage, just as the mistaken use of the word silver for nacre by confused people does not destroy the established meaning of silver. This will be secured by excluding other pramāṇas. Smṛti and the like are pramāṇas for dharma because their root in śruti is inferred; thus they too possess the character of being marked by command. Those Pāñcarātra dharmas whose root is the Lord's direct perception are also marked by command because they teach the meaning of śruti. Vyāsa says: "This great Upaniṣad, joined with the four Vedas, called Pāñcarātra together with Sāṅkhya, Yoga, and the final doctrine, is the good, this is Brahman, this is the unsurpassed benefit; it is honored by Ṛg, Yajus, Sāman, and Atharvāṅgiras; this instruction alone will be a pramāṇa."
 </details>
 
 <details><summary>मूलम्</summary>
 
-यद्यपि ब्रह्मस्वरूपपरवाक्यानि सिद्धप्रधानानि समन्वयसूत्रे समर्थयिष्यन्ते , तथाप्यन्ततो निधिसत्तादिवाक्येष्विव पुरुषस्य बुभुत्सा क्रमेणोपायविधायि वाक्यावधिविश्रमो भाष्योक्तः - "एवंभूतं ब्रह्म क थं प्राप्यत इत्यपेक्षायां " ब्रह्मविदाप्नोतिपरं " " आस्मानमेव लोकमु पासीत ” इति वेदनादिशब्दै रुपासनं ब्रह्मप्राप्युपायतया विधीयते । यथा स्ववेश्मनि निधिरस्तीति वाक्येन निधिसद्भावं ज्ञात्वा तृप्तस्सन् पश्चात्तदुपादाने प्रयतत" इति । अतः पूर्वोत्तरभागयो रनुवृत्तं कर्तव्यस्य शान्दं प्राधान्यं, सिद्धस्यतु पूर्वार्थसिद्धमिति सर्वभागानुवृत्तशाब्द प्राधान्यशालि कर्तव्य मुखेनोपलक्षण माक्षेपोवायुक्तः । देवतानांच फ लप्रदत्वं सिद्ध तासां द्रव्यक्रियागुणादिव धर्मतयव संग्रहः , चोदितरूपेण श्रयस्साधनत्वाविशेषात् । भगवद्गणदर्पणेहि फलोपायं प्रस्तुत्यो तं-"सच सिद्ध स्साध्यालम्बनरूपश्च । सिद्धस्त्वाराध्यमानतया फलप्रदादेवता" इत्यादि । एवमपि विंशतिलक्षण्यर्थसंग्रहः । यद्धा संगति विशेषवशा स्प्रथमप्राप्त विशेषप्रतिज्ञायामेव सामान्यप्रतिज्ञान मर्थसिद्धम् । तदनुगुणश्च सारग्रन्थः - “ अधीतवेदस्यहि पुरुषस्य कर्मप्रति पादनोपकमा वेदानां कर्मविचारः प्रथमं कर्तव्य इत्यथातो धर्मजिज्ञा से युक्तम् । कर्मणांच प्रकृतिविकृतिरूपाणां धर्मार्थकामरूपपुरुषार्थ साधनतानिश्चयः " प्रभुत्वादाविज्ग" मित्यन्तेन सूत्रकलापेन सङ्कर्षण कृत" इति । तत्पूर्वग्रन्थेतु कृत्स्नवेदार्थविषयोविचारप्रारम्भ स्सूचितः - " आरिप्सितस्य ब्रह्मज्ञानस्य वेदार्थविचारैकदेशत्वा" दिति । तथाभा प्येपि “ अध्ययनगृहीतस्ये” त्यारभ्य “ वेदवाक्यविचाररूपमीमांसाश्रवणे ऽ धीतवेदः पुरुष स्वयमेवप्रवर्तत" इति । यद्यपि ज्ञातुमिच्छा - जिज्ञासा , तथापिच पुरुषतन्त्रत्वा व स्वयं विधेया , ततश्वेष्यमाणं ज्ञान मर्थतः प्रधानमिति विचारारम्भसूत्रे तदेव विधयम् । तस्य________________
+यद्यपि ब्रह्मस्वरूपपरवाक्यानि सिद्धप्रधानानि समन्वयसूत्रे समर्थयिष्यन्ते , तथाप्यन्ततो निधिसत्तादिवाक्येष्विव पुरुषस्य बुभुत्सा क्रमेणोपायविधायि वाक्यावधिविश्रमो भाष्योक्तः - "एवंभूतं ब्रह्म क थं प्राप्यत इत्यपेक्षायां " ब्रह्मविदाप्नोतिपरं " " आस्मानमेव लोकमु पासीत ” इति वेदनादिशब्दै रुपासनं ब्रह्मप्राप्युपायतया विधीयते । यथा स्ववेश्मनि निधिरस्तीति वाक्येन निधिसद्भावं ज्ञात्वा तृप्तस्सन् पश्चात्तदुपादाने प्रयतत" इति । अतः पूर्वोत्तरभागयो रनुवृत्तं कर्तव्यस्य शान्दं प्राधान्यं, सिद्धस्यतु पूर्वार्थसिद्धमिति सर्वभागानुवृत्तशाब्द प्राधान्यशालि कर्तव्य मुखेनोपलक्षण माक्षेपोवायुक्तः । देवतानांच फ लप्रदत्वं सिद्ध तासां द्रव्यक्रियागुणादिव धर्मतयव संग्रहः , चोदितरूपेण श्रयस्साधनत्वाविशेषात् । भगवद्गणदर्पणेहि फलोपायं प्रस्तुत्यो तं-"सच सिद्ध स्साध्यालम्बनरूपश्च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सिद्धस्त्वाराध्यमानतया फलप्रदादेवता" इत्यादि । एवमपि विंशतिलक्षण्यर्थसंग्रहः । यद्धा संगति विशेषवशा स्प्रथमप्राप्त विशेषप्रतिज्ञायामेव सामान्यप्रतिज्ञान मर्थसिद्धम् । तदनुगुणश्च सारग्रन्थः - “ अधीतवेदस्यहि पुरुषस्य कर्मप्रति पादनोपकमा वेदानां कर्मविचारः प्रथमं कर्तव्य इत्यथातो धर्मजिज्ञा से युक्तम् । कर्मणांच प्रकृतिविकृतिरूपाणां धर्मार्थकामरूपपुरुषार्थ साधनतानिश्चयः " प्रभुत्वादाविज्ग" मित्यन्तेन सूत्रकलापेन सङ्कर्षण कृत" इति । तत्पूर्वग्रन्थेतु कृत्स्नवेदार्थविषयोविचारप्रारम्भ स्सूचितः - " आरिप्सितस्य ब्रह्मज्ञानस्य वेदार्थविचारैकदेशत्वा" दिति । तथाभा प्येपि “ अध्ययनगृहीतस्ये” त्यारभ्य “ वेदवाक्यविचाररूपमीमांसाश्रवणे ऽ धीतवेदः पुरुष स्वयमेवप्रवर्तत" इति ।
+
+यद्यपि ज्ञातुमिच्छा - जिज्ञासा , तथापिच पुरुषतन्त्रत्वा व स्वयं विधेया , ततश्वेष्यमाणं ज्ञान मर्थतः प्रधानमिति विचारारम्भसूत्रे तदेव विधयम् । तस्य________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The same text says that its vow is recited in Vedic recitation and is very difficult to perform, and also that it is the great root of the great Vedic tree. Manu too, speaking of ritual sections including prohibitions, says that in śākhās, anuśākhās, niṣats, upaniṣats, and sāman chants they praise the true worker. Smṛti says, "In the absence of Vedic mantras, or by what is taught in the Pāñcarātra."
+</details>
+
+<details><summary>मूलम्</summary>
+
+सिद्धस्त्वाराध्यमानतया फलप्रदादेवता" इत्यादि । एवमपि विंशतिलक्षण्यर्थसंग्रहः । यद्धा संगति विशेषवशा स्प्रथमप्राप्त विशेषप्रतिज्ञायामेव सामान्यप्रतिज्ञान मर्थसिद्धम् । तदनुगुणश्च सारग्रन्थः - “ अधीतवेदस्यहि पुरुषस्य कर्मप्रति पादनोपकमा वेदानां कर्मविचारः प्रथमं कर्तव्य इत्यथातो धर्मजिज्ञा से युक्तम् । कर्मणांच प्रकृतिविकृतिरूपाणां धर्मार्थकामरूपपुरुषार्थ साधनतानिश्चयः " प्रभुत्वादाविज्ग" मित्यन्तेन सूत्रकलापेन सङ्कर्षण कृत" इति । तत्पूर्वग्रन्थेतु कृत्स्नवेदार्थविषयोविचारप्रारम्भ स्सूचितः - " आरिप्सितस्य ब्रह्मज्ञानस्य वेदार्थविचारैकदेशत्वा" दिति । तथाभा प्येपि “ अध्ययनगृहीतस्ये” त्यारभ्य “ वेदवाक्यविचाररूपमीमांसाश्रवणे ऽ धीतवेदः पुरुष स्वयमेवप्रवर्तत" इति ।
+
+यद्यपि ज्ञातुमिच्छा - जिज्ञासा , तथापिच पुरुषतन्त्रत्वा व स्वयं विधेया , ततश्वेष्यमाणं ज्ञान मर्थतः प्रधानमिति विचारारम्भसूत्रे तदेव विधयम् । तस्य________________
 </details>
 
 </details>
@@ -2092,38 +2545,273 @@ Since the object includes means to the four human ends, the phrase "means of del
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नच “समानकर्तृकयोः पूर्वकाल" इत्यनुशासनात् पूर्वतामात्रो क्तिरिति वाच्यम् , व्यवधायकादशने स्वारसिकनरन्तर्यस्यानपवादात् । प्राणिधमैं य॑वधानन्तु न सर्वव्यवधान मनुजानाति । नचार्थज्ञा नार्थाध्ययनविध्याक्षिप्ते मीमांसाशास्त्रे श्रुतिबलादेव स्मृतिबाध इति यु क्तम् , प्रत्यक्षश्रुतिविरुद्धाया अपि स्मृते र्मूलान्तर मिच्छतां तदयोगात् । अनिच्छतामंपि प्रत्यक्षश्रन्यव मूलवत्त्वे का तस्याः क्षतिः । तथाचामनन्ति छन्दोगाः - " आचार्यकुलाद्वेदमधीत्य यथाविधानं गुरोः कर्मातिशेषणाभिसमावृत्य कुटुम्चे शुचौ समे देशे स्वाध्यायमधी यानी धार्मिकान्विदधाती" त्यादि । नचायमनुवादः, अप्राप्तेः । प्राप्ता वपि प्रापकेन मूलवत्त्वसिद्धेः । नच त्या स्मृत्यानुवादः, वैपरीत्या पातात् । तदनुमतेरेवच स्मृतिबाधायोगात् । नच न्याय स्तमावृत्ति श्रु तिस्मृतिभ्यामनूद्यते , वचनविरोधे न्यायश्च न प्रभवतीति वाच्यम्, तद्विरोधिनो वचनस्यैवात्रासिद्धेः । यदिह्यसौ विधि रर्थज्ञानपर्यन्तस्यात् , तदा तद्वैशद्याय स्यादेव मीमांसापेक्षा, नचैतदस्ति, सह्यक्षरग्रहणपर्यन्तः, तावतापि जपायुपयोगात् तस्यैव होमाद्यभिव्याप्तेः । प्रथमभावितया शीघ्रबुद्धिस्थत्वाच्च । नचास्या पुरुषार्थत्वा दफलतेति वाच्यम, अर्थज्ञानेपि तुल्यत्वात् । तन्मूलानुष्ठानत स्वर्गादिसि________________
+नच “समानकर्तृकयोः पूर्वकाल" इत्यनुशासनात् पूर्वतामात्रो क्तिरिति वाच्यम् , व्यवधायकादशने स्वारसिकनरन्तर्यस्यानपवादात् । प्राणिधमैं य॑वधानन्तु न सर्वव्यवधान मनुजानाति । नचार्थज्ञा नार्थाध्ययनविध्याक्षिप्ते मीमांसाशास्त्रे श्रुतिबलादेव स्मृतिबाध इति यु क्तम् , प्रत्यक्षश्रुतिविरुद्धाया अपि स्मृते र्मूलान्तर मिच्छतां तदयोगात् । अनिच्छतामंपि प्रत्यक्षश्रन्यव मूलवत्त्वे का तस्याः क्षतिः । तथाचामनन्ति छन्दोगाः - " आचार्यकुलाद्वेदमधीत्य यथाविधानं गुरोः कर्मातिशेषणाभिसमावृत्य कुटुम्चे शुचौ समे देशे स्वाध्यायमधी यानी धार्मिकान्विदधाती" त्यादि ।
+
+नचायमनुवादः, अप्राप्तेः ।
+
+प्राप्ता वपि प्रापकेन मूलवत्त्वसिद्धेः ।
+
+नच त्या स्मृत्यानुवादः, वैपरीत्या पातात् ।  
+तदनुमतेरेवच स्मृतिबाधायोगात् ।
+
+नच न्याय स्तमावृत्ति श्रु तिस्मृतिभ्यामनूद्यते , वचनविरोधे न्यायश्च न प्रभवतीति वाच्यम्, तद्विरोधिनो वचनस्यैवात्रासिद्धेः ।
+
+यदिह्यसौ विधि रर्थज्ञानपर्यन्तस्यात् , तदा तद्वैशद्याय स्यादेव मीमांसापेक्षा, नचैतदस्ति, सह्यक्षरग्रहणपर्यन्तः, तावतापि जपायुपयोगात् तस्यैव होमाद्यभिव्याप्तेः ।  
+प्रथमभावितया शीघ्रबुद्धिस्थत्वाच्च ।  
+नचास्या पुरुषार्थत्वा दफलतेति वाच्यम, अर्थज्ञानेपि तुल्यत्वात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-can what is enjoined be harmful? It is not that the animal killing that is an auxiliary to the rite is prohibited, for it is like the Agnīṣomīya animal offering. The alleged impurity of the Agnīṣomīya and similar rites will be answered in the Śārīraka. Nor is the form of śyena itself prohibited, for scripture does not say "one should not perform śyena." Nor does a general prohibition of sorcery prohibit it, because all sorcery is not prohibited. Some smṛtis even say that one who does not perform sorcery in certain six cases falls. Nor is śyena itself the meaning of the word abhicāra, since scripture says "performing sorcery by means of the śyena," treating śyena as its means. Nor is it prohibited through its fruit; even if the fruit is sinful because prohibited, the form remains dharma because enjoined. Therefore the word artha is not primarily for excluding śyena. It excludes prohibited violence and the like. Prohibited acts too are marked by command in a sense, for a prohibitive command marks them as means of harm; no prohibition operates without the act prohibited being understood as harmful. In śyena too only the fruit is to be excluded. Nor is it contrary to the intention of protection to teach a means to a fruit that is a cause of great harm. Otherwise one desiring that fruit might adopt visible means on his own, and those might culminate in greater evil. Through śyena the sin in harming another is lighter, and lighter expiation is taught. The sages even present as a prima facie view that sorcery and legal retaliation are not causes of downfall. Thus, although śyena is covered by the definition of dharma in its ritual form, the term adharma may be applied figuratively to it because its fruit culminates in great harm. For one seeking liberation, even special merits may be called sins, like demerits, because they are alike means of unwanted supersensible results that obstruct knowledge. Thus "delight" means what is desired, and its means is dharma. There is no overextension, for the usage is established in a means to the good
+can what is enjoined be harmful? It is not that the animal killing that is an auxiliary to the rite is prohibited, for it is like the Agnīṣomīya animal offering. The alleged impurity of the Agnīṣomīya and similar rites will be answered in the Śārīraka. Nor is the form of śyena itself prohibited, for scripture does not say "one should not perform śyena." Nor does a general prohibition of sorcery prohibit it, because all sorcery is not prohibited. Some smṛtis even say that one who does not perform sorcery in certain six cases falls. Nor is śyena itself the meaning of the word abhicāra, since scripture says "performing sorcery by means of the śyena," treating śyena as its means. Nor is it prohibited through its fruit; even if the fruit is sinful because prohibited, the form remains dharma because enjoined. Therefore the word artha is not primarily for excluding śyena. It excludes prohibited violence and the like. Prohibited acts too are marked by command in a sense, for a prohibitive command marks them as means of harm; no prohibition operates without the act prohibited being understood as harmful. In śyena too only the fruit is to be excluded. Nor is it contrary to the intention of protection to teach a means to a fruit that is a cause of great harm. Otherwise one desiring that fruit might adopt visible means on his own, and those might culminate in greater evil. Through śyena the sin in harming another is lighter, and lighter expiation is taught. The sages even present as a prima facie view that sorcery and legal retaliation are not causes of downfall. Thus, although śyena is covered by the definition of dharma in its ritual form, the term adharma may be applied figuratively to it because its fruit culminates in great harm. For one seeking liberation, even special merits may be called sins, like demerits, because they are alike means of unwanted supersensible results that obstruct knowledge. Thus "delight" means what is desired, and its means is dharma.
 </details>
 
 <details><summary>मूलम्</summary>
 
-नच “समानकर्तृकयोः पूर्वकाल" इत्यनुशासनात् पूर्वतामात्रो क्तिरिति वाच्यम् , व्यवधायकादशने स्वारसिकनरन्तर्यस्यानपवादात् । प्राणिधमैं य॑वधानन्तु न सर्वव्यवधान मनुजानाति । नचार्थज्ञा नार्थाध्ययनविध्याक्षिप्ते मीमांसाशास्त्रे श्रुतिबलादेव स्मृतिबाध इति यु क्तम् , प्रत्यक्षश्रुतिविरुद्धाया अपि स्मृते र्मूलान्तर मिच्छतां तदयोगात् । अनिच्छतामंपि प्रत्यक्षश्रन्यव मूलवत्त्वे का तस्याः क्षतिः । तथाचामनन्ति छन्दोगाः - " आचार्यकुलाद्वेदमधीत्य यथाविधानं गुरोः कर्मातिशेषणाभिसमावृत्य कुटुम्चे शुचौ समे देशे स्वाध्यायमधी यानी धार्मिकान्विदधाती" त्यादि । नचायमनुवादः, अप्राप्तेः । प्राप्ता वपि प्रापकेन मूलवत्त्वसिद्धेः । नच त्या स्मृत्यानुवादः, वैपरीत्या पातात् । तदनुमतेरेवच स्मृतिबाधायोगात् । नच न्याय स्तमावृत्ति श्रु तिस्मृतिभ्यामनूद्यते , वचनविरोधे न्यायश्च न प्रभवतीति वाच्यम्, तद्विरोधिनो वचनस्यैवात्रासिद्धेः । यदिह्यसौ विधि रर्थज्ञानपर्यन्तस्यात् , तदा तद्वैशद्याय स्यादेव मीमांसापेक्षा, नचैतदस्ति, सह्यक्षरग्रहणपर्यन्तः, तावतापि जपायुपयोगात् तस्यैव होमाद्यभिव्याप्तेः । प्रथमभावितया शीघ्रबुद्धिस्थत्वाच्च । नचास्या पुरुषार्थत्वा दफलतेति वाच्यम, अर्थज्ञानेपि तुल्यत्वात् । तन्मूलानुष्ठानत स्वर्गादिसि________________
+नच “समानकर्तृकयोः पूर्वकाल" इत्यनुशासनात् पूर्वतामात्रो क्तिरिति वाच्यम् , व्यवधायकादशने स्वारसिकनरन्तर्यस्यानपवादात् । प्राणिधमैं य॑वधानन्तु न सर्वव्यवधान मनुजानाति । नचार्थज्ञा नार्थाध्ययनविध्याक्षिप्ते मीमांसाशास्त्रे श्रुतिबलादेव स्मृतिबाध इति यु क्तम् , प्रत्यक्षश्रुतिविरुद्धाया अपि स्मृते र्मूलान्तर मिच्छतां तदयोगात् । अनिच्छतामंपि प्रत्यक्षश्रन्यव मूलवत्त्वे का तस्याः क्षतिः । तथाचामनन्ति छन्दोगाः - " आचार्यकुलाद्वेदमधीत्य यथाविधानं गुरोः कर्मातिशेषणाभिसमावृत्य कुटुम्चे शुचौ समे देशे स्वाध्यायमधी यानी धार्मिकान्विदधाती" त्यादि ।
+
+नचायमनुवादः, अप्राप्तेः ।
+
+प्राप्ता वपि प्रापकेन मूलवत्त्वसिद्धेः ।
+
+नच त्या स्मृत्यानुवादः, वैपरीत्या पातात् ।  
+तदनुमतेरेवच स्मृतिबाधायोगात् ।
+
+नच न्याय स्तमावृत्ति श्रु तिस्मृतिभ्यामनूद्यते , वचनविरोधे न्यायश्च न प्रभवतीति वाच्यम्, तद्विरोधिनो वचनस्यैवात्रासिद्धेः ।
+
+यदिह्यसौ विधि रर्थज्ञानपर्यन्तस्यात् , तदा तद्वैशद्याय स्यादेव मीमांसापेक्षा, नचैतदस्ति, सह्यक्षरग्रहणपर्यन्तः, तावतापि जपायुपयोगात् तस्यैव होमाद्यभिव्याप्तेः ।  
+प्रथमभावितया शीघ्रबुद्धिस्थत्वाच्च ।  
+नचास्या पुरुषार्थत्वा दफलतेति वाच्यम, अर्थज्ञानेपि तुल्यत्वात् ।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शास्त्रमुक्तावली । या परम्परया तस्य प्रयोजनवत्त्वमिति चेत्तल्यम् । तथाप्यर्थज्ञानमन्तभवनीय मापनमिति चेन्नः जपाध्यापनस्वरूपधारणादिनापि पु रुषार्थपर्यवसानात । तदन्तभावपि तस्यैव कुतः प्रयोजनता, यावतास्वर्गादेरिति तस्यैव कल्प्यतां, तस्यैव साक्षात्प्रयोजनत्वात् । व्यवधा नान्नैवमिति चेत्, आगतोसि पन्थानं, एवंचाव्यवहित मक्षरग्रहणमेव प्रयोजनमनुमन्यस्व । नचाक्षरग्रहणस्य लौकिकेऽध्यापनादौ अलौकिके जपादौन साधारण्पान्नाध्ययनरूप संस्कारफलतेति वाच्यम् । अर्थज्ञानस्यापि लौकिके प्रवचनादावलौकिके यागाद्यनष्ठानेच साधार ण्याविशेषात् । अनध्ययनसिद्धेनापि डानेनार्थप्रवचनं शक्यमितिचेत - अध्यापनमपि तथैव । तत्तथा निषिद्धमिति चेत् । अन्यदपि तथैव । अ. तोध्ययनविधे रक्षरग्रहणपर्यन्तत्वा न ततोर्थतानाय मीमांसाक्षेपः । नवाध्ययनशब्दे न तव्यप्रत्ययेन स्वाध्यायशब्देनच मीमांसापि गुह्यते, येन विधिस्पर्शसम्भवः ।
+तन्मूलानुष्ठानत स्वर्गादिसि________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-known only through scripture. The sūtra's compound "marked by command" contains two theses: command alone is the pramāṇa for dharma, and command is indeed a pramāṇa. These two are established in the following sections. Sūtra 1.1.3 - tasya nimitta-parīṣṭiḥ "The examination of its means is to be undertaken." The nature and the pramāṇa of the subject introduced must be entered through the pramāṇa itself.
+There is no overextension, for the usage is established in a means to the good
 </details>
 
 <details><summary>मूलम्</summary>
 
-शास्त्रमुक्तावली । या परम्परया तस्य प्रयोजनवत्त्वमिति चेत्तल्यम् । तथाप्यर्थज्ञानमन्तभवनीय मापनमिति चेन्नः जपाध्यापनस्वरूपधारणादिनापि पु रुषार्थपर्यवसानात । तदन्तभावपि तस्यैव कुतः प्रयोजनता, यावतास्वर्गादेरिति तस्यैव कल्प्यतां, तस्यैव साक्षात्प्रयोजनत्वात् । व्यवधा नान्नैवमिति चेत्, आगतोसि पन्थानं, एवंचाव्यवहित मक्षरग्रहणमेव प्रयोजनमनुमन्यस्व । नचाक्षरग्रहणस्य लौकिकेऽध्यापनादौ अलौकिके जपादौन साधारण्पान्नाध्ययनरूप संस्कारफलतेति वाच्यम् । अर्थज्ञानस्यापि लौकिके प्रवचनादावलौकिके यागाद्यनष्ठानेच साधार ण्याविशेषात् । अनध्ययनसिद्धेनापि डानेनार्थप्रवचनं शक्यमितिचेत - अध्यापनमपि तथैव । तत्तथा निषिद्धमिति चेत् । अन्यदपि तथैव । अ. तोध्ययनविधे रक्षरग्रहणपर्यन्तत्वा न ततोर्थतानाय मीमांसाक्षेपः । नवाध्ययनशब्दे न तव्यप्रत्ययेन स्वाध्यायशब्देनच मीमांसापि गुह्यते, येन विधिस्पर्शसम्भवः ।
+तन्मूलानुष्ठानत स्वर्गादिसि________________
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शास्त्रमुक्तावली ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+known only through scripture.
+</details>
+
+<details><summary>मूलम्</summary>
+
+शास्त्रमुक्तावली ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+या परम्परया तस्य प्रयोजनवत्त्वमिति चेत्तल्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The sūtra's compound
+</details>
+
+<details><summary>मूलम्</summary>
+
+या परम्परया तस्य प्रयोजनवत्त्वमिति चेत्तल्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाप्यर्थज्ञानमन्तभवनीय मापनमिति चेन्नः जपाध्यापनस्वरूपधारणादिनापि पु रुषार्थपर्यवसानात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"marked by command" contains two theses:
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथाप्यर्थज्ञानमन्तभवनीय मापनमिति चेन्नः जपाध्यापनस्वरूपधारणादिनापि पु रुषार्थपर्यवसानात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदन्तभावपि तस्यैव कुतः प्रयोजनता, यावतास्वर्गादेरिति तस्यैव कल्प्यतां, तस्यैव साक्षात्प्रयोजनत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+command alone is the pramāṇa
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदन्तभावपि तस्यैव कुतः प्रयोजनता, यावतास्वर्गादेरिति तस्यैव कल्प्यतां, तस्यैव साक्षात्प्रयोजनत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+व्यवधा नान्नैवमिति चेत्, आगतोसि पन्थानं, एवंचाव्यवहित मक्षरग्रहणमेव प्रयोजनमनुमन्यस्व ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+for dharma,
+</details>
+
+<details><summary>मूलम्</summary>
+
+व्यवधा नान्नैवमिति चेत्, आगतोसि पन्थानं, एवंचाव्यवहित मक्षरग्रहणमेव प्रयोजनमनुमन्यस्व ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचाक्षरग्रहणस्य लौकिकेऽध्यापनादौ अलौकिके जपादौन साधारण्पान्नाध्ययनरूप संस्कारफलतेति वाच्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and command is indeed a pramāṇa.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नचाक्षरग्रहणस्य लौकिकेऽध्यापनादौ अलौकिके जपादौन साधारण्पान्नाध्ययनरूप संस्कारफलतेति वाच्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अर्थज्ञानस्यापि लौकिके प्रवचनादावलौकिके यागाद्यनष्ठानेच साधार ण्याविशेषात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+These two are established in the following sections.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अर्थज्ञानस्यापि लौकिके प्रवचनादावलौकिके यागाद्यनष्ठानेच साधार ण्याविशेषात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनध्ययनसिद्धेनापि डानेनार्थप्रवचनं शक्यमितिचेत - अध्यापनमपि तथैव ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Sūtra 1.1.3 - tasya nimitta-parīṣṭiḥ
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनध्ययनसिद्धेनापि डानेनार्थप्रवचनं शक्यमितिचेत - अध्यापनमपि तथैव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्तथा निषिद्धमिति चेत् । अन्यदपि तथैव ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"The examination of its means is to be undertaken."
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्तथा निषिद्धमिति चेत् । अन्यदपि तथैव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अ. तोध्ययनविधे रक्षरग्रहणपर्यन्तत्वा न ततोर्थतानाय मीमांसाक्षेपः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The nature
+</details>
+
+<details><summary>मूलम्</summary>
+
+अ. तोध्ययनविधे रक्षरग्रहणपर्यन्तत्वा न ततोर्थतानाय मीमांसाक्षेपः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नवाध्ययनशब्दे न तव्यप्रत्ययेन स्वाध्यायशब्देनच मीमांसापि गुह्यते, येन विधिस्पर्शसम्भवः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and the pramāṇa of the subject introduced must be entered through the pramāṇa itself.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नवाध्ययनशब्दे न तव्यप्रत्ययेन स्वाध्यायशब्देनच मीमांसापि गुह्यते, येन विधिस्पर्शसम्भवः ।
 </details>
 
 </details>
@@ -2220,19 +2908,114 @@ The answer is given: the pramāṇa of dharma must be examined, because dharma i
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नच “ यश्चन्याकुरुते वाचं यश्च मीमांसतेश्वरम् । तावुभौपुरु पो लोके पङ्गिपावनपाघनौ ॥” इति पावनार्थ मीमांसाविधानात कदाचिन्मीमांसाया भवितव्यत्वे कश्चि दवश्यं विधि निरुध्यत इति प्रथमातिक्रमे कारणाभावात स्नानविधिरेवनिरोप्दु मुचित इति वाच्यम् तत्र विधे रश्रवणात् , स्मृतिमावतयापि साधनतोक्तिसम्भवात् । काम्यस्य चानुष्ठेयत्वनियमासिद्धेः । नचाकामोपनिबन्ध विधिप्रत्ययवती वाविधिस्मृतिर्मीमांसां विधत्ते, अदर्शनात् । दर्शनपि तस्या स्मृते न्या यमूलत्वश्रुति मूलत्वसन्देहे तन्निबन्धनावसरक्लुप्तच योगात् । “अ. धीत्यवेदान् सांगांस्तुयोविचारमुपक्षते । स्वप्रयासश्चविस्मृत्यमधष्टस्स्यात्प्रयोजनात ॥” इतिह्मत्रन्यायोमूलंभवति । नचानेनैवन्यायेनावसरकल्टप्ति श्शक्या, वचन विरोधे न न्यायस्यानवतारात् ।
+नच “ यश्चन्याकुरुते वाचं यश्च मीमांसतेश्वरम् । तावुभौपुरु पो लोके पङ्गिपावनपाघनौ ॥” इति पावनार्थ मीमांसाविधानात कदाचिन्मीमांसाया भवितव्यत्वे कश्चि दवश्यं विधि निरुध्यत इति प्रथमातिक्रमे कारणाभावात स्नानविधिरेवनिरोप्दु मुचित इति वाच्यम् तत्र विधे रश्रवणात् , स्मृतिमावतयापि साधनतोक्तिसम्भवात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-determined through pramāṇa. The order of examination is as follows. Against the Lokāyata view that there is no pramāṇa for dharma, against the Sāṅkhya and others who say that perception, inference, and other pramāṇas may combine with command, against those who allow option among pramāṇas because supersensible objects may be approached at different times by different means, and against the Buddhists and others who say perception and the like alone are pramāṇas and not command, the section on perception rejects the authority of pramāṇas other than command for dharma. It thereby rejects combination, option, and the exclusion of command. Then the sūtra beginning with "the relation of word and meaning is original" and the rest of the pāda establish the authority of command and reject the total denial of pramāṇa. The second pāda will explain how mantras and arthavādas have authority by serving injunctions. The third pāda will establish Vedic roots for duties such as the Aṣṭakā, which are known from trustworthy smṛti and the conduct of the learned in other places and times. The fourth pāda will show how names such as Udbhid, while standing as names, assist injunctions by supplying a specific determination, just as a flatterer pleases a king. Thus the first chapter examines the pramāṇa for dharma. When it is taught, by excluding both overrestriction and underrestriction, that command alone is pramāṇa for dharma, the later chapters will describe the dharma that is the meaning of that command, through distinctions and definitions. Thus it is settled that the pramāṇa for dharma is to be examined. The explanation found in the old Vṛtti of Upavarṣa, where the sūtra is interpreted by supplying a negation - "the examination of its cause is not to be undertaken" - is refuted by this, for the danger in not examining
+determined through pramāṇa. The order of examination is as follows. Against the Lokāyata view that there is no pramāṇa for dharma, against the Sāṅkhya and others who say that perception, inference, and other pramāṇas may combine with command, against those who allow option among pramāṇas because supersensible objects may be approached at different times by different means, and against the Buddhists and others who say perception and the like alone are pramāṇas and not command, the section on perception rejects the authority of pramāṇas other than command for dharma. It thereby rejects combination, option, and the exclusion of command. Then the sūtra beginning with "the relation of word and meaning is original" and the rest of the pāda establish the authority of command and reject the total denial of pramāṇa.
 </details>
 
 <details><summary>मूलम्</summary>
 
-नच “ यश्चन्याकुरुते वाचं यश्च मीमांसतेश्वरम् । तावुभौपुरु पो लोके पङ्गिपावनपाघनौ ॥” इति पावनार्थ मीमांसाविधानात कदाचिन्मीमांसाया भवितव्यत्वे कश्चि दवश्यं विधि निरुध्यत इति प्रथमातिक्रमे कारणाभावात स्नानविधिरेवनिरोप्दु मुचित इति वाच्यम् तत्र विधे रश्रवणात् , स्मृतिमावतयापि साधनतोक्तिसम्भवात् । काम्यस्य चानुष्ठेयत्वनियमासिद्धेः । नचाकामोपनिबन्ध विधिप्रत्ययवती वाविधिस्मृतिर्मीमांसां विधत्ते, अदर्शनात् । दर्शनपि तस्या स्मृते न्या यमूलत्वश्रुति मूलत्वसन्देहे तन्निबन्धनावसरक्लुप्तच योगात् । “अ. धीत्यवेदान् सांगांस्तुयोविचारमुपक्षते । स्वप्रयासश्चविस्मृत्यमधष्टस्स्यात्प्रयोजनात ॥” इतिह्मत्रन्यायोमूलंभवति । नचानेनैवन्यायेनावसरकल्टप्ति श्शक्या, वचन विरोधे न न्यायस्यानवतारात् ।
+नच “ यश्चन्याकुरुते वाचं यश्च मीमांसतेश्वरम् । तावुभौपुरु पो लोके पङ्गिपावनपाघनौ ॥” इति पावनार्थ मीमांसाविधानात कदाचिन्मीमांसाया भवितव्यत्वे कश्चि दवश्यं विधि निरुध्यत इति प्रथमातिक्रमे कारणाभावात स्नानविधिरेवनिरोप्दु मुचित इति वाच्यम् तत्र विधे रश्रवणात् , स्मृतिमावतयापि साधनतोक्तिसम्भवात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+काम्यस्य चानुष्ठेयत्वनियमासिद्धेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The second pāda will explain how mantras and arthavādas have authority by serving injunctions.
+</details>
+
+<details><summary>मूलम्</summary>
+
+काम्यस्य चानुष्ठेयत्वनियमासिद्धेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचाकामोपनिबन्ध विधिप्रत्ययवती वाविधिस्मृतिर्मीमांसां विधत्ते, अदर्शनात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The third pāda will establish Vedic roots for duties such as the Aṣṭakā, which are known from trustworthy smṛti and the conduct of the learned in other places and times.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नचाकामोपनिबन्ध विधिप्रत्ययवती वाविधिस्मृतिर्मीमांसां विधत्ते, अदर्शनात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+दर्शनपि तस्या स्मृते न्या यमूलत्वश्रुति मूलत्वसन्देहे तन्निबन्धनावसरक्लुप्तच योगात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The fourth pāda will show how names such as Udbhid, while standing as names, assist injunctions by supplying a specific determination, just as a flatterer pleases a king.
+</details>
+
+<details><summary>मूलम्</summary>
+
+दर्शनपि तस्या स्मृते न्या यमूलत्वश्रुति मूलत्वसन्देहे तन्निबन्धनावसरक्लुप्तच योगात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+“अ. धीत्यवेदान् सांगांस्तुयोविचारमुपक्षते । स्वप्रयासश्चविस्मृत्यमधष्टस्स्यात्प्रयोजनात ॥” इतिह्मत्रन्यायोमूलंभवति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus the first chapter examines the pramāṇa for dharma. When it is taught, by excluding both overrestriction and underrestriction, that command alone is pramāṇa for dharma, the later chapters will describe the dharma that is the meaning of that command, through distinctions and definitions. Thus it is settled that the pramāṇa for dharma is to be examined.
+</details>
+
+<details><summary>मूलम्</summary>
+
+“अ. धीत्यवेदान् सांगांस्तुयोविचारमुपक्षते । स्वप्रयासश्चविस्मृत्यमधष्टस्स्यात्प्रयोजनात ॥” इतिह्मत्रन्यायोमूलंभवति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचानेनैवन्यायेनावसरकल्टप्ति श्शक्या, वचन विरोधे न न्यायस्यानवतारात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The explanation found in the old Vṛtti of Upavarṣa, where the sūtra is interpreted by supplying a negation - "the examination of its cause is not to be undertaken" - is refuted by this, for the danger in not examining
+</details>
+
+<details><summary>मूलम्</summary>
+
+नचानेनैवन्यायेनावसरकल्टप्ति श्शक्या, वचन विरोधे न न्यायस्यानवतारात् ।
 </details>
 
 </details>
@@ -2296,19 +3079,159 @@ If that claim too required another pramāṇa whose own authority was unexamined
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भतोरागएबाध्ययन विधिनाप्यनुज्ञातस्सन् पूर्वसिद्धां गुरुकुलस्थिति धारयति । ततएवनस्थित्यन्तरप्रयुक्ति प्रसंगः । यद्यपिपूर्ववस्थितिरनुवर्तते , तथापि तदनुवृत्तेरध्ययन प्रयुक्तत्वाकारापगमेनार्थप्राप्तस्थित्याद्यतिरिक्तधर्मान्तरनिवृत्तिः । अध्ययन विधेरक्षरग्रहणोपायनियमार्थत्वात्तदनुबन्धिधर्मनियमानांचतद्गुणावधिकत्वात् । भधी तादेदात्स्वयमेव जायमानस्यार्थज्ञानस्याध्ययनानन्तभांविन स्तद्धर्मन योजकत्ये प्रमाणाभावात् । उदकाहरणादिनिवृत्तावाप ख्यातिष्ठाभा थे गुरोः प्रवृत्त्युपपत्तेश्च । एवंच नातस्यापि स्थितिःसम्भवत्येव । नचनातस्यानन्तरमेव दारक्रियाविधानादनवसर इतिवाच्यम् , अ लब्धदाराणां केवाञ्चित्केवलस्थितिसम्भवात् । कृतदारमप्यविचारित कर्माण मविद्वत्वेनानधिकारिण मग्निहोत्रादिविधयोनसहसाधिकुर्वन्ति , अपितुस्वसिद्धयर्थम् द्रध्यार्जनादिकमिव कर्मविचारमप्यनुमन्यन्ते । यस्तु दारक्रियातः पूर्वमेव विचारितकी पुरुषस्तमधिकृत्यैव " दशमेहन्यादधीत " इत्यादिनियमः । यथा दृष्टसामग्रयन्तररहि ते नायं नियमः, तद्वदवापि । यद्धा ब्रह्मचारिधर्मवद्धितैषिवाक्यानुसारेण भवत्वविचारितकर्मणोपि प्रथममग्रिहोत्रादिप्रवृत्तिः । हितैषिवाक्यादनुष्ठाने ऽ पशूद्रनयविरोधइतिचेन्न ; अगृहीतमन्त्रादे रनधिकागत तत्परियहस्यच चणिकविषयोपनयनांग काध्ययनसाथ्यत्वात् । 'नशूद्रायमतिन्दद्यात्' इत्यादि निषेधाच्च। सूत्रितंच शारीरके " श्रवणा ध्ययनार्थ प्रतिषेधात्" इत्यादि । अन्योक्त्याऽनुष्ठानेपि न मीमांसानार म्भः ; उत्तरोत्तरानुष्ठानषु परनरपेक्ष्य श्रद्धया ख्यात्यायर्थ प्रवचनादिरागंणच पवादपि विचारोपपत्तेः , आवयित्वञ्चतस्याप्यवसरसम्भवात । नहि ब्रह्मचारिण श्रावकत्वं, तस्य श्रोतृदशापनत्वात् , अन्यस्यतुयदिश्रवणावसरः, कस्तस्यश्रवणेविरोधः । तृत्यर्थ तस्याध्यापनाधिकं विहितमिति चेत् ? तर्हि श्रोतुरपिपरछाल________________
+भतोरागएबाध्ययन विधिनाप्यनुज्ञातस्सन् पूर्वसिद्धां गुरुकुलस्थिति धारयति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-If knowledge of being well known requires another cognition, knowledge of being a pramāṇa may be treated in the same way. Therefore examination of the pramāṇa is proper. Sūtra 1.1.4 - sat-samprayoge puruṣasyendriyāṇāṃ buddhijanma tat pratyakṣam animittaṃ vidyamānopalambhanatvāt "When a person's sense-organs are in contact with an existent object, the arising of cognition is perception. That is not a means for dharma, because it apprehends what is presently existent." The prima facie opponent now thinks as follows. Perception may be able to establish dharma. Among crows, owls, vultures, and the like, gradations of excellence in the senses are observed. Where there is gradation, a final limit is observed, as with gradations of size. Thus, either for each sense separately or for perception generally, a highest degree can be inferred. Since such a final excellence would be unintelligible unless it ranged over all objects, it follows that all supersensible things are sensory objects for someone.
+If knowledge of being well known requires another cognition,
 </details>
 
 <details><summary>मूलम्</summary>
 
-भतोरागएबाध्ययन विधिनाप्यनुज्ञातस्सन् पूर्वसिद्धां गुरुकुलस्थिति धारयति । ततएवनस्थित्यन्तरप्रयुक्ति प्रसंगः । यद्यपिपूर्ववस्थितिरनुवर्तते , तथापि तदनुवृत्तेरध्ययन प्रयुक्तत्वाकारापगमेनार्थप्राप्तस्थित्याद्यतिरिक्तधर्मान्तरनिवृत्तिः । अध्ययन विधेरक्षरग्रहणोपायनियमार्थत्वात्तदनुबन्धिधर्मनियमानांचतद्गुणावधिकत्वात् । भधी तादेदात्स्वयमेव जायमानस्यार्थज्ञानस्याध्ययनानन्तभांविन स्तद्धर्मन योजकत्ये प्रमाणाभावात् । उदकाहरणादिनिवृत्तावाप ख्यातिष्ठाभा थे गुरोः प्रवृत्त्युपपत्तेश्च । एवंच नातस्यापि स्थितिःसम्भवत्येव । नचनातस्यानन्तरमेव दारक्रियाविधानादनवसर इतिवाच्यम् , अ लब्धदाराणां केवाञ्चित्केवलस्थितिसम्भवात् । कृतदारमप्यविचारित कर्माण मविद्वत्वेनानधिकारिण मग्निहोत्रादिविधयोनसहसाधिकुर्वन्ति , अपितुस्वसिद्धयर्थम् द्रध्यार्जनादिकमिव कर्मविचारमप्यनुमन्यन्ते । यस्तु दारक्रियातः पूर्वमेव विचारितकी पुरुषस्तमधिकृत्यैव " दशमेहन्यादधीत " इत्यादिनियमः । यथा दृष्टसामग्रयन्तररहि ते नायं नियमः, तद्वदवापि । यद्धा ब्रह्मचारिधर्मवद्धितैषिवाक्यानुसारेण भवत्वविचारितकर्मणोपि प्रथममग्रिहोत्रादिप्रवृत्तिः । हितैषिवाक्यादनुष्ठाने ऽ पशूद्रनयविरोधइतिचेन्न ; अगृहीतमन्त्रादे रनधिकागत तत्परियहस्यच चणिकविषयोपनयनांग काध्ययनसाथ्यत्वात् । 'नशूद्रायमतिन्दद्यात्' इत्यादि निषेधाच्च। सूत्रितंच शारीरके " श्रवणा ध्ययनार्थ प्रतिषेधात्" इत्यादि । अन्योक्त्याऽनुष्ठानेपि न मीमांसानार म्भः ; उत्तरोत्तरानुष्ठानषु परनरपेक्ष्य श्रद्धया ख्यात्यायर्थ प्रवचनादिरागंणच पवादपि विचारोपपत्तेः , आवयित्वञ्चतस्याप्यवसरसम्भवात । नहि ब्रह्मचारिण श्रावकत्वं, तस्य श्रोतृदशापनत्वात् , अन्यस्यतुयदिश्रवणावसरः, कस्तस्यश्रवणेविरोधः । तृत्यर्थ तस्याध्यापनाधिकं विहितमिति चेत् ? तर्हि श्रोतुरपिपरछाल________________
+भतोरागएबाध्ययन विधिनाप्यनुज्ञातस्सन् पूर्वसिद्धां गुरुकुलस्थिति धारयति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ततएवनस्थित्यन्तरप्रयुक्ति प्रसंगः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+knowledge of being a pramāṇa may be treated in the same way.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ततएवनस्थित्यन्तरप्रयुक्ति प्रसंगः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यद्यपिपूर्ववस्थितिरनुवर्तते , तथापि तदनुवृत्तेरध्ययन प्रयुक्तत्वाकारापगमेनार्थप्राप्तस्थित्याद्यतिरिक्तधर्मान्तरनिवृत्तिः ।  
+अध्ययन विधेरक्षरग्रहणोपायनियमार्थत्वात्तदनुबन्धिधर्मनियमानांचतद्गुणावधिकत्वात् ।  
+भधी तादेदात्स्वयमेव जायमानस्यार्थज्ञानस्याध्ययनानन्तभांविन स्तद्धर्मन योजकत्ये प्रमाणाभावात् ।  
+उदकाहरणादिनिवृत्तावाप ख्यातिष्ठाभा थे गुरोः प्रवृत्त्युपपत्तेश्च ।  
+एवंच नातस्यापि स्थितिःसम्भवत्येव ।  
+नचनातस्यानन्तरमेव दारक्रियाविधानादनवसर इतिवाच्यम् , अ लब्धदाराणां केवाञ्चित्केवलस्थितिसम्भवात् ।  
+कृतदारमप्यविचारित कर्माण मविद्वत्वेनानधिकारिण मग्निहोत्रादिविधयोनसहसाधिकुर्वन्ति , अपितुस्वसिद्धयर्थम् द्रध्यार्जनादिकमिव कर्मविचारमप्यनुमन्यन्ते ।  
+यस्तु दारक्रियातः पूर्वमेव विचारितकी पुरुषस्तमधिकृत्यैव " दशमेहन्यादधीत " इत्यादिनियमः ।  
+यथा दृष्टसामग्रयन्तररहि ते नायं नियमः, तद्वदवापि ।  
+यद्धा ब्रह्मचारिधर्मवद्धितैषिवाक्यानुसारेण भवत्वविचारितकर्मणोपि प्रथममग्रिहोत्रादिप्रवृत्तिः ।  
+हितैषिवाक्यादनुष्ठाने ऽ पशूद्रनयविरोधइतिचेन्न ;  
+अगृहीतमन्त्रादे रनधिकागत तत्परियहस्यच चणिकविषयोपनयनांग काध्ययनसाथ्यत्वात् ।  
+'नशूद्रायमतिन्दद्यात्' इत्यादि निषेधाच्च।  
+सूत्रितंच शारीरके " श्रवणा ध्ययनार्थ प्रतिषेधात्" इत्यादि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Therefore examination of the pramāṇa is proper. Sūtra 1.1.4 - sat-samprayoge puruṣasyendriyāṇāṃ buddhijanma tat pratyakṣam animittaṃ vidyamānopalambhanatvāt "When a person's sense-organs are in contact with an existent object, the arising of cognition is perception.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यद्यपिपूर्ववस्थितिरनुवर्तते , तथापि तदनुवृत्तेरध्ययन प्रयुक्तत्वाकारापगमेनार्थप्राप्तस्थित्याद्यतिरिक्तधर्मान्तरनिवृत्तिः ।  
+अध्ययन विधेरक्षरग्रहणोपायनियमार्थत्वात्तदनुबन्धिधर्मनियमानांचतद्गुणावधिकत्वात् ।  
+भधी तादेदात्स्वयमेव जायमानस्यार्थज्ञानस्याध्ययनानन्तभांविन स्तद्धर्मन योजकत्ये प्रमाणाभावात् ।  
+उदकाहरणादिनिवृत्तावाप ख्यातिष्ठाभा थे गुरोः प्रवृत्त्युपपत्तेश्च ।  
+एवंच नातस्यापि स्थितिःसम्भवत्येव ।  
+नचनातस्यानन्तरमेव दारक्रियाविधानादनवसर इतिवाच्यम् , अ लब्धदाराणां केवाञ्चित्केवलस्थितिसम्भवात् ।  
+कृतदारमप्यविचारित कर्माण मविद्वत्वेनानधिकारिण मग्निहोत्रादिविधयोनसहसाधिकुर्वन्ति , अपितुस्वसिद्धयर्थम् द्रध्यार्जनादिकमिव कर्मविचारमप्यनुमन्यन्ते ।  
+यस्तु दारक्रियातः पूर्वमेव विचारितकी पुरुषस्तमधिकृत्यैव " दशमेहन्यादधीत " इत्यादिनियमः ।  
+यथा दृष्टसामग्रयन्तररहि ते नायं नियमः, तद्वदवापि ।  
+यद्धा ब्रह्मचारिधर्मवद्धितैषिवाक्यानुसारेण भवत्वविचारितकर्मणोपि प्रथममग्रिहोत्रादिप्रवृत्तिः ।  
+हितैषिवाक्यादनुष्ठाने ऽ पशूद्रनयविरोधइतिचेन्न ;  
+अगृहीतमन्त्रादे रनधिकागत तत्परियहस्यच चणिकविषयोपनयनांग काध्ययनसाथ्यत्वात् ।  
+'नशूद्रायमतिन्दद्यात्' इत्यादि निषेधाच्च।  
+सूत्रितंच शारीरके " श्रवणा ध्ययनार्थ प्रतिषेधात्" इत्यादि ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्योक्त्याऽनुष्ठानेपि न मीमांसानार म्भः ;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+That is not a means for dharma, because it apprehends what is presently existent."
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्योक्त्याऽनुष्ठानेपि न मीमांसानार म्भः ;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्तरोत्तरानुष्ठानषु परनरपेक्ष्य श्रद्धया ख्यात्यायर्थ प्रवचनादिरागंणच पवादपि विचारोपपत्तेः , आवयित्वञ्चतस्याप्यवसरसम्भवात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The prima facie opponent now thinks as follows. Perception may be able to establish dharma. Among crows, owls, vultures, and the like, gradations of excellence in the senses are observed.
+</details>
+
+<details><summary>मूलम्</summary>
+
+उत्तरोत्तरानुष्ठानषु परनरपेक्ष्य श्रद्धया ख्यात्यायर्थ प्रवचनादिरागंणच पवादपि विचारोपपत्तेः , आवयित्वञ्चतस्याप्यवसरसम्भवात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नहि ब्रह्मचारिण श्रावकत्वं, तस्य श्रोतृदशापनत्वात् , अन्यस्यतुयदिश्रवणावसरः, कस्तस्यश्रवणेविरोधः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Where there is gradation, a final limit is observed, as with gradations of size. Thus, either for each sense separately or for perception generally, a highest degree can be inferred.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नहि ब्रह्मचारिण श्रावकत्वं, तस्य श्रोतृदशापनत्वात् , अन्यस्यतुयदिश्रवणावसरः, कस्तस्यश्रवणेविरोधः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तृत्यर्थ तस्याध्यापनाधिकं विहितमिति चेत् ? तर्हि श्रोतुरपिपरछाल________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Since such a final excellence would be unintelligible unless it ranged over all objects, it follows that all supersensible things are sensory objects for someone.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तृत्यर्थ तस्याध्यापनाधिकं विहितमिति चेत् ? तर्हि श्रोतुरपिपरछाल________________
 </details>
 
 </details>
@@ -2372,38 +3295,266 @@ Therefore dharma may be perceptible. It may also be inferable. When visible caus
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अतोव्युत्क्रमचिन्ताया मनौचित्यं प्रशिष्यते ॥ येपुनराहुः । स्वाध्यायोपेतव्य' इति विधेस्स्ववाक्ये फलादर्श नात , कामाधिकारत्वेच प्रवृत्तिशैत्रयेण कस्यचि त्फलस्यावश्यम्भा वा दपुरुषार्थस्याध्ययनस्य विध्यावरुद्धया भावनया भाव्यत्वेनान्वया नुपपत्ते स्स्वाध्यायार्थ बोधयोस्तु भाव्यत्वे विध्यानर्थक्यप्रसंगा दि. श्वजित्रयायेन स्वर्गवा भाव्यं परिकल्प्य शब्दभावनायाः स्तुतिरूपो पकारजनकतया ऽध्ययनचोदनालिंगकातिदेशागत जपाध्ययनार्थवादो क्तपितृदेव तृप्तिद्वारकं सार्वकाम्यं फलमुपादाय फलभावनाकरणा ध्ययनार्थस्य स्वाध्यायस्यार्थपरत्वासम्भवेन विषयप्रयोजनाभावा दना रभ्यं शाखमिति पूर्वपक्षं कृत्या, व्युत्पन्नाथांविरोधेन खव्यात्ययावग त कर्मभावस्य स्वाध्यायस्येव भाव्यताप्रतीते रर्थज्ञाने दृष्टेसभ्भवत्य हटकल्पनायोगानस्य क्रत्वनप्रवेशकल्पनया विधिवयाभावाञ्चस्वाध्यायस्वार्थपरत्वे निश्चितेसति विषयप्रयोजनसद्भावादारम्भणीयं. शाखमिति । ___तान् प्रति ब्रमः, यदि फलभावनाकरणाध्ययनार्थ स्वाध्यायः कथातायामात्रेणा विवक्षितार्थता स्यात् । नान्यत्र विनियोगेन स्व. शक्तिरपैति, अन्यथा कृत्स्नस्यापि वेदस्याथज्ञानव्यतिरिक्त फलान्त रायें जगदी विनि पुक्तस्य कथमर्थपरता लिदा सयिष्यसि । किंच.________________
+अतोव्युत्क्रमचिन्ताया मनौचित्यं प्रशिष्यते ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-If these pramāṇas present exactly what command presents as dharma, then command, which is difficult to grasp, is useless, and the restriction "command alone" fails. If they present some object not stated by command but not opposed to it, then again the thesis that command alone is pramāṇa fails. If they present something opposed to command, as in Buddhist and similar doctrines, then command is defeated. In every way, the definition "dharma is the beneficial object marked by command" becomes hard to state. The sūtra answers this beginning with "when there is contact with an existent object." The order of construction is: perception is not a means for dharma. Why? Because it apprehends what is presently existent. Why is that so? Because perception is the arising of cognition when the senses of a person come into contact with an existent object. One may object: let that be the definition of perception. Still, why is it not a means for dharma? Dharma exists while the rite is being performed, and when the rite has been performed it exists until the fruit. Therefore let perception apprehend it. This is not so. If, as in "this is a pot," we perceived a substance or act in the form "this is dharma," and if immediately after the object designated as a means to a fruit we invariably perceived the arising of that fruit, then, with repeated observation assisting perception, we could ascertain, "this is a means to the good." But the fruit such as heaven is to occur in another body and cannot be perceived now. Nor does the act remain until the fruit is experienced. The apūrva produced by the act, even if stable, is not perceived by people like us; it is of the nature of divine favor, and another's intention is not directly perceived by someone else. Thus, at the time of the fruit, the act is absent; at the time of the act, the fruit is absent. Since we cannot grasp the means-end relation that belongs to both, the reason that perception apprehends only what presently exists is
+If these pramāṇas present exactly what command presents as dharma, then command, which is difficult to grasp, is useless, and the restriction "command alone" fails.
 </details>
 
 <details><summary>मूलम्</summary>
 
-अतोव्युत्क्रमचिन्ताया मनौचित्यं प्रशिष्यते ॥ येपुनराहुः । स्वाध्यायोपेतव्य' इति विधेस्स्ववाक्ये फलादर्श नात , कामाधिकारत्वेच प्रवृत्तिशैत्रयेण कस्यचि त्फलस्यावश्यम्भा वा दपुरुषार्थस्याध्ययनस्य विध्यावरुद्धया भावनया भाव्यत्वेनान्वया नुपपत्ते स्स्वाध्यायार्थ बोधयोस्तु भाव्यत्वे विध्यानर्थक्यप्रसंगा दि. श्वजित्रयायेन स्वर्गवा भाव्यं परिकल्प्य शब्दभावनायाः स्तुतिरूपो पकारजनकतया ऽध्ययनचोदनालिंगकातिदेशागत जपाध्ययनार्थवादो क्तपितृदेव तृप्तिद्वारकं सार्वकाम्यं फलमुपादाय फलभावनाकरणा ध्ययनार्थस्य स्वाध्यायस्यार्थपरत्वासम्भवेन विषयप्रयोजनाभावा दना रभ्यं शाखमिति पूर्वपक्षं कृत्या, व्युत्पन्नाथांविरोधेन खव्यात्ययावग त कर्मभावस्य स्वाध्यायस्येव भाव्यताप्रतीते रर्थज्ञाने दृष्टेसभ्भवत्य हटकल्पनायोगानस्य क्रत्वनप्रवेशकल्पनया विधिवयाभावाञ्चस्वाध्यायस्वार्थपरत्वे निश्चितेसति विषयप्रयोजनसद्भावादारम्भणीयं. शाखमिति । ___तान् प्रति ब्रमः, यदि फलभावनाकरणाध्ययनार्थ स्वाध्यायः कथातायामात्रेणा विवक्षितार्थता स्यात् । नान्यत्र विनियोगेन स्व. शक्तिरपैति, अन्यथा कृत्स्नस्यापि वेदस्याथज्ञानव्यतिरिक्त फलान्त रायें जगदी विनि पुक्तस्य कथमर्थपरता लिदा सयिष्यसि । किंच.________________
+अतोव्युत्क्रमचिन्ताया मनौचित्यं प्रशिष्यते ॥
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शास्त्रमुक्तावली । अयं पूर्वपक्षी किमध्ययनविधि विवक्षितार्थ मन्यतेऽविवक्षितार्थवा ? न प्रथमः - स्ववचनविरोधात , तदविशेषेण कृत्स्नस्थापि विधक्षितार्थत्व प्रसंगाग्छ । नापि द्वितीयः फलभावनाकरणाध्यन विद्धयसिद्ध रेव मूलाभावेन पूर्व पक्षानुत्थानात् । ननु पूर्वपक्षिणएवायमाशयः - अध्यनविधेर्विवक्षितार्थत्वे कृरत्नस्यापि विवक्षितार्थत्वप्रसंगः, अविवक्षितार्थ स्खे त्वध्ययनाभावादेव तन्मूलसमस्सासिद्धिरिति, तन्न, दत्तारत्वात - नहि फलार्थमन्यध्ययनं वस्तुशक्तिं प्रतिरुणद्धि । मंगलार्थमारोपितस्वापिहि दीपस्व न प्रकाशकत्वमपैति । तथाच भाष्य - " अध्ययनगृ हीतस्य स्वाध्यायस्य स्वभावतएव प्रयोजनवदीवये धित्वदर्शनात " इति । अन्यथा प्रसन्नकमसननीययो व्याघातस्तद्विपर्ययश्च । नन्वयम नुयोगस्तवापि समानः, अमीमांतितस्यानुष्ठानस्या सम्भवातू, तद2 मीमांसापेक्षायांच तदनारम्भरक्षानुत्थानादिति ; मैवं - आपातमसीत्वैवावसरोपेतस्य स्फुटतरप्रतीतेः तत्र मीमांसानपेक्षणादिति ।
+येपुनराहुः । स्वाध्यायोपेतव्य' इति विधेस्स्ववाक्ये फलादर्श नात , कामाधिकारत्वेच प्रवृत्तिशैत्रयेण कस्यचि त्फलस्यावश्यम्भा वा दपुरुषार्थस्याध्ययनस्य विध्यावरुद्धया भावनया भाव्यत्वेनान्वया नुपपत्ते स्स्वाध्यायार्थ बोधयोस्तु भाव्यत्वे विध्यानर्थक्यप्रसंगा दि. श्वजित्रयायेन स्वर्गवा भाव्यं परिकल्प्य शब्दभावनायाः स्तुतिरूपो पकारजनकतया ऽध्ययनचोदनालिंगकातिदेशागत जपाध्ययनार्थवादो क्तपितृदेव तृप्तिद्वारकं सार्वकाम्यं फलमुपादाय फलभावनाकरणा ध्ययनार्थस्य स्वाध्यायस्यार्थपरत्वासम्भवेन विषयप्रयोजनाभावा दना रभ्यं शाखमिति पूर्वपक्षं कृत्या, व्युत्पन्नाथांविरोधेन खव्यात्ययावग त कर्मभावस्य स्वाध्यायस्येव भाव्यताप्रतीते रर्थज्ञाने दृष्टेसभ्भवत्य हटकल्पनायोगानस्य क्रत्वनप्रवेशकल्पनया विधिवयाभावाञ्चस्वाध्यायस्वार्थपरत्वे निश्चितेसति विषयप्रयोजनसद्भावादारम्भणीयं. शाखमिति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-sound for showing that perception is not a vehicle of dharma. This also rejects the example of gem-expertise. Even after prolonged examination of a gem, its heaviness as belonging to the gem's true nature is not grasped by the eye. Differences of color and the like, which were formerly hidden by similarity and are later revealed by skilled inspection, may indeed be sensory; that proves nothing about dharma. Nor is it correct that intensified meditation produces perception. Meditation does not produce perception; it produces only vivid memory. An accumulation of impressions sharpens memory alone. Even in the case of a love-stricken person seeming to see the beloved, nothing appears beyond what was previously grasped. And in verses such as "On every tree I see Rāma, wearing bark and black antelope skin, holding a bow, like Death with a noose in his hand," what appears beyond is not perception but a semblance of perception, an appearance otherwise than the thing is. Nor does the inference from gradations of sense-excellence establish that a single sense has all objects. It establishes at most that a perfected sense may grasp all objects of the class belonging to that sense, when they are in contact with it. In the world, however highly a sense is developed, it is not seen to operate even slightly on the objects of another sense, or on its own objects when they are past or future. What is not in contact is not perceptible. The attempt to prove that dharma and the like are sensory because they are knowable is defeated by the absence of proof.
+If they present some object not stated by command but not opposed to it, then again the thesis that command alone is pramāṇa fails. If they present something opposed to command, as in Buddhist and similar doctrines, then command is defeated. In every way, the definition "dharma is the beneficial object marked by command" becomes hard to state. The sūtra answers this beginning with "when there is contact with an existent object." The order of construction is: perception is not a means for dharma. Why? Because it apprehends what is presently existent. Why is that so? Because perception is the arising of cognition when the senses of a person come into contact with an existent object. One may object: let that be the definition of perception. Still, why is it not a means for dharma? Dharma exists while the rite is being performed, and when the rite has been performed it exists until the fruit. Therefore let perception apprehend it. This is not so. If, as in "this is a pot," we perceived a substance or act in the form "this is dharma," and if immediately after the object designated as a means to a fruit we invariably perceived the arising of that fruit, then, with repeated observation assisting perception, we could ascertain, "this is a means to the good." But the fruit such as heaven is to occur in another body and cannot be perceived now. Nor does the act remain until the fruit is experienced.
 </details>
 
 <details><summary>मूलम्</summary>
 
-शास्त्रमुक्तावली । अयं पूर्वपक्षी किमध्ययनविधि विवक्षितार्थ मन्यतेऽविवक्षितार्थवा ? न प्रथमः - स्ववचनविरोधात , तदविशेषेण कृत्स्नस्थापि विधक्षितार्थत्व प्रसंगाग्छ । नापि द्वितीयः फलभावनाकरणाध्यन विद्धयसिद्ध रेव मूलाभावेन पूर्व पक्षानुत्थानात् । ननु पूर्वपक्षिणएवायमाशयः - अध्यनविधेर्विवक्षितार्थत्वे कृरत्नस्यापि विवक्षितार्थत्वप्रसंगः, अविवक्षितार्थ स्खे त्वध्ययनाभावादेव तन्मूलसमस्सासिद्धिरिति, तन्न, दत्तारत्वात - नहि फलार्थमन्यध्ययनं वस्तुशक्तिं प्रतिरुणद्धि । मंगलार्थमारोपितस्वापिहि दीपस्व न प्रकाशकत्वमपैति । तथाच भाष्य - " अध्ययनगृ हीतस्य स्वाध्यायस्य स्वभावतएव प्रयोजनवदीवये धित्वदर्शनात " इति । अन्यथा प्रसन्नकमसननीययो व्याघातस्तद्विपर्ययश्च । नन्वयम नुयोगस्तवापि समानः, अमीमांतितस्यानुष्ठानस्या सम्भवातू, तद2 मीमांसापेक्षायांच तदनारम्भरक्षानुत्थानादिति ; मैवं - आपातमसीत्वैवावसरोपेतस्य स्फुटतरप्रतीतेः तत्र मीमांसानपेक्षणादिति ।
+येपुनराहुः । स्वाध्यायोपेतव्य' इति विधेस्स्ववाक्ये फलादर्श नात , कामाधिकारत्वेच प्रवृत्तिशैत्रयेण कस्यचि त्फलस्यावश्यम्भा वा दपुरुषार्थस्याध्ययनस्य विध्यावरुद्धया भावनया भाव्यत्वेनान्वया नुपपत्ते स्स्वाध्यायार्थ बोधयोस्तु भाव्यत्वे विध्यानर्थक्यप्रसंगा दि. श्वजित्रयायेन स्वर्गवा भाव्यं परिकल्प्य शब्दभावनायाः स्तुतिरूपो पकारजनकतया ऽध्ययनचोदनालिंगकातिदेशागत जपाध्ययनार्थवादो क्तपितृदेव तृप्तिद्वारकं सार्वकाम्यं फलमुपादाय फलभावनाकरणा ध्ययनार्थस्य स्वाध्यायस्यार्थपरत्वासम्भवेन विषयप्रयोजनाभावा दना रभ्यं शाखमिति पूर्वपक्षं कृत्या, व्युत्पन्नाथांविरोधेन खव्यात्ययावग त कर्मभावस्य स्वाध्यायस्येव भाव्यताप्रतीते रर्थज्ञाने दृष्टेसभ्भवत्य हटकल्पनायोगानस्य क्रत्वनप्रवेशकल्पनया विधिवयाभावाञ्चस्वाध्यायस्वार्थपरत्वे निश्चितेसति विषयप्रयोजनसद्भावादारम्भणीयं. शाखमिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+___तान् प्रति ब्रमः, यदि फलभावनाकरणाध्ययनार्थ स्वाध्यायः कथातायामात्रेणा विवक्षितार्थता स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The apūrva produced by the act, even if stable, is not perceived by people like us; it is of the nature of divine favor, and another's intention is not directly perceived by someone else.
+</details>
+
+<details><summary>मूलम्</summary>
+
+___तान् प्रति ब्रमः, यदि फलभावनाकरणाध्ययनार्थ स्वाध्यायः कथातायामात्रेणा विवक्षितार्थता स्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नान्यत्र विनियोगेन स्व. शक्तिरपैति, अन्यथा कृत्स्नस्यापि वेदस्याथज्ञानव्यतिरिक्त फलान्त रायें जगदी विनि पुक्तस्य कथमर्थपरता लिदा सयिष्यसि । किंच.________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus, at the time of the fruit, the act is absent; at the time of the act, the fruit is absent. Since we cannot grasp the means-end relation that belongs to both, the reason that perception apprehends only what presently exists is
+</details>
+
+<details><summary>मूलम्</summary>
+
+नान्यत्र विनियोगेन स्व. शक्तिरपैति, अन्यथा कृत्स्नस्यापि वेदस्याथज्ञानव्यतिरिक्त फलान्त रायें जगदी विनि पुक्तस्य कथमर्थपरता लिदा सयिष्यसि । किंच.________________
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शास्त्रमुक्तावली ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+sound for showing that perception is not a vehicle of dharma.
+</details>
+
+<details><summary>मूलम्</summary>
+
+शास्त्रमुक्तावली ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अयं पूर्वपक्षी किमध्ययनविधि विवक्षितार्थ मन्यतेऽविवक्षितार्थवा ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This also rejects the example of gem-expertise.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अयं पूर्वपक्षी किमध्ययनविधि विवक्षितार्थ मन्यतेऽविवक्षितार्थवा ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न प्रथमः - स्ववचनविरोधात , तदविशेषेण कृत्स्नस्थापि विधक्षितार्थत्व प्रसंगाग्छ ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Even after prolonged examination of a gem, its heaviness as belonging to the gem's true nature is not grasped by the eye.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न प्रथमः - स्ववचनविरोधात , तदविशेषेण कृत्स्नस्थापि विधक्षितार्थत्व प्रसंगाग्छ ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नापि द्वितीयः फलभावनाकरणाध्यन विद्धयसिद्ध रेव मूलाभावेन पूर्व पक्षानुत्थानात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Differences of color and the like, which were formerly hidden by similarity and are later revealed by skilled inspection, may indeed be sensory; that proves nothing about dharma.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नापि द्वितीयः फलभावनाकरणाध्यन विद्धयसिद्ध रेव मूलाभावेन पूर्व पक्षानुत्थानात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ननु पूर्वपक्षिणएवायमाशयः - अध्यनविधेर्विवक्षितार्थत्वे कृरत्नस्यापि विवक्षितार्थत्वप्रसंगः, अविवक्षितार्थ स्खे त्वध्ययनाभावादेव तन्मूलसमस्सासिद्धिरिति, तन्न, दत्तारत्वात - नहि फलार्थमन्यध्ययनं वस्तुशक्तिं प्रतिरुणद्धि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Nor is it correct that intensified meditation produces perception. Meditation does not produce perception; it produces only vivid memory. An accumulation of impressions sharpens memory alone.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ननु पूर्वपक्षिणएवायमाशयः - अध्यनविधेर्विवक्षितार्थत्वे कृरत्नस्यापि विवक्षितार्थत्वप्रसंगः, अविवक्षितार्थ स्खे त्वध्ययनाभावादेव तन्मूलसमस्सासिद्धिरिति, तन्न, दत्तारत्वात - नहि फलार्थमन्यध्ययनं वस्तुशक्तिं प्रतिरुणद्धि ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मंगलार्थमारोपितस्वापिहि दीपस्व न प्रकाशकत्वमपैति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Even in the case of a love-stricken person seeming to see the beloved, nothing appears beyond what was previously grasped.
+</details>
+
+<details><summary>मूलम्</summary>
+
+मंगलार्थमारोपितस्वापिहि दीपस्व न प्रकाशकत्वमपैति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाच भाष्य - " अध्ययनगृ हीतस्य स्वाध्यायस्य स्वभावतएव प्रयोजनवदीवये धित्वदर्शनात " इति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+And in verses such as "On every tree I see Rāma, wearing bark and black antelope skin, holding a bow, like Death with a noose in his hand," what appears beyond is not perception but a semblance of perception, an appearance otherwise than the thing is.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथाच भाष्य - " अध्ययनगृ हीतस्य स्वाध्यायस्य स्वभावतएव प्रयोजनवदीवये धित्वदर्शनात " इति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यथा प्रसन्नकमसननीययो व्याघातस्तद्विपर्ययश्च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Nor does the inference from gradations of sense-excellence establish that a single sense has all objects.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा प्रसन्नकमसननीययो व्याघातस्तद्विपर्ययश्च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नन्वयम नुयोगस्तवापि समानः, अमीमांतितस्यानुष्ठानस्या सम्भवातू, तद2 मीमांसापेक्षायांच तदनारम्भरक्षानुत्थानादिति ;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+It establishes at most that a perfected sense may grasp all objects of the class belonging to that sense, when they are in contact with it. In the world, however highly a sense is developed, it is not seen to operate even slightly on the objects of another sense, or on its own objects when they are past or future.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नन्वयम नुयोगस्तवापि समानः, अमीमांतितस्यानुष्ठानस्या सम्भवातू, तद2 मीमांसापेक्षायांच तदनारम्भरक्षानुत्थानादिति ;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मैवं - आपातमसीत्वैवावसरोपेतस्य स्फुटतरप्रतीतेः तत्र मीमांसानपेक्षणादिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+What is not in contact is not perceptible. The attempt to prove that dharma and the like are sensory because they are knowable is defeated by the absence of proof.
+</details>
+
+<details><summary>मूलम्</summary>
+
+मैवं - आपातमसीत्वैवावसरोपेतस्य स्फुटतरप्रतीतेः तत्र मीमांसानपेक्षणादिति ।
 </details>
 
 </details>
@@ -2538,19 +3689,152 @@ Therefore, since no pramāṇa other than command independently apprehends anyth
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तयात्वंगांगिभावः स्या दित्यपिस्या द्विलम्बनम् ॥ * ॥ नहि क्वाश्रुतिरंगांगिभावं साक्षादाचष्टे , द्वितीयाश्रुतिस्तु माण यकस्योप्नयनं प्रति प्राधान्यं साक्षादेवाभिदधाति । साच द्वितीया अतिर्न केवलं श्रतिगता, 'उपनीयतुयरिशष्य' मिति स्मृतावपि दृष्ट स्वात् । तेन भवदुक्तास्मृतिरप्यस्माकं पक्ष मुलभ्भपति , द्रव्यनिष्ठ रूप भावार्थस्य द्रव्यशेषत्वस्यैव न्याय्यत्वात् । नचोपनयीते त्यात्म नेपदं कर्षभिमापार्थ, येनोपनयनमुपनेतृगता ध्यापनांगं स्यात् । अक चभिमा गर्थेन “ सम्मानन" इत्यादि सूत्रेण होतदात्मनेपदं । नच - वाच्यम् कर्वभिप्रायत्वं कर्तवफलान्वयः नियमनिवृत्त्यर्थतु, सम्मान नादिसूत्र , अतः कर्तर्यकतरिच फलान्वयसम्भवेनापनपनस्पोपनेतृगतत्व सम्भवादुपनपन मुपनेतृगताध्यापनांगमिति । " अग्नीनादधीत " इत्यादौ " स्वरिते ” त्यादिसूत्रविहितेप्यात्मनेपदे फलस्य कर्तर्यक तरिचान्यपदर्शनेन तस्य नियमार्थ बायोगात् । चेतनांतरे फलान्व यनिवृत्यों नियमइतिचेलन “ ऋधिजोवृणीत ” इत्यादी वार्तर्य________________
+तयात्वंगांगिभावः स्या दित्यपिस्या द्विलम्बनम् ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-command as dharma, the restrictive force of "command alone" is justified. The verse summary says: this teaching concerns a person in the position of a performer. Perception born of contact with an existent thing remains well established in cases such as divine perception, but the thesis here is about the perception of people such as us. Thus the reasons stated are neither partially unestablished nor contradicted. By saying "of the person" and "of the senses," with singular and plural, the sūtra also shows a self distinct from the aggregate of body and senses. One subject connects the objects separately grasped by separate instruments; it is difficult to say that the instruments themselves are that subject. There is no aggregate-entity over and above the parts, nor any bodily whole that can serve as knower. We do not apprehend many knowers in ourselves, as in a village, nor does anyone say "I am the hand" or "I am the eye." The self is distinct from the vital breath, from the body, from the mind, and from cognition itself. The relational expression "of the person" and the phrase "birth of cognition" indicate this. Cognition is born, and so it is not identical with the unborn knower. By establishing a knower distinct from body and senses, a knower who seeks fruits beyond this life, the search for a pramāṇa for dharma becomes appropriate. Thus, even in a sentence whose immediate purpose is another matter, the sūtra first introduces the self,
+command as dharma, the restrictive force of "command alone" is justified.
 </details>
 
 <details><summary>मूलम्</summary>
 
-तयात्वंगांगिभावः स्या दित्यपिस्या द्विलम्बनम् ॥ * ॥ नहि क्वाश्रुतिरंगांगिभावं साक्षादाचष्टे , द्वितीयाश्रुतिस्तु माण यकस्योप्नयनं प्रति प्राधान्यं साक्षादेवाभिदधाति । साच द्वितीया अतिर्न केवलं श्रतिगता, 'उपनीयतुयरिशष्य' मिति स्मृतावपि दृष्ट स्वात् । तेन भवदुक्तास्मृतिरप्यस्माकं पक्ष मुलभ्भपति , द्रव्यनिष्ठ रूप भावार्थस्य द्रव्यशेषत्वस्यैव न्याय्यत्वात् । नचोपनयीते त्यात्म नेपदं कर्षभिमापार्थ, येनोपनयनमुपनेतृगता ध्यापनांगं स्यात् । अक चभिमा गर्थेन “ सम्मानन" इत्यादि सूत्रेण होतदात्मनेपदं । नच - वाच्यम् कर्वभिप्रायत्वं कर्तवफलान्वयः नियमनिवृत्त्यर्थतु, सम्मान नादिसूत्र , अतः कर्तर्यकतरिच फलान्वयसम्भवेनापनपनस्पोपनेतृगतत्व सम्भवादुपनपन मुपनेतृगताध्यापनांगमिति । " अग्नीनादधीत " इत्यादौ " स्वरिते ” त्यादिसूत्रविहितेप्यात्मनेपदे फलस्य कर्तर्यक तरिचान्यपदर्शनेन तस्य नियमार्थ बायोगात् । चेतनांतरे फलान्व यनिवृत्यों नियमइतिचेलन “ ऋधिजोवृणीत ” इत्यादी वार्तर्य________________
+तयात्वंगांगिभावः स्या दित्यपिस्या द्विलम्बनम् ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+* ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The verse summary says:
+</details>
+
+<details><summary>मूलम्</summary>
+
+* ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नहि क्वाश्रुतिरंगांगिभावं साक्षादाचष्टे , द्वितीयाश्रुतिस्तु माण यकस्योप्नयनं प्रति प्राधान्यं साक्षादेवाभिदधाति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+this teaching concerns a person in the position of a performer. Perception born of contact with an existent thing remains well established in cases such as divine perception, but the thesis here is about the perception of people such as us.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नहि क्वाश्रुतिरंगांगिभावं साक्षादाचष्टे , द्वितीयाश्रुतिस्तु माण यकस्योप्नयनं प्रति प्राधान्यं साक्षादेवाभिदधाति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+साच द्वितीया अतिर्न केवलं श्रतिगता, 'उपनीयतुयरिशष्य' मिति स्मृतावपि दृष्ट स्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus the reasons stated are neither partially unestablished nor contradicted. By saying "of the person" and "of the senses," with singular and plural, the sūtra also shows a self distinct from the aggregate of body and senses.
+</details>
+
+<details><summary>मूलम्</summary>
+
+साच द्वितीया अतिर्न केवलं श्रतिगता, 'उपनीयतुयरिशष्य' मिति स्मृतावपि दृष्ट स्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तेन भवदुक्तास्मृतिरप्यस्माकं पक्ष मुलभ्भपति , द्रव्यनिष्ठ रूप भावार्थस्य द्रव्यशेषत्वस्यैव न्याय्यत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+One subject connects the objects separately grasped by separate instruments; it is difficult to say that the instruments themselves are that subject. There is no aggregate-entity over and above the parts, nor any bodily whole that can serve as knower.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तेन भवदुक्तास्मृतिरप्यस्माकं पक्ष मुलभ्भपति , द्रव्यनिष्ठ रूप भावार्थस्य द्रव्यशेषत्वस्यैव न्याय्यत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचोपनयीते त्यात्म नेपदं कर्षभिमापार्थ, येनोपनयनमुपनेतृगता ध्यापनांगं स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+We do not apprehend many knowers in ourselves, as in a village, nor does anyone say "I am the hand" or "I am the eye."
+</details>
+
+<details><summary>मूलम्</summary>
+
+नचोपनयीते त्यात्म नेपदं कर्षभिमापार्थ, येनोपनयनमुपनेतृगता ध्यापनांगं स्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अक चभिमा गर्थेन “ सम्मानन" इत्यादि सूत्रेण होतदात्मनेपदं । नच - वाच्यम् कर्वभिप्रायत्वं कर्तवफलान्वयः नियमनिवृत्त्यर्थतु, सम्मान नादिसूत्र , अतः कर्तर्यकतरिच फलान्वयसम्भवेनापनपनस्पोपनेतृगतत्व सम्भवादुपनपन मुपनेतृगताध्यापनांगमिति । " अग्नीनादधीत " इत्यादौ " स्वरिते ” त्यादिसूत्रविहितेप्यात्मनेपदे फलस्य कर्तर्यक तरिचान्यपदर्शनेन तस्य नियमार्थ बायोगात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The self is distinct from the vital breath, from the body, from the mind, and from cognition itself. The relational expression "of the person" and the phrase "birth of cognition" indicate this. Cognition is born, and so it is not identical with the unborn knower. By establishing a knower distinct from body and senses, a knower who seeks fruits beyond this life, the search for a pramāṇa for dharma becomes appropriate.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अक चभिमा गर्थेन “ सम्मानन" इत्यादि सूत्रेण होतदात्मनेपदं । नच - वाच्यम् कर्वभिप्रायत्वं कर्तवफलान्वयः नियमनिवृत्त्यर्थतु, सम्मान नादिसूत्र , अतः कर्तर्यकतरिच फलान्वयसम्भवेनापनपनस्पोपनेतृगतत्व सम्भवादुपनपन मुपनेतृगताध्यापनांगमिति । " अग्नीनादधीत " इत्यादौ " स्वरिते ” त्यादिसूत्रविहितेप्यात्मनेपदे फलस्य कर्तर्यक तरिचान्यपदर्शनेन तस्य नियमार्थ बायोगात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+चेतनांतरे फलान्व यनिवृत्यों नियमइतिचेलन “ ऋधिजोवृणीत ” इत्यादी वार्तर्य________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus, even in a sentence whose immediate purpose is another matter, the sūtra first introduces the self,
+</details>
+
+<details><summary>मूलम्</summary>
+
+चेतनांतरे फलान्व यनिवृत्यों नियमइतिचेलन “ ऋधिजोवृणीत ” इत्यादी वार्तर्य________________
 </details>
 
 </details>
@@ -2609,19 +3893,46 @@ In examining sentences about heaven, sacrifice, and the like,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-। यत्तु भवनाथनोक्तं - क्रियाफलं तदुच्यते याकारकावस्थायां जातमीप्सितंच , नचोपनयना कारकावस्थाया माचार्यकरूपफलोत्प तिः, उपनयेतु कारकावस्थायामेव संस्कारः, ईप्सितश्वासाविति कर्मगतमेवात्र फलमित्यकाभिप्रायतेवेति । तदप्यसत - “ अमीनादधी ते" त्यत्र कारकावस्थायां जातस्येप्सितस्यच संस्कारस्पामिगतत्वेन " स्वरित " त्यादिनैवात्मनेपददर्शनात् । अतो व्यवहितमन्य वहितंवा फलं यत्र कत्रभिप्रायं तत्र स्वरितेत्यात्मनेपदं, तदुभयनिवृत्ताव सम्माननेत्यादिना । उद्देश्यस्य प्रधानफलस्य कर्तृगामि त्वे कभिप्रायत्वं , तस्याकर्तृगामित्वे पुनरकर्षभिप्रायत्वमिति वचन म् परेषामेव विपरीतफलं , सम्माननादि सूत्रविहितात्मनेपदविषयोपनयनफलस्य कर्तृनिष्ठस्य स्वयमेव साधनात् , इत्येषादिक ॥
+। यत्तु भवनाथनोक्तं - क्रियाफलं तदुच्यते याकारकावस्थायां जातमीप्सितंच , नचोपनयना कारकावस्थाया माचार्यकरूपफलोत्प तिः, उपनयेतु कारकावस्थायामेव संस्कारः, ईप्सितश्वासाविति कर्मगतमेवात्र फलमित्यकाभिप्रायतेवेति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-this section removes the objection that they are contradicted by perception. For the present inquiry it is enough to establish otherworldliness. In the Śārīraka, for the sake of one seeking an eternal fruit, the eternality of the self will be taught. The definition of perception and related issues are to be fully discussed in the broader logical treatise; here they are only indicated because of their indirect use. Seeing that perception is not a means for dharma and that inference and the rest are likewise not means, the sūtrakāra stops without the labor of mentioning every non-means separately. Sūtra 1.1.5 - autpattikas tu śabdasyārthena sambandhas tasya jñānam upadeśo'vyatirekaś cārthe'nupalabdhe tat pramāṇaṃ bādarāyaṇasyānapekṣatvāt "But the relation of word with meaning is original.
+this section removes the objection that they are contradicted by perception. For the present inquiry it is enough to establish otherworldliness. In the Śārīraka, for the sake of one seeking an eternal fruit, the eternality of the self will be taught. The definition of perception and related issues are to be fully discussed in the broader logical treatise; here they are only indicated because of their indirect use.
 </details>
 
 <details><summary>मूलम्</summary>
 
-। यत्तु भवनाथनोक्तं - क्रियाफलं तदुच्यते याकारकावस्थायां जातमीप्सितंच , नचोपनयना कारकावस्थाया माचार्यकरूपफलोत्प तिः, उपनयेतु कारकावस्थायामेव संस्कारः, ईप्सितश्वासाविति कर्मगतमेवात्र फलमित्यकाभिप्रायतेवेति । तदप्यसत - “ अमीनादधी ते" त्यत्र कारकावस्थायां जातस्येप्सितस्यच संस्कारस्पामिगतत्वेन " स्वरित " त्यादिनैवात्मनेपददर्शनात् । अतो व्यवहितमन्य वहितंवा फलं यत्र कत्रभिप्रायं तत्र स्वरितेत्यात्मनेपदं, तदुभयनिवृत्ताव सम्माननेत्यादिना । उद्देश्यस्य प्रधानफलस्य कर्तृगामि त्वे कभिप्रायत्वं , तस्याकर्तृगामित्वे पुनरकर्षभिप्रायत्वमिति वचन म् परेषामेव विपरीतफलं , सम्माननादि सूत्रविहितात्मनेपदविषयोपनयनफलस्य कर्तृनिष्ठस्य स्वयमेव साधनात् , इत्येषादिक ॥
+। यत्तु भवनाथनोक्तं - क्रियाफलं तदुच्यते याकारकावस्थायां जातमीप्सितंच , नचोपनयना कारकावस्थाया माचार्यकरूपफलोत्प तिः, उपनयेतु कारकावस्थायामेव संस्कारः, ईप्सितश्वासाविति कर्मगतमेवात्र फलमित्यकाभिप्रायतेवेति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदप्यसत - “ अमीनादधी ते" त्यत्र कारकावस्थायां जातस्येप्सितस्यच संस्कारस्पामिगतत्वेन " स्वरित " त्यादिनैवात्मनेपददर्शनात् ।
+
+अतो व्यवहितमन्य वहितंवा फलं यत्र कत्रभिप्रायं तत्र स्वरितेत्यात्मनेपदं, तदुभयनिवृत्ताव सम्माननेत्यादिना ।
+
+उद्देश्यस्य प्रधानफलस्य कर्तृगामि त्वे कभिप्रायत्वं , तस्याकर्तृगामित्वे पुनरकर्षभिप्रायत्वमिति वचन म् परेषामेव विपरीतफलं , सम्माननादि सूत्रविहितात्मनेपदविषयोपनयनफलस्य कर्तृनिष्ठस्य स्वयमेव साधनात् , इत्येषादिक ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Seeing that perception is not a means for dharma and that inference and the rest are likewise not means, the sūtrakāra stops without the labor of mentioning every non-means separately. Sūtra 1.1.5 - autpattikas tu śabdasyārthena sambandhas tasya jñānam upadeśo'vyatirekaś cārthe'nupalabdhe tat pramāṇaṃ bādarāyaṇasyānapekṣatvāt "But the relation of word with meaning is original.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदप्यसत - “ अमीनादधी ते" त्यत्र कारकावस्थायां जातस्येप्सितस्यच संस्कारस्पामिगतत्वेन " स्वरित " त्यादिनैवात्मनेपददर्शनात् ।
+
+अतो व्यवहितमन्य वहितंवा फलं यत्र कत्रभिप्रायं तत्र स्वरितेत्यात्मनेपदं, तदुभयनिवृत्ताव सम्माननेत्यादिना ।
+
+उद्देश्यस्य प्रधानफलस्य कर्तृगामि त्वे कभिप्रायत्वं , तस्याकर्तृगामित्वे पुनरकर्षभिप्रायत्वमिति वचन म् परेषामेव विपरीतफलं , सम्माननादि सूत्रविहितात्मनेपदविषयोपनयनफलस्य कर्तृनिष्ठस्य स्वयमेव साधनात् , इत्येषादिक ॥
 </details>
 
 </details>
@@ -2666,19 +3977,154 @@ Now, through the rest of the pāda, the suspicion that dharma has no pramāṇa 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किंच अध्ययनसाध्यमपूर्व किंस्वतः पुरुषार्थभूतं , उतान्यसाधनम् । नायः अर्थज्ञानकटाक्षणासम्भवात् । भथ स्वसिद्धयर्थमेवार्थज्ञा नमनुजानीयात् । तन्न-स्वाध्यायस्यार्थज्ञापनशक्त्यभावे तदनुज्ञायाएवा सम्भवात् । स्वतश्शक्तोसत्यां किमन्यानुज्ञया । नहि विधिमन्त रेणादित्योविश्वं नप्रकाशयति । नचान्यार्थविनियोगोऽन्यविषयांव स्तुशक्तिंप्रतिरुणद्धीत्युक्तम् । नापिद्वितीयः- अध्ययनसाध्यापूर्वस्य स्वर्गादिफलान्तरसाधनत्वेन त्वदनभ्युपगमात् । अर्थज्ञानादेस्तु दृष्ट फलस्यापूर्वमन्तरेण स्वसामग्रवोत्पत्तेः, विषयफलत्वेन भवद्भिपि स्वीकारादिति ।
+किंच अध्ययनसाध्यमपूर्व किंस्वतः पुरुषार्थभूतं , उतान्यसाधनम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-If it depends on another pramāṇa, then, because such a pramāṇa for dharma has already been rejected, command would not be authoritative. If it does not depend on another pramāṇa, then the absence of another pramāṇa does no harm, and its authority stands. The prima facie view is this. If other pramāṇas are not pramāṇas for dharma, how can word be a pramāṇa there?
+If it depends on another pramāṇa, then,
 </details>
 
 <details><summary>मूलम्</summary>
 
-किंच अध्ययनसाध्यमपूर्व किंस्वतः पुरुषार्थभूतं , उतान्यसाधनम् । नायः अर्थज्ञानकटाक्षणासम्भवात् । भथ स्वसिद्धयर्थमेवार्थज्ञा नमनुजानीयात् । तन्न-स्वाध्यायस्यार्थज्ञापनशक्त्यभावे तदनुज्ञायाएवा सम्भवात् । स्वतश्शक्तोसत्यां किमन्यानुज्ञया । नहि विधिमन्त रेणादित्योविश्वं नप्रकाशयति । नचान्यार्थविनियोगोऽन्यविषयांव स्तुशक्तिंप्रतिरुणद्धीत्युक्तम् । नापिद्वितीयः- अध्ययनसाध्यापूर्वस्य स्वर्गादिफलान्तरसाधनत्वेन त्वदनभ्युपगमात् । अर्थज्ञानादेस्तु दृष्ट फलस्यापूर्वमन्तरेण स्वसामग्रवोत्पत्तेः, विषयफलत्वेन भवद्भिपि स्वीकारादिति ।
+किंच अध्ययनसाध्यमपूर्व किंस्वतः पुरुषार्थभूतं , उतान्यसाधनम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नायः अर्थज्ञानकटाक्षणासम्भवात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+because such a pramāṇa for dharma has already been rejected,
+</details>
+
+<details><summary>मूलम्</summary>
+
+नायः अर्थज्ञानकटाक्षणासम्भवात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भथ स्वसिद्धयर्थमेवार्थज्ञा नमनुजानीयात् ।  
+तन्न-स्वाध्यायस्यार्थज्ञापनशक्त्यभावे तदनुज्ञायाएवा सम्भवात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+command would not be authoritative.
+</details>
+
+<details><summary>मूलम्</summary>
+
+भथ स्वसिद्धयर्थमेवार्थज्ञा नमनुजानीयात् ।  
+तन्न-स्वाध्यायस्यार्थज्ञापनशक्त्यभावे तदनुज्ञायाएवा सम्भवात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्वतश्शक्तोसत्यां किमन्यानुज्ञया ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If it does not depend on another pramāṇa,
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्वतश्शक्तोसत्यां किमन्यानुज्ञया ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नहि विधिमन्त रेणादित्योविश्वं नप्रकाशयति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+then the absence of another pramāṇa does no harm, and its authority stands.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नहि विधिमन्त रेणादित्योविश्वं नप्रकाशयति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचान्यार्थविनियोगोऽन्यविषयांव स्तुशक्तिंप्रतिरुणद्धीत्युक्तम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The prima facie view is this.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नचान्यार्थविनियोगोऽन्यविषयांव स्तुशक्तिंप्रतिरुणद्धीत्युक्तम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नापिद्वितीयः- अध्ययनसाध्यापूर्वस्य स्वर्गादिफलान्तरसाधनत्वेन त्वदनभ्युपगमात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If other pramāṇas are not pramāṇas for dharma,
+</details>
+
+<details><summary>मूलम्</summary>
+
+नापिद्वितीयः- अध्ययनसाध्यापूर्वस्य स्वर्गादिफलान्तरसाधनत्वेन त्वदनभ्युपगमात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अर्थज्ञानादेस्तु दृष्ट फलस्यापूर्वमन्तरेण स्वसामग्रवोत्पत्तेः, विषयफलत्वेन भवद्भिपि स्वीकारादिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+how can word be a pramāṇa there?
+</details>
+
+<details><summary>मूलम्</summary>
+
+अर्थज्ञानादेस्तु दृष्ट फलस्यापूर्वमन्तरेण स्वसामग्रवोत्पत्तेः, विषयफलत्वेन भवद्भिपि स्वीकारादिति ।
 </details>
 
 </details>
@@ -2742,38 +4188,306 @@ A word's relation with what it denotes, the relation of signifier and signified,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्ये त्याहुः . कथं विहित स्या नर्थत्व मिति ! निषिद्ध संपादिाते चेत्र , तदसिद्धेः , नतावत्तदंगपशुहिंसानिषेधः, अनिषोमीयतुल्यत्वात् । अग्निषोमीयादेश्व सांख्यापादिताशुद्धियोगः ' अशुद्धमितिचेन्न शब्दात् " इति शारीरके परिहरिप्यते । नच श्यनादिस्वरूपनिषेधः, श्येनादिनकुर्यादित्यश्रवणात् । नचाभिचारनिषेधा सामान्यत स्तनिषेधः , अभिचारमात्रस्य निषिद्धवाभावात् . " षट्स्वनभिचरन्पतेत् ” इतिहि तदकरणे पतनं स्मरन्ति , महि तत्करणेतदकरणेच पतनमिति शास्त्रार्थस्सम्पद्यते । नच श्येनादि रभिचारशब्दार्थः , श्येनेनाभिचरन्य जेतेति तत्फलत्वेन तन्निर्देशात । नच फलद्धारानिषेधः , फलस्य निषेधादधर्मत्वेपि स्वरूपस्य विहित तया धर्मत्वात् । अतो ऽर्थशब्दो नश्येनादिव्यवच्छेदार्थः । अपितु निषिद्धहिंसादिव्यवच्छेदार्थः । निषिद्धानां चोदनालक्षणत्वमस्त्येव, निषेधचोदनया नर्थसाधनत्वेनलक्षितत्वात् । नाह निषिध्यमानस्या नर्थसाधनत्वमन्तरेण निषेधचोदना प्रबत , तेन श्येनादिबपि फल मात्र व्यवच्छियते । नच प्रभूतानर्थसाधनभूतस्य फलस्योपायोपदेशो रक्षाकूतविरोधीतिवाच्यम् , अन्यथा तदर्थिन स्तदुपायेषु दृष्टेषु स्वतः प्रवृत्तेस्तेषां चातिशयितानर्थपर्यवसानात् । श्येनादिनातु पर हिंसायां प्रत्यवायलाघवात् । लघुप्रायश्चित्तोपदेशात् । अभिचारानुव्यवहारा वपतनीयावित्यपि हि केषांचिन्मत महर्षयः________________
+अन्ये त्याहुः . कथं विहित स्या नर्थत्व मिति !
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Or, if autpattika is taken to mean established from the beginning, the meaning is that the relation between word and meaning is not imposed later by God or someone else upon things first born unrelated. This will be established in the adhikaraṇa on words. The second is refuted by "its cognition is instruction." "Its" means the object beyond the range of perception. "Instruction" means the eternal instruction of the Supreme Self in the form of command, concerning the means of attaining what is beneficial and avoiding what is harmful. "Cognition" means the instrument by which something is known.
+Or, if autpattika is taken to mean established from the beginning, the meaning is
 </details>
 
 <details><summary>मूलम्</summary>
 
-अन्ये त्याहुः . कथं विहित स्या नर्थत्व मिति ! निषिद्ध संपादिाते चेत्र , तदसिद्धेः , नतावत्तदंगपशुहिंसानिषेधः, अनिषोमीयतुल्यत्वात् । अग्निषोमीयादेश्व सांख्यापादिताशुद्धियोगः ' अशुद्धमितिचेन्न शब्दात् " इति शारीरके परिहरिप्यते । नच श्यनादिस्वरूपनिषेधः, श्येनादिनकुर्यादित्यश्रवणात् । नचाभिचारनिषेधा सामान्यत स्तनिषेधः , अभिचारमात्रस्य निषिद्धवाभावात् . " षट्स्वनभिचरन्पतेत् ” इतिहि तदकरणे पतनं स्मरन्ति , महि तत्करणेतदकरणेच पतनमिति शास्त्रार्थस्सम्पद्यते । नच श्येनादि रभिचारशब्दार्थः , श्येनेनाभिचरन्य जेतेति तत्फलत्वेन तन्निर्देशात । नच फलद्धारानिषेधः , फलस्य निषेधादधर्मत्वेपि स्वरूपस्य विहित तया धर्मत्वात् । अतो ऽर्थशब्दो नश्येनादिव्यवच्छेदार्थः । अपितु निषिद्धहिंसादिव्यवच्छेदार्थः । निषिद्धानां चोदनालक्षणत्वमस्त्येव, निषेधचोदनया नर्थसाधनत्वेनलक्षितत्वात् । नाह निषिध्यमानस्या नर्थसाधनत्वमन्तरेण निषेधचोदना प्रबत , तेन श्येनादिबपि फल मात्र व्यवच्छियते । नच प्रभूतानर्थसाधनभूतस्य फलस्योपायोपदेशो रक्षाकूतविरोधीतिवाच्यम् , अन्यथा तदर्थिन स्तदुपायेषु दृष्टेषु स्वतः प्रवृत्तेस्तेषां चातिशयितानर्थपर्यवसानात् । श्येनादिनातु पर हिंसायां प्रत्यवायलाघवात् । लघुप्रायश्चित्तोपदेशात् । अभिचारानुव्यवहारा वपतनीयावित्यपि हि केषांचिन्मत महर्षयः________________
+अन्ये त्याहुः . कथं विहित स्या नर्थत्व मिति !
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सेश्वरमीमांसा । पूर्वपक्षयन्ति । अतश्श्येनादिषु धर्मलक्षणाक्रान्तेष्वपि फलतः प्रभूतानथं पर्यवसाना दधर्मत्वोपचारः। मुमुक्षु प्रतितु पुण्यविशेषाणामपि पापानामिवा लौकिकानिष्टफलसाधनत्वाविशेषादधर्मत्वं, यथोक्तं भाध्ये " ज्ञानविरोधिच कर्म पुण्यपापरूपं, ब्रह्मज्ञानोत्पत्ति विरोधित्वे. ना निष्टफलतयो भयोरपि पापशब्दाभिधेयत्वं ” इति । धृतिः- प्रीतिः, तत्साधन मिष्टसाधनं, धर्म इत्यर्थः । नचातिप्रसंगः, शास्त्रैकवेद्ये श्रेय स्साधने रूढ़त्वात । तदभिव्यक्त्यर्थमेव हि सुनितम् चोदनालक्षणस्य सतोर्थस्य धर्मत्वमिति । इहचार्या चोदनालक्षणइति समासेन धर्मे चोदनैव प्रमाणं प्रमाणमेव चोदनेति प्रतिज्ञादयमन्तर्गतं । स. ति सामध्ये तस्यचात्र विशेषणविशेष्यभावमुखेन परस्परव्यवच्छेद पर्यवसानात् । तत्र चोदनैवेति प्रतिज्ञा प्रत्यक्षसूत्रे समर्थयिष्यते । प्रमाणवेति त्वौत्पत्तिकसूत्रादौ । नचात्र चोदनैवेति प्रतिज्ञया अर्थबादादीनामपि व्यवच्छेदस्स्यादिति भ्रमितव्यम् । तेषां चोदनाांगतया तन्मूलतयाच धर्म प्रामाण्यस्य वक्ष्यमाणत्वात् । इहचावधारणस्य नुत्यजातीयविषयतया चोदनाव त्स्वातन्त्र्येण धर्मे प्रमाणीभूषतां प्रत्यक्षादीनामेव व्यवच्छेदात । नहि देवदत्तएवात्र तिष्ठती त्युक्ते व. सनाभरणादे व्यवच्छेदः, अपितु तत्तुल्यस्य पुरुषान्तरस्य । एतत्सूत्रं प्रतिक्षामात्रपर मित्येके, तत्त मन्दं, न्यायनिबन्धनात्मके शास्त्रे सर्वत्र कस्यचिन्नघायस्यावश्यं सूचनीयत्वात् । येतु कार्यमात्र व्युत्पत्तिसमर्थन पुरस्कृत्य कार्यरूपो वेदार्थइति सूत्रवाक्यार्थमाहुः, तेषान्तु सूत्राक्षरवैघव्यं, अव्याप्तिश्च । सिद्धार्थव्युत्पत्त्या तत्र तात्पर्यसम्भवेन सिद्धरूपस्पाप ब्रह्मणो वेदार्थत्वस्य शारीरके समर्थयिष्यमाणत्वात् ।
+निषिद्ध संपादिाते चेत्र , तदसिद्धेः , नतावत्तदंगपशुहिंसानिषेधः, अनिषोमीयतुल्यत्वात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-When sentences such as those concerning Jyotiṣṭoma are recited, the arising of cognition cannot be denied; otherwise one could deny cognition even in perception and the other pramāṇas. The third is refuted by "and there is no deviation." The object of this instruction is not contradicted by another pramāṇa. Deviation means otherness, possession of a form contrary to the form presented, as in nacre appearing as silver. Or "free from deviation" may qualify the instruction: its object is not overthrown by another pramāṇa.
+that the relation between word and meaning is not imposed later by God or someone else upon things first born unrelated.
 </details>
 
 <details><summary>मूलम्</summary>
 
-सेश्वरमीमांसा । पूर्वपक्षयन्ति । अतश्श्येनादिषु धर्मलक्षणाक्रान्तेष्वपि फलतः प्रभूतानथं पर्यवसाना दधर्मत्वोपचारः। मुमुक्षु प्रतितु पुण्यविशेषाणामपि पापानामिवा लौकिकानिष्टफलसाधनत्वाविशेषादधर्मत्वं, यथोक्तं भाध्ये " ज्ञानविरोधिच कर्म पुण्यपापरूपं, ब्रह्मज्ञानोत्पत्ति विरोधित्वे. ना निष्टफलतयो भयोरपि पापशब्दाभिधेयत्वं ” इति । धृतिः- प्रीतिः, तत्साधन मिष्टसाधनं, धर्म इत्यर्थः । नचातिप्रसंगः, शास्त्रैकवेद्ये श्रेय स्साधने रूढ़त्वात । तदभिव्यक्त्यर्थमेव हि सुनितम् चोदनालक्षणस्य सतोर्थस्य धर्मत्वमिति । इहचार्या चोदनालक्षणइति समासेन धर्मे चोदनैव प्रमाणं प्रमाणमेव चोदनेति प्रतिज्ञादयमन्तर्गतं । स. ति सामध्ये तस्यचात्र विशेषणविशेष्यभावमुखेन परस्परव्यवच्छेद पर्यवसानात् । तत्र चोदनैवेति प्रतिज्ञा प्रत्यक्षसूत्रे समर्थयिष्यते । प्रमाणवेति त्वौत्पत्तिकसूत्रादौ । नचात्र चोदनैवेति प्रतिज्ञया अर्थबादादीनामपि व्यवच्छेदस्स्यादिति भ्रमितव्यम् । तेषां चोदनाांगतया तन्मूलतयाच धर्म प्रामाण्यस्य वक्ष्यमाणत्वात् । इहचावधारणस्य नुत्यजातीयविषयतया चोदनाव त्स्वातन्त्र्येण धर्मे प्रमाणीभूषतां प्रत्यक्षादीनामेव व्यवच्छेदात । नहि देवदत्तएवात्र तिष्ठती त्युक्ते व. सनाभरणादे व्यवच्छेदः, अपितु तत्तुल्यस्य पुरुषान्तरस्य । एतत्सूत्रं प्रतिक्षामात्रपर मित्येके, तत्त मन्दं, न्यायनिबन्धनात्मके शास्त्रे सर्वत्र कस्यचिन्नघायस्यावश्यं सूचनीयत्वात् । येतु कार्यमात्र व्युत्पत्तिसमर्थन पुरस्कृत्य कार्यरूपो वेदार्थइति सूत्रवाक्यार्थमाहुः, तेषान्तु सूत्राक्षरवैघव्यं, अव्याप्तिश्च । सिद्धार्थव्युत्पत्त्या तत्र तात्पर्यसम्भवेन सिद्धरूपस्पाप ब्रह्मणो वेदार्थत्वस्य शारीरके समर्थयिष्यमाणत्वात् ।
+निषिद्ध संपादिाते चेत्र , तदसिद्धेः , नतावत्तदंगपशुहिंसानिषेधः, अनिषोमीयतुल्यत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अग्निषोमीयादेश्व सांख्यापादिताशुद्धियोगः ' अशुद्धमितिचेन्न शब्दात् " इति शारीरके परिहरिप्यते । नच श्यनादिस्वरूपनिषेधः, श्येनादिनकुर्यादित्यश्रवणात् । नचाभिचारनिषेधा सामान्यत स्तनिषेधः , अभिचारमात्रस्य निषिद्धवाभावात् . " षट्स्वनभिचरन्पतेत् ” इतिहि तदकरणे पतनं स्मरन्ति , महि तत्करणेतदकरणेच पतनमिति शास्त्रार्थस्सम्पद्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This will be established in the adhikaraṇa on words.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अग्निषोमीयादेश्व सांख्यापादिताशुद्धियोगः ' अशुद्धमितिचेन्न शब्दात् " इति शारीरके परिहरिप्यते । नच श्यनादिस्वरूपनिषेधः, श्येनादिनकुर्यादित्यश्रवणात् । नचाभिचारनिषेधा सामान्यत स्तनिषेधः , अभिचारमात्रस्य निषिद्धवाभावात् . " षट्स्वनभिचरन्पतेत् ” इतिहि तदकरणे पतनं स्मरन्ति , महि तत्करणेतदकरणेच पतनमिति शास्त्रार्थस्सम्पद्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच श्येनादि रभिचारशब्दार्थः , श्येनेनाभिचरन्य जेतेति तत्फलत्वेन तन्निर्देशात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The second is refuted by "its cognition is instruction."
+</details>
+
+<details><summary>मूलम्</summary>
+
+नच श्येनादि रभिचारशब्दार्थः , श्येनेनाभिचरन्य जेतेति तत्फलत्वेन तन्निर्देशात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच फलद्धारानिषेधः , फलस्य निषेधादधर्मत्वेपि स्वरूपस्य विहित तया धर्मत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"Its" means the object beyond the range of perception.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नच फलद्धारानिषेधः , फलस्य निषेधादधर्मत्वेपि स्वरूपस्य विहित तया धर्मत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो ऽर्थशब्दो नश्येनादिव्यवच्छेदार्थः ।  
+अपितु निषिद्धहिंसादिव्यवच्छेदार्थः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"Instruction" means the eternal instruction of the Supreme Self in the form of command,
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो ऽर्थशब्दो नश्येनादिव्यवच्छेदार्थः ।  
+अपितु निषिद्धहिंसादिव्यवच्छेदार्थः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+निषिद्धानां चोदनालक्षणत्वमस्त्येव, निषेधचोदनया नर्थसाधनत्वेनलक्षितत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+concerning the means of attaining what is beneficial and avoiding what is harmful.
+</details>
+
+<details><summary>मूलम्</summary>
+
+निषिद्धानां चोदनालक्षणत्वमस्त्येव, निषेधचोदनया नर्थसाधनत्वेनलक्षितत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नाह निषिध्यमानस्या नर्थसाधनत्वमन्तरेण निषेधचोदना प्रबत , तेन श्येनादिबपि फल मात्र व्यवच्छियते । नच प्रभूतानर्थसाधनभूतस्य फलस्योपायोपदेशो रक्षाकूतविरोधीतिवाच्यम् , अन्यथा तदर्थिन स्तदुपायेषु दृष्टेषु स्वतः प्रवृत्तेस्तेषां चातिशयितानर्थपर्यवसानात् । श्येनादिनातु पर हिंसायां प्रत्यवायलाघवात् । लघुप्रायश्चित्तोपदेशात् । अभिचारानुव्यवहारा वपतनीयावित्यपि हि केषांचिन्मत महर्षयः________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"Cognition" means the instrument by which something is known.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नाह निषिध्यमानस्या नर्थसाधनत्वमन्तरेण निषेधचोदना प्रबत , तेन श्येनादिबपि फल मात्र व्यवच्छियते । नच प्रभूतानर्थसाधनभूतस्य फलस्योपायोपदेशो रक्षाकूतविरोधीतिवाच्यम् , अन्यथा तदर्थिन स्तदुपायेषु दृष्टेषु स्वतः प्रवृत्तेस्तेषां चातिशयितानर्थपर्यवसानात् । श्येनादिनातु पर हिंसायां प्रत्यवायलाघवात् । लघुप्रायश्चित्तोपदेशात् । अभिचारानुव्यवहारा वपतनीयावित्यपि हि केषांचिन्मत महर्षयः________________
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सेश्वरमीमांसा । पूर्वपक्षयन्ति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+When sentences such as those concerning Jyotiṣṭoma are recited,
+</details>
+
+<details><summary>मूलम्</summary>
+
+सेश्वरमीमांसा । पूर्वपक्षयन्ति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतश्श्येनादिषु धर्मलक्षणाक्रान्तेष्वपि फलतः प्रभूतानथं पर्यवसाना दधर्मत्वोपचारः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the arising of cognition cannot be denied;
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतश्श्येनादिषु धर्मलक्षणाक्रान्तेष्वपि फलतः प्रभूतानथं पर्यवसाना दधर्मत्वोपचारः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मुमुक्षु प्रतितु पुण्यविशेषाणामपि पापानामिवा लौकिकानिष्टफलसाधनत्वाविशेषादधर्मत्वं, यथोक्तं भाध्ये " ज्ञानविरोधिच कर्म पुण्यपापरूपं, ब्रह्मज्ञानोत्पत्ति विरोधित्वे. ना निष्टफलतयो भयोरपि पापशब्दाभिधेयत्वं ” इति ।
+
+धृतिः- प्रीतिः, तत्साधन मिष्टसाधनं, धर्म इत्यर्थः ।  
+नचातिप्रसंगः, शास्त्रैकवेद्ये श्रेय स्साधने रूढ़त्वात ।
+
+तदभिव्यक्त्यर्थमेव हि सुनितम् चोदनालक्षणस्य सतोर्थस्य धर्मत्वमिति ।
+
+इहचार्या चोदनालक्षणइति समासेन धर्मे चोदनैव प्रमाणं प्रमाणमेव चोदनेति प्रतिज्ञादयमन्तर्गतं ।
+
+स. ति सामध्ये तस्यचात्र विशेषणविशेष्यभावमुखेन परस्परव्यवच्छेद पर्यवसानात् ।
+
+तत्र चोदनैवेति प्रतिज्ञा प्रत्यक्षसूत्रे समर्थयिष्यते ।
+
+प्रमाणवेति त्वौत्पत्तिकसूत्रादौ ।
+
+नचात्र चोदनैवेति प्रतिज्ञया अर्थबादादीनामपि व्यवच्छेदस्स्यादिति भ्रमितव्यम् ।
+
+तेषां चोदनाांगतया तन्मूलतयाच धर्म प्रामाण्यस्य वक्ष्यमाणत्वात् ।
+
+इहचावधारणस्य नुत्यजातीयविषयतया चोदनाव त्स्वातन्त्र्येण धर्मे प्रमाणीभूषतां प्रत्यक्षादीनामेव व्यवच्छेदात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+otherwise one could deny cognition even in perception and the other pramāṇas. The third is refuted by "and there is no deviation."
+</details>
+
+<details><summary>मूलम्</summary>
+
+मुमुक्षु प्रतितु पुण्यविशेषाणामपि पापानामिवा लौकिकानिष्टफलसाधनत्वाविशेषादधर्मत्वं, यथोक्तं भाध्ये " ज्ञानविरोधिच कर्म पुण्यपापरूपं, ब्रह्मज्ञानोत्पत्ति विरोधित्वे. ना निष्टफलतयो भयोरपि पापशब्दाभिधेयत्वं ” इति ।
+
+धृतिः- प्रीतिः, तत्साधन मिष्टसाधनं, धर्म इत्यर्थः ।  
+नचातिप्रसंगः, शास्त्रैकवेद्ये श्रेय स्साधने रूढ़त्वात ।
+
+तदभिव्यक्त्यर्थमेव हि सुनितम् चोदनालक्षणस्य सतोर्थस्य धर्मत्वमिति ।
+
+इहचार्या चोदनालक्षणइति समासेन धर्मे चोदनैव प्रमाणं प्रमाणमेव चोदनेति प्रतिज्ञादयमन्तर्गतं ।
+
+स. ति सामध्ये तस्यचात्र विशेषणविशेष्यभावमुखेन परस्परव्यवच्छेद पर्यवसानात् ।
+
+तत्र चोदनैवेति प्रतिज्ञा प्रत्यक्षसूत्रे समर्थयिष्यते ।
+
+प्रमाणवेति त्वौत्पत्तिकसूत्रादौ ।
+
+नचात्र चोदनैवेति प्रतिज्ञया अर्थबादादीनामपि व्यवच्छेदस्स्यादिति भ्रमितव्यम् ।
+
+तेषां चोदनाांगतया तन्मूलतयाच धर्म प्रामाण्यस्य वक्ष्यमाणत्वात् ।
+
+इहचावधारणस्य नुत्यजातीयविषयतया चोदनाव त्स्वातन्त्र्येण धर्मे प्रमाणीभूषतां प्रत्यक्षादीनामेव व्यवच्छेदात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नहि देवदत्तएवात्र तिष्ठती त्युक्ते व. सनाभरणादे व्यवच्छेदः, अपितु तत्तुल्यस्य पुरुषान्तरस्य ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The object of this instruction is not contradicted by another pramāṇa.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नहि देवदत्तएवात्र तिष्ठती त्युक्ते व. सनाभरणादे व्यवच्छेदः, अपितु तत्तुल्यस्य पुरुषान्तरस्य ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतत्सूत्रं प्रतिक्षामात्रपर मित्येके, तत्त मन्दं, न्यायनिबन्धनात्मके शास्त्रे सर्वत्र कस्यचिन्नघायस्यावश्यं सूचनीयत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Deviation means otherness, possession of a form contrary to the form presented, as in nacre appearing as silver.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतत्सूत्रं प्रतिक्षामात्रपर मित्येके, तत्त मन्दं, न्यायनिबन्धनात्मके शास्त्रे सर्वत्र कस्यचिन्नघायस्यावश्यं सूचनीयत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+येतु कार्यमात्र व्युत्पत्तिसमर्थन पुरस्कृत्य कार्यरूपो वेदार्थइति सूत्रवाक्यार्थमाहुः, तेषान्तु सूत्राक्षरवैघव्यं, अव्याप्तिश्च । सिद्धार्थव्युत्पत्त्या तत्र तात्पर्यसम्भवेन सिद्धरूपस्पाप ब्रह्मणो वेदार्थत्वस्य शारीरके समर्थयिष्यमाणत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Or "free from deviation" may qualify the instruction: its object is not overthrown by another pramāṇa.
+</details>
+
+<details><summary>मूलम्</summary>
+
+येतु कार्यमात्र व्युत्पत्तिसमर्थन पुरस्कृत्य कार्यरूपो वेदार्थइति सूत्रवाक्यार्थमाहुः, तेषान्तु सूत्राक्षरवैघव्यं, अव्याप्तिश्च । सिद्धार्थव्युत्पत्त्या तत्र तात्पर्यसम्भवेन सिद्धरूपस्पाप ब्रह्मणो वेदार्थत्वस्य शारीरके समर्थयिष्यमाणत्वात् ।
 </details>
 
 </details>
@@ -2837,38 +4551,304 @@ One cannot grasp something as a sign of adharma unless something has already bee
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्ये त्याहुः . कथं विहित स्या नर्थत्व मिति ! निषिद्ध संपादिाते वेन , तदखिद्वेः , नतावत्तदंगपशुहिंसानिषेधः, भनिषोमीयतुल्यत्वात् । अग्निषोमीयादश्च सांख्यापादिताशुद्धियोगः " अशुद्धमितिचेन्न शब्दात् ” इति शारीरके परिहरिप्यते । नव श्यनादिस्वरूपनिषेधः, श्येनादिनकुर्यादित्यश्रवणात् । नचाभिचारनिषेधा रसामान्यत स्तन्निषेधः, अभिचारमात्रस्य निषिद्धयाभावात् , " षट्स्वनभिचरम्पतेत् ” इतिहि तदकरणे पतनं स्मरन्ति , महि तत्करणेतदकरणेच पतनमिति शास्त्रार्थस्तम्पद्यते । नच श्येनादि रभिचारशब्दार्थः , श्येनेनाभिचरन्य जेतेति तत्फलत्वेन तन्निर्देशात । नच फलद्धारानिषेधः , फलस्य निषेधादधर्मत्वेपि स्वरूपस्य विहित तया धर्मत्वात् । अतो ऽर्थशब्दो नश्येनादिव्यवच्छेदार्थः । अपितु निषिद्धहिंसादिव्यवच्छेदार्थः । निषिद्धानां चोदनालक्षणत्वमस्येव, निषेधचोदनया नर्थसाधनत्वेनलक्षितत्वात् । नाह निषिध्यमानस्या नर्थसाधनत्वमन्तरेण निषेधचोदना प्रवर्तेत , तेन श्येनादिष्वपि फल मात्र व्यवच्छियते । नच प्रभूतानर्थसाधनभूतस्य फलस्योपायोपदेशो रक्षाकूतविरोधीतिवाच्यम् , अन्यथा तदर्थन स्तदुपायेषु दृष्टेषु स्वतः प्रवृत्तेस्तेषां चातिशयितानर्थपर्यवसानात् । श्येनादिनातु पर हिंसापां प्रत्यवायलाघवात् । लघुप्रायश्चित्तोपदेशात् । अभिचारानुव्यवहारा वपतनीयावित्यपि हि केषांचिन्मत महर्षयः________________
+अन्ये त्याहुः . कथं विहित स्या नर्थत्व मिति !
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-The proper rule is: being enjoined is the ground of being dharma, and being prohibited is the ground of being sinful. The Sāṅkhya view that there is no contradiction between injunction and prohibition regarding violence is also unsound. They say that the sacrificial killing sentence teaches violence as assisting the sacrifice, while the prohibition teaches violence as causing demerit; thus Vedic violence harms the person but helps the rite, and an injunction can prescribe a cause of small pain for the sake of a greater pleasure, like medicine. This is not right. When pleasure and pain are known only from scripture, no independent rule tells us which is greater. If the force of the injunction makes us posit greater pleasure, why should the force of the prohibition not make us posit greater pain? In ordinary life, injunction is seen where a small pain leads to greater pleasure, but prohibition too is seen where a small pleasure leads to greater pain. Therefore unless one proves that the sacrificial case falls outside the prohibition, the injunction does not stand. Such exclusion is established either because, like a physician's or surgeon's action, it does not fall under the scriptural definition of violence as heard, or because the definition is restricted by passages such as "without injuring any beings, except at sacred places." Therefore violence is not a universally applicable prohibiting reason. The arguments against the authority of the Veda, such as "because it concerns something known from perception" or "because it is not composed by a trustworthy person," also fail because defect in the cause is an unproved limiting condition. The words of Buddha or of a madman are not invalid by sheer nature apart from defect. Here no defect in the cause will be found. Thus those inferences, produced by doubtful or mistaken cognition, are themselves defeated by an āgama free from such defects; they do not defeat it. Otherwise even perception could be
+The proper rule is: being enjoined is the ground of being dharma, and being prohibited is the ground of being sinful.
 </details>
 
 <details><summary>मूलम्</summary>
 
-अन्ये त्याहुः . कथं विहित स्या नर्थत्व मिति ! निषिद्ध संपादिाते वेन , तदखिद्वेः , नतावत्तदंगपशुहिंसानिषेधः, भनिषोमीयतुल्यत्वात् । अग्निषोमीयादश्च सांख्यापादिताशुद्धियोगः " अशुद्धमितिचेन्न शब्दात् ” इति शारीरके परिहरिप्यते । नव श्यनादिस्वरूपनिषेधः, श्येनादिनकुर्यादित्यश्रवणात् । नचाभिचारनिषेधा रसामान्यत स्तन्निषेधः, अभिचारमात्रस्य निषिद्धयाभावात् , " षट्स्वनभिचरम्पतेत् ” इतिहि तदकरणे पतनं स्मरन्ति , महि तत्करणेतदकरणेच पतनमिति शास्त्रार्थस्तम्पद्यते । नच श्येनादि रभिचारशब्दार्थः , श्येनेनाभिचरन्य जेतेति तत्फलत्वेन तन्निर्देशात । नच फलद्धारानिषेधः , फलस्य निषेधादधर्मत्वेपि स्वरूपस्य विहित तया धर्मत्वात् । अतो ऽर्थशब्दो नश्येनादिव्यवच्छेदार्थः । अपितु निषिद्धहिंसादिव्यवच्छेदार्थः । निषिद्धानां चोदनालक्षणत्वमस्येव, निषेधचोदनया नर्थसाधनत्वेनलक्षितत्वात् । नाह निषिध्यमानस्या नर्थसाधनत्वमन्तरेण निषेधचोदना प्रवर्तेत , तेन श्येनादिष्वपि फल मात्र व्यवच्छियते । नच प्रभूतानर्थसाधनभूतस्य फलस्योपायोपदेशो रक्षाकूतविरोधीतिवाच्यम् , अन्यथा तदर्थन स्तदुपायेषु दृष्टेषु स्वतः प्रवृत्तेस्तेषां चातिशयितानर्थपर्यवसानात् । श्येनादिनातु पर हिंसापां प्रत्यवायलाघवात् । लघुप्रायश्चित्तोपदेशात् । अभिचारानुव्यवहारा वपतनीयावित्यपि हि केषांचिन्मत महर्षयः________________
+अन्ये त्याहुः . कथं विहित स्या नर्थत्व मिति !
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सेश्वरमीमांसा । पूर्वपक्षयन्ति । अतश्येनादिषु धर्मलक्षणाक्रान्तेष्वपि फलतः प्रभूतानथं पर्यवसाना दधर्मत्वोपचारः। मुमुखं प्रतितु पुण्यविशेषाणामपि पापानामिवा लौकिकानिष्टफलसाधनत्वाविशेषादधर्मत्वं, यथोक्तं भाध्ये "ज्ञानविरोधिच कर्म पुण्यपापरूपं, ब्रह्मज्ञानोत्पत्ति विरोधित्वे. ना निष्टफलतयो भयोरपि पापशब्दाभिधेयत्वं ” इति । धृतिः- प्रीतिः, तत्साधन मिष्टसाधनं, धर्म इत्यर्थः । नचातिप्रसंगः, शाखैकवेद्ये श्रेय स्साधने रूढत्वात । तदभिव्यक्त्यर्थमेव हि सूचितम् चोदनालक्षणस्य सतीर्थस्य धर्मत्वमिति । इहचार्या चोदनालक्षणइति समासेन धर्मे चोदनैव प्रमाणं प्रमाणमेव चोदनेति प्रतिज्ञाद्वयमन्तर्गतं । स. ति सामथ्र्य तस्य चात्र विशेषणविशेष्यभावमुखेन परस्परव्यवच्छेद पर्यवसानात् । तब चोदनैवेति प्रतिज्ञा प्रत्यक्षसूत्रे समर्थयिष्यते । प्रमाणमेवेति स्वीत्पत्तिकसूत्रादौ । नचात्र चोदनैवेति प्रतिज्ञया अर्थवादादीनामपि व्यवच्छेदस्स्यादिति भ्रमितव्यम् । तेषां चोदनाांगतया तन्मूलत याच धर्म प्रामाण्यस्य वक्ष्यमाणत्वात् । इहचावधारणस्य तुल्यजातीयविषयतया चोदनाव त्स्वातन्त्र्येण धर्म प्रमाणीचुभूषतां प्रत्यक्षादीनामेव व्यवच्छेदात । नहि देवदत्तएवात्र तिष्ठती त्युक्ते वसनाभरणादे य॑वच्छेदः, अपितु तत्तल्यस्य पुरुषान्तरस्य । एतत्सूत्रं प्रतिक्षामात्रपर मित्येके, तत्त मन्दं, न्यायनिबन्धनात्मके शास्त्रे सर्वत्र कस्यचिन्नचायस्यावश्यं सूचनीयत्वात् । येनु कार्यमात्र थ्युत्पत्तिसमर्थन पुरस्कृत्य कार्यरूपो वेदार्थइति सूत्रवाक्यार्थमाहुः, तेषान्तु सूत्राक्षरवैपठ्यं, अव्याप्तिश्च । सिद्धार्थव्युत्पत्त्या तत्र तात्पर्यसम्भवेन सिद्धरूपस्यापि प्राणो वेदार्थत्वस्य शारीरके समर्थयिष्यमाणत्वात ।
+निषिद्ध संपादिाते वेन , तदखिद्वेः , नतावत्तदंगपशुहिंसानिषेधः, भनिषोमीयतुल्यत्वात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-defeated by pseudo-perceptions. Nor do Yogācāra and Madhyamaka objections establish the invalidity of command. The arising of cognition with an external object, and the absence of natural defeaters, cannot be denied. Arguments such as "cognitions of posts and the like are objectless because they are cognitions, like dream-cognitions" are flawed by contradiction with one's own statement, by obstruction, by limiting conditions, by lack of the probandum in the example, and by other defects. This will be developed later in the logical section on non-contradiction. Here we rely on the general establishment of the authority of perception and āgama in the broader logical treatise. Nor is command contradicted by another āgama. Buddhist and similar āgamas, adopted on defective grounds and liable to defects in their speakers, cannot compete with Vedic commands. Manu and other āgamas rooted in command do not contradict it; where a conflicting portion appears, the weaker is defeated by command. When smṛti and āgama concerning action conflict with Mīmāṃsā and are equal, there may be option; when they concern reality, they are reconciled by difference of purport. The same applies to āgamas rooted in the omniscient experience taught in the Upaniṣads; their authority is established by showing unity of meaning with śruti. Thus no other pramāṇa, and not even a deficient one, defeats command. Deviation is established as absent. The fourth objection is refuted by "where the object is not otherwise apprehended, that is a pramāṇa." The object - dharma, as a means to the good - is not apprehended by perception and other pramāṇas, for the reasons already given. The word "that" is neuter in agreement with pramāṇa, or it may refer back to the śāstra denoted by the word cognition. Thus there is no uselessness due to the object already being known from another pramāṇa. The fifth objection is refuted by "because it is independent." Through linguistic acquisition one grasps that words have the power to convey their meanings. It is not learned in linguistic acquisition that what is denoted
+The Sāṅkhya view that there is no contradiction between injunction and prohibition regarding violence is also unsound.
 </details>
 
 <details><summary>मूलम्</summary>
 
-सेश्वरमीमांसा । पूर्वपक्षयन्ति । अतश्येनादिषु धर्मलक्षणाक्रान्तेष्वपि फलतः प्रभूतानथं पर्यवसाना दधर्मत्वोपचारः। मुमुखं प्रतितु पुण्यविशेषाणामपि पापानामिवा लौकिकानिष्टफलसाधनत्वाविशेषादधर्मत्वं, यथोक्तं भाध्ये "ज्ञानविरोधिच कर्म पुण्यपापरूपं, ब्रह्मज्ञानोत्पत्ति विरोधित्वे. ना निष्टफलतयो भयोरपि पापशब्दाभिधेयत्वं ” इति । धृतिः- प्रीतिः, तत्साधन मिष्टसाधनं, धर्म इत्यर्थः । नचातिप्रसंगः, शाखैकवेद्ये श्रेय स्साधने रूढत्वात । तदभिव्यक्त्यर्थमेव हि सूचितम् चोदनालक्षणस्य सतीर्थस्य धर्मत्वमिति । इहचार्या चोदनालक्षणइति समासेन धर्मे चोदनैव प्रमाणं प्रमाणमेव चोदनेति प्रतिज्ञाद्वयमन्तर्गतं । स. ति सामथ्र्य तस्य चात्र विशेषणविशेष्यभावमुखेन परस्परव्यवच्छेद पर्यवसानात् । तब चोदनैवेति प्रतिज्ञा प्रत्यक्षसूत्रे समर्थयिष्यते । प्रमाणमेवेति स्वीत्पत्तिकसूत्रादौ । नचात्र चोदनैवेति प्रतिज्ञया अर्थवादादीनामपि व्यवच्छेदस्स्यादिति भ्रमितव्यम् । तेषां चोदनाांगतया तन्मूलत याच धर्म प्रामाण्यस्य वक्ष्यमाणत्वात् । इहचावधारणस्य तुल्यजातीयविषयतया चोदनाव त्स्वातन्त्र्येण धर्म प्रमाणीचुभूषतां प्रत्यक्षादीनामेव व्यवच्छेदात । नहि देवदत्तएवात्र तिष्ठती त्युक्ते वसनाभरणादे य॑वच्छेदः, अपितु तत्तल्यस्य पुरुषान्तरस्य । एतत्सूत्रं प्रतिक्षामात्रपर मित्येके, तत्त मन्दं, न्यायनिबन्धनात्मके शास्त्रे सर्वत्र कस्यचिन्नचायस्यावश्यं सूचनीयत्वात् । येनु कार्यमात्र थ्युत्पत्तिसमर्थन पुरस्कृत्य कार्यरूपो वेदार्थइति सूत्रवाक्यार्थमाहुः, तेषान्तु सूत्राक्षरवैपठ्यं, अव्याप्तिश्च । सिद्धार्थव्युत्पत्त्या तत्र तात्पर्यसम्भवेन सिद्धरूपस्यापि प्राणो वेदार्थत्वस्य शारीरके समर्थयिष्यमाणत्वात ।
+निषिद्ध संपादिाते वेन , तदखिद्वेः , नतावत्तदंगपशुहिंसानिषेधः, भनिषोमीयतुल्यत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अग्निषोमीयादश्च सांख्यापादिताशुद्धियोगः " अशुद्धमितिचेन्न शब्दात् ” इति शारीरके परिहरिप्यते । नव श्यनादिस्वरूपनिषेधः, श्येनादिनकुर्यादित्यश्रवणात् । नचाभिचारनिषेधा रसामान्यत स्तन्निषेधः, अभिचारमात्रस्य निषिद्धयाभावात् , " षट्स्वनभिचरम्पतेत् ” इतिहि तदकरणे पतनं स्मरन्ति , महि तत्करणेतदकरणेच पतनमिति शास्त्रार्थस्तम्पद्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+They say that the sacrificial killing sentence teaches violence as assisting the sacrifice, while the prohibition teaches violence as causing demerit; thus Vedic violence harms the person but helps the rite, and an injunction can prescribe a cause of small pain for the sake of a greater pleasure, like medicine. This is not right. When pleasure and pain are known only from scripture, no independent rule tells us which is greater.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अग्निषोमीयादश्च सांख्यापादिताशुद्धियोगः " अशुद्धमितिचेन्न शब्दात् ” इति शारीरके परिहरिप्यते । नव श्यनादिस्वरूपनिषेधः, श्येनादिनकुर्यादित्यश्रवणात् । नचाभिचारनिषेधा रसामान्यत स्तन्निषेधः, अभिचारमात्रस्य निषिद्धयाभावात् , " षट्स्वनभिचरम्पतेत् ” इतिहि तदकरणे पतनं स्मरन्ति , महि तत्करणेतदकरणेच पतनमिति शास्त्रार्थस्तम्पद्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच श्येनादि रभिचारशब्दार्थः , श्येनेनाभिचरन्य जेतेति तत्फलत्वेन तन्निर्देशात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If the force of the injunction makes us posit greater pleasure, why should the force of the prohibition not make us posit greater pain?
+</details>
+
+<details><summary>मूलम्</summary>
+
+नच श्येनादि रभिचारशब्दार्थः , श्येनेनाभिचरन्य जेतेति तत्फलत्वेन तन्निर्देशात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच फलद्धारानिषेधः , फलस्य निषेधादधर्मत्वेपि स्वरूपस्य विहित तया धर्मत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In ordinary life, injunction is seen where a small pain leads to greater pleasure, but prohibition too is seen where a small pleasure leads to greater pain.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नच फलद्धारानिषेधः , फलस्य निषेधादधर्मत्वेपि स्वरूपस्य विहित तया धर्मत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो ऽर्थशब्दो नश्येनादिव्यवच्छेदार्थः ।  
+अपितु निषिद्धहिंसादिव्यवच्छेदार्थः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Therefore unless one proves that the sacrificial case falls outside the prohibition, the injunction does not stand.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो ऽर्थशब्दो नश्येनादिव्यवच्छेदार्थः ।  
+अपितु निषिद्धहिंसादिव्यवच्छेदार्थः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+निषिद्धानां चोदनालक्षणत्वमस्येव, निषेधचोदनया नर्थसाधनत्वेनलक्षितत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Such exclusion is established either because, like a physician's or surgeon's action, it does not fall under the scriptural definition of violence as heard,
+</details>
+
+<details><summary>मूलम्</summary>
+
+निषिद्धानां चोदनालक्षणत्वमस्येव, निषेधचोदनया नर्थसाधनत्वेनलक्षितत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नाह निषिध्यमानस्या नर्थसाधनत्वमन्तरेण निषेधचोदना प्रवर्तेत , तेन श्येनादिष्वपि फल मात्र व्यवच्छियते । नच प्रभूतानर्थसाधनभूतस्य फलस्योपायोपदेशो रक्षाकूतविरोधीतिवाच्यम् , अन्यथा तदर्थन स्तदुपायेषु दृष्टेषु स्वतः प्रवृत्तेस्तेषां चातिशयितानर्थपर्यवसानात् । श्येनादिनातु पर हिंसापां प्रत्यवायलाघवात् । लघुप्रायश्चित्तोपदेशात् । अभिचारानुव्यवहारा वपतनीयावित्यपि हि केषांचिन्मत महर्षयः________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+or because the definition is restricted by passages such as "without injuring any beings, except at sacred places." Therefore violence is not a universally applicable prohibiting reason. The arguments against the authority of the Veda, such as "because it concerns something known from perception" or "because it is not composed by a trustworthy person," also fail because defect in the cause is an unproved limiting condition. The words of Buddha or of a madman are not invalid by sheer nature apart from defect. Here no defect in the cause will be found. Thus those inferences, produced by doubtful or mistaken cognition, are themselves defeated by an āgama free from such defects; they do not defeat it. Otherwise even perception could be
+</details>
+
+<details><summary>मूलम्</summary>
+
+नाह निषिध्यमानस्या नर्थसाधनत्वमन्तरेण निषेधचोदना प्रवर्तेत , तेन श्येनादिष्वपि फल मात्र व्यवच्छियते । नच प्रभूतानर्थसाधनभूतस्य फलस्योपायोपदेशो रक्षाकूतविरोधीतिवाच्यम् , अन्यथा तदर्थन स्तदुपायेषु दृष्टेषु स्वतः प्रवृत्तेस्तेषां चातिशयितानर्थपर्यवसानात् । श्येनादिनातु पर हिंसापां प्रत्यवायलाघवात् । लघुप्रायश्चित्तोपदेशात् । अभिचारानुव्यवहारा वपतनीयावित्यपि हि केषांचिन्मत महर्षयः________________
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सेश्वरमीमांसा । पूर्वपक्षयन्ति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+defeated by pseudo-perceptions.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सेश्वरमीमांसा । पूर्वपक्षयन्ति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतश्येनादिषु धर्मलक्षणाक्रान्तेष्वपि फलतः प्रभूतानथं पर्यवसाना दधर्मत्वोपचारः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Nor do Yogācāra and Madhyamaka objections establish the invalidity of command. The arising of cognition with an external object, and the absence of natural defeaters, cannot be denied.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतश्येनादिषु धर्मलक्षणाक्रान्तेष्वपि फलतः प्रभूतानथं पर्यवसाना दधर्मत्वोपचारः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मुमुखं प्रतितु पुण्यविशेषाणामपि पापानामिवा लौकिकानिष्टफलसाधनत्वाविशेषादधर्मत्वं, यथोक्तं भाध्ये "ज्ञानविरोधिच कर्म पुण्यपापरूपं, ब्रह्मज्ञानोत्पत्ति विरोधित्वे. ना निष्टफलतयो भयोरपि पापशब्दाभिधेयत्वं ” इति ।
+
+धृतिः- प्रीतिः, तत्साधन मिष्टसाधनं, धर्म इत्यर्थः ।  
+नचातिप्रसंगः, शाखैकवेद्ये श्रेय स्साधने रूढत्वात ।
+
+तदभिव्यक्त्यर्थमेव हि सूचितम् चोदनालक्षणस्य सतीर्थस्य धर्मत्वमिति ।
+
+इहचार्या चोदनालक्षणइति समासेन धर्मे चोदनैव प्रमाणं प्रमाणमेव चोदनेति प्रतिज्ञाद्वयमन्तर्गतं ।
+
+स. ति सामथ्र्य तस्य चात्र विशेषणविशेष्यभावमुखेन परस्परव्यवच्छेद पर्यवसानात् ।
+
+तब चोदनैवेति प्रतिज्ञा प्रत्यक्षसूत्रे समर्थयिष्यते ।  
+प्रमाणमेवेति स्वीत्पत्तिकसूत्रादौ ।
+
+नचात्र चोदनैवेति प्रतिज्ञया अर्थवादादीनामपि व्यवच्छेदस्स्यादिति भ्रमितव्यम् ।
+
+तेषां चोदनाांगतया तन्मूलत याच धर्म प्रामाण्यस्य वक्ष्यमाणत्वात् ।
+
+इहचावधारणस्य तुल्यजातीयविषयतया चोदनाव त्स्वातन्त्र्येण धर्म प्रमाणीचुभूषतां प्रत्यक्षादीनामेव व्यवच्छेदात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Arguments such as "cognitions of posts and the like are objectless because they are cognitions, like dream-cognitions" are flawed by contradiction with one's own statement, by obstruction, by limiting conditions, by lack of the probandum in the example, and by other defects. This will be developed later in the logical section on non-contradiction. Here we rely on the general establishment of the authority of perception and āgama in the broader logical treatise. Nor is command contradicted by another āgama. Buddhist and similar āgamas, adopted on defective grounds and liable to defects in their speakers, cannot compete with Vedic commands. Manu and other āgamas rooted in command do not contradict it; where a conflicting portion appears, the weaker is defeated by command. When smṛti and āgama concerning action conflict with Mīmāṃsā and are equal, there may be option; when they concern reality, they are reconciled by difference of purport. The same applies to āgamas rooted in the omniscient experience taught in the Upaniṣads; their authority is established by showing unity of meaning with śruti. Thus no other pramāṇa, and not even a deficient one, defeats command. Deviation is established as absent. The fourth objection is refuted by "where the object is not otherwise apprehended, that is a pramāṇa."
+</details>
+
+<details><summary>मूलम्</summary>
+
+मुमुखं प्रतितु पुण्यविशेषाणामपि पापानामिवा लौकिकानिष्टफलसाधनत्वाविशेषादधर्मत्वं, यथोक्तं भाध्ये "ज्ञानविरोधिच कर्म पुण्यपापरूपं, ब्रह्मज्ञानोत्पत्ति विरोधित्वे. ना निष्टफलतयो भयोरपि पापशब्दाभिधेयत्वं ” इति ।
+
+धृतिः- प्रीतिः, तत्साधन मिष्टसाधनं, धर्म इत्यर्थः ।  
+नचातिप्रसंगः, शाखैकवेद्ये श्रेय स्साधने रूढत्वात ।
+
+तदभिव्यक्त्यर्थमेव हि सूचितम् चोदनालक्षणस्य सतीर्थस्य धर्मत्वमिति ।
+
+इहचार्या चोदनालक्षणइति समासेन धर्मे चोदनैव प्रमाणं प्रमाणमेव चोदनेति प्रतिज्ञाद्वयमन्तर्गतं ।
+
+स. ति सामथ्र्य तस्य चात्र विशेषणविशेष्यभावमुखेन परस्परव्यवच्छेद पर्यवसानात् ।
+
+तब चोदनैवेति प्रतिज्ञा प्रत्यक्षसूत्रे समर्थयिष्यते ।  
+प्रमाणमेवेति स्वीत्पत्तिकसूत्रादौ ।
+
+नचात्र चोदनैवेति प्रतिज्ञया अर्थवादादीनामपि व्यवच्छेदस्स्यादिति भ्रमितव्यम् ।
+
+तेषां चोदनाांगतया तन्मूलत याच धर्म प्रामाण्यस्य वक्ष्यमाणत्वात् ।
+
+इहचावधारणस्य तुल्यजातीयविषयतया चोदनाव त्स्वातन्त्र्येण धर्म प्रमाणीचुभूषतां प्रत्यक्षादीनामेव व्यवच्छेदात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नहि देवदत्तएवात्र तिष्ठती त्युक्ते वसनाभरणादे य॑वच्छेदः, अपितु तत्तल्यस्य पुरुषान्तरस्य ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The object - dharma, as a means to the good - is not apprehended by perception and other pramāṇas, for the reasons already given.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नहि देवदत्तएवात्र तिष्ठती त्युक्ते वसनाभरणादे य॑वच्छेदः, अपितु तत्तल्यस्य पुरुषान्तरस्य ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतत्सूत्रं प्रतिक्षामात्रपर मित्येके, तत्त मन्दं, न्यायनिबन्धनात्मके शास्त्रे सर्वत्र कस्यचिन्नचायस्यावश्यं सूचनीयत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The word "that" is neuter in agreement with pramāṇa, or it may refer back to the śāstra denoted by the word cognition. Thus there is no uselessness due to the object already being known from another pramāṇa.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एतत्सूत्रं प्रतिक्षामात्रपर मित्येके, तत्त मन्दं, न्यायनिबन्धनात्मके शास्त्रे सर्वत्र कस्यचिन्नचायस्यावश्यं सूचनीयत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+येनु कार्यमात्र थ्युत्पत्तिसमर्थन पुरस्कृत्य कार्यरूपो वेदार्थइति सूत्रवाक्यार्थमाहुः, तेषान्तु सूत्राक्षरवैपठ्यं, अव्याप्तिश्च । सिद्धार्थव्युत्पत्त्या तत्र तात्पर्यसम्भवेन सिद्धरूपस्यापि प्राणो वेदार्थत्वस्य शारीरके समर्थयिष्यमाणत्वात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The fifth objection is refuted by "because it is independent." Through linguistic acquisition one grasps that words have the power to convey their meanings. It is not learned in linguistic acquisition that what is denoted
+</details>
+
+<details><summary>मूलम्</summary>
+
+येनु कार्यमात्र थ्युत्पत्तिसमर्थन पुरस्कृत्य कार्यरूपो वेदार्थइति सूत्रवाक्यार्थमाहुः, तेषान्तु सूत्राक्षरवैपठ्यं, अव्याप्तिश्च । सिद्धार्थव्युत्पत्त्या तत्र तात्पर्यसम्भवेन सिद्धरूपस्यापि प्राणो वेदार्थत्वस्य शारीरके समर्थयिष्यमाणत्वात ।
 </details>
 
 </details>
@@ -2894,19 +4874,409 @@ must also have been seen by another pramāṇa. If that were required, word woul
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शाबमुक्तावली । धर्ममभिलपन्ति । यथा अन्तःकरणवृत्तिविशेष इति सांख्याः। शुभाचित्तवासनेति सौगताः । पुण्याः पुद्गलाइत्याहताः, गतिमतां गतिभूतोजगद्व्यापीति वा । विहितक्रिया साध्यः पुंगुणविशेष इति वैशोषिकाः । धर्मशब्दश्च चैत्यवन्दनादावपि तत्तत्सामयिकः प्रयुक्तोदृष्टः । अत सामान्येन धर्मजिज्ञासायां प्रतिज्ञातयां कस्य परीक्षावर्तिष्यत इति न विद्मः । अथा ध्ययनान्तरं तत एव हेतो धर्मजिज्ञासा कर्तव्योत प्रतिज्ञाते ऽर्थाज्योतिष्टोमादीनामेव विचार्यत्व मापतितमिति मन्यसे ? तन्न, धर्मशब्दार्थ निश्चिते सति तदपेक्षपूर्वपक्षनिष्कर्षः, तेनच तन्निकर्षइत्पन्योन्याश्रयणात् । अतो धर्मविवेकार्थ तल्लक्षणं वक्तव्यम् । ततश्च धर्मो लक्षणेन व्यावृत्ततया वगन्तुं शक्यते नवेति संशयः । तदर्थ विचार्यते, धर्मशब्दस्य निरुक्त्या रूढ़या न्यतो वा किंचित्तल्लक्षणं सम्भवति नवेति । किं प्राप्तं? न सम्भवतीति । तथाहि - यदि धृतिसाधनं धर्म इयुच्येत, तदा लौकिकानां प्रीतिसाधनानामपि धमत्वं स्यात ; तथाचानुत्थानं निषेधशास्त्रस्य । अथानर्थपर्यवसाना तेषामधर्मतेति मन्यसे ? तन्नः अविहिताप्रतिषिद्धेषु तदभावात् , श्येनादेः स्वरूपतो प्यधर्मवप्रसंगाच्च । नचायमिष्टप्रसंगः, अधर्मस्य विध्यसम्भवात् । अथ चोदनालक्षणत्वेसति धृतिसाधनं धर्म इति रूढ़ि राश्रीयेत ; तन्न , रूढ़ेः प्रयोग शरणत्वात् । प्रयोगस्यचा - सम्सार मनुवर्तमानै स्तत्त सिद्धान्ते विंगानात् । स्मृत्या - चारप्राप्तश्रेयस्साधने ध्वीश्वरप्रत्यक्षमूलपंचरात्रधर्मादि प्वव्याप्तेश्च । नच पंचरात्रादिषु चोदनाशब्दमुपचरन्ति । एवं "वेदोखिलोधर्ममूलं स्मृतिशीलेच तद्भिदा” मित्यादि महर्षिवाक्यैरपि न धर्मस्य लक्षणं किंचित्पतीमः। अतो धर्मस्य लक्षणासम्भवा न व्यावृत्तप्रतीसिरिति ।
+शाबमुक्तावली ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-In ordinary life, validity arises from excellence in the causes of cognition and is known through agreement, through knowledge of causal excellence, and through successful practical activity. Thus validity depends on something else both for production and for ascertainment. In the eternal Veda there is no excellence of an author, because there is no author. The matter is beyond other pramāṇas, so there is no confirmation from them. In matters such as heaven, which bear fruit later, there is no knowledge of successful activity. Rites such as Kārīrī and Citrā do not always produce their visible fruits. If failure is attributed to defects in the act, agent, or materials, how does one know whether success is produced by the rite or by chance, and whether failure is truly due to defect? Even when Citrā is performed well, the result is not seen immediately, as pleasure follows massage. Nor may one, before establishing scripture, say that the fruit comes later through the pleasure of a deity, as reward comes from a king. If cattle and the like later arise, visible causes such as gift may be present. How then is the rite known as cause? The objector also cites apparent contradiction. An arthavāda says, "This sacrificer, equipped with sacrificial implements, goes to heaven." The phrase seems to refer to the body, not the self. Those who deny a pramāṇa for dharma do not accept a self distinct from the body-complex. The implements are connected with the body, and that body is not seen going to heaven; it is seen reduced to ashes. Thus there is not merely absence of confirmation but contradiction.
+In ordinary life,
 </details>
 
 <details><summary>मूलम्</summary>
 
-शाबमुक्तावली । धर्ममभिलपन्ति । यथा अन्तःकरणवृत्तिविशेष इति सांख्याः। शुभाचित्तवासनेति सौगताः । पुण्याः पुद्गलाइत्याहताः, गतिमतां गतिभूतोजगद्व्यापीति वा । विहितक्रिया साध्यः पुंगुणविशेष इति वैशोषिकाः । धर्मशब्दश्च चैत्यवन्दनादावपि तत्तत्सामयिकः प्रयुक्तोदृष्टः । अत सामान्येन धर्मजिज्ञासायां प्रतिज्ञातयां कस्य परीक्षावर्तिष्यत इति न विद्मः । अथा ध्ययनान्तरं तत एव हेतो धर्मजिज्ञासा कर्तव्योत प्रतिज्ञाते ऽर्थाज्योतिष्टोमादीनामेव विचार्यत्व मापतितमिति मन्यसे ? तन्न, धर्मशब्दार्थ निश्चिते सति तदपेक्षपूर्वपक्षनिष्कर्षः, तेनच तन्निकर्षइत्पन्योन्याश्रयणात् । अतो धर्मविवेकार्थ तल्लक्षणं वक्तव्यम् । ततश्च धर्मो लक्षणेन व्यावृत्ततया वगन्तुं शक्यते नवेति संशयः । तदर्थ विचार्यते, धर्मशब्दस्य निरुक्त्या रूढ़या न्यतो वा किंचित्तल्लक्षणं सम्भवति नवेति । किं प्राप्तं? न सम्भवतीति । तथाहि - यदि धृतिसाधनं धर्म इयुच्येत, तदा लौकिकानां प्रीतिसाधनानामपि धमत्वं स्यात ; तथाचानुत्थानं निषेधशास्त्रस्य । अथानर्थपर्यवसाना तेषामधर्मतेति मन्यसे ? तन्नः अविहिताप्रतिषिद्धेषु तदभावात् , श्येनादेः स्वरूपतो प्यधर्मवप्रसंगाच्च । नचायमिष्टप्रसंगः, अधर्मस्य विध्यसम्भवात् । अथ चोदनालक्षणत्वेसति धृतिसाधनं धर्म इति रूढ़ि राश्रीयेत ; तन्न , रूढ़ेः प्रयोग शरणत्वात् । प्रयोगस्यचा - सम्सार मनुवर्तमानै स्तत्त सिद्धान्ते विंगानात् । स्मृत्या - चारप्राप्तश्रेयस्साधने ध्वीश्वरप्रत्यक्षमूलपंचरात्रधर्मादि प्वव्याप्तेश्च । नच पंचरात्रादिषु चोदनाशब्दमुपचरन्ति । एवं "वेदोखिलोधर्ममूलं स्मृतिशीलेच तद्भिदा” मित्यादि महर्षिवाक्यैरपि न धर्मस्य लक्षणं किंचित्पतीमः। अतो धर्मस्य लक्षणासम्भवा न व्यावृत्तप्रतीसिरिति ।
+शाबमुक्तावली ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+धर्ममभिलपन्ति ।  
+यथा अन्तःकरणवृत्तिविशेष इति सांख्याः।  
+शुभाचित्तवासनेति सौगताः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+validity arises from excellence in the causes of cognition and is known through agreement,
+</details>
+
+<details><summary>मूलम्</summary>
+
+धर्ममभिलपन्ति ।  
+यथा अन्तःकरणवृत्तिविशेष इति सांख्याः।  
+शुभाचित्तवासनेति सौगताः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पुण्याः पुद्गलाइत्याहताः, गतिमतां गतिभूतोजगद्व्यापीति वा ।  
+विहितक्रिया साध्यः पुंगुणविशेष इति वैशोषिकाः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+through knowledge of causal excellence, and through successful practical activity.
+</details>
+
+<details><summary>मूलम्</summary>
+
+पुण्याः पुद्गलाइत्याहताः, गतिमतां गतिभूतोजगद्व्यापीति वा ।  
+विहितक्रिया साध्यः पुंगुणविशेष इति वैशोषिकाः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+धर्मशब्दश्च चैत्यवन्दनादावपि तत्तत्सामयिकः प्रयुक्तोदृष्टः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus validity depends on something else both for production and for ascertainment.
+</details>
+
+<details><summary>मूलम्</summary>
+
+धर्मशब्दश्च चैत्यवन्दनादावपि तत्तत्सामयिकः प्रयुक्तोदृष्टः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत सामान्येन धर्मजिज्ञासायां प्रतिज्ञातयां कस्य परीक्षावर्तिष्यत इति न विद्मः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the eternal Veda there is no excellence of an author, because there is no author.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अत सामान्येन धर्मजिज्ञासायां प्रतिज्ञातयां कस्य परीक्षावर्तिष्यत इति न विद्मः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथा ध्ययनान्तरं तत एव हेतो धर्मजिज्ञासा कर्तव्योत प्रतिज्ञाते ऽर्थाज्योतिष्टोमादीनामेव विचार्यत्व मापतितमिति मन्यसे ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The matter is beyond other pramāṇas, so there is no confirmation from them.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथा ध्ययनान्तरं तत एव हेतो धर्मजिज्ञासा कर्तव्योत प्रतिज्ञाते ऽर्थाज्योतिष्टोमादीनामेव विचार्यत्व मापतितमिति मन्यसे ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तन्न, धर्मशब्दार्थ निश्चिते सति तदपेक्षपूर्वपक्षनिष्कर्षः, तेनच तन्निकर्षइत्पन्योन्याश्रयणात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In matters such as heaven, which bear fruit later, there is no knowledge of successful activity.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तन्न, धर्मशब्दार्थ निश्चिते सति तदपेक्षपूर्वपक्षनिष्कर्षः, तेनच तन्निकर्षइत्पन्योन्याश्रयणात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो धर्मविवेकार्थ तल्लक्षणं वक्तव्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Rites such as Kārīrī and Citrā do not always produce their visible fruits.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो धर्मविवेकार्थ तल्लक्षणं वक्तव्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ततश्च धर्मो लक्षणेन व्यावृत्ततया वगन्तुं शक्यते नवेति संशयः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If failure is attributed to defects in the act, agent, or materials,
+</details>
+
+<details><summary>मूलम्</summary>
+
+ततश्च धर्मो लक्षणेन व्यावृत्ततया वगन्तुं शक्यते नवेति संशयः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदर्थ विचार्यते, धर्मशब्दस्य निरुक्त्या रूढ़या न्यतो वा किंचित्तल्लक्षणं सम्भवति नवेति । किं प्राप्तं? न सम्भवतीति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+how does one know whether success is produced by the rite or by chance, and whether failure is truly due to defect?
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदर्थ विचार्यते, धर्मशब्दस्य निरुक्त्या रूढ़या न्यतो वा किंचित्तल्लक्षणं सम्भवति नवेति । किं प्राप्तं? न सम्भवतीति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाहि - यदि धृतिसाधनं धर्म इयुच्येत, तदा लौकिकानां प्रीतिसाधनानामपि धमत्वं स्यात ;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Even when Citrā is performed well, the result is not seen immediately, as pleasure follows massage.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथाहि - यदि धृतिसाधनं धर्म इयुच्येत, तदा लौकिकानां प्रीतिसाधनानामपि धमत्वं स्यात ;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाचानुत्थानं निषेधशास्त्रस्य ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Nor may one, before establishing scripture, say
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथाचानुत्थानं निषेधशास्त्रस्य ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथानर्थपर्यवसाना तेषामधर्मतेति मन्यसे ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+that the fruit comes later through the pleasure of a deity, as reward comes from a king.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथानर्थपर्यवसाना तेषामधर्मतेति मन्यसे ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तन्नः अविहिताप्रतिषिद्धेषु तदभावात् , श्येनादेः स्वरूपतो प्यधर्मवप्रसंगाच्च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If cattle and the like later arise, visible causes such as gift may be present.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तन्नः अविहिताप्रतिषिद्धेषु तदभावात् , श्येनादेः स्वरूपतो प्यधर्मवप्रसंगाच्च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचायमिष्टप्रसंगः, अधर्मस्य विध्यसम्भवात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+How then is the rite known as cause? The objector also cites apparent contradiction.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नचायमिष्टप्रसंगः, अधर्मस्य विध्यसम्भवात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथ चोदनालक्षणत्वेसति धृतिसाधनं धर्म इति रूढ़ि राश्रीयेत ;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+An arthavāda says, "This sacrificer, equipped with sacrificial implements, goes to heaven."
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथ चोदनालक्षणत्वेसति धृतिसाधनं धर्म इति रूढ़ि राश्रीयेत ;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तन्न , रूढ़ेः प्रयोग शरणत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The phrase seems to refer to the body, not the self.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तन्न , रूढ़ेः प्रयोग शरणत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रयोगस्यचा - सम्सार मनुवर्तमानै स्तत्त सिद्धान्ते विंगानात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Those who deny a pramāṇa for dharma do not accept a self distinct from the body-complex.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रयोगस्यचा - सम्सार मनुवर्तमानै स्तत्त सिद्धान्ते विंगानात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्मृत्या - चारप्राप्तश्रेयस्साधने ध्वीश्वरप्रत्यक्षमूलपंचरात्रधर्मादि प्वव्याप्तेश्च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The implements are connected with the body, and that body is not seen going to heaven;
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्मृत्या - चारप्राप्तश्रेयस्साधने ध्वीश्वरप्रत्यक्षमूलपंचरात्रधर्मादि प्वव्याप्तेश्च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच पंचरात्रादिषु चोदनाशब्दमुपचरन्ति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+it is seen reduced to ashes.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नच पंचरात्रादिषु चोदनाशब्दमुपचरन्ति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं "वेदोखिलोधर्ममूलं स्मृतिशीलेच तद्भिदा” मित्यादि महर्षिवाक्यैरपि न धर्मस्य लक्षणं किंचित्पतीमः।
+
+अतो धर्मस्य लक्षणासम्भवा न व्यावृत्तप्रतीसिरिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus there is not merely absence of confirmation but contradiction.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं "वेदोखिलोधर्ममूलं स्मृतिशीलेच तद्भिदा” मित्यादि महर्षिवाक्यैरपि न धर्मस्य लक्षणं किंचित्पतीमः।
+
+अतो धर्मस्य लक्षणासम्भवा न व्यावृत्तप्रतीसिरिति ।
 </details>
 
 </details>
@@ -2946,19 +5316,152 @@ The answer is again "because it is independent." Validity does not depend on ano
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सेश्वरमीमांसा । भ्रान्तैश्शुक्यादिषु रजतादिशब्दः प्रयुक्त इति रजतादौ तस्य रूढ़िबिहन्येत । अयंचार्थोऽन्यप्रमाणकत्वव्युदासेनसेत्स्यति । स्मृत्यादिकन्तु मूलश्रुत्यनुमानेन धर्मप्रमाणमिति तत्रापि बोदनालक्षणत्व सत्वान्नाव्याप्तिः । येपुनरीधर प्रत्यक्षमूल पंचरामधमाः, तेपि श्रुत्यथतया चोदनालक्षणाएव । यथाभगवान् व्यासः - " इदम्महोपनि. पदं चतुर्वेद समन्वितम् । सांख्ययोगकृतान्तेन पंचरावानुशब्दितम् । इदश्रेयइदंब्रह्म इदहितमनुत्तमं । ऋग्यजुस्सामभिर्जुष्ट मथर्वागिरसे स्तथा ॥ भविष्यति प्रमाणंवा एतदेवानुशासनं । ” इति । तथा वेद पाठेषु पठितं व्रतमेतत्सुदुश्चर ” मिति । तथा - “ महतोवेदवृक्षस्य मूलभूतोमहानय ” मिति । किंच “यवाकेष्वनुषाकेषु निषत्सुपनिषत्सुच । गृणन्ति सत्यकर्माणम् सत्यं सत्येषुसामसु ” इति वदन पाथकालिकधर्मासाधारण निषद्धाकसहित निगमभाग मन्वस्त । तथाच “ अलाभे वेदमन्त्राणां पंचरावोदितेनवा " इति स्मृतिः अतिमू. कैवाभ्युपगन्तव्या, ततएव च धर्मोपि श्रौतएव फलितः । तत्र शास्त्रे श्रत्यर्थतेवोच्यते , यथा - "वेदान्तेषु यथासारं संगृह्य भगवान् हरिः। भक्तानुकंपया विद्वान् संचिक्षेपयथासुखम् " इति अखिमूलमिदं तन्त्र प्रमाणं कल्पसूत्रवत् ” इतिच । आगमान्तरोक्तधर्मास्तु श्रुतिमूलतया न तस्कर्तृभि रुच्यन्ते, न तत्सैद्धान्तिकैः, नापि महर्षिभिारति विशेषः । सांख्यादिधर्मच प्यविरुद्धांशश्चोदनार्थ एव । अतो नाव्याप्तिः ।
+सेश्वरमीमांसा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Mīmāṃsakas say validity is intrinsic and invalidity extrinsic. The first view is impossible because validity and invalidity are opposed. Contradictory natures cannot belong to the same cognition. If different cognitions are said to have different natures, one still needs a determinant of which cognition has which nature; if that determinant is outside the cognition, the view is no longer intrinsic. The view that both are extrinsic also fails. If true cognition requires an additional factor beyond the common cause of cognition, one must explain the validity of the Lord's cognition. The Lord's knowledge is valid by nature. If one says it is valid because it is not produced by defective causes, the same point proves that absence of defect, not a separate positive excellence, is what matters. Even Vācaspati Miśra, while favoring the Nyāya view, accepts a kind of self-supporting validity in order to avoid mutual dependence in the inference that establishes validity. This must be accepted; otherwise all definitions of pramāṇa and all epistemic practice would collapse. Therefore the absence of defects in the cause must be admitted as sufficient. Positive qualities in a cause remove defects; they are not the essence of validity. Nor is positive excellence needed in the Veda. Since the Veda has no speaker, defects of a speaker are absent. No further defect requiring removal by positive excellence is present. The authorlessness of the Veda will be established later. According to the Upaniṣadic path, the knowledge of the Lord and, by nature, the knowledge of individual selves is object-directed and valid. Because of karmic and other defects, the knowledge of individual selves becomes contracted and liable to doubt and error; when defects are removed, it abides in its natural, all-object valid form.
+Mīmāṃsakas say validity is intrinsic and invalidity extrinsic.
 </details>
 
 <details><summary>मूलम्</summary>
 
-सेश्वरमीमांसा । भ्रान्तैश्शुक्यादिषु रजतादिशब्दः प्रयुक्त इति रजतादौ तस्य रूढ़िबिहन्येत । अयंचार्थोऽन्यप्रमाणकत्वव्युदासेनसेत्स्यति । स्मृत्यादिकन्तु मूलश्रुत्यनुमानेन धर्मप्रमाणमिति तत्रापि बोदनालक्षणत्व सत्वान्नाव्याप्तिः । येपुनरीधर प्रत्यक्षमूल पंचरामधमाः, तेपि श्रुत्यथतया चोदनालक्षणाएव । यथाभगवान् व्यासः - " इदम्महोपनि. पदं चतुर्वेद समन्वितम् । सांख्ययोगकृतान्तेन पंचरावानुशब्दितम् । इदश्रेयइदंब्रह्म इदहितमनुत्तमं । ऋग्यजुस्सामभिर्जुष्ट मथर्वागिरसे स्तथा ॥ भविष्यति प्रमाणंवा एतदेवानुशासनं । ” इति । तथा वेद पाठेषु पठितं व्रतमेतत्सुदुश्चर ” मिति । तथा - “ महतोवेदवृक्षस्य मूलभूतोमहानय ” मिति । किंच “यवाकेष्वनुषाकेषु निषत्सुपनिषत्सुच । गृणन्ति सत्यकर्माणम् सत्यं सत्येषुसामसु ” इति वदन पाथकालिकधर्मासाधारण निषद्धाकसहित निगमभाग मन्वस्त । तथाच “ अलाभे वेदमन्त्राणां पंचरावोदितेनवा " इति स्मृतिः अतिमू. कैवाभ्युपगन्तव्या, ततएव च धर्मोपि श्रौतएव फलितः । तत्र शास्त्रे श्रत्यर्थतेवोच्यते , यथा - "वेदान्तेषु यथासारं संगृह्य भगवान् हरिः। भक्तानुकंपया विद्वान् संचिक्षेपयथासुखम् " इति अखिमूलमिदं तन्त्र प्रमाणं कल्पसूत्रवत् ” इतिच । आगमान्तरोक्तधर्मास्तु श्रुतिमूलतया न तस्कर्तृभि रुच्यन्ते, न तत्सैद्धान्तिकैः, नापि महर्षिभिारति विशेषः । सांख्यादिधर्मच प्यविरुद्धांशश्चोदनार्थ एव । अतो नाव्याप्तिः ।
+सेश्वरमीमांसा ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भ्रान्तैश्शुक्यादिषु रजतादिशब्दः प्रयुक्त इति रजतादौ तस्य रूढ़िबिहन्येत ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The first view is impossible because validity and invalidity are opposed. Contradictory natures cannot belong to the same cognition.
+</details>
+
+<details><summary>मूलम्</summary>
+
+भ्रान्तैश्शुक्यादिषु रजतादिशब्दः प्रयुक्त इति रजतादौ तस्य रूढ़िबिहन्येत ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अयंचार्थोऽन्यप्रमाणकत्वव्युदासेनसेत्स्यति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If different cognitions are said to have different natures, one still needs a determinant of
+</details>
+
+<details><summary>मूलम्</summary>
+
+अयंचार्थोऽन्यप्रमाणकत्वव्युदासेनसेत्स्यति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्मृत्यादिकन्तु मूलश्रुत्यनुमानेन धर्मप्रमाणमिति तत्रापि बोदनालक्षणत्व सत्वान्नाव्याप्तिः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+which cognition has which nature; if that determinant is outside the cognition, the view is no longer intrinsic. The view that both are extrinsic also fails.
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्मृत्यादिकन्तु मूलश्रुत्यनुमानेन धर्मप्रमाणमिति तत्रापि बोदनालक्षणत्व सत्वान्नाव्याप्तिः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+येपुनरीधर प्रत्यक्षमूल पंचरामधमाः, तेपि श्रुत्यथतया चोदनालक्षणाएव ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If true cognition requires an additional factor beyond the common cause of cognition, one must explain the validity of the Lord's cognition.
+</details>
+
+<details><summary>मूलम्</summary>
+
+येपुनरीधर प्रत्यक्षमूल पंचरामधमाः, तेपि श्रुत्यथतया चोदनालक्षणाएव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथाभगवान् व्यासः - " इदम्महोपनि. पदं चतुर्वेद समन्वितम् । सांख्ययोगकृतान्तेन पंचरावानुशब्दितम् । इदश्रेयइदंब्रह्म इदहितमनुत्तमं । ऋग्यजुस्सामभिर्जुष्ट मथर्वागिरसे स्तथा ॥ भविष्यति प्रमाणंवा एतदेवानुशासनं । ” इति । तथा वेद पाठेषु पठितं व्रतमेतत्सुदुश्चर ” मिति । तथा - “ महतोवेदवृक्षस्य मूलभूतोमहानय ” मिति । किंच “यवाकेष्वनुषाकेषु निषत्सुपनिषत्सुच । गृणन्ति सत्यकर्माणम् सत्यं सत्येषुसामसु ” इति वदन पाथकालिकधर्मासाधारण निषद्धाकसहित निगमभाग मन्वस्त । तथाच “ अलाभे वेदमन्त्राणां पंचरावोदितेनवा " इति स्मृतिः अतिमू. कैवाभ्युपगन्तव्या, ततएव च धर्मोपि श्रौतएव फलितः । तत्र शास्त्रे श्रत्यर्थतेवोच्यते , यथा - "वेदान्तेषु यथासारं संगृह्य भगवान् हरिः। भक्तानुकंपया विद्वान् संचिक्षेपयथासुखम् " इति अखिमूलमिदं तन्त्र प्रमाणं कल्पसूत्रवत् ” इतिच ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The Lord's knowledge is valid by nature. If one says it is valid because it is not produced by defective causes, the same point proves that absence of defect, not a separate positive excellence, is what matters. Even Vācaspati Miśra, while favoring the Nyāya view, accepts a kind of self-supporting validity in order to avoid mutual dependence in the inference that establishes validity. This must be accepted; otherwise all definitions of pramāṇa and all epistemic practice would collapse. Therefore the absence of defects in the cause must be admitted as sufficient. Positive qualities in a cause remove defects; they are not the essence of validity. Nor is positive excellence needed in the Veda. Since the Veda has no speaker, defects of a speaker are absent. No further defect requiring removal by positive excellence is present. The authorlessness of the Veda will be established later.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथाभगवान् व्यासः - " इदम्महोपनि. पदं चतुर्वेद समन्वितम् । सांख्ययोगकृतान्तेन पंचरावानुशब्दितम् । इदश्रेयइदंब्रह्म इदहितमनुत्तमं । ऋग्यजुस्सामभिर्जुष्ट मथर्वागिरसे स्तथा ॥ भविष्यति प्रमाणंवा एतदेवानुशासनं । ” इति । तथा वेद पाठेषु पठितं व्रतमेतत्सुदुश्चर ” मिति । तथा - “ महतोवेदवृक्षस्य मूलभूतोमहानय ” मिति । किंच “यवाकेष्वनुषाकेषु निषत्सुपनिषत्सुच । गृणन्ति सत्यकर्माणम् सत्यं सत्येषुसामसु ” इति वदन पाथकालिकधर्मासाधारण निषद्धाकसहित निगमभाग मन्वस्त । तथाच “ अलाभे वेदमन्त्राणां पंचरावोदितेनवा " इति स्मृतिः अतिमू. कैवाभ्युपगन्तव्या, ततएव च धर्मोपि श्रौतएव फलितः । तत्र शास्त्रे श्रत्यर्थतेवोच्यते , यथा - "वेदान्तेषु यथासारं संगृह्य भगवान् हरिः। भक्तानुकंपया विद्वान् संचिक्षेपयथासुखम् " इति अखिमूलमिदं तन्त्र प्रमाणं कल्पसूत्रवत् ” इतिच ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आगमान्तरोक्तधर्मास्तु श्रुतिमूलतया न तस्कर्तृभि रुच्यन्ते, न तत्सैद्धान्तिकैः, नापि महर्षिभिारति विशेषः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+According to the Upaniṣadic path, the knowledge of the Lord and, by nature, the knowledge of individual selves is object-directed and valid.
+</details>
+
+<details><summary>मूलम्</summary>
+
+आगमान्तरोक्तधर्मास्तु श्रुतिमूलतया न तस्कर्तृभि रुच्यन्ते, न तत्सैद्धान्तिकैः, नापि महर्षिभिारति विशेषः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सांख्यादिधर्मच प्यविरुद्धांशश्चोदनार्थ एव । अतो नाव्याप्तिः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Because of karmic and other defects, the knowledge of individual selves becomes contracted and liable to doubt and error; when defects are removed, it abides in its natural, all-object valid form.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सांख्यादिधर्मच प्यविरुद्धांशश्चोदनार्थ एव । अतो नाव्याप्तिः ।
 </details>
 
 </details>
@@ -3022,19 +5525,192 @@ Buddhists themselves accept that consciousness is naturally authoritative with r
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रस्तुतयो स्स्वरूपप्रमाणयो स्स्वरूपं प्रमाणमुखेनैवा वेष्टव्यम् , तदर्थ मिद मध्यायार्थविभजनं । यथा वक्ष्यमाणे प्वध्यायेषु पृथक्पृथक तत्तदध्यायार्थ प्रतिज्ञा क्रियते, तद्भदवापि अन्यथा कस्यांशस्य सदादिसूत्रै हेतु क्ष्यित इति नज्ञायेत । तस्य - धर्मस्य, निमित्तं - प्रमाणं, तत्प्रमानिमित्तत्वा निमित्त मित्युपचर्यते ; परंपरयावा तन्निमितत्वम् । परीष्टिः - पर्येषणा । 'इषु ' गतावित्यस्माद्धातोः 'इषरनिच्छार्थस्य ' इति युचि · परेर्वा ' इति परिपूर्वा तस्मात् क्तिन्युचो विकल्पोऽनुशिष्यते । तेन युचिपर्यषणेति रूपं, क्तिनितुपरीष्टि रिति । धर्मप्रमाणस्य परीक्षण मस्मि नध्याये कर्तव्य मित्यर्थः । इदमपि सूत्र नकेवलं प्रतिज्ञापरं, अपितु प्रमाणस्या परीक्षणीयत्व पूर्वपक्षप्रतिक्षेपार्थम् । तथाहि - किं धर्म प्रमाण परीक्षणीयम् , उ. त स्वरूपमेवेति संशयः, तदर्थ विचार्यते-किं प्रमाणनिरूपण मन्त रेण धर्मस्वरूपनिरूपणं युज्यते नवेति । तत्र युज्यतइति प्राप्तम् । लोके ताव त्प्रत्यक्षादि प्रमाणनिरूपण मन्तरेण मधुराम्त सित रक्त शीतोष्णादि विभाग मवधार्य हानोपादानादि व्यवहाराः पुंसां प्रवर्तन्ते । तद्ध दिदापि शब्दान्तराभ्यासअतिलिंगादिभि अंदांगांगिभावादि निरूपणमुखेन धर्मस्वरूपमेवा नुः ष्ठानार्थम् निरूपणीयम् , किं सदर्थेन प्रमाणपरीक्षणेनेति ।
+प्रस्तुतयो स्स्वरूपप्रमाणयो स्स्वरूपं प्रमाणमुखेनैवा वेष्टव्यम् , तदर्थ मिद मध्यायार्थविभजनं ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-cognition is predominantly valid, while invalidity is adventitious. Even erroneous cognition depends on some real substratum; the claim that illusion can be entirely objectless is to be refuted elsewhere. Therefore, since validity does not depend on positive excellence in a cause, the authorless Veda does not require a speaker's virtue to produce valid cognition. Nor does ascertainment of validity require confirmation, knowledge of causal excellence, and practical success. It cannot require all of them, for that is impossible. Pleasure and pain known only by oneself have no external confirmation. If each confirming cognition required another confirmation, infinite regress would follow. Mutual confirmation is not enough, for a series of mistaken cognitions of silver in nacre could mutually agree. Vedic sentences too, recited again and again, produce mutually agreeing cognitions. Knowledge of causal excellence is not universal. Eternal valid cognition has no cause to inspect. Where there is a cause, once faultlessness is known, what further work remains for positive excellence? In the Veda, the impossibility of speaker-defects has already been stated. Practical efficacy is not universal either. In matters where activity is impossible or irrelevant, cognition may still be valid. If knowledge of practical success required further success to certify it, regress would follow. Therefore, if intrinsic validity is accepted anywhere, it must be accepted generally. It is enough that invalidity is not known.
+cognition is predominantly valid, while invalidity is adventitious. Even erroneous cognition depends on some real substratum; the claim that illusion can be entirely objectless is to be refuted elsewhere.
 </details>
 
 <details><summary>मूलम्</summary>
 
-प्रस्तुतयो स्स्वरूपप्रमाणयो स्स्वरूपं प्रमाणमुखेनैवा वेष्टव्यम् , तदर्थ मिद मध्यायार्थविभजनं । यथा वक्ष्यमाणे प्वध्यायेषु पृथक्पृथक तत्तदध्यायार्थ प्रतिज्ञा क्रियते, तद्भदवापि अन्यथा कस्यांशस्य सदादिसूत्रै हेतु क्ष्यित इति नज्ञायेत । तस्य - धर्मस्य, निमित्तं - प्रमाणं, तत्प्रमानिमित्तत्वा निमित्त मित्युपचर्यते ; परंपरयावा तन्निमितत्वम् । परीष्टिः - पर्येषणा । 'इषु ' गतावित्यस्माद्धातोः 'इषरनिच्छार्थस्य ' इति युचि · परेर्वा ' इति परिपूर्वा तस्मात् क्तिन्युचो विकल्पोऽनुशिष्यते । तेन युचिपर्यषणेति रूपं, क्तिनितुपरीष्टि रिति । धर्मप्रमाणस्य परीक्षण मस्मि नध्याये कर्तव्य मित्यर्थः । इदमपि सूत्र नकेवलं प्रतिज्ञापरं, अपितु प्रमाणस्या परीक्षणीयत्व पूर्वपक्षप्रतिक्षेपार्थम् । तथाहि - किं धर्म प्रमाण परीक्षणीयम् , उ. त स्वरूपमेवेति संशयः, तदर्थ विचार्यते-किं प्रमाणनिरूपण मन्त रेण धर्मस्वरूपनिरूपणं युज्यते नवेति । तत्र युज्यतइति प्राप्तम् । लोके ताव त्प्रत्यक्षादि प्रमाणनिरूपण मन्तरेण मधुराम्त सित रक्त शीतोष्णादि विभाग मवधार्य हानोपादानादि व्यवहाराः पुंसां प्रवर्तन्ते । तद्ध दिदापि शब्दान्तराभ्यासअतिलिंगादिभि अंदांगांगिभावादि निरूपणमुखेन धर्मस्वरूपमेवा नुः ष्ठानार्थम् निरूपणीयम् , किं सदर्थेन प्रमाणपरीक्षणेनेति ।
+प्रस्तुतयो स्स्वरूपप्रमाणयो स्स्वरूपं प्रमाणमुखेनैवा वेष्टव्यम् , तदर्थ मिद मध्यायार्थविभजनं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथा वक्ष्यमाणे प्वध्यायेषु पृथक्पृथक तत्तदध्यायार्थ प्रतिज्ञा क्रियते, तद्भदवापि अन्यथा कस्यांशस्य सदादिसूत्रै हेतु क्ष्यित इति नज्ञायेत । तस्य - धर्मस्य, निमित्तं - प्रमाणं, तत्प्रमानिमित्तत्वा निमित्त मित्युपचर्यते ;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Therefore, since validity does not depend on positive excellence in a cause, the authorless Veda does not require a speaker's virtue to produce valid cognition.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथा वक्ष्यमाणे प्वध्यायेषु पृथक्पृथक तत्तदध्यायार्थ प्रतिज्ञा क्रियते, तद्भदवापि अन्यथा कस्यांशस्य सदादिसूत्रै हेतु क्ष्यित इति नज्ञायेत । तस्य - धर्मस्य, निमित्तं - प्रमाणं, तत्प्रमानिमित्तत्वा निमित्त मित्युपचर्यते ;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+परंपरयावा तन्निमितत्वम् । परीष्टिः - पर्येषणा ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Nor does ascertainment of validity require confirmation, knowledge of causal excellence, and practical success.
+</details>
+
+<details><summary>मूलम्</summary>
+
+परंपरयावा तन्निमितत्वम् । परीष्टिः - पर्येषणा ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+'इषु ' गतावित्यस्माद्धातोः 'इषरनिच्छार्थस्य ' इति युचि · परेर्वा ' इति परिपूर्वा तस्मात् क्तिन्युचो विकल्पोऽनुशिष्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+It cannot require all of them, for that is impossible. Pleasure and pain known only by oneself have no external confirmation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+'इषु ' गतावित्यस्माद्धातोः 'इषरनिच्छार्थस्य ' इति युचि · परेर्वा ' इति परिपूर्वा तस्मात् क्तिन्युचो विकल्पोऽनुशिष्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तेन युचिपर्यषणेति रूपं, क्तिनितुपरीष्टि रिति ।  
+धर्मप्रमाणस्य परीक्षण मस्मि नध्याये कर्तव्य मित्यर्थः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If each confirming cognition required another confirmation, infinite regress would follow. Mutual confirmation is not enough, for a series of mistaken cognitions of silver in nacre could mutually agree.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तेन युचिपर्यषणेति रूपं, क्तिनितुपरीष्टि रिति ।  
+धर्मप्रमाणस्य परीक्षण मस्मि नध्याये कर्तव्य मित्यर्थः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इदमपि सूत्र नकेवलं प्रतिज्ञापरं, अपितु प्रमाणस्या परीक्षणीयत्व पूर्वपक्षप्रतिक्षेपार्थम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Vedic sentences too, recited again and again, produce mutually agreeing cognitions. Knowledge of causal excellence is not universal. Eternal valid cognition has no cause to inspect.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इदमपि सूत्र नकेवलं प्रतिज्ञापरं, अपितु प्रमाणस्या परीक्षणीयत्व पूर्वपक्षप्रतिक्षेपार्थम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाहि - किं धर्म प्रमाण परीक्षणीयम् , उ. त स्वरूपमेवेति संशयः, तदर्थ विचार्यते-किं प्रमाणनिरूपण मन्त रेण धर्मस्वरूपनिरूपणं युज्यते नवेति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Where there is a cause, once faultlessness is known, what further work remains for positive excellence? In the Veda, the impossibility of speaker-defects has already been stated.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथाहि - किं धर्म प्रमाण परीक्षणीयम् , उ. त स्वरूपमेवेति संशयः, तदर्थ विचार्यते-किं प्रमाणनिरूपण मन्त रेण धर्मस्वरूपनिरूपणं युज्यते नवेति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र युज्यतइति प्राप्तम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Practical efficacy is not universal either.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्र युज्यतइति प्राप्तम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+लोके ताव त्प्रत्यक्षादि प्रमाणनिरूपण मन्तरेण मधुराम्त सित रक्त शीतोष्णादि विभाग मवधार्य हानोपादानादि व्यवहाराः पुंसां प्रवर्तन्ते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In matters where activity is impossible or irrelevant, cognition may still be valid. If knowledge of practical success required further success to certify it, regress would follow.
+</details>
+
+<details><summary>मूलम्</summary>
+
+लोके ताव त्प्रत्यक्षादि प्रमाणनिरूपण मन्तरेण मधुराम्त सित रक्त शीतोष्णादि विभाग मवधार्य हानोपादानादि व्यवहाराः पुंसां प्रवर्तन्ते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तद्ध दिदापि शब्दान्तराभ्यासअतिलिंगादिभि अंदांगांगिभावादि निरूपणमुखेन धर्मस्वरूपमेवा नुः ष्ठानार्थम् निरूपणीयम् , किं सदर्थेन प्रमाणपरीक्षणेनेति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Therefore, if intrinsic validity is accepted anywhere, it must be accepted generally. It is enough that invalidity is not known.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद्ध दिदापि शब्दान्तराभ्यासअतिलिंगादिभि अंदांगांगिभावादि निरूपणमुखेन धर्मस्वरूपमेवा नुः ष्ठानार्थम् निरूपणीयम् , किं सदर्थेन प्रमाणपरीक्षणेनेति ।
 </details>
 
 </details>
@@ -3079,19 +5755,114 @@ When silver is correctly perceived
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-२१ र्थत्वात्तस्य । नहि मधुराम्लादि विभागव ज्योतिष्टोमादे श्चैत्यवन्दनादेश विभागमुपलभामहे । येनेतरप्रहाणेनेतरमुपाददीमहि । भतो यावद्धमे चोदनानां प्रामाण्य मितरेषांचाप्रामाण्यम् नावधारितभवति, न तावद्धर्मविशेषोपादानं युज्यते । प्रमाणमाचार्यचेत्प्रवर्तेत, अन्धवदनर्थे पते दर्थवा नविन्देत् । अतोवेदस्यैव धर्मप्रामा' ण्यमवधार्य तदर्थस्यैव धर्मत्वे निश्चितेसति तद्भेदाभेदतदाराध्यादिचिंसावकाश इति विंशतिलक्षण्यां द्वितीयाध्यायमारभ्य क्रमशो यद्यत्मतिपाद्यम् कर्मदेवताब्रह्मतदनुबन्धिभेदभिन्नम्, तत्सर्व प्रमाणेनव निरूपणीयतया स्वायत्तसार्थ प्रमाणलक्षणमेव प्रथम प्रवर्तते ।
+२१ र्थत्वात्तस्य ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-and someone later suspects it is not silver, the suspicion is removed by noting absence of defects, while the previously perceived silver remains as before. In the same way, Vedic cognition presents its object as a means to the good. When no causal defect or defeater is present, the validity that naturally appeared remains established. One may object: when a person cognizes "this is a pot" or "I know the pot," he does not at that moment also cognize "this cognition is valid." The answer is that cognition, whether self-luminous or illuminated by another, first appears as the manifestation of the existence of its object; without object-delimitation such as "the pot exists," its illumination would not be established. Later the object may be considered as imposed or non-imposed; suspicion of imposition is removed through absence of defects.
+and someone later suspects it is not silver,
 </details>
 
 <details><summary>मूलम्</summary>
 
-२१ र्थत्वात्तस्य । नहि मधुराम्लादि विभागव ज्योतिष्टोमादे श्चैत्यवन्दनादेश विभागमुपलभामहे । येनेतरप्रहाणेनेतरमुपाददीमहि । भतो यावद्धमे चोदनानां प्रामाण्य मितरेषांचाप्रामाण्यम् नावधारितभवति, न तावद्धर्मविशेषोपादानं युज्यते । प्रमाणमाचार्यचेत्प्रवर्तेत, अन्धवदनर्थे पते दर्थवा नविन्देत् । अतोवेदस्यैव धर्मप्रामा' ण्यमवधार्य तदर्थस्यैव धर्मत्वे निश्चितेसति तद्भेदाभेदतदाराध्यादिचिंसावकाश इति विंशतिलक्षण्यां द्वितीयाध्यायमारभ्य क्रमशो यद्यत्मतिपाद्यम् कर्मदेवताब्रह्मतदनुबन्धिभेदभिन्नम्, तत्सर्व प्रमाणेनव निरूपणीयतया स्वायत्तसार्थ प्रमाणलक्षणमेव प्रथम प्रवर्तते ।
+२१ र्थत्वात्तस्य ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नहि मधुराम्लादि विभागव ज्योतिष्टोमादे श्चैत्यवन्दनादेश विभागमुपलभामहे ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the suspicion is removed by noting absence of defects, while the previously perceived silver remains as before.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नहि मधुराम्लादि विभागव ज्योतिष्टोमादे श्चैत्यवन्दनादेश विभागमुपलभामहे ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+येनेतरप्रहाणेनेतरमुपाददीमहि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the same way, Vedic cognition presents its object as a means to the good.
+</details>
+
+<details><summary>मूलम्</summary>
+
+येनेतरप्रहाणेनेतरमुपाददीमहि ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भतो यावद्धमे चोदनानां प्रामाण्य मितरेषांचाप्रामाण्यम् नावधारितभवति, न तावद्धर्मविशेषोपादानं युज्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+When no causal defect or defeater is present, the validity that naturally appeared remains established.
+</details>
+
+<details><summary>मूलम्</summary>
+
+भतो यावद्धमे चोदनानां प्रामाण्य मितरेषांचाप्रामाण्यम् नावधारितभवति, न तावद्धर्मविशेषोपादानं युज्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रमाणमाचार्यचेत्प्रवर्तेत, अन्धवदनर्थे पते दर्थवा नविन्देत् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+One may object: when a person cognizes "this is a pot" or "I know the pot," he does not at that moment also cognize "this cognition is valid."
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रमाणमाचार्यचेत्प्रवर्तेत, अन्धवदनर्थे पते दर्थवा नविन्देत् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतोवेदस्यैव धर्मप्रामा' ण्यमवधार्य तदर्थस्यैव धर्मत्वे निश्चितेसति तद्भेदाभेदतदाराध्यादिचिंसावकाश इति विंशतिलक्षण्यां द्वितीयाध्यायमारभ्य क्रमशो यद्यत्मतिपाद्यम् कर्मदेवताब्रह्मतदनुबन्धिभेदभिन्नम्, तत्सर्व प्रमाणेनव निरूपणीयतया स्वायत्तसार्थ प्रमाणलक्षणमेव प्रथम प्रवर्तते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The answer is that cognition, whether self-luminous or illuminated by another, first appears as the manifestation of the existence of its object; without object-delimitation such as "the pot exists," its illumination would not be established. Later the object may be considered as imposed or non-imposed; suspicion of imposition is removed through absence of defects.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतोवेदस्यैव धर्मप्रामा' ण्यमवधार्य तदर्थस्यैव धर्मत्वे निश्चितेसति तद्भेदाभेदतदाराध्यादिचिंसावकाश इति विंशतिलक्षण्यां द्वितीयाध्यायमारभ्य क्रमशो यद्यत्मतिपाद्यम् कर्मदेवताब्रह्मतदनुबन्धिभेदभिन्नम्, तत्सर्व प्रमाणेनव निरूपणीयतया स्वायत्तसार्थ प्रमाणलक्षणमेव प्रथम प्रवर्तते ।
 </details>
 
 </details>
@@ -3117,19 +5888,57 @@ Similarly, cognition produced by command appears as a cognition of an object tha
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदेवं नियमविकल्पसमुच्चयोभयापलापेषु प्रत्यक्षसूत्रेतु चोदनाव्यतिरिक्तानां धर्मप्रामाण्यनिरासा समुच्चय विकल्प चोदनतरनियमानां प्रतिक्षेपः , ओत्पत्तिकसूत्रादिनातुपादशेषेण चोदनाप्रामाण्यसमर्थनादुभयापलापपक्षाः प्रतिक्षिप्यते । विपाद्यात्वर्थवादपादेन मन्त्रार्थवादानां विध्युपयोगेन प्रामाण्यप्रकारकथनम् । स्मृतिपादचाप्त स्मृतिशिष्टाचारमात्र प्राप्ताष्टकादि कर्तव्यतामूलभूत देशकालान्तराधीतवेदोपपादनम् , नामधेयपादे तूद्भिदादिनामधेयानां नामधेयतयेबस्थित्वा विशेषसमर्पणमुखेन चाटुना राजानंप्रीणये दितिव धजिनिर्दिटदेवताराधानसामान्यस्य विशेषतोबच्छेदाद्विध्युपयोगस्तमर्थ्यत, इति करनेनाध्यायेन धर्म प्रमाणमेव परीक्ष्यते ।________________
+तदेवं नियमविकल्पसमुच्चयोभयापलापेषु प्रत्यक्षसूत्रेतु चोदनाव्यतिरिक्तानां धर्मप्रामाण्यनिरासा समुच्चय विकल्प चोदनतरनियमानां प्रतिक्षेपः , ओत्पत्तिकसूत्रादिनातुपादशेषेण चोदनाप्रामाण्यसमर्थनादुभयापलापपक्षाः प्रतिक्षिप्यते ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Therefore, even if the act is absent later and the fruit is possible then, an intermediate link may be posited in accordance with the means-end relation taught by scripture. There is no circularity. One may posit the intermediary at the stage of determining the scriptural meaning after seeing that another's performance did not yield fruit immediately; or one may first perform under the mistaken assumption of direct causality and later, when the fruit is delayed, posit the intermediary. The authority of scripture is not harmed; only the mistaken assumption of immediacy is removed. Moreover, Citrā is not an instant but a complex sequence of ritual moments with auxiliaries. Since the moments are enjoined in sequence, simultaneity is impossible apart from an unseen connection.
+Therefore, even if the act is absent later and the fruit is possible then, an intermediate link may be posited in accordance with the means-end relation taught by scripture. There is no circularity. One may posit the intermediary at the stage of determining the scriptural meaning after seeing that another's performance did not yield fruit immediately;
 </details>
 
 <details><summary>मूलम्</summary>
 
-तदेवं नियमविकल्पसमुच्चयोभयापलापेषु प्रत्यक्षसूत्रेतु चोदनाव्यतिरिक्तानां धर्मप्रामाण्यनिरासा समुच्चय विकल्प चोदनतरनियमानां प्रतिक्षेपः , ओत्पत्तिकसूत्रादिनातुपादशेषेण चोदनाप्रामाण्यसमर्थनादुभयापलापपक्षाः प्रतिक्षिप्यते । विपाद्यात्वर्थवादपादेन मन्त्रार्थवादानां विध्युपयोगेन प्रामाण्यप्रकारकथनम् । स्मृतिपादचाप्त स्मृतिशिष्टाचारमात्र प्राप्ताष्टकादि कर्तव्यतामूलभूत देशकालान्तराधीतवेदोपपादनम् , नामधेयपादे तूद्भिदादिनामधेयानां नामधेयतयेबस्थित्वा विशेषसमर्पणमुखेन चाटुना राजानंप्रीणये दितिव धजिनिर्दिटदेवताराधानसामान्यस्य विशेषतोबच्छेदाद्विध्युपयोगस्तमर्थ्यत, इति करनेनाध्यायेन धर्म प्रमाणमेव परीक्ष्यते ।________________
+तदेवं नियमविकल्पसमुच्चयोभयापलापेषु प्रत्यक्षसूत्रेतु चोदनाव्यतिरिक्तानां धर्मप्रामाण्यनिरासा समुच्चय विकल्प चोदनतरनियमानां प्रतिक्षेपः , ओत्पत्तिकसूत्रादिनातुपादशेषेण चोदनाप्रामाण्यसमर्थनादुभयापलापपक्षाः प्रतिक्षिप्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विपाद्यात्वर्थवादपादेन मन्त्रार्थवादानां विध्युपयोगेन प्रामाण्यप्रकारकथनम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+or one may first perform under the mistaken assumption of direct causality and later, when the fruit is delayed, posit the intermediary.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विपाद्यात्वर्थवादपादेन मन्त्रार्थवादानां विध्युपयोगेन प्रामाण्यप्रकारकथनम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्मृतिपादचाप्त स्मृतिशिष्टाचारमात्र प्राप्ताष्टकादि कर्तव्यतामूलभूत देशकालान्तराधीतवेदोपपादनम् , नामधेयपादे तूद्भिदादिनामधेयानां नामधेयतयेबस्थित्वा विशेषसमर्पणमुखेन चाटुना राजानंप्रीणये दितिव धजिनिर्दिटदेवताराधानसामान्यस्य विशेषतोबच्छेदाद्विध्युपयोगस्तमर्थ्यत, इति करनेनाध्यायेन धर्म प्रमाणमेव परीक्ष्यते ।________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The authority of scripture is not harmed; only the mistaken assumption of immediacy is removed. Moreover, Citrā is not an instant but a complex sequence of ritual moments with auxiliaries. Since the moments are enjoined in sequence, simultaneity is impossible apart from an unseen connection.
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्मृतिपादचाप्त स्मृतिशिष्टाचारमात्र प्राप्ताष्टकादि कर्तव्यतामूलभूत देशकालान्तराधीतवेदोपपादनम् , नामधेयपादे तूद्भिदादिनामधेयानां नामधेयतयेबस्थित्वा विशेषसमर्पणमुखेन चाटुना राजानंप्रीणये दितिव धजिनिर्दिटदेवताराधानसामान्यस्य विशेषतोबच्छेदाद्विध्युपयोगस्तमर्थ्यत, इति करनेनाध्यायेन धर्म प्रमाणमेव परीक्ष्यते ।________________
 </details>
 
 </details>
@@ -3174,19 +5983,192 @@ The Śārīraka will say, "The fruit comes from Him, because that is reasonable,
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्त प्रमाणपरीक्षाया मनवस्थानमुक्तम् - प्रमाण परीक्ष्यमाण मन्येन परीक्ष्येत, तञ्चान्य ततोन्येनति । तदपि मन्दं, सन्दिग्धविषये परीक्षाप्रवृत्तेः, उत्तरोत्तरेषु च सन्देहनियमानभ्युपगमात् । आशंकाया श्व व्यापातावधिकत्वा द्यावदा शंकमेव च तर्कप्रततेः। स्वपरनिवाहकवा कस्मिंश्चि प्रमाणादौ विश्रमात् । नचात्र प्रथमे पर्वणि निस्सन्देहत्वे तयक्तं । अन्यथा सौगतादयोपि वैयात्या दिमामेवानवस्थां पुरस्कृत्य यदि स्वाभिमत ग्रन्थै रपरीक्षितप्रामाण्यै श्चैत्यवन्दनादिकं धर्ममेव परीक्षणीय मुपक्षिपेयु स्तदा कस्ते निस्तारः । अतो भगवानप्युपवर्षों परीक्षणीयत्व पूर्वपक्ष मन्वारोह । भक्त्या चोदनाप्रामाण्ये प्रसिद्धिमनुसृत्य प्रसंगा च्छिप्यशिक्षणार्थ प्रत्यक्षतदभासादेरपि प्रसिद्धि दर्शयं स्तल्लक्षणादिकमपि व्याचकारेति मन्यामहे । अन्यथा कथ मपरीक्षणीयत्वमपि केनचित्प्रमाणेन समर्थयेत् ? तस्या प्यपरीक्ष्यत्वाय प्रमाणान्तरापेक्षया नवस्थाप्रसंगात । अथ यदि प्रसिद्धत्वेन स्वपरनिर्वाहकणा नवस्था प्रतिविभत्ससि, तदा प्रमाणपरीक्षणे प्येवंविधमिदं प्रमाणं भवितु महतीति साधयतः प्रमाणस्याप्येवं विधत्वोपाध्याक्रान्ततया तद्वदेव समाधि कटाक्षय [सि]। यदि तस्य तदुपाधिज्ञानाया न्यापेक्षा, तदाप्रसिद्धत्वस्यापि प्रसिद्धत्वपरामर्शाया न्या. पेक्षेति तुल्यम् । किंच यदि मसिद्धत्वा दपरक्षिणीयत्वमेवात्र विवक्षितं________________
+यत्त प्रमाणपरीक्षाया मनवस्थानमुक्तम् - प्रमाण परीक्ष्यमाण मन्येन परीक्ष्येत, तञ्चान्य ततोन्येनति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Many causes may converge on one result, as when one desiring relief from hunger is told to go to Devadatta's house: going is a cause, and the meal obtained there is also a cause. Where the unseen cause is powerful, it may produce the result even without another visible auxiliary, as is clear from accounts of great sages. The arthavāda about the sacrificer equipped with sacrificial implements does not contradict perception. As in other arthavādas, where the primary literal meaning is blocked, there is no fault, because the intended purport is not contradicted. The sacrificer desiring heaven is a particular conscious self, and his attainment of heaven, already established by the injunction, is restated here. The lifeless body is not meant. Nor can one say that the self is not denoted by "sacrificer" because the self has no agency. We do not accept the absolute non-agency of the self; the Śārīraka establishes its agency by sūtras such as "The self is an agent, because otherwise scripture would have no purpose" and "but from the Supreme."
+Many causes may converge on one result, as when one desiring relief from hunger is told to go to Devadatta's house: going is a cause, and the meal obtained there is also a cause.
 </details>
 
 <details><summary>मूलम्</summary>
 
-यत्त प्रमाणपरीक्षाया मनवस्थानमुक्तम् - प्रमाण परीक्ष्यमाण मन्येन परीक्ष्येत, तञ्चान्य ततोन्येनति । तदपि मन्दं, सन्दिग्धविषये परीक्षाप्रवृत्तेः, उत्तरोत्तरेषु च सन्देहनियमानभ्युपगमात् । आशंकाया श्व व्यापातावधिकत्वा द्यावदा शंकमेव च तर्कप्रततेः। स्वपरनिवाहकवा कस्मिंश्चि प्रमाणादौ विश्रमात् । नचात्र प्रथमे पर्वणि निस्सन्देहत्वे तयक्तं । अन्यथा सौगतादयोपि वैयात्या दिमामेवानवस्थां पुरस्कृत्य यदि स्वाभिमत ग्रन्थै रपरीक्षितप्रामाण्यै श्चैत्यवन्दनादिकं धर्ममेव परीक्षणीय मुपक्षिपेयु स्तदा कस्ते निस्तारः । अतो भगवानप्युपवर्षों परीक्षणीयत्व पूर्वपक्ष मन्वारोह । भक्त्या चोदनाप्रामाण्ये प्रसिद्धिमनुसृत्य प्रसंगा च्छिप्यशिक्षणार्थ प्रत्यक्षतदभासादेरपि प्रसिद्धि दर्शयं स्तल्लक्षणादिकमपि व्याचकारेति मन्यामहे । अन्यथा कथ मपरीक्षणीयत्वमपि केनचित्प्रमाणेन समर्थयेत् ? तस्या प्यपरीक्ष्यत्वाय प्रमाणान्तरापेक्षया नवस्थाप्रसंगात । अथ यदि प्रसिद्धत्वेन स्वपरनिर्वाहकणा नवस्था प्रतिविभत्ससि, तदा प्रमाणपरीक्षणे प्येवंविधमिदं प्रमाणं भवितु महतीति साधयतः प्रमाणस्याप्येवं विधत्वोपाध्याक्रान्ततया तद्वदेव समाधि कटाक्षय [सि]। यदि तस्य तदुपाधिज्ञानाया न्यापेक्षा, तदाप्रसिद्धत्वस्यापि प्रसिद्धत्वपरामर्शाया न्या. पेक्षेति तुल्यम् । किंच यदि मसिद्धत्वा दपरक्षिणीयत्वमेवात्र विवक्षितं________________
+यत्त प्रमाणपरीक्षाया मनवस्थानमुक्तम् - प्रमाण परीक्ष्यमाण मन्येन परीक्ष्येत, तञ्चान्य ततोन्येनति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदपि मन्दं, सन्दिग्धविषये परीक्षाप्रवृत्तेः, उत्तरोत्तरेषु च सन्देहनियमानभ्युपगमात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Where the unseen cause is powerful, it may produce the result even without another visible auxiliary, as is clear from accounts of great sages.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदपि मन्दं, सन्दिग्धविषये परीक्षाप्रवृत्तेः, उत्तरोत्तरेषु च सन्देहनियमानभ्युपगमात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आशंकाया श्व व्यापातावधिकत्वा द्यावदा शंकमेव च तर्कप्रततेः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The arthavāda about the sacrificer equipped with sacrificial implements does not contradict perception.
+</details>
+
+<details><summary>मूलम्</summary>
+
+आशंकाया श्व व्यापातावधिकत्वा द्यावदा शंकमेव च तर्कप्रततेः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्वपरनिवाहकवा कस्मिंश्चि प्रमाणादौ विश्रमात् ।  
+नचात्र प्रथमे पर्वणि निस्सन्देहत्वे तयक्तं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+As in other arthavādas, where the primary literal meaning is blocked, there is no fault, because the intended purport is not contradicted.
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्वपरनिवाहकवा कस्मिंश्चि प्रमाणादौ विश्रमात् ।  
+नचात्र प्रथमे पर्वणि निस्सन्देहत्वे तयक्तं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यथा सौगतादयोपि वैयात्या दिमामेवानवस्थां पुरस्कृत्य यदि स्वाभिमत ग्रन्थै रपरीक्षितप्रामाण्यै श्चैत्यवन्दनादिकं धर्ममेव परीक्षणीय मुपक्षिपेयु स्तदा कस्ते निस्तारः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The sacrificer desiring heaven is a particular conscious self, and his attainment of heaven, already established by the injunction, is restated here.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा सौगतादयोपि वैयात्या दिमामेवानवस्थां पुरस्कृत्य यदि स्वाभिमत ग्रन्थै रपरीक्षितप्रामाण्यै श्चैत्यवन्दनादिकं धर्ममेव परीक्षणीय मुपक्षिपेयु स्तदा कस्ते निस्तारः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो भगवानप्युपवर्षों परीक्षणीयत्व पूर्वपक्ष मन्वारोह ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The lifeless body is not meant.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो भगवानप्युपवर्षों परीक्षणीयत्व पूर्वपक्ष मन्वारोह ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भक्त्या चोदनाप्रामाण्ये प्रसिद्धिमनुसृत्य प्रसंगा च्छिप्यशिक्षणार्थ प्रत्यक्षतदभासादेरपि प्रसिद्धि दर्शयं स्तल्लक्षणादिकमपि व्याचकारेति मन्यामहे ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Nor can one say that the self is not denoted by "sacrificer" because the self has no agency.
+</details>
+
+<details><summary>मूलम्</summary>
+
+भक्त्या चोदनाप्रामाण्ये प्रसिद्धिमनुसृत्य प्रसंगा च्छिप्यशिक्षणार्थ प्रत्यक्षतदभासादेरपि प्रसिद्धि दर्शयं स्तल्लक्षणादिकमपि व्याचकारेति मन्यामहे ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यथा कथ मपरीक्षणीयत्वमपि केनचित्प्रमाणेन समर्थयेत् ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+We do not accept the absolute non-agency of the self;
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा कथ मपरीक्षणीयत्वमपि केनचित्प्रमाणेन समर्थयेत् ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्या प्यपरीक्ष्यत्वाय प्रमाणान्तरापेक्षया नवस्थाप्रसंगात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the Śārīraka establishes its agency by sūtras such as "The self is an agent,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्या प्यपरीक्ष्यत्वाय प्रमाणान्तरापेक्षया नवस्थाप्रसंगात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथ यदि प्रसिद्धत्वेन स्वपरनिर्वाहकणा नवस्था प्रतिविभत्ससि, तदा प्रमाणपरीक्षणे प्येवंविधमिदं प्रमाणं भवितु महतीति साधयतः प्रमाणस्याप्येवं विधत्वोपाध्याक्रान्ततया तद्वदेव समाधि कटाक्षय [सि]। यदि तस्य तदुपाधिज्ञानाया न्यापेक्षा, तदाप्रसिद्धत्वस्यापि प्रसिद्धत्वपरामर्शाया न्या. पेक्षेति तुल्यम् । किंच यदि मसिद्धत्वा दपरक्षिणीयत्वमेवात्र विवक्षितं________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+because otherwise scripture would have no purpose" and "but from the Supreme."
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथ यदि प्रसिद्धत्वेन स्वपरनिर्वाहकणा नवस्था प्रतिविभत्ससि, तदा प्रमाणपरीक्षणे प्येवंविधमिदं प्रमाणं भवितु महतीति साधयतः प्रमाणस्याप्येवं विधत्वोपाध्याक्रान्ततया तद्वदेव समाधि कटाक्षय [सि]। यदि तस्य तदुपाधिज्ञानाया न्यापेक्षा, तदाप्रसिद्धत्वस्यापि प्रसिद्धत्वपरामर्शाया न्या. पेक्षेति तुल्यम् । किंच यदि मसिद्धत्वा दपरक्षिणीयत्वमेवात्र विवक्षितं________________
 </details>
 
 </details>
@@ -3207,38 +6189,305 @@ Many causes may converge on one result, as when one desiring relief from hunger 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शास्त्रमुक्ताबली । प्रत्यक्षा थिय मुत्पादयितुमलम् । काकोलूकगृधादिषु चेन्द्रिय प्रकर्षतारतम्यं दृश्यते । तारतम्यवतांच काष्ठाप्राप्ति रुपलब्धा । ततच, प्रकर्षतारतम्यं क्वचि द्विश्रान्तं, तारतम्परूपत्वात् परिमाणतारतम्यव दित्येवं प्रतीन्द्रियंवा, प्रत्यक्षप्रकर्षतारतम्यमिति सामान्ये. नवा, प्रयोक्तव्यम् । एवं स्थिते तद्विश्रमस्य सर्वविषयता मन्तरेणानुपपले रतीन्द्रियं सर्व कस्यचि देन्द्रियिकमिति सिद्धचति । प्रकृते विशेषतच तदेवा नुमान शक्यम् । धर्मादयः कस्पचि दिन्द्रियग्राह्याः, प्रमेयत्वाव, करतलवदिति, तस्यामेववा प्रविज्ञायां मीमांसकाना प्रत्यक्षत्वा दस्म सुखादिवदिति । महर्षीणां योगिनांच धर्मवीर्यप्रसूतं प्रत्यक्षं महर्षिभि रेबीयते । " तत्सर्व धर्मवीर्येण यथाव सम्प्रपश्यती " त्यादि । अतः प्रत्यक्ष ग्राह्यत्वं धर्मस्य युक्तं, एवं मानुमानिकत्वमपि । सेवाद्धययनादिदृष्ट हेत्वविशेषे फलभेदो ननिमित्तान्तर मन्तरेण घटेत । तदेवं प्रत्यक्षानुमानगम्य एवं धर्म 5 र्थशास्त्रायुर्वेदादिव पौरुषेय गमापि [हि] स. म्भवत्येव । अतो यद्येभिः प्रमाणे श्चोदनार्थ एव धर्मतयो पस्थाप्येत, तदा बहायास ग्राह्यचोदनानष्फल्यम् , चोदनैवेत्यवधारणानुपपत्तिश्च । अथ चोदनानुक्तः कश्चि तदविरुद्धार्थः, तदा चोदनैवेति प्रतिज्ञा नस्पात । यदि पुन स्सौगताद्यर्थष तद्विरुद्ध एव कश्चित् , तदापि तद्धाधा च्चोदना प्रमाणमेवेत्यवधारणानुपपत्तिरिति सर्वधा " चोदनालक्षणार्थी धर्म" इत्येतत दुर्वचमिति ।
+शास्त्रमुक्ताबली ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Thus "sacrificer" denotes the conscious subject; the expression "equipped with implements" refers to the body as presided over and then abandoned by that self. The demonstrative "this" is therefore not contradictory. In all arthavādas where perception and the like seem to conflict, the solution will be through a secondary or figurative meaning. If those who deny pramāṇa for dharma also deny a self distinct from the body, their denial does not make the self non-existent. The self is established by perception, inference, and scripture. Perception reveals an inner self distinct from body, senses, mind, breath, and cognition. The "I" apprehended in each body is not the body, whether as each part or as the aggregate. No one says "I am the hand" or "I am the foot"; rather, one says "my foot hurts" and "there is pleasure in my head." The conscious "I" cannot be the aggregate of unconscious parts. Consciousness absent from each part cannot arise in the aggregate, just as a quality absent from the individual threads is not seen in the cloth. Nor are the parts separately conscious, for there is no apprehension of many "I"s. One subject connects pleasures and pains in all parts. Impressions cannot migrate from one part to another, for one thing's quality cannot transfer to another. Mere contact cannot produce similar impressions, otherwise contact with a mother and the like would do the same. Even if a whole distinct from the parts is admitted, a special quality cannot arise in it without special qualities in the parts. The example of variegated color in cloth does not apply, for there the colors exist in the threads. The materialist claim that consciousness arises from earth, water, fire, and air like intoxicating power from fermenting substances is also answered: in fermentation a transformation occurs in the parts themselves, whereas consciousness is not found in bodily parts. Thus the self apprehended as "I" is
+Thus "sacrificer" denotes the conscious subject;
 </details>
 
 <details><summary>मूलम्</summary>
 
-शास्त्रमुक्ताबली । प्रत्यक्षा थिय मुत्पादयितुमलम् । काकोलूकगृधादिषु चेन्द्रिय प्रकर्षतारतम्यं दृश्यते । तारतम्यवतांच काष्ठाप्राप्ति रुपलब्धा । ततच, प्रकर्षतारतम्यं क्वचि द्विश्रान्तं, तारतम्परूपत्वात् परिमाणतारतम्यव दित्येवं प्रतीन्द्रियंवा, प्रत्यक्षप्रकर्षतारतम्यमिति सामान्ये. नवा, प्रयोक्तव्यम् । एवं स्थिते तद्विश्रमस्य सर्वविषयता मन्तरेणानुपपले रतीन्द्रियं सर्व कस्यचि देन्द्रियिकमिति सिद्धचति । प्रकृते विशेषतच तदेवा नुमान शक्यम् । धर्मादयः कस्पचि दिन्द्रियग्राह्याः, प्रमेयत्वाव, करतलवदिति, तस्यामेववा प्रविज्ञायां मीमांसकाना प्रत्यक्षत्वा दस्म सुखादिवदिति । महर्षीणां योगिनांच धर्मवीर्यप्रसूतं प्रत्यक्षं महर्षिभि रेबीयते । " तत्सर्व धर्मवीर्येण यथाव सम्प्रपश्यती " त्यादि । अतः प्रत्यक्ष ग्राह्यत्वं धर्मस्य युक्तं, एवं मानुमानिकत्वमपि । सेवाद्धययनादिदृष्ट हेत्वविशेषे फलभेदो ननिमित्तान्तर मन्तरेण घटेत । तदेवं प्रत्यक्षानुमानगम्य एवं धर्म 5 र्थशास्त्रायुर्वेदादिव पौरुषेय गमापि [हि] स. म्भवत्येव । अतो यद्येभिः प्रमाणे श्चोदनार्थ एव धर्मतयो पस्थाप्येत, तदा बहायास ग्राह्यचोदनानष्फल्यम् , चोदनैवेत्यवधारणानुपपत्तिश्च । अथ चोदनानुक्तः कश्चि तदविरुद्धार्थः, तदा चोदनैवेति प्रतिज्ञा नस्पात । यदि पुन स्सौगताद्यर्थष तद्विरुद्ध एव कश्चित् , तदापि तद्धाधा च्चोदना प्रमाणमेवेत्यवधारणानुपपत्तिरिति सर्वधा " चोदनालक्षणार्थी धर्म" इत्येतत दुर्वचमिति ।
+शास्त्रमुक्ताबली ।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदेत त्परिहरति । सत्संप्रयोग इत्यादिना । अत्राय मन्वयक्रमः । धर्म प्रत्यक्ष मनिमित्तं, कुतः “विद्यमानोपलम्भनत्वात् " वर्तमानाथंग्राहकवादित्यर्थः । एतदपि कुत इत्याकांक्षाया मुख्यते । तत्ख. ल्विन्द्रियाणां प्रयोगः । तद्भवतुप्रत्यक्षं ततः कथं धर्म नापि निमित्तम् । विद्यतेहि धर्मः क्रियमाणः कृतश्च याव (फलं, तत स्तदुपलंभनं प्रत्यक्षं भवतु । मैवं, यदि ताव दयं घट इतिव दयं धर्म इति द्रव्यादिस्वरूपं धर्मतया प्रत्यक्षेण दृश्यते । तत्रच यत्फलसाधनतया यार्थों निर्दिष्ट स्तदनन्तरमेव तस्योत्पत्तिं यदि नियमेनो पलभेमहि, तदा भूयो दर्शनसहकृतेन प्रत्यक्षेण श्रेयस्ताधन मिदमिति निश्चिनुमः ।________________
+प्रत्यक्षा थिय मुत्पादयितुमलम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-distinct from the aggregate of hands and other parts. Expressions such as "I am a god," "I am a human," or "I am thin" are like seeing a conch as yellow: because of karma and other defects, when the body connected with the self is grasped without discrimination, bodily properties are superimposed on the self. In dreams too people imagine themselves as tigers and the like. The common expression "my body," like "my house," shows difference. It is not like "my self," because the word self can denote one's very nature, while body cannot. The self is also distinct from the mind, for people say "I remember by means of the mind." It is distinct from cognition, for cognition is experienced as a property of a subject: "I know." The view that the self is a stream of momentary cognitions will be refuted in the logical section. This is what was intended by the earlier sūtra's words "the arising of cognition from the senses of a person." Inference also establishes the self. The body is not conscious, because it is material, perishable, and made of parts, like a pot. The mind and senses are not the self, because they are instruments, like an axe.
+the expression "equipped with implements" refers to the body as presided over and then abandoned by that self.
 </details>
 
 <details><summary>मूलम्</summary>
 
-तदेत त्परिहरति । सत्संप्रयोग इत्यादिना । अत्राय मन्वयक्रमः । धर्म प्रत्यक्ष मनिमित्तं, कुतः “विद्यमानोपलम्भनत्वात् " वर्तमानाथंग्राहकवादित्यर्थः । एतदपि कुत इत्याकांक्षाया मुख्यते । तत्ख. ल्विन्द्रियाणां प्रयोगः । तद्भवतुप्रत्यक्षं ततः कथं धर्म नापि निमित्तम् । विद्यतेहि धर्मः क्रियमाणः कृतश्च याव (फलं, तत स्तदुपलंभनं प्रत्यक्षं भवतु । मैवं, यदि ताव दयं घट इतिव दयं धर्म इति द्रव्यादिस्वरूपं धर्मतया प्रत्यक्षेण दृश्यते । तत्रच यत्फलसाधनतया यार्थों निर्दिष्ट स्तदनन्तरमेव तस्योत्पत्तिं यदि नियमेनो पलभेमहि, तदा भूयो दर्शनसहकृतेन प्रत्यक्षेण श्रेयस्ताधन मिदमिति निश्चिनुमः ।________________
+प्रत्यक्षा थिय मुत्पादयितुमलम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+काकोलूकगृधादिषु चेन्द्रिय प्रकर्षतारतम्यं दृश्यते ।  
+तारतम्यवतांच काष्ठाप्राप्ति रुपलब्धा ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The demonstrative "this" is therefore not contradictory. In all arthavādas where perception and the like seem to conflict, the solution will be through a secondary or figurative meaning.
+</details>
+
+<details><summary>मूलम्</summary>
+
+काकोलूकगृधादिषु चेन्द्रिय प्रकर्षतारतम्यं दृश्यते ।  
+तारतम्यवतांच काष्ठाप्राप्ति रुपलब्धा ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ततच, प्रकर्षतारतम्यं क्वचि द्विश्रान्तं, तारतम्परूपत्वात् परिमाणतारतम्यव दित्येवं प्रतीन्द्रियंवा, प्रत्यक्षप्रकर्षतारतम्यमिति सामान्ये. नवा, प्रयोक्तव्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If those who deny pramāṇa for dharma also deny a self distinct from the body, their denial does not make the self non-existent. The self is established by perception, inference, and scripture.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ततच, प्रकर्षतारतम्यं क्वचि द्विश्रान्तं, तारतम्परूपत्वात् परिमाणतारतम्यव दित्येवं प्रतीन्द्रियंवा, प्रत्यक्षप्रकर्षतारतम्यमिति सामान्ये. नवा, प्रयोक्तव्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं स्थिते तद्विश्रमस्य सर्वविषयता मन्तरेणानुपपले रतीन्द्रियं सर्व कस्यचि देन्द्रियिकमिति सिद्धचति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Perception reveals an inner self distinct from body, senses, mind, breath, and cognition. The "I" apprehended in each body is not the body, whether as each part or as the aggregate. No one says "I am the hand" or "I am the foot";
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं स्थिते तद्विश्रमस्य सर्वविषयता मन्तरेणानुपपले रतीन्द्रियं सर्व कस्यचि देन्द्रियिकमिति सिद्धचति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रकृते विशेषतच तदेवा नुमान शक्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+rather, one says "my foot hurts" and "there is pleasure in my head."
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रकृते विशेषतच तदेवा नुमान शक्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+धर्मादयः कस्पचि दिन्द्रियग्राह्याः, प्रमेयत्वाव, करतलवदिति, तस्यामेववा प्रविज्ञायां मीमांसकाना प्रत्यक्षत्वा दस्म सुखादिवदिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The conscious "I" cannot be the aggregate of unconscious parts. Consciousness absent from each part cannot arise in the aggregate, just as a quality absent from the individual threads is not seen in the cloth.
+</details>
+
+<details><summary>मूलम्</summary>
+
+धर्मादयः कस्पचि दिन्द्रियग्राह्याः, प्रमेयत्वाव, करतलवदिति, तस्यामेववा प्रविज्ञायां मीमांसकाना प्रत्यक्षत्वा दस्म सुखादिवदिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+महर्षीणां योगिनांच धर्मवीर्यप्रसूतं प्रत्यक्षं महर्षिभि रेबीयते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Nor are the parts separately conscious, for there is no apprehension of many "I"s. One subject connects pleasures and pains in all parts.
+</details>
+
+<details><summary>मूलम्</summary>
+
+महर्षीणां योगिनांच धर्मवीर्यप्रसूतं प्रत्यक्षं महर्षिभि रेबीयते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+" तत्सर्व धर्मवीर्येण यथाव सम्प्रपश्यती " त्यादि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Impressions cannot migrate from one part to another, for one thing's quality cannot transfer to another.
+</details>
+
+<details><summary>मूलम्</summary>
+
+" तत्सर्व धर्मवीर्येण यथाव सम्प्रपश्यती " त्यादि ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतः प्रत्यक्ष ग्राह्यत्वं धर्मस्य युक्तं, एवं मानुमानिकत्वमपि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Mere contact cannot produce similar impressions, otherwise contact with a mother and the like would do the same.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतः प्रत्यक्ष ग्राह्यत्वं धर्मस्य युक्तं, एवं मानुमानिकत्वमपि ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सेवाद्धययनादिदृष्ट हेत्वविशेषे फलभेदो ननिमित्तान्तर मन्तरेण घटेत ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Even if a whole distinct from the parts is admitted, a special quality cannot arise in it without special qualities in the parts.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सेवाद्धययनादिदृष्ट हेत्वविशेषे फलभेदो ननिमित्तान्तर मन्तरेण घटेत ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदेवं प्रत्यक्षानुमानगम्य एवं धर्म 5 र्थशास्त्रायुर्वेदादिव पौरुषेय गमापि [हि] स. म्भवत्येव । अतो यद्येभिः प्रमाणे श्चोदनार्थ एव धर्मतयो पस्थाप्येत, तदा बहायास ग्राह्यचोदनानष्फल्यम् , चोदनैवेत्यवधारणानुपपत्तिश्च । अथ चोदनानुक्तः कश्चि तदविरुद्धार्थः, तदा चोदनैवेति प्रतिज्ञा नस्पात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The example of variegated color in cloth does not apply, for there the colors exist in the threads.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदेवं प्रत्यक्षानुमानगम्य एवं धर्म 5 र्थशास्त्रायुर्वेदादिव पौरुषेय गमापि [हि] स. म्भवत्येव । अतो यद्येभिः प्रमाणे श्चोदनार्थ एव धर्मतयो पस्थाप्येत, तदा बहायास ग्राह्यचोदनानष्फल्यम् , चोदनैवेत्यवधारणानुपपत्तिश्च । अथ चोदनानुक्तः कश्चि तदविरुद्धार्थः, तदा चोदनैवेति प्रतिज्ञा नस्पात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदि पुन स्सौगताद्यर्थष तद्विरुद्ध एव कश्चित् , तदापि तद्धाधा च्चोदना प्रमाणमेवेत्यवधारणानुपपत्तिरिति सर्वधा " चोदनालक्षणार्थी धर्म" इत्येतत दुर्वचमिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The materialist claim that consciousness arises from earth, water, fire, and air like intoxicating power from fermenting substances is also answered: in fermentation a transformation occurs in the parts themselves, whereas consciousness is not found in bodily parts. Thus the self apprehended as "I" is
+</details>
+
+<details><summary>मूलम्</summary>
+
+यदि पुन स्सौगताद्यर्थष तद्विरुद्ध एव कश्चित् , तदापि तद्धाधा च्चोदना प्रमाणमेवेत्यवधारणानुपपत्तिरिति सर्वधा " चोदनालक्षणार्थी धर्म" इत्येतत दुर्वचमिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदेत त्परिहरति । सत्संप्रयोग इत्यादिना । अत्राय मन्वयक्रमः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+distinct from the aggregate of hands and other parts. Expressions such as "I am a god," "I am a human," or "I am thin" are like seeing a conch as yellow:
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदेत त्परिहरति । सत्संप्रयोग इत्यादिना । अत्राय मन्वयक्रमः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+धर्म प्रत्यक्ष मनिमित्तं, कुतः “विद्यमानोपलम्भनत्वात् " वर्तमानाथंग्राहकवादित्यर्थः ।
+
+एतदपि कुत इत्याकांक्षाया मुख्यते ।  
+तत्ख. ल्विन्द्रियाणां प्रयोगः ।
+
+तद्भवतुप्रत्यक्षं ततः कथं धर्म नापि निमित्तम् ।
+
+विद्यतेहि धर्मः क्रियमाणः कृतश्च याव (फलं, तत स्तदुपलंभनं प्रत्यक्षं भवतु ।
+
+मैवं, यदि ताव दयं घट इतिव दयं धर्म इति द्रव्यादिस्वरूपं धर्मतया प्रत्यक्षेण दृश्यते । तत्रच यत्फलसाधनतया यार्थों निर्दिष्ट स्तदनन्तरमेव तस्योत्पत्तिं यदि नियमेनो पलभेमहि, तदा भूयो दर्शनसहकृतेन प्रत्यक्षेण श्रेयस्ताधन मिदमिति निश्चिनुमः ।________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+because of karma and other defects, when the body connected with the self is grasped without discrimination, bodily properties are superimposed on the self. In dreams too people imagine themselves as tigers and the like. The common expression "my body," like "my house," shows difference. It is not like "my self," because the word self can denote one's very nature, while body cannot. The self is also distinct from the mind, for people say "I remember by means of the mind." It is distinct from cognition, for cognition is experienced as a property of a subject: "I know." The view that the self is a stream of momentary cognitions will be refuted in the logical section. This is what was intended by the earlier sūtra's words "the arising of cognition from the senses of a person." Inference also establishes the self. The body is not conscious, because it is material, perishable, and made of parts, like a pot. The mind and senses are not the self, because they are instruments, like an axe.
+</details>
+
+<details><summary>मूलम्</summary>
+
+धर्म प्रत्यक्ष मनिमित्तं, कुतः “विद्यमानोपलम्भनत्वात् " वर्तमानाथंग्राहकवादित्यर्थः ।
+
+एतदपि कुत इत्याकांक्षाया मुख्यते ।  
+तत्ख. ल्विन्द्रियाणां प्रयोगः ।
+
+तद्भवतुप्रत्यक्षं ततः कथं धर्म नापि निमित्तम् ।
+
+विद्यतेहि धर्मः क्रियमाणः कृतश्च याव (फलं, तत स्तदुपलंभनं प्रत्यक्षं भवतु ।
+
+मैवं, यदि ताव दयं घट इतिव दयं धर्म इति द्रव्यादिस्वरूपं धर्मतया प्रत्यक्षेण दृश्यते । तत्रच यत्फलसाधनतया यार्थों निर्दिष्ट स्तदनन्तरमेव तस्योत्पत्तिं यदि नियमेनो पलभेमहि, तदा भूयो दर्शनसहकृतेन प्रत्यक्षेण श्रेयस्ताधन मिदमिति निश्चिनुमः ।________________
 </details>
 
 </details>
@@ -3316,19 +6565,114 @@ It is well known from the Mahābhārata and other sources that Jaimini was a dis
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्त - इन्द्रियप्रकर्षतारतम्यादै विश्रान्तिसाधनम् । न तेनाप्ये कस्येन्द्रियस्य सर्वविषयता सिध्यति, किन्तु तदिन्द्रियग्राह्यजातीयत्वे सति तत्सम्प्रयुक्तसर्व विषयत्वं । नहि लोके प्रकृष्यमाणमिन्द्रिय पाटय मिन्द्रियान्तरविषयेषु मात्रयापि प्रवर्तमानं दृष्टं, स्वविषये वा भूते भविष्यतिवा । असनिकृष्टस्यच नैन्द्रियकत्व मित्युक्तम् । यच्च प्रमेय स्वादिनाधमांदीना मन्द्रियकत्वसाधनं तदपि वाधकाभावेन निरस्तम् । अन्यथा- धर्मादयो रूपादयश्च कस्यचिद्माणग्राह्याः, प्रमेयत्वात , गन्धवदित्यपि किं नसाध्येत विषयविशेषनियततया तच्छक्तिनि________________
+यत्त - इन्द्रियप्रकर्षतारतम्यादै विश्रान्तिसाधनम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Since the unity of intention between Jaimini and Bādarāyaṇa is established from the beginning, those who explain Jaimini's sūtras against Bādarāyaṇa's view go too far. The elders know that the venerable Bodhāyana, understanding the intention of both, wrote an extensive commentary on the twenty-sectioned Mīmāṃsā to show their connection. He himself says: "This Śārīraka is connected with the sixteen-sectioned Jaiminīya; thus the unity of the śāstra is established." Some say that derivation of meaning toward action was established in the preceding adhikaraṇa, and that here, by refuting dependence on other pramāṇas, it is said that the Veda is a pramāṇa for its own meaning; therefore the Veda alone is the first pramāṇa for Vedic meaning.
+Since the unity of intention between Jaimini and Bādarāyaṇa is established from the beginning,
 </details>
 
 <details><summary>मूलम्</summary>
 
-यत्त - इन्द्रियप्रकर्षतारतम्यादै विश्रान्तिसाधनम् । न तेनाप्ये कस्येन्द्रियस्य सर्वविषयता सिध्यति, किन्तु तदिन्द्रियग्राह्यजातीयत्वे सति तत्सम्प्रयुक्तसर्व विषयत्वं । नहि लोके प्रकृष्यमाणमिन्द्रिय पाटय मिन्द्रियान्तरविषयेषु मात्रयापि प्रवर्तमानं दृष्टं, स्वविषये वा भूते भविष्यतिवा । असनिकृष्टस्यच नैन्द्रियकत्व मित्युक्तम् । यच्च प्रमेय स्वादिनाधमांदीना मन्द्रियकत्वसाधनं तदपि वाधकाभावेन निरस्तम् । अन्यथा- धर्मादयो रूपादयश्च कस्यचिद्माणग्राह्याः, प्रमेयत्वात , गन्धवदित्यपि किं नसाध्येत विषयविशेषनियततया तच्छक्तिनि________________
+यत्त - इन्द्रियप्रकर्षतारतम्यादै विश्रान्तिसाधनम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न तेनाप्ये कस्येन्द्रियस्य सर्वविषयता सिध्यति, किन्तु तदिन्द्रियग्राह्यजातीयत्वे सति तत्सम्प्रयुक्तसर्व विषयत्वं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+those who explain Jaimini's sūtras against Bādarāyaṇa's view go too far.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न तेनाप्ये कस्येन्द्रियस्य सर्वविषयता सिध्यति, किन्तु तदिन्द्रियग्राह्यजातीयत्वे सति तत्सम्प्रयुक्तसर्व विषयत्वं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नहि लोके प्रकृष्यमाणमिन्द्रिय पाटय मिन्द्रियान्तरविषयेषु मात्रयापि प्रवर्तमानं दृष्टं, स्वविषये वा भूते भविष्यतिवा ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The elders know that the venerable Bodhāyana, understanding the intention of both, wrote an extensive commentary on the twenty-sectioned Mīmāṃsā to show their connection.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नहि लोके प्रकृष्यमाणमिन्द्रिय पाटय मिन्द्रियान्तरविषयेषु मात्रयापि प्रवर्तमानं दृष्टं, स्वविषये वा भूते भविष्यतिवा ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+असनिकृष्टस्यच नैन्द्रियकत्व मित्युक्तम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+He himself says: "This Śārīraka is connected with the sixteen-sectioned Jaiminīya;
+</details>
+
+<details><summary>मूलम्</summary>
+
+असनिकृष्टस्यच नैन्द्रियकत्व मित्युक्तम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यच्च प्रमेय स्वादिनाधमांदीना मन्द्रियकत्वसाधनं तदपि वाधकाभावेन निरस्तम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+thus the unity of the śāstra is established." Some say that derivation of meaning toward action was established in the preceding adhikaraṇa,
+</details>
+
+<details><summary>मूलम्</summary>
+
+यच्च प्रमेय स्वादिनाधमांदीना मन्द्रियकत्वसाधनं तदपि वाधकाभावेन निरस्तम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यथा- धर्मादयो रूपादयश्च कस्यचिद्माणग्राह्याः, प्रमेयत्वात , गन्धवदित्यपि किं नसाध्येत विषयविशेषनियततया तच्छक्तिनि________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and that here, by refuting dependence on other pramāṇas, it is said that the Veda is a pramāṇa for its own meaning; therefore the Veda alone is the first pramāṇa for Vedic meaning.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा- धर्मादयो रूपादयश्च कस्यचिद्माणग्राह्याः, प्रमेयत्वात , गन्धवदित्यपि किं नसाध्येत विषयविशेषनियततया तच्छक्तिनि________________
 </details>
 
 </details>
@@ -3354,19 +6698,57 @@ Deśika says that he is ashamed even to refute such materialist-like interpreter
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्तु - धर्मवीर्यप्रसृत मृषीणां योगिनांच प्रत्यक्ष शास्त्रयला द. भ्युपगतं, त नतेषा मनुष्ठानार्थम् , आगमावधारितानुष्ठानजन्यत्वात् , भागमार्थतयैव धर्मादिप्रत्यक्षीकरणात । नाप्यस्मदादीना मनुष्ठानार्थम् , परप्रत्यक्षस्य परानुष्ठानानुपकारित्वात् । तदुपदेशस्य स्वागमायमानस्यापि पौरुषेयतया श्रोतृणा म्मूलपरामर्शसापेक्षत्वेन धर्मवीर्यप्रसृत प्रत्यक्षमूलत्वपरिशेषे तस्मिन् धर्म प्रमाणान्तर मन्वेषणीयम् , तच्च नान्यच्छास्त्रात् । यद्यपीश्वरनित्यप्रत्यक्षमूले पंचरात्रशास्त्रे श्रुत्यर्थविषयेपि नमूलश्रुत्यपेक्षा, तथापि नित्यप्रत्यक्षविशिष्टोय मीश्वरइति तत्स्वरूप सिद्धा तन्मूलवक्तृदोषनिराकरणेच अतिरेव शरणमिति श्रुतिप्रामाण्यमुपजीव्यैव तत्प्रामाण्य निरुपपादि । चोदनार्थाय मित्येवच भगव ता तदर्थ उपदिश्यत इति श्रीविष्णुस्मृतिगीतादिन्यायेन तदुक्तापि चोदनाप्रामाण्य मायातम् ।
+यत्तु - धर्मवीर्यप्रसृत मृषीणां योगिनांच प्रत्यक्ष शास्त्रयला द. भ्युपगतं, त नतेषा मनुष्ठानार्थम् , आगमावधारितानुष्ठानजन्यत्वात् , भागमार्थतयैव धर्मादिप्रत्यक्षीकरणात ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-For the same reason it is impossible for them to describe the Veda's independent authority with reference to the apūrva dear to the Prābhākaras. The verse summary says: if validity is defined merely as being a cognition, then proving intrinsic validity for the Veda is useless. If, when error is suspected, one proves only that there is cognition, why should cognition born from a sentence be rejected as mere memory? If every cognition is not meant, but only a cognition with a similar object, then all object-cognitions would qualify; why deny any? If a qualified cognition arises intrinsically, and refusal to accept the Veda arises from defect, how does the opponent's definition of pramāṇa help? Here the sūtra states validity in an object not otherwise apprehended, and this is not limited to apūrva, for it applies equally to the Lord and other supersensible things. In this section validity regarding the supersensible is considered; in the Śārīraka, the authority of words concerning an already existent special reality will be examined. Thus ends the fifth adhikaraṇa, on the validity of the Veda. The Adhikaraṇa on the Beginninglessness of Meaningful Words The sūtra "But the relation of word with meaning is original" has introduced the beginninglessness of the word-meaning relation, but no reason has been given for it. The word "but" can indicate restriction, difference, and rejection of the prima facie view; it does not itself state a reason.
+For the same reason it is impossible for them to describe the Veda's independent authority with reference to the apūrva dear to the Prābhākaras. The verse summary says: if validity is defined merely as being a cognition, then proving intrinsic validity for the Veda is useless.
 </details>
 
 <details><summary>मूलम्</summary>
 
-यत्तु - धर्मवीर्यप्रसृत मृषीणां योगिनांच प्रत्यक्ष शास्त्रयला द. भ्युपगतं, त नतेषा मनुष्ठानार्थम् , आगमावधारितानुष्ठानजन्यत्वात् , भागमार्थतयैव धर्मादिप्रत्यक्षीकरणात । नाप्यस्मदादीना मनुष्ठानार्थम् , परप्रत्यक्षस्य परानुष्ठानानुपकारित्वात् । तदुपदेशस्य स्वागमायमानस्यापि पौरुषेयतया श्रोतृणा म्मूलपरामर्शसापेक्षत्वेन धर्मवीर्यप्रसृत प्रत्यक्षमूलत्वपरिशेषे तस्मिन् धर्म प्रमाणान्तर मन्वेषणीयम् , तच्च नान्यच्छास्त्रात् । यद्यपीश्वरनित्यप्रत्यक्षमूले पंचरात्रशास्त्रे श्रुत्यर्थविषयेपि नमूलश्रुत्यपेक्षा, तथापि नित्यप्रत्यक्षविशिष्टोय मीश्वरइति तत्स्वरूप सिद्धा तन्मूलवक्तृदोषनिराकरणेच अतिरेव शरणमिति श्रुतिप्रामाण्यमुपजीव्यैव तत्प्रामाण्य निरुपपादि । चोदनार्थाय मित्येवच भगव ता तदर्थ उपदिश्यत इति श्रीविष्णुस्मृतिगीतादिन्यायेन तदुक्तापि चोदनाप्रामाण्य मायातम् ।
+यत्तु - धर्मवीर्यप्रसृत मृषीणां योगिनांच प्रत्यक्ष शास्त्रयला द. भ्युपगतं, त नतेषा मनुष्ठानार्थम् , आगमावधारितानुष्ठानजन्यत्वात् , भागमार्थतयैव धर्मादिप्रत्यक्षीकरणात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नाप्यस्मदादीना मनुष्ठानार्थम् , परप्रत्यक्षस्य परानुष्ठानानुपकारित्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If, when error is suspected, one proves only that there is cognition, why should cognition born from a sentence be rejected as mere memory?
+</details>
+
+<details><summary>मूलम्</summary>
+
+नाप्यस्मदादीना मनुष्ठानार्थम् , परप्रत्यक्षस्य परानुष्ठानानुपकारित्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदुपदेशस्य स्वागमायमानस्यापि पौरुषेयतया श्रोतृणा म्मूलपरामर्शसापेक्षत्वेन धर्मवीर्यप्रसृत प्रत्यक्षमूलत्वपरिशेषे तस्मिन् धर्म प्रमाणान्तर मन्वेषणीयम् , तच्च नान्यच्छास्त्रात् । यद्यपीश्वरनित्यप्रत्यक्षमूले पंचरात्रशास्त्रे श्रुत्यर्थविषयेपि नमूलश्रुत्यपेक्षा, तथापि नित्यप्रत्यक्षविशिष्टोय मीश्वरइति तत्स्वरूप सिद्धा तन्मूलवक्तृदोषनिराकरणेच अतिरेव शरणमिति श्रुतिप्रामाण्यमुपजीव्यैव तत्प्रामाण्य निरुपपादि । चोदनार्थाय मित्येवच भगव ता तदर्थ उपदिश्यत इति श्रीविष्णुस्मृतिगीतादिन्यायेन तदुक्तापि चोदनाप्रामाण्य मायातम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If every cognition is not meant, but only a cognition with a similar object, then all object-cognitions would qualify; why deny any? If a qualified cognition arises intrinsically, and refusal to accept the Veda arises from defect, how does the opponent's definition of pramāṇa help? Here the sūtra states validity in an object not otherwise apprehended, and this is not limited to apūrva, for it applies equally to the Lord and other supersensible things. In this section validity regarding the supersensible is considered; in the Śārīraka, the authority of words concerning an already existent special reality will be examined. Thus ends the fifth adhikaraṇa, on the validity of the Veda. The Adhikaraṇa on the Beginninglessness of Meaningful Words The sūtra "But the relation of word with meaning is original" has introduced the beginninglessness of the word-meaning relation, but no reason has been given for it. The word "but" can indicate restriction, difference, and rejection of the prima facie view; it does not itself state a reason.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदुपदेशस्य स्वागमायमानस्यापि पौरुषेयतया श्रोतृणा म्मूलपरामर्शसापेक्षत्वेन धर्मवीर्यप्रसृत प्रत्यक्षमूलत्वपरिशेषे तस्मिन् धर्म प्रमाणान्तर मन्वेषणीयम् , तच्च नान्यच्छास्त्रात् । यद्यपीश्वरनित्यप्रत्यक्षमूले पंचरात्रशास्त्रे श्रुत्यर्थविषयेपि नमूलश्रुत्यपेक्षा, तथापि नित्यप्रत्यक्षविशिष्टोय मीश्वरइति तत्स्वरूप सिद्धा तन्मूलवक्तृदोषनिराकरणेच अतिरेव शरणमिति श्रुतिप्रामाण्यमुपजीव्यैव तत्प्रामाण्य निरुपपादि । चोदनार्थाय मित्येवच भगव ता तदर्थ उपदिश्यत इति श्रीविष्णुस्मृतिगीतादिन्यायेन तदुक्तापि चोदनाप्रामाण्य मायातम् ।
 </details>
 
 </details>
@@ -3449,19 +6831,267 @@ Therefore, if a word by nature taught one thing, it could not be made to teach a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अनुष्ठावदशापन्न पुरुषापेक्षया विदम् । सस्तम्प्रयोगजन्यत्व मैशाध्यक्षांदि सुस्थितम् ॥ प्रत्यक्षमस्मदादीनां पक्षोऽत्राभिमत स्ततः। न भागासिद्धता नापि बाधो हेत्वोरिहोक्तयोः॥ पुरुषस्यै न्द्रियाणामि त्येका नेकत्वकीर्तनाव । देहेन्द्रियादि संघातादन्य आत्मा प्रदर्शितः ॥ अरपयनै र्वार्था नुपलब्धान्पृथक्पृथक् । य एकः प्रतिसन्धत्ते सतान्येवेति दुर्वचम् ॥ संघातिनीधिकं तत्वं संघातो नामनेष्यते : नचावयवसंघाता दन्योस्त्यवपनी पुनः ॥ नचान ग्रामवद्धोद्ध नानात्वमुपलभ्यते । मच पाणिरहं चक्षु रहमित्यभिजलप्यते ॥ प्राणाख्या स्पवनस्कन्धा दृप्यन्यत्व मवस्थितम् । प्रत्येकसमुदायादि विकल्पानुपपत्तितः॥ व्यतिरिक्ता मतिश्चास्ति कायमाणेन्द्रियादिषु । पुरुषस्येति सन्बन्ध कथना तच्च सूचितम् ॥ बुद्धितो व्यतिरिक्तत्व मतएव च सूचितम् । समित्वेन सकलैः प्रमाणै रुपलम्भनात ॥ बुद्धिजन्मेत्यनेनैव बुद्ध जन्मप्रदर्शनाद । अजातः प्रतिबन्धाता प्रोक्तः पुरुष शब्दतः ॥ श्रुत्याधीनित्यभावपि सूचितैवा व तद्भिदा । नामान्तराभिलापाई विकार सदसत्त्वतः ॥ देहादिभ्यो तिरिक्तस्य परलोकफलार्थिनः । बेदितुः स्थापने धर्म प्रमाणान्वेषणं धामम् ॥________________
+अनुष्ठावदशापन्न पुरुषापेक्षया विदम् ।  
+सस्तम्प्रयोगजन्यत्व मैशाध्यक्षांदि सुस्थितम् ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Moreover, if the relation between word and meaning were natural, a word would convey its meaning even before linguistic learning. If one says that, as with smoke and fire, the relation exists but does not convey before the relation is known, then what is this relation? It is not cause-effect, which is impossible. It is not conjunction, for none is perceived. Nor is it known from speaking of word and meaning as similar, for the phoneme-form and the dewlap-bearing animal-form are directly known to be different. If word and meaning were conjoined, uttering the words "razor" and "sweet cake" would cut or fill the mouth. Nor is the relation identity with a word-entity called sphoṭa, which appears as phonemes. There is no pramāṇa for a word distinct from phonemes as the opponent imagines. When "cow" is uttered, we hear no word beyond g, o, and the final sound. If one argues from the singular expression "we understand the meaning from the word" or from the statement "one word" that a single word beyond the many phonemes is apprehended, the same reasoning would force us to posit an assembly-entity beyond the persons when people say "this is one assembly." If that is blocked by non-apprehension, so is sphoṭa. If sphoṭa is too subtle to be apprehended, let the assembly-entity too be subtle. And how has an imperceptible sphoṭa been apprehended? If, because the phonemes cannot denote individually, collectively, sequentially, or simultaneously, one must posit another cause of meaning, then why utter phonemes at all when one wants to convey meaning? If they manifest sphoṭa, do they manifest it one by one, collectively, in sequence, or all at once? Examine the same alternatives again. Whatever phonemes can manifest sphoṭa can directly manifest meaning; what need is there for the intrusive
+Moreover, if the relation between word and meaning were natural, a word would convey its meaning even before linguistic learning.
 </details>
 
 <details><summary>मूलम्</summary>
 
-अनुष्ठावदशापन्न पुरुषापेक्षया विदम् । सस्तम्प्रयोगजन्यत्व मैशाध्यक्षांदि सुस्थितम् ॥ प्रत्यक्षमस्मदादीनां पक्षोऽत्राभिमत स्ततः। न भागासिद्धता नापि बाधो हेत्वोरिहोक्तयोः॥ पुरुषस्यै न्द्रियाणामि त्येका नेकत्वकीर्तनाव । देहेन्द्रियादि संघातादन्य आत्मा प्रदर्शितः ॥ अरपयनै र्वार्था नुपलब्धान्पृथक्पृथक् । य एकः प्रतिसन्धत्ते सतान्येवेति दुर्वचम् ॥ संघातिनीधिकं तत्वं संघातो नामनेष्यते : नचावयवसंघाता दन्योस्त्यवपनी पुनः ॥ नचान ग्रामवद्धोद्ध नानात्वमुपलभ्यते । मच पाणिरहं चक्षु रहमित्यभिजलप्यते ॥ प्राणाख्या स्पवनस्कन्धा दृप्यन्यत्व मवस्थितम् । प्रत्येकसमुदायादि विकल्पानुपपत्तितः॥ व्यतिरिक्ता मतिश्चास्ति कायमाणेन्द्रियादिषु । पुरुषस्येति सन्बन्ध कथना तच्च सूचितम् ॥ बुद्धितो व्यतिरिक्तत्व मतएव च सूचितम् । समित्वेन सकलैः प्रमाणै रुपलम्भनात ॥ बुद्धिजन्मेत्यनेनैव बुद्ध जन्मप्रदर्शनाद । अजातः प्रतिबन्धाता प्रोक्तः पुरुष शब्दतः ॥ श्रुत्याधीनित्यभावपि सूचितैवा व तद्भिदा । नामान्तराभिलापाई विकार सदसत्त्वतः ॥ देहादिभ्यो तिरिक्तस्य परलोकफलार्थिनः । बेदितुः स्थापने धर्म प्रमाणान्वेषणं धामम् ॥________________
+अनुष्ठावदशापन्न पुरुषापेक्षया विदम् ।  
+सस्तम्प्रयोगजन्यत्व मैशाध्यक्षांदि सुस्थितम् ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रत्यक्षमस्मदादीनां पक्षोऽत्राभिमत स्ततः।  
+न भागासिद्धता नापि बाधो हेत्वोरिहोक्तयोः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If one says that, as with smoke and fire, the relation exists but does not convey before the relation is known, then what is this relation? It is not cause-effect, which is impossible.
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रत्यक्षमस्मदादीनां पक्षोऽत्राभिमत स्ततः।  
+न भागासिद्धता नापि बाधो हेत्वोरिहोक्तयोः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पुरुषस्यै न्द्रियाणामि त्येका नेकत्वकीर्तनाव ।  
+देहेन्द्रियादि संघातादन्य आत्मा प्रदर्शितः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+It is not conjunction, for none is perceived. Nor is it known from speaking of word and meaning as similar, for the phoneme-form and the dewlap-bearing animal-form are directly known to be different.
+</details>
+
+<details><summary>मूलम्</summary>
+
+पुरुषस्यै न्द्रियाणामि त्येका नेकत्वकीर्तनाव ।  
+देहेन्द्रियादि संघातादन्य आत्मा प्रदर्शितः ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अरपयनै र्वार्था नुपलब्धान्पृथक्पृथक् ।  
+य एकः प्रतिसन्धत्ते सतान्येवेति दुर्वचम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If word and meaning were conjoined, uttering the words "razor" and "sweet cake" would cut or fill the mouth.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अरपयनै र्वार्था नुपलब्धान्पृथक्पृथक् ।  
+य एकः प्रतिसन्धत्ते सतान्येवेति दुर्वचम् ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+संघातिनीधिकं तत्वं संघातो नामनेष्यते : नचावयवसंघाता दन्योस्त्यवपनी पुनः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Nor is the relation identity with a word-entity called sphoṭa, which appears as phonemes.
+</details>
+
+<details><summary>मूलम्</summary>
+
+संघातिनीधिकं तत्वं संघातो नामनेष्यते : नचावयवसंघाता दन्योस्त्यवपनी पुनः ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचान ग्रामवद्धोद्ध नानात्वमुपलभ्यते ।  
+मच पाणिरहं चक्षु रहमित्यभिजलप्यते ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+There is no pramāṇa for a word distinct from phonemes as the opponent imagines. When "cow" is uttered, we hear no word beyond g, o, and the final sound.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नचान ग्रामवद्धोद्ध नानात्वमुपलभ्यते ।  
+मच पाणिरहं चक्षु रहमित्यभिजलप्यते ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्राणाख्या स्पवनस्कन्धा दृप्यन्यत्व मवस्थितम् ।  
+प्रत्येकसमुदायादि विकल्पानुपपत्तितः॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If one argues from the singular expression "we understand the meaning from the word" or from the statement "one word" that a single word beyond the many phonemes is apprehended,
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्राणाख्या स्पवनस्कन्धा दृप्यन्यत्व मवस्थितम् ।  
+प्रत्येकसमुदायादि विकल्पानुपपत्तितः॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+व्यतिरिक्ता मतिश्चास्ति कायमाणेन्द्रियादिषु ।  
+पुरुषस्येति सन्बन्ध कथना तच्च सूचितम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the same reasoning would force us to posit an assembly-entity beyond the persons when people say "this is one assembly." If that is blocked by non-apprehension, so is sphoṭa.
+</details>
+
+<details><summary>मूलम्</summary>
+
+व्यतिरिक्ता मतिश्चास्ति कायमाणेन्द्रियादिषु ।  
+पुरुषस्येति सन्बन्ध कथना तच्च सूचितम् ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+बुद्धितो व्यतिरिक्तत्व मतएव च सूचितम् ।  
+समित्वेन सकलैः प्रमाणै रुपलम्भनात ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If sphoṭa is too subtle to be apprehended, let the assembly-entity too be subtle. And how has an imperceptible sphoṭa been apprehended?
+</details>
+
+<details><summary>मूलम्</summary>
+
+बुद्धितो व्यतिरिक्तत्व मतएव च सूचितम् ।  
+समित्वेन सकलैः प्रमाणै रुपलम्भनात ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+बुद्धिजन्मेत्यनेनैव बुद्ध जन्मप्रदर्शनाद ।  
+अजातः प्रतिबन्धाता प्रोक्तः पुरुष शब्दतः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If, because the phonemes cannot denote individually, collectively, sequentially, or simultaneously, one must posit another cause of meaning, then why utter phonemes at all when one wants to convey meaning?
+</details>
+
+<details><summary>मूलम्</summary>
+
+बुद्धिजन्मेत्यनेनैव बुद्ध जन्मप्रदर्शनाद ।  
+अजातः प्रतिबन्धाता प्रोक्तः पुरुष शब्दतः ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+श्रुत्याधीनित्यभावपि सूचितैवा व तद्भिदा ।  
+नामान्तराभिलापाई विकार सदसत्त्वतः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If they manifest sphoṭa, do they manifest it one by one, collectively, in sequence, or all at once? Examine the same alternatives again.
+</details>
+
+<details><summary>मूलम्</summary>
+
+श्रुत्याधीनित्यभावपि सूचितैवा व तद्भिदा ।  
+नामान्तराभिलापाई विकार सदसत्त्वतः ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देहादिभ्यो तिरिक्तस्य परलोकफलार्थिनः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Whatever phonemes can manifest sphoṭa can directly manifest meaning;
+</details>
+
+<details><summary>मूलम्</summary>
+
+देहादिभ्यो तिरिक्तस्य परलोकफलार्थिनः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+बेदितुः स्थापने धर्म प्रमाणान्वेषणं धामम् ॥________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+what need is there for the intrusive
+</details>
+
+<details><summary>मूलम्</summary>
+
+बेदितुः स्थापने धर्म प्रमाणान्वेषणं धामम् ॥________________
 </details>
 
 </details>
@@ -3582,19 +7212,114 @@ Sūtra 1.1.8 - karoti-śabdāt "Because of the word 'makes.'" Scripture uses the
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-परतन्त्रतयावास्या दप्रामाण्य श्रुते तत् ॥ तथाहि - चोदनाना मप्रामाण्यं वदतः प्रमाणान्तरासम्भवे पदानां पदाथन सम्बन्धायोगा कि बोधनसामर्थ्यमेव नस्यादित्यभिप्रेतम् , उत सामान्यत स्तत्सद्भावेपि प्रकृतार्थे चौदनवाक्या प्रत्ययो नजायतइति, जातोपि बाध्यतइति, अबाधितोपिवा निरर्थक इति, सार्थत्वेपिषा प्रामाण्यहेतुरहित इति ? तत्र प्रथमं दृपयति । (औ. त्पत्तिकस्तु शब्दस्यार्थेन सम्बन्ध इति ) अय मर्थः - पदस्य स्ववाच्येन सह वाच्यवाचकसम्बन्धः, औत्पत्तिकः - नित्यः । उत्पत्तिः - स्वभावः, औत्पत्तिकः । स्वाभाविकः । अतः पदपदार्थयो र्वाच्या वाचकसम्बन्धस्यैव स्वाभाविकत्वा नसम्बन्धान्तरबिरहेणा समर्थत्व मित्यभिप्रायः । यदा • शब्दार्थयो रुत्पत्तिदशासिद्ध इत्योत्पसिक स्संबन्धः, नहासावसंबन्धतयो त्पन्नयोः पश्चादीश्वरादिभिः संकेतान्त्रिवर्त्यत इति शब्दाधिकरणे समर्थयिष्यते ।
+परतन्त्रतयावास्या दप्रामाण्य श्रुते तत् ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-The verb "to make" is not seen merely for the use of an earlier name in the case of pots and the like; it is used for making a convention, as in naming Devadatta. Supporting texts also use the word "made" without distinction for names and forms: "In the beginning, from Vedic words, he made the names and forms of beings and the expansion of actions." In another supporting text "fashioned" means "made." Therefore, as the maker of the world has freedom with respect to forms, so also with respect to names. The absolutive in "having fashioned all forms and having made names" indicates the same agent and succession. Thus, says the opponent, the relation is not original. Sūtra 1.1.9 - sattvāntare ca yaugapadyāt "And because of simultaneity in different beings." "Being" here means a living hearer. The same word "go" produces at the same time one cognition in connection with the cow and another in connection with speech or another object. Although co-occurring words may fix a specific meaning, when a single word is uttered, or when only that much is heard, no specific restriction is determined.
+The verb "to make" is not seen merely for the use of an earlier name in the case of pots and the like;
 </details>
 
 <details><summary>मूलम्</summary>
 
-परतन्त्रतयावास्या दप्रामाण्य श्रुते तत् ॥ तथाहि - चोदनाना मप्रामाण्यं वदतः प्रमाणान्तरासम्भवे पदानां पदाथन सम्बन्धायोगा कि बोधनसामर्थ्यमेव नस्यादित्यभिप्रेतम् , उत सामान्यत स्तत्सद्भावेपि प्रकृतार्थे चौदनवाक्या प्रत्ययो नजायतइति, जातोपि बाध्यतइति, अबाधितोपिवा निरर्थक इति, सार्थत्वेपिषा प्रामाण्यहेतुरहित इति ? तत्र प्रथमं दृपयति । (औ. त्पत्तिकस्तु शब्दस्यार्थेन सम्बन्ध इति ) अय मर्थः - पदस्य स्ववाच्येन सह वाच्यवाचकसम्बन्धः, औत्पत्तिकः - नित्यः । उत्पत्तिः - स्वभावः, औत्पत्तिकः । स्वाभाविकः । अतः पदपदार्थयो र्वाच्या वाचकसम्बन्धस्यैव स्वाभाविकत्वा नसम्बन्धान्तरबिरहेणा समर्थत्व मित्यभिप्रायः । यदा • शब्दार्थयो रुत्पत्तिदशासिद्ध इत्योत्पसिक स्संबन्धः, नहासावसंबन्धतयो त्पन्नयोः पश्चादीश्वरादिभिः संकेतान्त्रिवर्त्यत इति शब्दाधिकरणे समर्थयिष्यते ।
+परतन्त्रतयावास्या दप्रामाण्य श्रुते तत् ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाहि - चोदनाना मप्रामाण्यं वदतः प्रमाणान्तरासम्भवे पदानां पदाथन सम्बन्धायोगा कि बोधनसामर्थ्यमेव नस्यादित्यभिप्रेतम् , उत सामान्यत स्तत्सद्भावेपि प्रकृतार्थे चौदनवाक्या प्रत्ययो नजायतइति, जातोपि बाध्यतइति, अबाधितोपिवा निरर्थक इति, सार्थत्वेपिषा प्रामाण्यहेतुरहित इति ? तत्र प्रथमं दृपयति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+it is used for making a convention, as in naming Devadatta. Supporting texts also use the word "made" without distinction for names and forms:
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथाहि - चोदनाना मप्रामाण्यं वदतः प्रमाणान्तरासम्भवे पदानां पदाथन सम्बन्धायोगा कि बोधनसामर्थ्यमेव नस्यादित्यभिप्रेतम् , उत सामान्यत स्तत्सद्भावेपि प्रकृतार्थे चौदनवाक्या प्रत्ययो नजायतइति, जातोपि बाध्यतइति, अबाधितोपिवा निरर्थक इति, सार्थत्वेपिषा प्रामाण्यहेतुरहित इति ? तत्र प्रथमं दृपयति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+(औ. त्पत्तिकस्तु शब्दस्यार्थेन सम्बन्ध इति ) अय मर्थः - पदस्य स्ववाच्येन सह वाच्यवाचकसम्बन्धः, औत्पत्तिकः - नित्यः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"In the beginning, from Vedic words, he made the names and forms of beings and the expansion of actions."
+</details>
+
+<details><summary>मूलम्</summary>
+
+(औ. त्पत्तिकस्तु शब्दस्यार्थेन सम्बन्ध इति ) अय मर्थः - पदस्य स्ववाच्येन सह वाच्यवाचकसम्बन्धः, औत्पत्तिकः - नित्यः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्पत्तिः - स्वभावः, औत्पत्तिकः । स्वाभाविकः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In another supporting text "fashioned" means "made."
+</details>
+
+<details><summary>मूलम्</summary>
+
+उत्पत्तिः - स्वभावः, औत्पत्तिकः । स्वाभाविकः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतः पदपदार्थयो र्वाच्या वाचकसम्बन्धस्यैव स्वाभाविकत्वा नसम्बन्धान्तरबिरहेणा समर्थत्व मित्यभिप्रायः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Therefore, as the maker of the world has freedom with respect to forms, so also with respect to names. The absolutive in "having fashioned all forms and having made names" indicates the same agent and succession.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतः पदपदार्थयो र्वाच्या वाचकसम्बन्धस्यैव स्वाभाविकत्वा नसम्बन्धान्तरबिरहेणा समर्थत्व मित्यभिप्रायः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदा • शब्दार्थयो रुत्पत्तिदशासिद्ध इत्योत्पसिक स्संबन्धः, नहासावसंबन्धतयो त्पन्नयोः पश्चादीश्वरादिभिः संकेतान्त्रिवर्त्यत इति शब्दाधिकरणे समर्थयिष्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus, says the opponent, the relation is not original. Sūtra 1.1.9 - sattvāntare ca yaugapadyāt "And because of simultaneity in different beings." "Being" here means a living hearer. The same word "go" produces at the same time one cognition in connection with the cow and another in connection with speech or another object. Although co-occurring words may fix a specific meaning, when a single word is uttered, or when only that much is heard, no specific restriction is determined.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यदा • शब्दार्थयो रुत्पत्तिदशासिद्ध इत्योत्पसिक स्संबन्धः, नहासावसंबन्धतयो त्पन्नयोः पश्चादीश्वरादिभिः संकेतान्त्रिवर्त्यत इति शब्दाधिकरणे समर्थयिष्यते ।
 </details>
 
 </details>
@@ -3639,38 +7364,306 @@ In forms such as dadhi becoming dadhy before a vowel, one sees an original and a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शाश्वमुक्ताबली। तथाहि · प्रत्यक्षं तापज्जयोतिष्टोमादीनां देहान्तरानुभाव्य स्वर्गादिश्रेयस्साधनत्वं नास्तीति न प्रतिपादपति, अलोकिके फले - साध्यसाधनभाव ग्रहणवत्तभावग्रहणस्याप्यशक्यत्वात् । नाप्यनुमानं, तस्किम् साक्षाजयोतिष्टोमादीनां - श्रेयस्लाधनत्वं प्रतिषेधति? यथा विगीतं नश्रेयस्साधनं क्रियात्वात् गमनक्रियावत् , इति; विप्रतिपन्नाहिंखा न धर्मः, हिंसात्वात् ब्राह्मणहिंसावदित्यादि , अथवा - चोदनाप्रामाण्य प्रतिपेधद्वारेण ? यथा - विगीतं न प्रमाण, प्रत्यक्षाद्य वगतार्थवाक्यत्वात , बुद्धादिवाक्यवत् ; आताप्रणीतवाक्यत्वात , बालोन्मत्तादि बाक्यच, दित्यादि । तत्र तावजयोतिष्टोमादीनां किं लौकिकशेयोऽपेक्षया साधनत्वनिषिध्यते, अलौकिकापेक्षयावा, सामान्यतोचा? नाद्यः, सिद्धसाधनत्वात् । न द्वितीयः, अलोकिकश्रेयसिद्ध्यसिद्धिभ्या तत्वाधनत्वनिषेधस्थाशक्यत्वात् । न तृतीयः, भोजनक्रियादिभिरनैकान्त्यात । यच्च हिंसात्वादधर्मत्व साधनम् । तदापन, अधर्मत्वस्यहि ध्यापकस्यग्रहणं धर्मतयाकस्यचिद्हणमन्तरेण न घटते, तहणश्च प्रागुक्तरीत्या नचोदनातोऽन्यदस्सिद्धयतीति व्यामिग्राहकप्रमाणवाधः । ततश्च चोदितत्वं धर्मत्वे प्रयोजकं पाप्मत्वे निषिद्धत्वमिति सोपाधिकताच ।
+शाश्वमुक्ताबली।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-operation. Therefore the denoting word is not eternal or naturally fixed. Sūtra 1.1.12 - samaṃ tu tatra darśanam "But what is observed there is the same." The word "but" rejects the prima facie view. "There" means in the case of convention. What is observed in convention is merely that a word conveys a meaning. That observation is the same whether the relation is conventional or natural. A special auxiliary needed in one operation does not prove absence of natural power in another. Therefore the examples of fire and the eye are not parallel. Fire cannot be assigned to sprinkling, but a word's operation depends on its denotative power together with a required auxiliary, namely knowledge of that power. The need for linguistic learning is also common to both sides. Even a conventional word would not convey before the convention was known. Thus failure before learning does not prove that the relation is made. The relation here is the relation of revealer and revealed; knowledge of this relation is an auxiliary. This is learned from linguistic acquisition: before one knows that a word conveys a certain meaning, the meaning is not understood from it; after one has grasped that power, or after instruction such as "this word conveys this meaning," understanding arises. Even when people teach "this word means this," they do not make a convention or report an ancient convention-maker. They identify the word as revealer of that meaning. If conventions could be made at will, every word could be used everywhere; in the world such usage is rejected. If many people made their own conventions, mutual communication would become impossible, for no one would know another's convention. People who say "this is denoted by the word cow" do not say "this was
+operation.
 </details>
 
 <details><summary>मूलम्</summary>
 
-शाश्वमुक्ताबली। तथाहि · प्रत्यक्षं तापज्जयोतिष्टोमादीनां देहान्तरानुभाव्य स्वर्गादिश्रेयस्साधनत्वं नास्तीति न प्रतिपादपति, अलोकिके फले - साध्यसाधनभाव ग्रहणवत्तभावग्रहणस्याप्यशक्यत्वात् । नाप्यनुमानं, तस्किम् साक्षाजयोतिष्टोमादीनां - श्रेयस्लाधनत्वं प्रतिषेधति? यथा विगीतं नश्रेयस्साधनं क्रियात्वात् गमनक्रियावत् , इति; विप्रतिपन्नाहिंखा न धर्मः, हिंसात्वात् ब्राह्मणहिंसावदित्यादि , अथवा - चोदनाप्रामाण्य प्रतिपेधद्वारेण ? यथा - विगीतं न प्रमाण, प्रत्यक्षाद्य वगतार्थवाक्यत्वात , बुद्धादिवाक्यवत् ; आताप्रणीतवाक्यत्वात , बालोन्मत्तादि बाक्यच, दित्यादि । तत्र तावजयोतिष्टोमादीनां किं लौकिकशेयोऽपेक्षया साधनत्वनिषिध्यते, अलौकिकापेक्षयावा, सामान्यतोचा? नाद्यः, सिद्धसाधनत्वात् । न द्वितीयः, अलोकिकश्रेयसिद्ध्यसिद्धिभ्या तत्वाधनत्वनिषेधस्थाशक्यत्वात् । न तृतीयः, भोजनक्रियादिभिरनैकान्त्यात । यच्च हिंसात्वादधर्मत्व साधनम् । तदापन, अधर्मत्वस्यहि ध्यापकस्यग्रहणं धर्मतयाकस्यचिद्हणमन्तरेण न घटते, तहणश्च प्रागुक्तरीत्या नचोदनातोऽन्यदस्सिद्धयतीति व्यामिग्राहकप्रमाणवाधः । ततश्च चोदितत्वं धर्मत्वे प्रयोजकं पाप्मत्वे निषिद्धत्वमिति सोपाधिकताच ।
+शाश्वमुक्ताबली।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्त . सांख्पैरुच्यते - हिंसाविधिनिषेधयो नास्तिविरोधः, आलम्भनवाक्यहि हिंसायाः ऋतूपकारकत्वं बोधयति, नि. पंधवाक्यन्तु हिंसायाः प्रत्यवायसाधनत्वं , अतो वैधीहिंसा पुरुषस्य दोष मावक्ष्यति, कतोश्चोपकरिष्यति । नच प्रत्यवायदेतो विधानानुपपत्तिः, दुःखस्पर्शस्य भेषजादेरिव प्रभूतसुखसाधनतया विध्युपपत्तेः । उक्तंच पंचशिखाचार्यः - " स्वल्प स्संकर स्सुपरिहर स्सप्रत्यवमशः ।" इति । निषिद्धत्वं साधनव्यापकमिति । तदसत , शाबैकवेद्ये सुखे दुःखेच किं प्रभूतमिति नियामकाभावात् । विधिः मला मुखाधिक्यं कल्प्यत इतिचेत् ? निषेधबला दुःखाधिक्यं कि________________
+तथाहि · प्रत्यक्षं तापज्जयोतिष्टोमादीनां देहान्तरानुभाव्य स्वर्गादिश्रेयस्साधनत्वं नास्तीति न प्रतिपादपति, अलोकिके फले - साध्यसाधनभाव ग्रहणवत्तभावग्रहणस्याप्यशक्यत्वात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-conventionally assigned by such-and-such an ancient person." No such convention-maker is known. Even in conventional and regional words, later learners learn only the usage of elders, not the act of convention; meaning is understood by them without knowledge of any such act. Thus linguistic acquisition shows only that apprehension of the word's power to teach its meaning is auxiliary. The inference that all disputed words are conventional because they denote is also defective. Does it prove a convention at each utterance, a convention for each individual, or a convention made once by some person at the beginning? Not the first, because the utterance by which convention is made would itself require convention. Not the second, because a language shared by many people would be impossible. Not the third, because the beginning of the world is not established by perception or inference. If the beginning is established from scripture, then by that same scripture the beginninglessness of word-meaning relation is established.
+Therefore the denoting word is not eternal or naturally fixed. Sūtra 1.1.12 - samaṃ tu tatra darśanam "But what is observed there is the same." The word "but" rejects the prima facie view. "There" means in the case of convention.
 </details>
 
 <details><summary>मूलम्</summary>
 
-यत्त . सांख्पैरुच्यते - हिंसाविधिनिषेधयो नास्तिविरोधः, आलम्भनवाक्यहि हिंसायाः ऋतूपकारकत्वं बोधयति, नि. पंधवाक्यन्तु हिंसायाः प्रत्यवायसाधनत्वं , अतो वैधीहिंसा पुरुषस्य दोष मावक्ष्यति, कतोश्चोपकरिष्यति । नच प्रत्यवायदेतो विधानानुपपत्तिः, दुःखस्पर्शस्य भेषजादेरिव प्रभूतसुखसाधनतया विध्युपपत्तेः । उक्तंच पंचशिखाचार्यः - " स्वल्प स्संकर स्सुपरिहर स्सप्रत्यवमशः ।" इति । निषिद्धत्वं साधनव्यापकमिति । तदसत , शाबैकवेद्ये सुखे दुःखेच किं प्रभूतमिति नियामकाभावात् । विधिः मला मुखाधिक्यं कल्प्यत इतिचेत् ? निषेधबला दुःखाधिक्यं कि________________
+तथाहि · प्रत्यक्षं तापज्जयोतिष्टोमादीनां देहान्तरानुभाव्य स्वर्गादिश्रेयस्साधनत्वं नास्तीति न प्रतिपादपति, अलोकिके फले - साध्यसाधनभाव ग्रहणवत्तभावग्रहणस्याप्यशक्यत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नाप्यनुमानं, तस्किम् साक्षाजयोतिष्टोमादीनां - श्रेयस्लाधनत्वं प्रतिषेधति?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+What is observed in convention is merely that a word conveys a meaning. That observation is the same whether the relation is conventional or natural.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नाप्यनुमानं, तस्किम् साक्षाजयोतिष्टोमादीनां - श्रेयस्लाधनत्वं प्रतिषेधति?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथा विगीतं नश्रेयस्साधनं क्रियात्वात् गमनक्रियावत् , इति; विप्रतिपन्नाहिंखा न धर्मः, हिंसात्वात् ब्राह्मणहिंसावदित्यादि , अथवा - चोदनाप्रामाण्य प्रतिपेधद्वारेण ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+A special auxiliary needed in one operation does not prove absence of natural power in another. Therefore the examples of fire and the eye are not parallel. Fire cannot be assigned to sprinkling, but a word's operation depends on its denotative power together with a required auxiliary, namely knowledge of that power.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथा विगीतं नश्रेयस्साधनं क्रियात्वात् गमनक्रियावत् , इति; विप्रतिपन्नाहिंखा न धर्मः, हिंसात्वात् ब्राह्मणहिंसावदित्यादि , अथवा - चोदनाप्रामाण्य प्रतिपेधद्वारेण ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथा - विगीतं न प्रमाण, प्रत्यक्षाद्य वगतार्थवाक्यत्वात , बुद्धादिवाक्यवत् ; आताप्रणीतवाक्यत्वात , बालोन्मत्तादि बाक्यच, दित्यादि । तत्र तावजयोतिष्टोमादीनां किं लौकिकशेयोऽपेक्षया साधनत्वनिषिध्यते, अलौकिकापेक्षयावा, सामान्यतोचा?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The need for linguistic learning is also common to both sides. Even a conventional word would not convey before the convention was known. Thus failure before learning does not prove that the relation is made. The relation here is the relation of revealer and revealed;
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथा - विगीतं न प्रमाण, प्रत्यक्षाद्य वगतार्थवाक्यत्वात , बुद्धादिवाक्यवत् ; आताप्रणीतवाक्यत्वात , बालोन्मत्तादि बाक्यच, दित्यादि । तत्र तावजयोतिष्टोमादीनां किं लौकिकशेयोऽपेक्षया साधनत्वनिषिध्यते, अलौकिकापेक्षयावा, सामान्यतोचा?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नाद्यः, सिद्धसाधनत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+knowledge of this relation is an auxiliary.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नाद्यः, सिद्धसाधनत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न द्वितीयः, अलोकिकश्रेयसिद्ध्यसिद्धिभ्या तत्वाधनत्वनिषेधस्थाशक्यत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This is learned from linguistic acquisition: before one knows that a word conveys a certain meaning, the meaning is not understood from it;
+</details>
+
+<details><summary>मूलम्</summary>
+
+न द्वितीयः, अलोकिकश्रेयसिद्ध्यसिद्धिभ्या तत्वाधनत्वनिषेधस्थाशक्यत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न तृतीयः, भोजनक्रियादिभिरनैकान्त्यात ।  
+यच्च हिंसात्वादधर्मत्व साधनम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+after one has grasped that power, or after instruction such as "this word conveys this meaning," understanding arises.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न तृतीयः, भोजनक्रियादिभिरनैकान्त्यात ।  
+यच्च हिंसात्वादधर्मत्व साधनम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदापन, अधर्मत्वस्यहि ध्यापकस्यग्रहणं धर्मतयाकस्यचिद्हणमन्तरेण न घटते, तहणश्च प्रागुक्तरीत्या नचोदनातोऽन्यदस्सिद्धयतीति व्यामिग्राहकप्रमाणवाधः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Even when people teach "this word means this," they do not make a convention or report an ancient convention-maker. They identify the word as revealer of that meaning. If conventions could be made at will, every word could be used everywhere; in the world such usage is rejected.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदापन, अधर्मत्वस्यहि ध्यापकस्यग्रहणं धर्मतयाकस्यचिद्हणमन्तरेण न घटते, तहणश्च प्रागुक्तरीत्या नचोदनातोऽन्यदस्सिद्धयतीति व्यामिग्राहकप्रमाणवाधः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ततश्च चोदितत्वं धर्मत्वे प्रयोजकं पाप्मत्वे निषिद्धत्वमिति सोपाधिकताच ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If many people made their own conventions, mutual communication would become impossible, for no one would know another's convention. People who say "this is denoted by the word cow" do not say "this was
+</details>
+
+<details><summary>मूलम्</summary>
+
+ततश्च चोदितत्वं धर्मत्वे प्रयोजकं पाप्मत्वे निषिद्धत्वमिति सोपाधिकताच ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यत्त . सांख्पैरुच्यते - हिंसाविधिनिषेधयो नास्तिविरोधः, आलम्भनवाक्यहि हिंसायाः ऋतूपकारकत्वं बोधयति, नि. पंधवाक्यन्तु हिंसायाः प्रत्यवायसाधनत्वं , अतो वैधीहिंसा पुरुषस्य दोष मावक्ष्यति, कतोश्चोपकरिष्यति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+conventionally assigned by such-and-such an ancient person." No such convention-maker is known. Even in conventional and regional words, later learners learn only the usage of elders, not the act of convention; meaning is understood by them without knowledge of any such act. Thus linguistic acquisition shows only that apprehension of the word's power to teach its meaning is auxiliary.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यत्त . सांख्पैरुच्यते - हिंसाविधिनिषेधयो नास्तिविरोधः, आलम्भनवाक्यहि हिंसायाः ऋतूपकारकत्वं बोधयति, नि. पंधवाक्यन्तु हिंसायाः प्रत्यवायसाधनत्वं , अतो वैधीहिंसा पुरुषस्य दोष मावक्ष्यति, कतोश्चोपकरिष्यति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच प्रत्यवायदेतो विधानानुपपत्तिः, दुःखस्पर्शस्य भेषजादेरिव प्रभूतसुखसाधनतया विध्युपपत्तेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The inference that all disputed words are conventional because they denote is also defective. Does it prove a convention at each utterance, a convention for each individual, or a convention made once by some person at the beginning?
+</details>
+
+<details><summary>मूलम्</summary>
+
+नच प्रत्यवायदेतो विधानानुपपत्तिः, दुःखस्पर्शस्य भेषजादेरिव प्रभूतसुखसाधनतया विध्युपपत्तेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उक्तंच पंचशिखाचार्यः - " स्वल्प स्संकर स्सुपरिहर स्सप्रत्यवमशः ।" इति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Not the first, because the utterance by which convention is made would itself require convention.
+</details>
+
+<details><summary>मूलम्</summary>
+
+उक्तंच पंचशिखाचार्यः - " स्वल्प स्संकर स्सुपरिहर स्सप्रत्यवमशः ।" इति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+निषिद्धत्वं साधनव्यापकमिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Not the second, because a language shared by many people would be impossible.
+</details>
+
+<details><summary>मूलम्</summary>
+
+निषिद्धत्वं साधनव्यापकमिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदसत , शाबैकवेद्ये सुखे दुःखेच किं प्रभूतमिति नियामकाभावात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Not the third, because the beginning of the world is not established by perception or inference.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदसत , शाबैकवेद्ये सुखे दुःखेच किं प्रभूतमिति नियामकाभावात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विधिः मला मुखाधिक्यं कल्प्यत इतिचेत् ? निषेधबला दुःखाधिक्यं कि________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If the beginning is established from scripture, then by that same scripture the beginninglessness of word-meaning relation is established.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विधिः मला मुखाधिक्यं कल्प्यत इतिचेत् ? निषेधबला दुःखाधिक्यं कि________________
 </details>
 
 </details>
@@ -3810,19 +7803,228 @@ Therefore the simultaneity at issue is not caused by convention. Sūtra 1.1.16 -
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नन्वत्र - प्रमाणान्तरानपेक्षत्वं प्रामाण्यस्यासिद्धं । तद्धि लोके कारणगुणादेव जायते, संवादकारण गुणार्थक्रियाज्ञानैश्च ज्ञायते । भत उत्पत्तिज्ञप्तयोः पराधीनं प्रामाण्यम् । नित्येतु वेदकर्तृगुणस्ता वनष्टः । प्रमाणान्तरागोचरार्थ विषयतया च न संवादः । नच - कालान्तरभावि स्वर्गादिसाधने वर्थक्रियाज्ञानम् । नच कारी र्यादि दृष्टान्तेनाश्वासः, तेष्वपि फलनियमादर्शनात । कर्मकर्तृसा' धन वैगुण्या त्कदाचित्फलानुत्पत्तिरिति चेत् ? को जानाति फलोत्पत्तिर्यदृच्छया वा फलानुत्पत्ति वैगुण्याद्वेति । किंच - चित्रादीना मवहितै रनुष्ठितानामपि मर्दनादिजन्यसुखव समनन्तरमेव न पश्वादिकं फलं पश्यामः । नच चित्रादिफलं कालान्तरेपि सम्भवतीति वाच्यम् , लोके क्रियाफलस्या नन्तरभावित्व नियमदर्शनात् । नापि राजसेवादिव दाराध्यदेवताप्रीत्यादिद्वारा कालान्तरे फलं________________
+नन्वत्र - प्रमाणान्तरानपेक्षत्वं प्रामाण्यस्यासिद्धं ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-be a produced modification. Sūtra 1.1.17 - nāda-vṛddhiḥ parā "The increase belongs rather to sound." The increase perceived in a word is not alteration of the denoting form. It is an increase of resonance or sound, like intensity in taste and the like. Such intensity, called nāda, arises in the phonemes through special causal conditions. It does not change the form that conveys meaning, because the conveying form is fixed by the particular phonemes, their order, and related conditions, without regard to softness, loudness, and other degrees. Thus the six objections have been answered. Sūtra 1.1.18 - nityas tu syād darśanasya parārthatvāt "But it should be eternal, because the use of it is for another." The denoting word should be eternal, not conventional. Why? Because the use of a denoting word is for causing cognition in another. When a person makes a convention, he must make another understand, "this word is assigned to this meaning." For that, words other than the word being assigned must already be meaningful. Since those too, like the assigned word, convey meaning, they would require earlier conventions. The same applies to further words used to teach those conventions, leading to infinite regress. Thus no understanding by another could ever arise. A person already trained in other words may conventionally assign some particular word; that is not disputed. But in the usage of elders there is not grasp of convention; there is only grasp of denotative power. The same applies to earlier and earlier elders. Therefore the denoting word is not conventional. Sūtra 1.1.19 - sarvatra yaugapadyāt "Because there is simultaneity everywhere."
+be a produced modification. Sūtra 1.1.17 - nāda-vṛddhiḥ parā "The increase belongs rather to sound."
 </details>
 
 <details><summary>मूलम्</summary>
 
-नन्वत्र - प्रमाणान्तरानपेक्षत्वं प्रामाण्यस्यासिद्धं । तद्धि लोके कारणगुणादेव जायते, संवादकारण गुणार्थक्रियाज्ञानैश्च ज्ञायते । भत उत्पत्तिज्ञप्तयोः पराधीनं प्रामाण्यम् । नित्येतु वेदकर्तृगुणस्ता वनष्टः । प्रमाणान्तरागोचरार्थ विषयतया च न संवादः । नच - कालान्तरभावि स्वर्गादिसाधने वर्थक्रियाज्ञानम् । नच कारी र्यादि दृष्टान्तेनाश्वासः, तेष्वपि फलनियमादर्शनात । कर्मकर्तृसा' धन वैगुण्या त्कदाचित्फलानुत्पत्तिरिति चेत् ? को जानाति फलोत्पत्तिर्यदृच्छया वा फलानुत्पत्ति वैगुण्याद्वेति । किंच - चित्रादीना मवहितै रनुष्ठितानामपि मर्दनादिजन्यसुखव समनन्तरमेव न पश्वादिकं फलं पश्यामः । नच चित्रादिफलं कालान्तरेपि सम्भवतीति वाच्यम् , लोके क्रियाफलस्या नन्तरभावित्व नियमदर्शनात् । नापि राजसेवादिव दाराध्यदेवताप्रीत्यादिद्वारा कालान्तरे फलं________________
+नन्वत्र - प्रमाणान्तरानपेक्षत्वं प्रामाण्यस्यासिद्धं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तद्धि लोके कारणगुणादेव जायते, संवादकारण गुणार्थक्रियाज्ञानैश्च ज्ञायते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The increase perceived in a word is not alteration of the denoting form. It is an increase of resonance or sound, like intensity in taste and the like.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद्धि लोके कारणगुणादेव जायते, संवादकारण गुणार्थक्रियाज्ञानैश्च ज्ञायते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भत उत्पत्तिज्ञप्तयोः पराधीनं प्रामाण्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Such intensity, called nāda, arises in the phonemes through special causal conditions.
+</details>
+
+<details><summary>मूलम्</summary>
+
+भत उत्पत्तिज्ञप्तयोः पराधीनं प्रामाण्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नित्येतु वेदकर्तृगुणस्ता वनष्टः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+It does not change the form that conveys meaning,
+</details>
+
+<details><summary>मूलम्</summary>
+
+नित्येतु वेदकर्तृगुणस्ता वनष्टः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रमाणान्तरागोचरार्थ विषयतया च न संवादः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+because the conveying form is fixed by the particular phonemes, their order,
+</details>
+
+<details><summary>मूलम्</summary>
+
+प्रमाणान्तरागोचरार्थ विषयतया च न संवादः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच - कालान्तरभावि स्वर्गादिसाधने वर्थक्रियाज्ञानम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and related conditions, without regard to softness, loudness, and other degrees. Thus the six objections have been answered.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नच - कालान्तरभावि स्वर्गादिसाधने वर्थक्रियाज्ञानम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच कारी र्यादि दृष्टान्तेनाश्वासः, तेष्वपि फलनियमादर्शनात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Sūtra 1.1.18 - nityas tu syād darśanasya parārthatvāt "But it should be eternal, because the use of it is for another."
+</details>
+
+<details><summary>मूलम्</summary>
+
+नच कारी र्यादि दृष्टान्तेनाश्वासः, तेष्वपि फलनियमादर्शनात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कर्मकर्तृसा' धन वैगुण्या त्कदाचित्फलानुत्पत्तिरिति चेत् ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The denoting word should be eternal, not conventional. Why? Because the use of a denoting word is for causing cognition in another.
+</details>
+
+<details><summary>मूलम्</summary>
+
+कर्मकर्तृसा' धन वैगुण्या त्कदाचित्फलानुत्पत्तिरिति चेत् ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+को जानाति फलोत्पत्तिर्यदृच्छया वा फलानुत्पत्ति वैगुण्याद्वेति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+When a person makes a convention, he must make another understand, "this word is assigned to this meaning." For that, words other than the word being assigned must already be meaningful.
+</details>
+
+<details><summary>मूलम्</summary>
+
+को जानाति फलोत्पत्तिर्यदृच्छया वा फलानुत्पत्ति वैगुण्याद्वेति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+किंच - चित्रादीना मवहितै रनुष्ठितानामपि मर्दनादिजन्यसुखव समनन्तरमेव न पश्वादिकं फलं पश्यामः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Since those too, like the assigned word, convey meaning, they would require earlier conventions. The same applies to further words used to teach those conventions, leading to infinite regress.
+</details>
+
+<details><summary>मूलम्</summary>
+
+किंच - चित्रादीना मवहितै रनुष्ठितानामपि मर्दनादिजन्यसुखव समनन्तरमेव न पश्वादिकं फलं पश्यामः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच चित्रादिफलं कालान्तरेपि सम्भवतीति वाच्यम् , लोके क्रियाफलस्या नन्तरभावित्व नियमदर्शनात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus no understanding by another could ever arise. A person already trained in other words may conventionally assign some particular word; that is not disputed. But in the usage of elders there is not grasp of convention; there is only grasp of denotative power. The same applies to earlier and earlier elders.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नच चित्रादिफलं कालान्तरेपि सम्भवतीति वाच्यम् , लोके क्रियाफलस्या नन्तरभावित्व नियमदर्शनात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नापि राजसेवादिव दाराध्यदेवताप्रीत्यादिद्वारा कालान्तरे फलं________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Therefore the denoting word is not conventional. Sūtra 1.1.19 - sarvatra yaugapadyāt "Because there is simultaneity everywhere."
+</details>
+
+<details><summary>मूलम्</summary>
+
+नापि राजसेवादिव दाराध्यदेवताप्रीत्यादिद्वारा कालान्तरे फलं________________
 </details>
 
 </details>
@@ -3843,19 +8045,190 @@ be a produced modification. Sūtra 1.1.17 - nāda-vṛddhiḥ parā "The increas
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सेश्वरमीमांसा । भविष्यतीतिवाच्य, तथात्वस्य शास्त्रप्रामाप समर्थनारपूर्व वक्तुमशअपस्यात् । पश्चादीनांच दृष्टफलानां तदानीमेव सम्भावितानां साधनस्वेन चोदिता श्चित्रादय शास्त्रार्थ निश्चयदशायामेव देवताप्रीत्याय पूर्व प्रणाडी। समाश्रयणे कारणाभावा स्वरूपेणैव साधनतया शास्त्रेण समयन्त इति निश्चीयते । यच्च कालान्तरे पश्चादिफलं जायते, तत्र प्रतिग्रहादि दृष्ट कारण दर्शने कथं चित्रादिसाध्यस्व मध्यवस्येम । अतो दृष्टफलार्थ चोदनान वि संवादे स्वर्गादिफलार्थ चोदनास्वपि सुगमं । न केवलं चित्रादिश्वर्थ क्रिया. विरहमात्रा रतुल्यन्यायता, अपितु "सएप यज्ञायुधी यजमानान सास्वर्ग लोकयाती" त्याद्यर्थवाद पर्या लोचन या विरुद्धार्थ क्रियेवो पलभ्यते । “सएष यज्ञायुधी यजमान" इति यज्ञायुध संयोगि शरीरमेव ह्यच्यते ; नत्वात्मा । नच धर्म निष्प्रमाण मातिष्ठमानैः कार्य कारणसंघाताति रिक्तः कश्चिदात्मा भ्युपगम्यते । यद्यपि यजमानशब्द शेतनपर्यन्तः, तथाप्यत्र “राचणो निहतशेत” इत्यादाविव त स्पर्यन्तत्वा सम्भवाच्छरीरमात्र वचनः । नपत्रात्मनि यज्ञायुधसंयोगः ॥ नच - तरस्वामित्वमा विवक्षितं, पाचचयन स्तुत्यर्थवा द्वाक्यस्य । नहि प्रागपिसिद्धेन स्वामित्वेन पावचयनं स्तुतम्भवति । अतस्संयोग. वचन एवायं यज्ञायुधिशब्दः । सचसंयोग शरीरस्थएव । तच्च शरीरं तदानी नस्वर्ग गच्छत्पपामः । नच पश्चाद्धागमिष्यति, तदि रुद्ध भस्मसाद्भाच दर्शनात् । यास्यतीत्य निर्देशाच्च । अतोनकेवलं चोदनानां संवादाभावमात्र, योग्यत्वे सत्यनुपरम्भा द्विपरीतोपलम्भाच्च विसंवादएवेत्य पौरुषेयीणां चित्रादिचोदनानाम प्रामाण्ये तुल्यन्यायतया स्वर्गाद्यलौकिक फलसाधन चोदनास्व प्यनाश्वासः । अतः प्रामाण्यस्यों स्पत्ती ज्ञप्तीच कारणाभावा द्विपरीतदर्शनाच्च कथं चोदनाः प्रमाणम्भवेयु रिति । अत्राप्युत्तरं (अनपेक्षवादिति ) प्रामाण्योत्पत्ति ज्ञप्स्पोर्नपरापेक्षा ।
+सेश्वरमीमांसा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-"Everywhere" means in all places and times, and with respect to all words. We do not remember that from a certain time onward a word began to be used. Nor is it reasonable that a single word conventionally assigned by someone would be grasped by people in every region and thereby used everywhere. Therefore the general body of meaningful words is not established as conventional. Sūtra 1.1.20 - saṃkhyābhāvāt "Because there is no enumeration." Neither ordinary speakers nor investigators of language such as Pāṇini, Kātyāyana, and Patañjali, when teaching words, enumerate them as "these are eternal words, these are conventional words." Even where suffixes are taught for words that may be conventional or regional, the teaching relies on the tradition of elder usage. It should be understood only according to what is observed, not as proof that some word-stock is conventional. Sūtra 1.1.21 - anapekṣatvāt "Because it is independent." One may object that Pāṇini and others, through differences of teacher and region, prescribe certain words optionally, as in rules mentioning the opinion of Śākalya or the usage of eastern people; therefore some words are based on human opinion and are conventional. The answer is: the grammatical teaching of options does not depend on convention. Śākalya's opinion is not taught as a convention made by him; it is a view, and even in optional cases a certain accepted usage can be understood. Sometimes another teacher is mentioned for honor. Regional usage too, qualified by place, is taught as beginningless in that region, since no contrary proof exists.
+"Everywhere" means in all places
 </details>
 
 <details><summary>मूलम्</summary>
 
-सेश्वरमीमांसा । भविष्यतीतिवाच्य, तथात्वस्य शास्त्रप्रामाप समर्थनारपूर्व वक्तुमशअपस्यात् । पश्चादीनांच दृष्टफलानां तदानीमेव सम्भावितानां साधनस्वेन चोदिता श्चित्रादय शास्त्रार्थ निश्चयदशायामेव देवताप्रीत्याय पूर्व प्रणाडी। समाश्रयणे कारणाभावा स्वरूपेणैव साधनतया शास्त्रेण समयन्त इति निश्चीयते । यच्च कालान्तरे पश्चादिफलं जायते, तत्र प्रतिग्रहादि दृष्ट कारण दर्शने कथं चित्रादिसाध्यस्व मध्यवस्येम । अतो दृष्टफलार्थ चोदनान वि संवादे स्वर्गादिफलार्थ चोदनास्वपि सुगमं । न केवलं चित्रादिश्वर्थ क्रिया. विरहमात्रा रतुल्यन्यायता, अपितु "सएप यज्ञायुधी यजमानान सास्वर्ग लोकयाती" त्याद्यर्थवाद पर्या लोचन या विरुद्धार्थ क्रियेवो पलभ्यते । “सएष यज्ञायुधी यजमान" इति यज्ञायुध संयोगि शरीरमेव ह्यच्यते ; नत्वात्मा । नच धर्म निष्प्रमाण मातिष्ठमानैः कार्य कारणसंघाताति रिक्तः कश्चिदात्मा भ्युपगम्यते । यद्यपि यजमानशब्द शेतनपर्यन्तः, तथाप्यत्र “राचणो निहतशेत” इत्यादाविव त स्पर्यन्तत्वा सम्भवाच्छरीरमात्र वचनः । नपत्रात्मनि यज्ञायुधसंयोगः ॥ नच - तरस्वामित्वमा विवक्षितं, पाचचयन स्तुत्यर्थवा द्वाक्यस्य । नहि प्रागपिसिद्धेन स्वामित्वेन पावचयनं स्तुतम्भवति । अतस्संयोग. वचन एवायं यज्ञायुधिशब्दः । सचसंयोग शरीरस्थएव । तच्च शरीरं तदानी नस्वर्ग गच्छत्पपामः । नच पश्चाद्धागमिष्यति, तदि रुद्ध भस्मसाद्भाच दर्शनात् । यास्यतीत्य निर्देशाच्च । अतोनकेवलं चोदनानां संवादाभावमात्र, योग्यत्वे सत्यनुपरम्भा द्विपरीतोपलम्भाच्च विसंवादएवेत्य पौरुषेयीणां चित्रादिचोदनानाम प्रामाण्ये तुल्यन्यायतया स्वर्गाद्यलौकिक फलसाधन चोदनास्व प्यनाश्वासः । अतः प्रामाण्यस्यों स्पत्ती ज्ञप्तीच कारणाभावा द्विपरीतदर्शनाच्च कथं चोदनाः प्रमाणम्भवेयु रिति । अत्राप्युत्तरं (अनपेक्षवादिति ) प्रामाण्योत्पत्ति ज्ञप्स्पोर्नपरापेक्षा ।
+सेश्वरमीमांसा ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भविष्यतीतिवाच्य, तथात्वस्य शास्त्रप्रामाप समर्थनारपूर्व वक्तुमशअपस्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and times, and with respect to all words. We do not remember that from a certain time onward a word began to be used.
+</details>
+
+<details><summary>मूलम्</summary>
+
+भविष्यतीतिवाच्य, तथात्वस्य शास्त्रप्रामाप समर्थनारपूर्व वक्तुमशअपस्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पश्चादीनांच दृष्टफलानां तदानीमेव सम्भावितानां साधनस्वेन चोदिता श्चित्रादय शास्त्रार्थ निश्चयदशायामेव देवताप्रीत्याय पूर्व प्रणाडी।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Nor is it reasonable that a single word conventionally assigned by someone would be grasped by people in every region and thereby used everywhere.
+</details>
+
+<details><summary>मूलम्</summary>
+
+पश्चादीनांच दृष्टफलानां तदानीमेव सम्भावितानां साधनस्वेन चोदिता श्चित्रादय शास्त्रार्थ निश्चयदशायामेव देवताप्रीत्याय पूर्व प्रणाडी।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+समाश्रयणे कारणाभावा स्वरूपेणैव साधनतया शास्त्रेण समयन्त इति निश्चीयते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Therefore the general body of meaningful words is not established as conventional. Sūtra 1.1.20 - saṃkhyābhāvāt "Because there is no enumeration."
+</details>
+
+<details><summary>मूलम्</summary>
+
+समाश्रयणे कारणाभावा स्वरूपेणैव साधनतया शास्त्रेण समयन्त इति निश्चीयते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यच्च कालान्तरे पश्चादिफलं जायते, तत्र प्रतिग्रहादि दृष्ट कारण दर्शने कथं चित्रादिसाध्यस्व मध्यवस्येम ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Neither ordinary speakers nor investigators of language such as Pāṇini, Kātyāyana, and Patañjali, when teaching words, enumerate them as "these are eternal words, these are conventional words."
+</details>
+
+<details><summary>मूलम्</summary>
+
+यच्च कालान्तरे पश्चादिफलं जायते, तत्र प्रतिग्रहादि दृष्ट कारण दर्शने कथं चित्रादिसाध्यस्व मध्यवस्येम ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो दृष्टफलार्थ चोदनान वि संवादे स्वर्गादिफलार्थ चोदनास्वपि सुगमं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Even where suffixes are taught for words that may be conventional or regional, the teaching relies on the tradition of elder usage.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो दृष्टफलार्थ चोदनान वि संवादे स्वर्गादिफलार्थ चोदनास्वपि सुगमं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न केवलं चित्रादिश्वर्थ क्रिया. विरहमात्रा रतुल्यन्यायता, अपितु "सएप यज्ञायुधी यजमानान सास्वर्ग लोकयाती" त्याद्यर्थवाद पर्या लोचन या विरुद्धार्थ क्रियेवो पलभ्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+It should be understood only according to what is observed, not as proof that some word-stock is conventional.
+</details>
+
+<details><summary>मूलम्</summary>
+
+न केवलं चित्रादिश्वर्थ क्रिया. विरहमात्रा रतुल्यन्यायता, अपितु "सएप यज्ञायुधी यजमानान सास्वर्ग लोकयाती" त्याद्यर्थवाद पर्या लोचन या विरुद्धार्थ क्रियेवो पलभ्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+“सएष यज्ञायुधी यजमान" इति यज्ञायुध संयोगि शरीरमेव ह्यच्यते ; नत्वात्मा । नच धर्म निष्प्रमाण मातिष्ठमानैः कार्य कारणसंघाताति रिक्तः कश्चिदात्मा भ्युपगम्यते । यद्यपि यजमानशब्द शेतनपर्यन्तः, तथाप्यत्र “राचणो निहतशेत” इत्यादाविव त स्पर्यन्तत्वा सम्भवाच्छरीरमात्र वचनः ।
+
+नपत्रात्मनि यज्ञायुधसंयोगः ॥
+
+नच - तरस्वामित्वमा विवक्षितं, पाचचयन स्तुत्यर्थवा द्वाक्यस्य ।
+
+नहि प्रागपिसिद्धेन स्वामित्वेन पावचयनं स्तुतम्भवति ।
+
+अतस्संयोग. वचन एवायं यज्ञायुधिशब्दः । सचसंयोग शरीरस्थएव ।
+
+तच्च शरीरं तदानी नस्वर्ग गच्छत्पपामः ।  
+नच पश्चाद्धागमिष्यति, तदि रुद्ध भस्मसाद्भाच दर्शनात् ।
+
+यास्यतीत्य निर्देशाच्च ।
+
+अतोनकेवलं चोदनानां संवादाभावमात्र, योग्यत्वे सत्यनुपरम्भा द्विपरीतोपलम्भाच्च विसंवादएवेत्य पौरुषेयीणां चित्रादिचोदनानाम प्रामाण्ये तुल्यन्यायतया स्वर्गाद्यलौकिक फलसाधन चोदनास्व प्यनाश्वासः ।
+
+अतः प्रामाण्यस्यों स्पत्ती ज्ञप्तीच कारणाभावा द्विपरीतदर्शनाच्च कथं चोदनाः प्रमाणम्भवेयु रिति ।
+
+अत्राप्युत्तरं (अनपेक्षवादिति ) प्रामाण्योत्पत्ति ज्ञप्स्पोर्नपरापेक्षा ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Sūtra 1.1.21 - anapekṣatvāt "Because it is independent." One may object that Pāṇini and others, through differences of teacher and region, prescribe certain words optionally, as in rules mentioning the opinion of Śākalya or the usage of eastern people; therefore some words are based on human opinion and are conventional. The answer is: the grammatical teaching of options does not depend on convention. Śākalya's opinion is not taught as a convention made by him; it is a view, and even in optional cases a certain accepted usage can be understood. Sometimes another teacher is mentioned for honor. Regional usage too, qualified by place, is taught as beginningless in that region, since no contrary proof exists.
+</details>
+
+<details><summary>मूलम्</summary>
+
+“सएष यज्ञायुधी यजमान" इति यज्ञायुध संयोगि शरीरमेव ह्यच्यते ; नत्वात्मा । नच धर्म निष्प्रमाण मातिष्ठमानैः कार्य कारणसंघाताति रिक्तः कश्चिदात्मा भ्युपगम्यते । यद्यपि यजमानशब्द शेतनपर्यन्तः, तथाप्यत्र “राचणो निहतशेत” इत्यादाविव त स्पर्यन्तत्वा सम्भवाच्छरीरमात्र वचनः ।
+
+नपत्रात्मनि यज्ञायुधसंयोगः ॥
+
+नच - तरस्वामित्वमा विवक्षितं, पाचचयन स्तुत्यर्थवा द्वाक्यस्य ।
+
+नहि प्रागपिसिद्धेन स्वामित्वेन पावचयनं स्तुतम्भवति ।
+
+अतस्संयोग. वचन एवायं यज्ञायुधिशब्दः । सचसंयोग शरीरस्थएव ।
+
+तच्च शरीरं तदानी नस्वर्ग गच्छत्पपामः ।  
+नच पश्चाद्धागमिष्यति, तदि रुद्ध भस्मसाद्भाच दर्शनात् ।
+
+यास्यतीत्य निर्देशाच्च ।
+
+अतोनकेवलं चोदनानां संवादाभावमात्र, योग्यत्वे सत्यनुपरम्भा द्विपरीतोपलम्भाच्च विसंवादएवेत्य पौरुषेयीणां चित्रादिचोदनानाम प्रामाण्ये तुल्यन्यायतया स्वर्गाद्यलौकिक फलसाधन चोदनास्व प्यनाश्वासः ।
+
+अतः प्रामाण्यस्यों स्पत्ती ज्ञप्तीच कारणाभावा द्विपरीतदर्शनाच्च कथं चोदनाः प्रमाणम्भवेयु रिति ।
+
+अत्राप्युत्तरं (अनपेक्षवादिति ) प्रामाण्योत्पत्ति ज्ञप्स्पोर्नपरापेक्षा ।
 </details>
 
 </details>
@@ -3900,19 +8273,438 @@ The opponent may say:
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-बौद्धाः । तद्विपर्ययेण मीमांसकाइति चत्वारः पक्षाः । तत्रोभयं स्व तइति पक्षस्ताववसम्भवति, विरोधात् । नहि विरुद्धमुभयं एकस्य स्वभावस्स्यात् । तथासति प्रमाणाप्रमाणविभागो नस्यात् । अथवि ज्ञानभेदेन प्रमाणाप्रमाण व्यवस्थेति ब्रयात् , तदा कस्यां विज्ञानव्य क्ती प्रामाण्यं, कस्यां चेतरदिति दुर्निरूपं, ज्ञानस्वभावव्यतिरिक्तस्या न्यस्य नियामकस्याभावात । भावेवा पराधीनस्व प्रसक्तेः । स्वतोऽसतः कर्य साध्यत्वमितिचेत ? स्वतस्ततोवा कथं । सत्यमेव हि साध्यत्व विरुद्धं । अभिव्यक्तिमात्रं चत्रेतिचेत् ? साप्यभिव्यक्ति स्वतस्सतीचेन्न साध्या । असतीचे रकान्यत्रवस्सती । अखतश्शशविषाणादे स्लाध्यत्वं नदृष्टमितिचेत् ? सतोया त्मनः किं दृष्टम् । अतः पूर्वमसत एवं मृदादिषु घटत्वपटत्वाद्यवस्थाविशेषस्य दण्डचक्रादिभि स्साध्यत्व दर्शनात , दृष्टेचानुपपत्त्पभावात् , अन्यथा स्वपचनविरोधादि दोषन संगात् , प्रागसता केपाश्चि व्यावस्थाविशेषाणां हेतुबशा स्पश्चात तेति दुष्परित्यजीयमर्थः । सख्यवैशेषिकाभिहितो सदसत्कार्ययादा घारम्भणाधिकरणादिषु विस्तरेण निराकरिष्यते । अस्तु तभियंपरतः द्वयोरपि कारणगुणदोषान्वय व्यतिरेकानुविधान दर्शनात् । तथाच प्रयोगः - विगीता प्रमा सम्यमिथ्यावबोध साधारण कारणा दति रिक्तसाहिताजायते, कार्यत्वेसति तद्विशेषत्वात् , अपमावत, यदि ज्ञानकारणादेव प्रमास्यात् अप्रमापि प्रमैव भवेदिति । तदप्यसत, कार्यत्व इति विशेषणं प्रयुञानेनेश्वरज्ञानस्य प्रमात्यमभ्युपगतम् । तच तस्यस्वाभाविक, अन्यथा कथमममात्वं तस्यनस्यात् । दुष्टकारण प्रसूतत्वाभावादिति चेत् ? तर्हि गुणवत्कारण प्रसूतत्वाभावा प्रमारव मपिनस्यात् । उभयपरित्यागे - 'परस्परविरोधेहि नप्रकारान्तरस्थिति रितियायेन निस्स्वभावत्व प्रसंग इति चेत् ? तद्विरुद्धोभय परिग्रहे पा किस्वभावस्थात । किं विशेषाभावे सत्यन्यतरस्वभाव पारग्रह शक्यः । धर्मिग्राहक त्तस्य नित्यस्य प्रमात्वेनैव सिद्धिरिति चेत् ?________________
+बौद्धाः ।
+
+तद्विपर्ययेण मीमांसकाइति चत्वारः पक्षाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-yogins are said to assume many bodies, and texts say, "O king, by the power of yoga one may assume many bodies and with them wander the earth." Therefore some yogin, or the great Lord Hari Himself, may have taken innumerable bodies at the beginning of the world and, like the elders who teach children today, may have spoken and taught all beings. Thus all verbal usage could be conventional, beginning from God. The answer is that such a yoga is not publicly known through perception and the like. We do not see among recent people any yoga that culminates in assuming many bodies. We do not deny yogins or the Lord; they are established elsewhere and will be established in the Śārīraka. But, by elimination, such an extraordinary power would have scripture alone as its pramāṇa. If scripture is authoritative, why labor to undermine its authority by positing convention? If scripture is not authoritative, why posit an extraordinary power beyond perception and inference as the root of convention? A deeply theistic person who accepts Vedic authority and, on that basis, the Lord's supreme power may posit divine activity; then there is no dispute here about Vedic authority. But convention remains rejected because it lacks proof and because proof exists for the contrary. Sūtra 1.1.23 - liṅga-darśanāc ca "And because an indicatory mark is seen." There is also an indicatory sign of the eternality of speech. A text says, though for another purpose, words that imply the eternality of vāc. This serves as a sign for absence of convention. The word vāc does not mean mere phonemes; bare phoneme lists such as ka, ca, ṭa, ta, pa do not generate meaning, and without the form of conveying meaning they would not be called speech in the relevant sense. Therefore vāc refers to a word or sentence that produces cognition of meaning.
+yogins are said to assume many bodies, and texts say, "O king,
 </details>
 
 <details><summary>मूलम्</summary>
 
-बौद्धाः । तद्विपर्ययेण मीमांसकाइति चत्वारः पक्षाः । तत्रोभयं स्व तइति पक्षस्ताववसम्भवति, विरोधात् । नहि विरुद्धमुभयं एकस्य स्वभावस्स्यात् । तथासति प्रमाणाप्रमाणविभागो नस्यात् । अथवि ज्ञानभेदेन प्रमाणाप्रमाण व्यवस्थेति ब्रयात् , तदा कस्यां विज्ञानव्य क्ती प्रामाण्यं, कस्यां चेतरदिति दुर्निरूपं, ज्ञानस्वभावव्यतिरिक्तस्या न्यस्य नियामकस्याभावात । भावेवा पराधीनस्व प्रसक्तेः । स्वतोऽसतः कर्य साध्यत्वमितिचेत ? स्वतस्ततोवा कथं । सत्यमेव हि साध्यत्व विरुद्धं । अभिव्यक्तिमात्रं चत्रेतिचेत् ? साप्यभिव्यक्ति स्वतस्सतीचेन्न साध्या । असतीचे रकान्यत्रवस्सती । अखतश्शशविषाणादे स्लाध्यत्वं नदृष्टमितिचेत् ? सतोया त्मनः किं दृष्टम् । अतः पूर्वमसत एवं मृदादिषु घटत्वपटत्वाद्यवस्थाविशेषस्य दण्डचक्रादिभि स्साध्यत्व दर्शनात , दृष्टेचानुपपत्त्पभावात् , अन्यथा स्वपचनविरोधादि दोषन संगात् , प्रागसता केपाश्चि व्यावस्थाविशेषाणां हेतुबशा स्पश्चात तेति दुष्परित्यजीयमर्थः । सख्यवैशेषिकाभिहितो सदसत्कार्ययादा घारम्भणाधिकरणादिषु विस्तरेण निराकरिष्यते । अस्तु तभियंपरतः द्वयोरपि कारणगुणदोषान्वय व्यतिरेकानुविधान दर्शनात् । तथाच प्रयोगः - विगीता प्रमा सम्यमिथ्यावबोध साधारण कारणा दति रिक्तसाहिताजायते, कार्यत्वेसति तद्विशेषत्वात् , अपमावत, यदि ज्ञानकारणादेव प्रमास्यात् अप्रमापि प्रमैव भवेदिति । तदप्यसत, कार्यत्व इति विशेषणं प्रयुञानेनेश्वरज्ञानस्य प्रमात्यमभ्युपगतम् । तच तस्यस्वाभाविक, अन्यथा कथमममात्वं तस्यनस्यात् । दुष्टकारण प्रसूतत्वाभावादिति चेत् ? तर्हि गुणवत्कारण प्रसूतत्वाभावा प्रमारव मपिनस्यात् । उभयपरित्यागे - 'परस्परविरोधेहि नप्रकारान्तरस्थिति रितियायेन निस्स्वभावत्व प्रसंग इति चेत् ? तद्विरुद्धोभय परिग्रहे पा किस्वभावस्थात । किं विशेषाभावे सत्यन्यतरस्वभाव पारग्रह शक्यः । धर्मिग्राहक त्तस्य नित्यस्य प्रमात्वेनैव सिद्धिरिति चेत् ?________________
+बौद्धाः ।
+
+तद्विपर्ययेण मीमांसकाइति चत्वारः पक्षाः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्रोभयं स्व तइति पक्षस्ताववसम्भवति, विरोधात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+by the power of yoga one may assume many bodies and with them wander the earth."
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्रोभयं स्व तइति पक्षस्ताववसम्भवति, विरोधात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नहि विरुद्धमुभयं एकस्य स्वभावस्स्यात् ।  
+तथासति प्रमाणाप्रमाणविभागो नस्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Therefore some yogin, or the great Lord Hari Himself, may have taken innumerable bodies at the beginning of the world and,
+</details>
+
+<details><summary>मूलम्</summary>
+
+नहि विरुद्धमुभयं एकस्य स्वभावस्स्यात् ।  
+तथासति प्रमाणाप्रमाणविभागो नस्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथवि ज्ञानभेदेन प्रमाणाप्रमाण व्यवस्थेति ब्रयात् , तदा कस्यां विज्ञानव्य क्ती प्रामाण्यं, कस्यां चेतरदिति दुर्निरूपं, ज्ञानस्वभावव्यतिरिक्तस्या न्यस्य नियामकस्याभावात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+like the elders who teach children today, may have spoken and taught all beings.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अथवि ज्ञानभेदेन प्रमाणाप्रमाण व्यवस्थेति ब्रयात् , तदा कस्यां विज्ञानव्य क्ती प्रामाण्यं, कस्यां चेतरदिति दुर्निरूपं, ज्ञानस्वभावव्यतिरिक्तस्या न्यस्य नियामकस्याभावात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भावेवा पराधीनस्व प्रसक्तेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus all verbal usage could be conventional, beginning from God.
+</details>
+
+<details><summary>मूलम्</summary>
+
+भावेवा पराधीनस्व प्रसक्तेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्वतोऽसतः कर्य साध्यत्वमितिचेत ? स्वतस्ततोवा कथं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The answer is that such a yoga is not publicly known through perception and the like.
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्वतोऽसतः कर्य साध्यत्वमितिचेत ? स्वतस्ततोवा कथं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सत्यमेव हि साध्यत्व विरुद्धं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+We do not see among recent people any yoga
+</details>
+
+<details><summary>मूलम्</summary>
+
+सत्यमेव हि साध्यत्व विरुद्धं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अभिव्यक्तिमात्रं चत्रेतिचेत् ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अभिव्यक्तिमात्रं चत्रेतिचेत् ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+साप्यभिव्यक्ति स्वतस्सतीचेन्न साध्या ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+that culminates in assuming many bodies.
+</details>
+
+<details><summary>मूलम्</summary>
+
+साप्यभिव्यक्ति स्वतस्सतीचेन्न साध्या ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+असतीचे रकान्यत्रवस्सती ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+We do not deny yogins or the Lord;
+</details>
+
+<details><summary>मूलम्</summary>
+
+असतीचे रकान्यत्रवस्सती ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अखतश्शशविषाणादे स्लाध्यत्वं नदृष्टमितिचेत् ? सतोया त्मनः किं दृष्टम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+they are established elsewhere and will be established in the Śārīraka.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अखतश्शशविषाणादे स्लाध्यत्वं नदृष्टमितिचेत् ? सतोया त्मनः किं दृष्टम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतः पूर्वमसत एवं मृदादिषु घटत्वपटत्वाद्यवस्थाविशेषस्य दण्डचक्रादिभि स्साध्यत्व दर्शनात , दृष्टेचानुपपत्त्पभावात् , अन्यथा स्वपचनविरोधादि दोषन संगात् , प्रागसता केपाश्चि व्यावस्थाविशेषाणां हेतुबशा स्पश्चात तेति दुष्परित्यजीयमर्थः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+But, by elimination, such an extraordinary power would have scripture alone as its pramāṇa.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतः पूर्वमसत एवं मृदादिषु घटत्वपटत्वाद्यवस्थाविशेषस्य दण्डचक्रादिभि स्साध्यत्व दर्शनात , दृष्टेचानुपपत्त्पभावात् , अन्यथा स्वपचनविरोधादि दोषन संगात् , प्रागसता केपाश्चि व्यावस्थाविशेषाणां हेतुबशा स्पश्चात तेति दुष्परित्यजीयमर्थः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सख्यवैशेषिकाभिहितो सदसत्कार्ययादा घारम्भणाधिकरणादिषु विस्तरेण निराकरिष्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If scripture is authoritative, why labor to undermine its authority by positing convention?
+</details>
+
+<details><summary>मूलम्</summary>
+
+सख्यवैशेषिकाभिहितो सदसत्कार्ययादा घारम्भणाधिकरणादिषु विस्तरेण निराकरिष्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अस्तु तभियंपरतः द्वयोरपि कारणगुणदोषान्वय व्यतिरेकानुविधान दर्शनात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If scripture is not authoritative, why posit an extraordinary power beyond perception and inference as the root of convention?
+</details>
+
+<details><summary>मूलम्</summary>
+
+अस्तु तभियंपरतः द्वयोरपि कारणगुणदोषान्वय व्यतिरेकानुविधान दर्शनात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाच प्रयोगः - विगीता प्रमा सम्यमिथ्यावबोध साधारण कारणा दति रिक्तसाहिताजायते, कार्यत्वेसति तद्विशेषत्वात् , अपमावत, यदि ज्ञानकारणादेव प्रमास्यात् अप्रमापि प्रमैव भवेदिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+A deeply theistic person who accepts Vedic authority and, on that basis, the Lord's supreme power may posit divine activity; then there is no dispute here about Vedic authority.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथाच प्रयोगः - विगीता प्रमा सम्यमिथ्यावबोध साधारण कारणा दति रिक्तसाहिताजायते, कार्यत्वेसति तद्विशेषत्वात् , अपमावत, यदि ज्ञानकारणादेव प्रमास्यात् अप्रमापि प्रमैव भवेदिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदप्यसत, कार्यत्व इति विशेषणं प्रयुञानेनेश्वरज्ञानस्य प्रमात्यमभ्युपगतम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+But convention remains rejected because it lacks proof and because proof exists for the contrary.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदप्यसत, कार्यत्व इति विशेषणं प्रयुञानेनेश्वरज्ञानस्य प्रमात्यमभ्युपगतम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तच तस्यस्वाभाविक, अन्यथा कथमममात्वं तस्यनस्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Sūtra 1.1.23 - liṅga-darśanāc ca "And because an indicatory mark is seen."
+</details>
+
+<details><summary>मूलम्</summary>
+
+तच तस्यस्वाभाविक, अन्यथा कथमममात्वं तस्यनस्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+दुष्टकारण प्रसूतत्वाभावादिति चेत् ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+There is also an indicatory sign of the eternality of speech.
+</details>
+
+<details><summary>मूलम्</summary>
+
+दुष्टकारण प्रसूतत्वाभावादिति चेत् ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तर्हि गुणवत्कारण प्रसूतत्वाभावा प्रमारव मपिनस्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+A text says, though for another purpose, words that imply the eternality of vāc.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तर्हि गुणवत्कारण प्रसूतत्वाभावा प्रमारव मपिनस्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उभयपरित्यागे - 'परस्परविरोधेहि नप्रकारान्तरस्थिति रितियायेन निस्स्वभावत्व प्रसंग इति चेत् ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This serves as a sign for absence of convention. The word vāc does not mean mere phonemes;
+</details>
+
+<details><summary>मूलम्</summary>
+
+उभयपरित्यागे - 'परस्परविरोधेहि नप्रकारान्तरस्थिति रितियायेन निस्स्वभावत्व प्रसंग इति चेत् ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तद्विरुद्धोभय परिग्रहे पा किस्वभावस्थात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+bare phoneme lists such as ka, ca, ṭa, ta, pa do not generate meaning,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तद्विरुद्धोभय परिग्रहे पा किस्वभावस्थात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+किं विशेषाभावे सत्यन्यतरस्वभाव पारग्रह शक्यः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and without the form of conveying meaning they would not be called speech in the relevant sense.
+</details>
+
+<details><summary>मूलम्</summary>
+
+किं विशेषाभावे सत्यन्यतरस्वभाव पारग्रह शक्यः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+धर्मिग्राहक त्तस्य नित्यस्य प्रमात्वेनैव सिद्धिरिति चेत् ?________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Therefore vāc refers to a word or sentence that produces cognition of meaning.
+</details>
+
+<details><summary>मूलम्</summary>
+
+धर्मिग्राहक त्तस्य नित्यस्य प्रमात्वेनैव सिद्धिरिति चेत् ?________________
 </details>
 
 </details>
@@ -3938,19 +8730,114 @@ If it refers to a word, the absence of convention is directly established. If it
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यल - ताव मात्राधीनत्वाभाव स्योभय सम्मतत्वा दप्रामाण्यम्बत कत्व स्पच स्वयापि निरासात् , तावत एवनिमित्तांतर सम्भेदेन विजातीया रम्भकत्वस्यानापि सिद्धिरिति । तत-निमित्तान्तरानिर्वचनादयुक्तम् । अमामाण्य निमित्ताभावो निमित्तमस्त्विति चन्नः कार्यान्तर हेत्व भावस्य कार्या स्तरेण हेतु तथाऽपेक्षणऽतिप्रसंगात् । व्यभिचारादर्शनात तुत्वाभ्युपगमेपि चोदनाजनितबुद्धौकारणदोषाभावपत्रेण प्रमात्वस्य दुस्त्यजत्वात ।कार णगुणनिरपेक्ष तत्प्रामाण्य समर्थनार्थोद्ययं संरंभः, दोपाभावोपि भावान्तरं भवतः, अभावाभावादभावान्तराणामपि विरोधिभावान्तरमात्रत्व स्वीका रादितिचत ? सत्य, तथापि कारणदोषाभावस्य कारणगुणेकरूपत्वायुक्त रवक्तृपिवदेदोषाभावस्सिद्धः। यथा कारणाभावदशापां कारणदोपाभावे कारणगुणस्याप्यभाचा गुणव्यतिरिक्त भावान्तरात्मा, नपुनः कारणदो पात्मा । श्रद्धयं चैतन्नित्यप्रमायामिति । चार्वाकादेः प्रकृतप्रयोगेकावा तैतिचत ? एव, विपक्षे बाधफाभावादिमयी ।
+यल - ताव मात्राधीनत्वाभाव स्योभय सम्मतत्वा दप्रामाण्यम्बत कत्व स्पच स्वयापि निरासात् , तावत एवनिमित्तांतर सम्भेदेन विजातीया रम्भकत्वस्यानापि सिद्धिरिति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-creator proceeds as before, speech is not conventional. In similar phonemes arranged in different sequences, linguistic learning is observed; the debate about eternal or non-eternal sound-tokens is fruitless. If words were conventional, the human origin of the Veda would follow, and so the rejection of convention is meaningful. Thus ends the sixth adhikaraṇa, on the eternality of words. The Adhikaraṇa on the Veda's Capacity to Convey Meaning Having rejected dependence on a person in the relation between words and meanings, the dependence of the sentence-aggregate on a person will later be rejected. Here, however, a further doubt is considered: even if words have natural power over their meanings, do they have the power to produce cognition of supersensible meanings different from what is seen in the world? Sūtra 1.1.24 - utpattau cāvacanāḥ syur arthasyātannimittatvāt "Even if the relation is original, they would not be revealers, because the object is not caused by that alone." The prima facie view is this. Even if the relation between word and meaning is original, established in the usage of elders, and the authority of word is generally established; even if in the Veda the knowledge of word and meaning arises and no direct contradiction is seen, the Vedic sentences cannot be authoritative for extraordinary objects. They are obstructed by a contrary pervasion. Though the inference to a bodiless creator may be faulty because all observed agents have bodies, still in the case of actions it is established from experience that the means-end relation occurs either directly or through a seen intermediary; therefore it is not
+creator proceeds as before, speech is not conventional. In similar phonemes arranged in different sequences, linguistic learning is observed; the debate about eternal or non-eternal sound-tokens is fruitless. If words were conventional, the human origin of the Veda would follow, and so the rejection of convention is meaningful.
 </details>
 
 <details><summary>मूलम्</summary>
 
-यल - ताव मात्राधीनत्वाभाव स्योभय सम्मतत्वा दप्रामाण्यम्बत कत्व स्पच स्वयापि निरासात् , तावत एवनिमित्तांतर सम्भेदेन विजातीया रम्भकत्वस्यानापि सिद्धिरिति । तत-निमित्तान्तरानिर्वचनादयुक्तम् । अमामाण्य निमित्ताभावो निमित्तमस्त्विति चन्नः कार्यान्तर हेत्व भावस्य कार्या स्तरेण हेतु तथाऽपेक्षणऽतिप्रसंगात् । व्यभिचारादर्शनात तुत्वाभ्युपगमेपि चोदनाजनितबुद्धौकारणदोषाभावपत्रेण प्रमात्वस्य दुस्त्यजत्वात ।कार णगुणनिरपेक्ष तत्प्रामाण्य समर्थनार्थोद्ययं संरंभः, दोपाभावोपि भावान्तरं भवतः, अभावाभावादभावान्तराणामपि विरोधिभावान्तरमात्रत्व स्वीका रादितिचत ? सत्य, तथापि कारणदोषाभावस्य कारणगुणेकरूपत्वायुक्त रवक्तृपिवदेदोषाभावस्सिद्धः। यथा कारणाभावदशापां कारणदोपाभावे कारणगुणस्याप्यभाचा गुणव्यतिरिक्त भावान्तरात्मा, नपुनः कारणदो पात्मा । श्रद्धयं चैतन्नित्यप्रमायामिति । चार्वाकादेः प्रकृतप्रयोगेकावा तैतिचत ? एव, विपक्षे बाधफाभावादिमयी ।
+यल - ताव मात्राधीनत्वाभाव स्योभय सम्मतत्वा दप्रामाण्यम्बत कत्व स्पच स्वयापि निरासात् , तावत एवनिमित्तांतर सम्भेदेन विजातीया रम्भकत्वस्यानापि सिद्धिरिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत-निमित्तान्तरानिर्वचनादयुक्तम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus ends the sixth adhikaraṇa, on the eternality of words.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत-निमित्तान्तरानिर्वचनादयुक्तम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अमामाण्य निमित्ताभावो निमित्तमस्त्विति चन्नः कार्यान्तर हेत्व भावस्य कार्या स्तरेण हेतु तथाऽपेक्षणऽतिप्रसंगात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The Adhikaraṇa on the Veda's Capacity to Convey Meaning Having rejected dependence on a person in the relation between words and meanings, the dependence of the sentence-aggregate on a person will later be rejected.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अमामाण्य निमित्ताभावो निमित्तमस्त्विति चन्नः कार्यान्तर हेत्व भावस्य कार्या स्तरेण हेतु तथाऽपेक्षणऽतिप्रसंगात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+व्यभिचारादर्शनात तुत्वाभ्युपगमेपि चोदनाजनितबुद्धौकारणदोषाभावपत्रेण प्रमात्वस्य दुस्त्यजत्वात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Here, however, a further doubt is considered: even if words have natural power over their meanings, do they have the power to produce cognition of supersensible meanings different from what is seen in the world?
+</details>
+
+<details><summary>मूलम्</summary>
+
+व्यभिचारादर्शनात तुत्वाभ्युपगमेपि चोदनाजनितबुद्धौकारणदोषाभावपत्रेण प्रमात्वस्य दुस्त्यजत्वात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कार णगुणनिरपेक्ष तत्प्रामाण्य समर्थनार्थोद्ययं संरंभः, दोपाभावोपि भावान्तरं भवतः, अभावाभावादभावान्तराणामपि विरोधिभावान्तरमात्रत्व स्वीका रादितिचत ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Sūtra 1.1.24 - utpattau cāvacanāḥ syur arthasyātannimittatvāt "Even if the relation is original, they would not be revealers, because the object is not caused by that alone." The prima facie view is this.
+</details>
+
+<details><summary>मूलम्</summary>
+
+कार णगुणनिरपेक्ष तत्प्रामाण्य समर्थनार्थोद्ययं संरंभः, दोपाभावोपि भावान्तरं भवतः, अभावाभावादभावान्तराणामपि विरोधिभावान्तरमात्रत्व स्वीका रादितिचत ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सत्य, तथापि कारणदोषाभावस्य कारणगुणेकरूपत्वायुक्त रवक्तृपिवदेदोषाभावस्सिद्धः। यथा कारणाभावदशापां कारणदोपाभावे कारणगुणस्याप्यभाचा गुणव्यतिरिक्त भावान्तरात्मा, नपुनः कारणदो पात्मा । श्रद्धयं चैतन्नित्यप्रमायामिति । चार्वाकादेः प्रकृतप्रयोगेकावा तैतिचत ? एव, विपक्षे बाधफाभावादिमयी ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Even if the relation between word and meaning is original, established in the usage of elders, and the authority of word is generally established; even if in the Veda the knowledge of word and meaning arises and no direct contradiction is seen, the Vedic sentences cannot be authoritative for extraordinary objects. They are obstructed by a contrary pervasion. Though the inference to a bodiless creator may be faulty because all observed agents have bodies, still in the case of actions it is established from experience that the means-end relation occurs either directly or through a seen intermediary; therefore it is not
+</details>
+
+<details><summary>मूलम्</summary>
+
+सत्य, तथापि कारणदोषाभावस्य कारणगुणेकरूपत्वायुक्त रवक्तृपिवदेदोषाभावस्सिद्धः। यथा कारणाभावदशापां कारणदोपाभावे कारणगुणस्याप्यभाचा गुणव्यतिरिक्त भावान्तरात्मा, नपुनः कारणदो पात्मा । श्रद्धयं चैतन्नित्यप्रमायामिति । चार्वाकादेः प्रकृतप्रयोगेकावा तैतिचत ? एव, विपक्षे बाधफाभावादिमयी ।
 </details>
 
 </details>
@@ -3995,19 +8882,95 @@ A sentence does not establish that a certain hare has horns, or that a certain p
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ननु स्वर्गयागादि साध्यसाधनभावपमा ननित्या जन्यत्वात , अतस्तत्र दोषनिराकरणाय गुणापेक्षेतिचेन्न:- अवक्तृकत्वेनैव वक्तृदो पनि वृत्तेः, तदतिरिक्तस्य गुणनिराकरणीयस्य दोषस्यात्रा सम्भवात् । अवक्तृकरवस्यच वक्ष्यमाणावात । ईश्वरस्येव जीवानामपि नित्यं ज्ञानं स्वतश्च सविषयं प्रमात्मकंच , तत्त त्कर्मादिदोषवशात संकुचित विषयं, संशपविपर्यया यवस्थायोगिच भवति, सर्वत्र दोषनिवृत्तौतु स्वाभाविकेन सर्वविषयप्रमावेनावतिष्ठत इत्योपनिषदोयं घण्टापथः । अतोन्यथा सिद्धान्वयव्यतिरेकाणां गुणानां न प्रामाण्यप्रति कारणत्वं । यथा पाकजावयविनि :रसस्योत्पत्तावन्वयव्यतिरेकवतोप्यवयवरूपस्याका रणत्वं युप्माभिरेवोक्तमिति ।
+ननु स्वर्गयागादि साध्यसाधनभावपमा ननित्या जन्यत्वात , अतस्तत्र दोषनिराकरणाय गुणापेक्षेतिचेन्न:- अवक्तृकत्वेनैव वक्तृदो पनि वृत्तेः, तदतिरिक्तस्य गुणनिराकरणीयस्य दोषस्यात्रा सम्भवात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-recitation together of words belonging to that object is for the sake of action, because the sentence-meaning has that as its cause." The answer is this. The words that are present in the relevant object, whose status as meaningful is already obtained because convention is impossible, are recited together for the sake of action - action that is the means to the supersensible good included in the four human ends. The combined recitation is for the very purpose of enjoining the action with its auxiliaries. Vedic words, when uttered, are apprehended as teaching action that is a means to supersensible good. The distinctive sentence-meaning is caused by the words themselves and does not require reflection on a worldly universal concomitance. If one says that without such reflection no meaning arises from a sentence, that is false.
+recitation together of words belonging to that object is for the sake of action, because the sentence-meaning has that as its cause." The answer is this.
 </details>
 
 <details><summary>मूलम्</summary>
 
-ननु स्वर्गयागादि साध्यसाधनभावपमा ननित्या जन्यत्वात , अतस्तत्र दोषनिराकरणाय गुणापेक्षेतिचेन्न:- अवक्तृकत्वेनैव वक्तृदो पनि वृत्तेः, तदतिरिक्तस्य गुणनिराकरणीयस्य दोषस्यात्रा सम्भवात् । अवक्तृकरवस्यच वक्ष्यमाणावात । ईश्वरस्येव जीवानामपि नित्यं ज्ञानं स्वतश्च सविषयं प्रमात्मकंच , तत्त त्कर्मादिदोषवशात संकुचित विषयं, संशपविपर्यया यवस्थायोगिच भवति, सर्वत्र दोषनिवृत्तौतु स्वाभाविकेन सर्वविषयप्रमावेनावतिष्ठत इत्योपनिषदोयं घण्टापथः । अतोन्यथा सिद्धान्वयव्यतिरेकाणां गुणानां न प्रामाण्यप्रति कारणत्वं । यथा पाकजावयविनि :रसस्योत्पत्तावन्वयव्यतिरेकवतोप्यवयवरूपस्याका रणत्वं युप्माभिरेवोक्तमिति ।
+ननु स्वर्गयागादि साध्यसाधनभावपमा ननित्या जन्यत्वात , अतस्तत्र दोषनिराकरणाय गुणापेक्षेतिचेन्न:- अवक्तृकत्वेनैव वक्तृदो पनि वृत्तेः, तदतिरिक्तस्य गुणनिराकरणीयस्य दोषस्यात्रा सम्भवात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अवक्तृकरवस्यच वक्ष्यमाणावात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The words that are present in the relevant object, whose status
+</details>
+
+<details><summary>मूलम्</summary>
+
+अवक्तृकरवस्यच वक्ष्यमाणावात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ईश्वरस्येव जीवानामपि नित्यं ज्ञानं स्वतश्च सविषयं प्रमात्मकंच , तत्त त्कर्मादिदोषवशात संकुचित विषयं, संशपविपर्यया यवस्थायोगिच भवति, सर्वत्र दोषनिवृत्तौतु स्वाभाविकेन सर्वविषयप्रमावेनावतिष्ठत इत्योपनिषदोयं घण्टापथः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+as meaningful is already obtained because convention is impossible, are recited together for the sake of action - action that is the means to the supersensible good included in the four human ends. The combined recitation is for the very purpose of enjoining the action with its auxiliaries. Vedic words, when uttered, are apprehended as teaching action that is a means to supersensible good.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ईश्वरस्येव जीवानामपि नित्यं ज्ञानं स्वतश्च सविषयं प्रमात्मकंच , तत्त त्कर्मादिदोषवशात संकुचित विषयं, संशपविपर्यया यवस्थायोगिच भवति, सर्वत्र दोषनिवृत्तौतु स्वाभाविकेन सर्वविषयप्रमावेनावतिष्ठत इत्योपनिषदोयं घण्टापथः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतोन्यथा सिद्धान्वयव्यतिरेकाणां गुणानां न प्रामाण्यप्रति कारणत्वं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The distinctive sentence-meaning is caused by the words themselves and does not require reflection on a worldly universal concomitance.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतोन्यथा सिद्धान्वयव्यतिरेकाणां गुणानां न प्रामाण्यप्रति कारणत्वं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथा पाकजावयविनि :रसस्योत्पत्तावन्वयव्यतिरेकवतोप्यवयवरूपस्याका रणत्वं युप्माभिरेवोक्तमिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If one says that without such reflection no meaning arises from a sentence, that is false.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यथा पाकजावयविनि :रसस्योत्पत्तावन्वयव्यतिरेकवतोप्यवयवरूपस्याका रणत्वं युप्माभिरेवोक्तमिति ।
 </details>
 
 </details>
@@ -4033,19 +8996,240 @@ A cognition arises even from the sentence about hare-horns; otherwise the oppone
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सेश्वरमीमांसा । अतएभाप्रामाण्यं स्वतइति पक्षोपि निरस्तः । अवस्तुस्वादनामा पये नहेतुसाध्यमिति स्वाभाविकत्वमितिचेन्न- भवस्तुस्वमिति किम भावत्व मभिप्रेतं, उततुच्छत्वं ? नाद्यः, प्रध्व से यभिचारात् । भद्दे तुकविनाशस्यच तपादे परिहरिष्यमाणत्वात । नद्वितीयः, अखिद्धः । मामामाण्यमप्रमाणेतुच्छं, अपितु प्रामाण्यं । यनिष्ठाभाव प्रतियोगी य स्ससत्र तुच्छइति तत्वं । निरुपाधिनिषेधश्च तत्रैवपरिहरिष्यते । बेदा तुत्पनेच ज्ञानेनिश्चयात्मकेच दृश्यमाने विपर्ययत्व साधनार्थहि स्वतामा माण्यं सिसाधयिषसि । नच विर्ययत्वं [ में ] वस्तु, अयथार्थप्रका शनिरूपितत्वातस्य । नच यथावत्प्रकाशनाभावो विपर्ययत्वं, घटादिषु तरप्रयोगाभावात , घटज्ञानस्यच पटप्रतिविपर्ययत्वा पाताच्च । अतो विपर्ययत्वसंशयत्ययो भवत्वेना हेतुसाध्यत्वं स्वापि वक्तुंन शक्यं, ज्ञानोत्पादनशक्त्यभावस्तु तदर्दशनादेव निरस्त इति । तस्याहत खाध्य स्वेपि नावविरोधः, “ तस्यज्ञानमुपदेश" इतिह्यक्तं । किंच संविदा स्वात्माकारे स्वाभाविक प्रमात्वं तैरेवाभ्युपगम्यते, नहि त दधिपति सहकार्यालम्बनादि कारणगुणेन जन्यते तदोषेण चापोद्यतइतिम्रयते । अतएवापवर्गदशायां स्वात्ममात्राभास शुद्धसंविल्सन्तानानुवृत्तिरिष्यने । समनन्तरप्रत्ययगुणा तसिद्धिरितिचेन्न:- स्वरूपातिरिक्तगुणानभ्युपग मात । स्परूपस्यच कारणमावत्वात् । उक्तश्च चाहोरेव - " अनु पप्लवभूतार्थ स्वभावस्यविपर्ययैः । नबाधोयत्नवत्वेप बुद्धेस्तस्पक्षपा तत " इति । अतोऽप्रामाण्यं स्वतइतिनतैरभ्युपगन्तुं शक्यं । अतः पक्षान्तरासम्भवात्परिशेषात्रामाण्यं स्वतइति सिद्धयति ।
+सेश्वरमीमांसा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-established because of a contrary pervasion, as in "sprinkle with fire," the answer is that in such cases perception itself contradicts the meaning. Where there is direct contradiction by perception or direct impossibility such as identity and difference being both affirmed in the same respect, the statement is not a pramāṇa. But where the sentence concerns an object with a special nature not otherwise contradicted, and the cognition arises from words, inference does not defeat it; rather, the inference is an appearance defeated by āgama. Therefore Vedic words do reveal supersensible dharma. Sūtra 1.1.26 - loke sanniyamāt prayoga-sannikarṣaḥ syāt "In ordinary life, because there is restriction, verbal usage is connected with proximate objects." The comparison with hare-horns is answered. In ordinary usage there is a restriction: words are used while excluding unreal objects such as hare-horns. This is because ordinary usage is rooted in contact with things known through perception and other pramāṇas. No one has seen a real hare-horn, and so an ordinary sentence about it is not a reliable use.
+established because of a contrary pervasion,
 </details>
 
 <details><summary>मूलम्</summary>
 
-सेश्वरमीमांसा । अतएभाप्रामाण्यं स्वतइति पक्षोपि निरस्तः । अवस्तुस्वादनामा पये नहेतुसाध्यमिति स्वाभाविकत्वमितिचेन्न- भवस्तुस्वमिति किम भावत्व मभिप्रेतं, उततुच्छत्वं ? नाद्यः, प्रध्व से यभिचारात् । भद्दे तुकविनाशस्यच तपादे परिहरिष्यमाणत्वात । नद्वितीयः, अखिद्धः । मामामाण्यमप्रमाणेतुच्छं, अपितु प्रामाण्यं । यनिष्ठाभाव प्रतियोगी य स्ससत्र तुच्छइति तत्वं । निरुपाधिनिषेधश्च तत्रैवपरिहरिष्यते । बेदा तुत्पनेच ज्ञानेनिश्चयात्मकेच दृश्यमाने विपर्ययत्व साधनार्थहि स्वतामा माण्यं सिसाधयिषसि । नच विर्ययत्वं [ में ] वस्तु, अयथार्थप्रका शनिरूपितत्वातस्य । नच यथावत्प्रकाशनाभावो विपर्ययत्वं, घटादिषु तरप्रयोगाभावात , घटज्ञानस्यच पटप्रतिविपर्ययत्वा पाताच्च । अतो विपर्ययत्वसंशयत्ययो भवत्वेना हेतुसाध्यत्वं स्वापि वक्तुंन शक्यं, ज्ञानोत्पादनशक्त्यभावस्तु तदर्दशनादेव निरस्त इति । तस्याहत खाध्य स्वेपि नावविरोधः, “ तस्यज्ञानमुपदेश" इतिह्यक्तं । किंच संविदा स्वात्माकारे स्वाभाविक प्रमात्वं तैरेवाभ्युपगम्यते, नहि त दधिपति सहकार्यालम्बनादि कारणगुणेन जन्यते तदोषेण चापोद्यतइतिम्रयते । अतएवापवर्गदशायां स्वात्ममात्राभास शुद्धसंविल्सन्तानानुवृत्तिरिष्यने । समनन्तरप्रत्ययगुणा तसिद्धिरितिचेन्न:- स्वरूपातिरिक्तगुणानभ्युपग मात । स्परूपस्यच कारणमावत्वात् । उक्तश्च चाहोरेव - " अनु पप्लवभूतार्थ स्वभावस्यविपर्ययैः । नबाधोयत्नवत्वेप बुद्धेस्तस्पक्षपा तत " इति । अतोऽप्रामाण्यं स्वतइतिनतैरभ्युपगन्तुं शक्यं । अतः पक्षान्तरासम्भवात्परिशेषात्रामाण्यं स्वतइति सिद्धयति ।
+सेश्वरमीमांसा ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतएभाप्रामाण्यं स्वतइति पक्षोपि निरस्तः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+as in "sprinkle with fire," the answer is
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतएभाप्रामाण्यं स्वतइति पक्षोपि निरस्तः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अवस्तुस्वादनामा पये नहेतुसाध्यमिति स्वाभाविकत्वमितिचेन्न- भवस्तुस्वमिति किम भावत्व मभिप्रेतं, उततुच्छत्वं ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+that in such cases perception itself contradicts the meaning.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अवस्तुस्वादनामा पये नहेतुसाध्यमिति स्वाभाविकत्वमितिचेन्न- भवस्तुस्वमिति किम भावत्व मभिप्रेतं, उततुच्छत्वं ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नाद्यः, प्रध्व से यभिचारात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Where there is direct contradiction by perception
+</details>
+
+<details><summary>मूलम्</summary>
+
+नाद्यः, प्रध्व से यभिचारात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भद्दे तुकविनाशस्यच तपादे परिहरिष्यमाणत्वात । नद्वितीयः, अखिद्धः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+or direct impossibility such as identity
+</details>
+
+<details><summary>मूलम्</summary>
+
+भद्दे तुकविनाशस्यच तपादे परिहरिष्यमाणत्वात । नद्वितीयः, अखिद्धः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मामामाण्यमप्रमाणेतुच्छं, अपितु प्रामाण्यं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and difference being both affirmed in the same respect, the statement is not a pramāṇa.
+</details>
+
+<details><summary>मूलम्</summary>
+
+मामामाण्यमप्रमाणेतुच्छं, अपितु प्रामाण्यं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यनिष्ठाभाव प्रतियोगी य स्ससत्र तुच्छइति तत्वं ।  
+निरुपाधिनिषेधश्च तत्रैवपरिहरिष्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+But where the sentence concerns an object with a special nature not otherwise contradicted, and the cognition arises from words, inference does not defeat it;
+</details>
+
+<details><summary>मूलम्</summary>
+
+यनिष्ठाभाव प्रतियोगी य स्ससत्र तुच्छइति तत्वं ।  
+निरुपाधिनिषेधश्च तत्रैवपरिहरिष्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+बेदा तुत्पनेच ज्ञानेनिश्चयात्मकेच दृश्यमाने विपर्ययत्व साधनार्थहि स्वतामा माण्यं सिसाधयिषसि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+rather, the inference is an appearance defeated by āgama.
+</details>
+
+<details><summary>मूलम्</summary>
+
+बेदा तुत्पनेच ज्ञानेनिश्चयात्मकेच दृश्यमाने विपर्ययत्व साधनार्थहि स्वतामा माण्यं सिसाधयिषसि ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच विर्ययत्वं [ में ] वस्तु, अयथार्थप्रका शनिरूपितत्वातस्य ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Therefore Vedic words do reveal supersensible dharma.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नच विर्ययत्वं [ में ] वस्तु, अयथार्थप्रका शनिरूपितत्वातस्य ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच यथावत्प्रकाशनाभावो विपर्ययत्वं, घटादिषु तरप्रयोगाभावात , घटज्ञानस्यच पटप्रतिविपर्ययत्वा पाताच्च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Sūtra 1.1.26 - loke sanniyamāt prayoga-sannikarṣaḥ syāt "In ordinary life, because there is restriction, verbal usage is connected with proximate objects."
+</details>
+
+<details><summary>मूलम्</summary>
+
+नच यथावत्प्रकाशनाभावो विपर्ययत्वं, घटादिषु तरप्रयोगाभावात , घटज्ञानस्यच पटप्रतिविपर्ययत्वा पाताच्च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो विपर्ययत्वसंशयत्ययो भवत्वेना हेतुसाध्यत्वं स्वापि वक्तुंन शक्यं, ज्ञानोत्पादनशक्त्यभावस्तु तदर्दशनादेव निरस्त इति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The comparison with hare-horns is answered. In ordinary usage there is a restriction: words are used while excluding unreal objects such as hare-horns.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो विपर्ययत्वसंशयत्ययो भवत्वेना हेतुसाध्यत्वं स्वापि वक्तुंन शक्यं, ज्ञानोत्पादनशक्त्यभावस्तु तदर्दशनादेव निरस्त इति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्याहत खाध्य स्वेपि नावविरोधः, “ तस्यज्ञानमुपदेश" इतिह्यक्तं । किंच संविदा स्वात्माकारे स्वाभाविक प्रमात्वं तैरेवाभ्युपगम्यते, नहि त दधिपति सहकार्यालम्बनादि कारणगुणेन जन्यते तदोषेण चापोद्यतइतिम्रयते । अतएवापवर्गदशायां स्वात्ममात्राभास शुद्धसंविल्सन्तानानुवृत्तिरिष्यने । समनन्तरप्रत्ययगुणा तसिद्धिरितिचेन्न:- स्वरूपातिरिक्तगुणानभ्युपग मात । स्परूपस्यच कारणमावत्वात् । उक्तश्च चाहोरेव - " अनु पप्लवभूतार्थ स्वभावस्यविपर्ययैः ।
+
+नबाधोयत्नवत्वेप बुद्धेस्तस्पक्षपा तत " इति ।
+
+अतोऽप्रामाण्यं स्वतइतिनतैरभ्युपगन्तुं शक्यं ।  
+अतः पक्षान्तरासम्भवात्परिशेषात्रामाण्यं स्वतइति सिद्धयति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This is because ordinary usage is rooted in contact with things known through perception and other pramāṇas. No one has seen a real hare-horn, and so an ordinary sentence about it is not a reliable use.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्याहत खाध्य स्वेपि नावविरोधः, “ तस्यज्ञानमुपदेश" इतिह्यक्तं । किंच संविदा स्वात्माकारे स्वाभाविक प्रमात्वं तैरेवाभ्युपगम्यते, नहि त दधिपति सहकार्यालम्बनादि कारणगुणेन जन्यते तदोषेण चापोद्यतइतिम्रयते । अतएवापवर्गदशायां स्वात्ममात्राभास शुद्धसंविल्सन्तानानुवृत्तिरिष्यने । समनन्तरप्रत्ययगुणा तसिद्धिरितिचेन्न:- स्वरूपातिरिक्तगुणानभ्युपग मात । स्परूपस्यच कारणमावत्वात् । उक्तश्च चाहोरेव - " अनु पप्लवभूतार्थ स्वभावस्यविपर्ययैः ।
+
+नबाधोयत्नवत्वेप बुद्धेस्तस्पक्षपा तत " इति ।
+
+अतोऽप्रामाण्यं स्वतइतिनतैरभ्युपगन्तुं शक्यं ।  
+अतः पक्षान्तरासम्भवात्परिशेषात्रामाण्यं स्वतइति सिद्धयति ।
 </details>
 
 </details>
@@ -4109,38 +9293,270 @@ Others treat the section as a broad theory of sentence meaning, but the present 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्त प्रामाण्यज्ञप्ती संवादाद्यपेक्षति । तदसत, तथाहि-प्रामाज्यनिश्चये संवादादिविकं किं सर्वत्रापेक्षितं, उत्त नियमेनान्यतमत् ? नायः, अलम्भवात् । नहि मामायनिश्चये संवादस्य सार्वभौमत्वं , स्वात्ममात्र साक्षिकसुखादौ तदसम्भवात् । संवादज्ञानेषु संवादान्तरापेक्षया नवस्थानाच्च । नच परस्परसंवाददाश्चासः, टुक्तिकारजतधारावाहिकबुद्ध्यादा वयावासप्रसंगात् । चोदनावाक्येच बहुशः पठ्यमाने जायमानानां वाहीनां संविदा मिथ संवादस्य सुलभत्वात् । कारणान्तरजनितसंवित्संवादस्तु न गन्धादी सुखादीच शक्यः । पुरुषान्तरधीसंवाद चोदनास्वपि सिद्धः । एवं कारणगु गज्ञान व्याप्त चिरज्ञानस्य नित्यरूप प्रमावनिश्चये, कारणगुणज्ञाने तद्धती कारणस्य निपताज्ञानार्थाने, निदोपताज्ञानमावणा प्रामाण्पशंकानवकाशेन प्रत ते
+यत्त प्रामाण्यज्ञप्ती संवादाद्यपेक्षति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-itself is learned here there is mutual dependence. Thus the prima facie and conclusion stand as we have stated them. The verse summary says: once word has been established as a pramāṇa for objects beyond the world, the suspicion that it cannot be so is raised and the authority of śruti is established. This general reasoning is established here for the authority of the whole Veda; in the Śārīraka some of it will be refined again. What requires the extended logical treatise cannot be indicated fully here, and the suspicion from a different word-group is very slight. Therefore the inquiry should be understood as stated. Thus ends the seventh adhikaraṇa, on the Veda's capacity to convey meaning.
+itself is learned here there is mutual dependence.
 </details>
 
 <details><summary>मूलम्</summary>
 
-यत्त प्रामाण्यज्ञप्ती संवादाद्यपेक्षति । तदसत, तथाहि-प्रामाज्यनिश्चये संवादादिविकं किं सर्वत्रापेक्षितं, उत्त नियमेनान्यतमत् ? नायः, अलम्भवात् । नहि मामायनिश्चये संवादस्य सार्वभौमत्वं , स्वात्ममात्र साक्षिकसुखादौ तदसम्भवात् । संवादज्ञानेषु संवादान्तरापेक्षया नवस्थानाच्च । नच परस्परसंवाददाश्चासः, टुक्तिकारजतधारावाहिकबुद्ध्यादा वयावासप्रसंगात् । चोदनावाक्येच बहुशः पठ्यमाने जायमानानां वाहीनां संविदा मिथ संवादस्य सुलभत्वात् । कारणान्तरजनितसंवित्संवादस्तु न गन्धादी सुखादीच शक्यः । पुरुषान्तरधीसंवाद चोदनास्वपि सिद्धः । एवं कारणगु गज्ञान व्याप्त चिरज्ञानस्य नित्यरूप प्रमावनिश्चये, कारणगुणज्ञाने तद्धती कारणस्य निपताज्ञानार्थाने, निदोपताज्ञानमावणा प्रामाण्पशंकानवकाशेन प्रत ते
+यत्त प्रामाण्यज्ञप्ती संवादाद्यपेक्षति ।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-थायसिद्धी किं गुणै विदितै रन्यत्कार्यम् । अत्रच कारणस्य वेदस्य वक्तृदोषासम्भव उक्तः । अर्थक्रियाच न व्याप्ता, अशक्या थक्रियेच्वनादरपदेषु व प्रतीतेचु पुरुषप्रवृत्त्यभावेन तन्मूलाक्रिया भावात् । अर्थक्रियाज्ञानस्य वा प्रामाण्यनिश्चयार्थार्थक्रियाज्ञानान्तरा पेक्षासंगात् । क्वचि रस्वतः प्रमाणत्वे सर्वत्राप्युपगन्तव्यत्वाव । अविदिताप्रामाण्यन चा ऽभिमतसिद्धा प्रकृताप चौदनाध्यामाण्यज्ञापकाभावमात्रेणा भिमतसिद्धेः । सतत एव नापि द्वितीयः, कारणदेषबाधकमाययाभावमात्रेणा प्रामाण्यनिराकरणे तेवन्यतमस्याप्पनपक्षणात् ।
+तदसत, तथाहि-प्रामाज्यनिश्चये संवादादिविकं किं सर्वत्रापेक्षितं, उत्त नियमेनान्यतमत् ? नायः, अलम्भवात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-The Adhikaraṇa on the Authorlessness of the Veda Having shown the natural power of words with respect to their meanings, and having removed the suspicion that this makes the Veda human at the level of words, the capacity of word-groups to generate cognition of supersensible meanings has been established. Now the suspicion of human authorship at the level of sentences is rejected. Sūtra 1.1.27 - vedāṃś caike sannikarṣe puruṣākhyā "Some say that the Vedas too are connected with persons, because of personal designations." The question is whether Vedic sentences are humanly authored or not. The issue is whether special designations such as Kāṭhaka are necessarily based on authorship or whether they are otherwise explicable. The prima facie view is this.
+Thus the prima facie and conclusion stand as we have stated them.
 </details>
 
 <details><summary>मूलम्</summary>
 
-थायसिद्धी किं गुणै विदितै रन्यत्कार्यम् । अत्रच कारणस्य वेदस्य वक्तृदोषासम्भव उक्तः । अर्थक्रियाच न व्याप्ता, अशक्या थक्रियेच्वनादरपदेषु व प्रतीतेचु पुरुषप्रवृत्त्यभावेन तन्मूलाक्रिया भावात् । अर्थक्रियाज्ञानस्य वा प्रामाण्यनिश्चयार्थार्थक्रियाज्ञानान्तरा पेक्षासंगात् । क्वचि रस्वतः प्रमाणत्वे सर्वत्राप्युपगन्तव्यत्वाव । अविदिताप्रामाण्यन चा ऽभिमतसिद्धा प्रकृताप चौदनाध्यामाण्यज्ञापकाभावमात्रेणा भिमतसिद्धेः । सतत एव नापि द्वितीयः, कारणदेषबाधकमाययाभावमात्रेणा प्रामाण्यनिराकरणे तेवन्यतमस्याप्पनपक्षणात् ।
+तदसत, तथाहि-प्रामाज्यनिश्चये संवादादिविकं किं सर्वत्रापेक्षितं, उत्त नियमेनान्यतमत् ? नायः, अलम्भवात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नहि मामायनिश्चये संवादस्य सार्वभौमत्वं , स्वात्ममात्र साक्षिकसुखादौ तदसम्भवात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The verse summary says: once word has been established as a pramāṇa for objects beyond the world,
+</details>
+
+<details><summary>मूलम्</summary>
+
+नहि मामायनिश्चये संवादस्य सार्वभौमत्वं , स्वात्ममात्र साक्षिकसुखादौ तदसम्भवात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+संवादज्ञानेषु संवादान्तरापेक्षया नवस्थानाच्च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the suspicion that it cannot be so is raised and the authority of śruti is established.
+</details>
+
+<details><summary>मूलम्</summary>
+
+संवादज्ञानेषु संवादान्तरापेक्षया नवस्थानाच्च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच परस्परसंवाददाश्चासः, टुक्तिकारजतधारावाहिकबुद्ध्यादा वयावासप्रसंगात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This general reasoning is established here for the authority of the whole Veda; in the Śārīraka some of it will be refined again.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नच परस्परसंवाददाश्चासः, टुक्तिकारजतधारावाहिकबुद्ध्यादा वयावासप्रसंगात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+चोदनावाक्येच बहुशः पठ्यमाने जायमानानां वाहीनां संविदा मिथ संवादस्य सुलभत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+What requires the extended logical treatise cannot be indicated fully here, and the suspicion from a different word-group is very slight.
+</details>
+
+<details><summary>मूलम्</summary>
+
+चोदनावाक्येच बहुशः पठ्यमाने जायमानानां वाहीनां संविदा मिथ संवादस्य सुलभत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कारणान्तरजनितसंवित्संवादस्तु न गन्धादी सुखादीच शक्यः ।  
+पुरुषान्तरधीसंवाद चोदनास्वपि सिद्धः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Therefore the inquiry should be understood as stated.
+</details>
+
+<details><summary>मूलम्</summary>
+
+कारणान्तरजनितसंवित्संवादस्तु न गन्धादी सुखादीच शक्यः ।  
+पुरुषान्तरधीसंवाद चोदनास्वपि सिद्धः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं कारणगु गज्ञान व्याप्त चिरज्ञानस्य नित्यरूप प्रमावनिश्चये, कारणगुणज्ञाने तद्धती कारणस्य निपताज्ञानार्थाने, निदोपताज्ञानमावणा प्रामाण्पशंकानवकाशेन प्रत ते
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus ends the seventh adhikaraṇa, on the Veda's capacity to convey meaning.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं कारणगु गज्ञान व्याप्त चिरज्ञानस्य नित्यरूप प्रमावनिश्चये, कारणगुणज्ञाने तद्धती कारणस्य निपताज्ञानार्थाने, निदोपताज्ञानमावणा प्रामाण्पशंकानवकाशेन प्रत ते
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+थायसिद्धी किं गुणै विदितै रन्यत्कार्यम् ।  
+अत्रच कारणस्य वेदस्य वक्तृदोषासम्भव उक्तः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The Adhikaraṇa on the Authorlessness of the Veda Having shown the natural power of words with respect to their meanings, and having removed the suspicion that this makes the Veda human at the level of words,
+</details>
+
+<details><summary>मूलम्</summary>
+
+थायसिद्धी किं गुणै विदितै रन्यत्कार्यम् ।  
+अत्रच कारणस्य वेदस्य वक्तृदोषासम्भव उक्तः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अर्थक्रियाच न व्याप्ता, अशक्या थक्रियेच्वनादरपदेषु व प्रतीतेचु पुरुषप्रवृत्त्यभावेन तन्मूलाक्रिया भावात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+the capacity of word-groups to generate cognition of supersensible meanings has been established. Now the suspicion of human authorship at the level of sentences is rejected. Sūtra 1.1.27 - vedāṃś caike sannikarṣe puruṣākhyā
+</details>
+
+<details><summary>मूलम्</summary>
+
+अर्थक्रियाच न व्याप्ता, अशक्या थक्रियेच्वनादरपदेषु व प्रतीतेचु पुरुषप्रवृत्त्यभावेन तन्मूलाक्रिया भावात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अर्थक्रियाज्ञानस्य वा प्रामाण्यनिश्चयार्थार्थक्रियाज्ञानान्तरा पेक्षासंगात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"Some say that the Vedas too are connected with persons, because of personal designations."
+</details>
+
+<details><summary>मूलम्</summary>
+
+अर्थक्रियाज्ञानस्य वा प्रामाण्यनिश्चयार्थार्थक्रियाज्ञानान्तरा पेक्षासंगात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क्वचि रस्वतः प्रमाणत्वे सर्वत्राप्युपगन्तव्यत्वाव ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The question is whether Vedic sentences are humanly authored or not.
+</details>
+
+<details><summary>मूलम्</summary>
+
+क्वचि रस्वतः प्रमाणत्वे सर्वत्राप्युपगन्तव्यत्वाव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अविदिताप्रामाण्यन चा ऽभिमतसिद्धा प्रकृताप चौदनाध्यामाण्यज्ञापकाभावमात्रेणा भिमतसिद्धेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The issue is whether special designations such as Kāṭhaka are necessarily based on authorship or whether they are otherwise explicable.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अविदिताप्रामाण्यन चा ऽभिमतसिद्धा प्रकृताप चौदनाध्यामाण्यज्ञापकाभावमात्रेणा भिमतसिद्धेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सतत एव नापि द्वितीयः, कारणदेषबाधकमाययाभावमात्रेणा प्रामाण्यनिराकरणे तेवन्यतमस्याप्पनपक्षणात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The prima facie view is this.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सतत एव नापि द्वितीयः, कारणदेषबाधकमाययाभावमात्रेणा प्रामाण्यनिराकरणे तेवन्यतमस्याप्पनपक्षणात् ।
 </details>
 
 </details>
@@ -4299,19 +9715,133 @@ The opponent wants to prove construction by an independent human intellect, and 
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-किंच - चित्रा ताव ब्रक्षणमात्रभाविन्धका क्रिया, किंतु सांगत धानकर्म क्षणनिचयात्मिका क्रिया । क्षणानांच क्रमेणचोदितानां नयोगपर्ध । तस्माददृष्टद्धारं मन्तरेण [योगपद्यंनसम्भवति । नच क्रियायां क्षणेक्षणे पश्चादिक्रमेणो त्पाद्यते । अपि तर्हिस्वापभोगार्थ । स चोपभोगश्चिरकालः । अतो याव दुत्पन्नकालं । नच क्रिया समुदा. थानन्तरं चावयच रचनादि दृष्टकारण मन्तरेण ] न पश्वायत्पत्ति सम्भवः । नच पश्चादे रुत्पत्तिमाचं फल मभिसन्धायोपाय उपदिश्यते, अपि तर्हिस्वोष भोगार्थ । सचोपगंग श्चिरकालतः । भतो याव दुपभोगकालं स्थास्नुना राजप्रीत्यादि चक्रियातिरिक्तेन केनचिद्भवितव्यमिति शास्त्रार्थ श्रवणवेलाया मेवानुष्ठाताध्यवस्पति । नचात्र किंचिद्वारं कल्पनीयं, द्वारस्यदेवताप्रीत्यादे शब्देनैवोप स्थापितत्वात् । तथाच शारीरके वक्ष्यते - फलमत उपपत्तेः " " श्रुतत्वाच्चे" ति ।________________
+किंच - चित्रा ताव ब्रक्षणमात्रभाविन्धका क्रिया, किंतु सांगत धानकर्म क्षणनिचयात्मिका क्रिया ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-If one wants to infer an author from acceptance while denying the Veda's authority, how does that prove invalidity? To one who thinks many people would not accept the Veda without a trustworthy author, we reply: if the beginningless Veda itself removes suspicion of speaker-defect, acceptance follows from that. What need is there for an imagined author? A cognition does arise from Vedic command. It is not a mere doubt. It is not contradicted by perception and the like. Only suspicion of causal defect needs removal. If there is no speaker, then speaker-defects do not exist. Just as, because there is no producing cause, the Lord's unconditioned knowledge is admitted as valid, so too, because there is no speaker, the Veda, impossible as the seat of speaker-defects, should be seen as valid. There is also a defeater for the side of authorship. No author is perceived by people like us. In Buddhist and similar texts, the author is remembered through tradition. The Veda is not like an old well or garden whose maker may be forgotten because the line of users has disappeared or because the memory has no practical use. In the Veda, with rites requiring much wealth, bodily hardship, and careful performance for results beyond other pramāṇas and often in another time, intelligent performers could not act without confidence in the speaker if there were one. Old wells and gardens may lose the memory of their makers because the places are ruined and the people gone; but here the Veda has been preserved by countless people without break in text, accent, phoneme,
+If one wants to infer an author from acceptance while denying the Veda's authority, how does that prove invalidity? To one who thinks many people would not accept the Veda without a trustworthy author, we reply: if the beginningless Veda itself removes suspicion of speaker-defect, acceptance follows from that.
 </details>
 
 <details><summary>मूलम्</summary>
 
-किंच - चित्रा ताव ब्रक्षणमात्रभाविन्धका क्रिया, किंतु सांगत धानकर्म क्षणनिचयात्मिका क्रिया । क्षणानांच क्रमेणचोदितानां नयोगपर्ध । तस्माददृष्टद्धारं मन्तरेण [योगपद्यंनसम्भवति । नच क्रियायां क्षणेक्षणे पश्चादिक्रमेणो त्पाद्यते । अपि तर्हिस्वापभोगार्थ । स चोपभोगश्चिरकालः । अतो याव दुत्पन्नकालं । नच क्रिया समुदा. थानन्तरं चावयच रचनादि दृष्टकारण मन्तरेण ] न पश्वायत्पत्ति सम्भवः । नच पश्चादे रुत्पत्तिमाचं फल मभिसन्धायोपाय उपदिश्यते, अपि तर्हिस्वोष भोगार्थ । सचोपगंग श्चिरकालतः । भतो याव दुपभोगकालं स्थास्नुना राजप्रीत्यादि चक्रियातिरिक्तेन केनचिद्भवितव्यमिति शास्त्रार्थ श्रवणवेलाया मेवानुष्ठाताध्यवस्पति । नचात्र किंचिद्वारं कल्पनीयं, द्वारस्यदेवताप्रीत्यादे शब्देनैवोप स्थापितत्वात् । तथाच शारीरके वक्ष्यते - फलमत उपपत्तेः " " श्रुतत्वाच्चे" ति ।________________
+किंच - चित्रा ताव ब्रक्षणमात्रभाविन्धका क्रिया, किंतु सांगत धानकर्म क्षणनिचयात्मिका क्रिया ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क्षणानांच क्रमेणचोदितानां नयोगपर्ध ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+What need is there for an imagined author? A cognition does arise from Vedic command.
+</details>
+
+<details><summary>मूलम्</summary>
+
+क्षणानांच क्रमेणचोदितानां नयोगपर्ध ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्माददृष्टद्धारं मन्तरेण [योगपद्यंनसम्भवति । नच क्रियायां क्षणेक्षणे पश्चादिक्रमेणो त्पाद्यते । अपि तर्हिस्वापभोगार्थ । स चोपभोगश्चिरकालः । अतो याव दुत्पन्नकालं । नच क्रिया समुदा. थानन्तरं चावयच रचनादि दृष्टकारण मन्तरेण ] न पश्वायत्पत्ति सम्भवः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+It is not a mere doubt. It is not contradicted by perception and the like. Only suspicion of causal defect needs removal. If there is no speaker, then speaker-defects do not exist. Just as, because there is no producing cause, the Lord's unconditioned knowledge is admitted as valid, so too, because there is no speaker, the Veda, impossible as the seat of speaker-defects, should be seen as valid. There is also a defeater for the side of authorship. No author is perceived by people like us.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तस्माददृष्टद्धारं मन्तरेण [योगपद्यंनसम्भवति । नच क्रियायां क्षणेक्षणे पश्चादिक्रमेणो त्पाद्यते । अपि तर्हिस्वापभोगार्थ । स चोपभोगश्चिरकालः । अतो याव दुत्पन्नकालं । नच क्रिया समुदा. थानन्तरं चावयच रचनादि दृष्टकारण मन्तरेण ] न पश्वायत्पत्ति सम्भवः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच पश्चादे रुत्पत्तिमाचं फल मभिसन्धायोपाय उपदिश्यते, अपि तर्हिस्वोष भोगार्थ । सचोपगंग श्चिरकालतः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In Buddhist and similar texts, the author is remembered through tradition. The Veda is not like an old well or garden whose maker may be forgotten because the line of users has disappeared or because the memory has no practical use.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नच पश्चादे रुत्पत्तिमाचं फल मभिसन्धायोपाय उपदिश्यते, अपि तर्हिस्वोष भोगार्थ । सचोपगंग श्चिरकालतः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भतो याव दुपभोगकालं स्थास्नुना राजप्रीत्यादि चक्रियातिरिक्तेन केनचिद्भवितव्यमिति शास्त्रार्थ श्रवणवेलाया मेवानुष्ठाताध्यवस्पति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the Veda, with rites requiring much wealth, bodily hardship, and careful performance for results beyond other pramāṇas and often in another time, intelligent performers could not act without confidence in the speaker if there were one.
+</details>
+
+<details><summary>मूलम्</summary>
+
+भतो याव दुपभोगकालं स्थास्नुना राजप्रीत्यादि चक्रियातिरिक्तेन केनचिद्भवितव्यमिति शास्त्रार्थ श्रवणवेलाया मेवानुष्ठाताध्यवस्पति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचात्र किंचिद्वारं कल्पनीयं, द्वारस्यदेवताप्रीत्यादे शब्देनैवोप स्थापितत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Old wells and gardens may lose the memory of their makers because the places are ruined and the people gone;
+</details>
+
+<details><summary>मूलम्</summary>
+
+नचात्र किंचिद्वारं कल्पनीयं, द्वारस्यदेवताप्रीत्यादे शब्देनैवोप स्थापितत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाच शारीरके वक्ष्यते - फलमत उपपत्तेः " " श्रुतत्वाच्चे" ति ।________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+but here the Veda has been preserved by countless people without break in text, accent, phoneme,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथाच शारीरके वक्ष्यते - फलमत उपपत्तेः " " श्रुतत्वाच्चे" ति ।________________
 </details>
 
 </details>
@@ -4356,19 +9886,154 @@ All the great sages proclaim the eternality of the Veda. Manu says: "Beginningle
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्त यज्ञायुधिवाक्ये प्रत्यक्षविरोध इति । तदपिन, अपरेष्वर्थवाद वाक्येष्विवात्रापि मुख्यार्थबाधस्या दोषत्वात् । तात्पर्यविषय भूतस्य स्वस्याविरुद्धत्वात् । स्वर्गकामो हिचेतनविशेषो यजमानः, तस्यस्वर्गाख्य फलसिद्धिरिह विधिवाक्यसिद्धोनू द्यते, नतु निष्प्राणस्या चेतनस्य शरीरस्य । नचात्मनोऽकर्तृत्वा द्यजमान शब्दवाच्यत्वं नास्तीतिवक्तुं शक्यं । नहिवयं वदाम आत्मनोत्यन्ताकर्तृत्वं, "कर्ताशास्त्रार्थवत्वात् " "परात्वि" तिच शारीरके तत्कर्तृत्वव्यवस्थापनात् । अतोविशेष्यवाचिनि यज मानशब्दे चेतन मभिदधाने यज्ञायुधिशब्द शरीरविषयो । पि चेतना धिष्ठित परित्यक्तसंघात मेवाभिप्रेति । अतएव “ एष ” इत्य परोक्ष निर्देशोपि नविरुद्धः ।
+यत्त यज्ञायुधिवाक्ये प्रत्यक्षविरोध इति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Even the Lord has no proof for altering the order arbitrarily; rather, the rule "He fashioned as before" must be applied everywhere, in accordance with the śruti and smṛti already cited. The statements that seers "made" mantras or sūtras are to be understood as direct perception of previously unstudied Vedic portions by persons possessing special powers bestowed by Prajāpati according to their ancient karma and eligibility. Thus the Vedas are not authored. They are always recited by a line of persons dependent on earlier recitation. This is indicated by "its being preceded by word." The word "but" excludes the opponent's side. The stream of Vedic utterance by all students is preceded by earlier utterances. The objections from an unremembered author and the rejection of conventionality in words have already been largely answered. Or, if scripture alone is taken as the pramāṇa for an author of the Veda, that very scripture says that the activity of the Lord accepted as author is preceded by Vedic words: "Prajāpati differentiated name and form by the Veda," "He uttered bhūḥ and created the earth," and similar passages; smṛti says, "From Vedic words in the beginning he made the names and actions of all beings separately." Thus the attempt to prove an author from śruti defeats itself.
+Even the Lord has no proof for altering the order arbitrarily; rather, the rule "He fashioned as before" must be applied everywhere, in accordance with the śruti and smṛti already cited.
 </details>
 
 <details><summary>मूलम्</summary>
 
-यत्त यज्ञायुधिवाक्ये प्रत्यक्षविरोध इति । तदपिन, अपरेष्वर्थवाद वाक्येष्विवात्रापि मुख्यार्थबाधस्या दोषत्वात् । तात्पर्यविषय भूतस्य स्वस्याविरुद्धत्वात् । स्वर्गकामो हिचेतनविशेषो यजमानः, तस्यस्वर्गाख्य फलसिद्धिरिह विधिवाक्यसिद्धोनू द्यते, नतु निष्प्राणस्या चेतनस्य शरीरस्य । नचात्मनोऽकर्तृत्वा द्यजमान शब्दवाच्यत्वं नास्तीतिवक्तुं शक्यं । नहिवयं वदाम आत्मनोत्यन्ताकर्तृत्वं, "कर्ताशास्त्रार्थवत्वात् " "परात्वि" तिच शारीरके तत्कर्तृत्वव्यवस्थापनात् । अतोविशेष्यवाचिनि यज मानशब्दे चेतन मभिदधाने यज्ञायुधिशब्द शरीरविषयो । पि चेतना धिष्ठित परित्यक्तसंघात मेवाभिप्रेति । अतएव “ एष ” इत्य परोक्ष निर्देशोपि नविरुद्धः ।
+यत्त यज्ञायुधिवाक्ये प्रत्यक्षविरोध इति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदपिन, अपरेष्वर्थवाद वाक्येष्विवात्रापि मुख्यार्थबाधस्या दोषत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The statements that seers "made" mantras or sūtras are to be understood as direct perception of previously unstudied Vedic portions by persons possessing special powers bestowed by Prajāpati according to their ancient karma and eligibility.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तदपिन, अपरेष्वर्थवाद वाक्येष्विवात्रापि मुख्यार्थबाधस्या दोषत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तात्पर्यविषय भूतस्य स्वस्याविरुद्धत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus the Vedas are not authored. They are always recited by a line of persons dependent on earlier recitation.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तात्पर्यविषय भूतस्य स्वस्याविरुद्धत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्वर्गकामो हिचेतनविशेषो यजमानः, तस्यस्वर्गाख्य फलसिद्धिरिह विधिवाक्यसिद्धोनू द्यते, नतु निष्प्राणस्या चेतनस्य शरीरस्य ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This is indicated by "its being preceded by word." The word "but" excludes the opponent's side. The stream of Vedic utterance by all students is preceded by earlier utterances.
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्वर्गकामो हिचेतनविशेषो यजमानः, तस्यस्वर्गाख्य फलसिद्धिरिह विधिवाक्यसिद्धोनू द्यते, नतु निष्प्राणस्या चेतनस्य शरीरस्य ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचात्मनोऽकर्तृत्वा द्यजमान शब्दवाच्यत्वं नास्तीतिवक्तुं शक्यं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The objections from an unremembered author and the rejection of conventionality in words have already been largely answered.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नचात्मनोऽकर्तृत्वा द्यजमान शब्दवाच्यत्वं नास्तीतिवक्तुं शक्यं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नहिवयं वदाम आत्मनोत्यन्ताकर्तृत्वं, "कर्ताशास्त्रार्थवत्वात् " "परात्वि" तिच शारीरके तत्कर्तृत्वव्यवस्थापनात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Or, if scripture alone is taken as the pramāṇa for an author of the Veda, that very scripture says that the activity of the Lord accepted as author is preceded by Vedic words:
+</details>
+
+<details><summary>मूलम्</summary>
+
+नहिवयं वदाम आत्मनोत्यन्ताकर्तृत्वं, "कर्ताशास्त्रार्थवत्वात् " "परात्वि" तिच शारीरके तत्कर्तृत्वव्यवस्थापनात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतोविशेष्यवाचिनि यज मानशब्दे चेतन मभिदधाने यज्ञायुधिशब्द शरीरविषयो ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"Prajāpati differentiated name and form by the Veda," "He uttered bhūḥ and created the earth," and similar passages;
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतोविशेष्यवाचिनि यज मानशब्दे चेतन मभिदधाने यज्ञायुधिशब्द शरीरविषयो ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पि चेतना धिष्ठित परित्यक्तसंघात मेवाभिप्रेति ।  
+अतएव “ एष ” इत्य परोक्ष निर्देशोपि नविरुद्धः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+smṛti says, "From Vedic words in the beginning he made the names and actions of all beings separately." Thus the attempt to prove an author from śruti defeats itself.
+</details>
+
+<details><summary>मूलम्</summary>
+
+पि चेतना धिष्ठित परित्यक्तसंघात मेवाभिप्रेति ।  
+अतएव “ एष ” इत्य परोक्ष निर्देशोपि नविरुद्धः ।
 </details>
 
 </details>
@@ -4394,19 +10059,443 @@ Sūtra 1.1.30 - ākhyā pravacanāt "The designation is because of teaching." Na
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शास्त्रमुक्तावली । यत्न धर्मे प्रमाण मनिच्छद्भि देहातिरिक्त आत्मापि नेप्यत इति न तन्मूलं समाधानं शक्य मिति । तत् कि मनिच्छामात्रेणात्मा न.. स्यात ? सतु प्रत्यक्षानुमानागमे रद्धयवसीयमानो नापतोतुं शक्यः । तथाहि - प्रत्यक्षं तावत देहेन्द्रियमनः प्राणधीभ्योन्यमेव प्रत्यगात्मानं प्रकाशयति । योसौ प्रतिक्षेत्र मह मित्युपलभ्यते स न ताव देहः, प्रत्येकसमुदायविकल्पानुपपत्तेः । नपत्र पाणिपादादयः प्रत्येक मह मर्थः , पाणि रह पादोह मित्यादि सामानाधिकरण्यादृष्टेः । पादे में वेदना शिरसि मे सुख मिति व्यतिरेकप्रत्ययदाढ़ाच । नापि समु दायः, अह मर्थस्य चेतनत्वा पाण्यादिसमुदायस्य शरीरस्य चैतन्यसमचायायोगात् । नहि प्रत्येक मसत चैतन्यस्य समुदाये सम्भकः, तन्वादिष्वसतो रूपादे स्तत्समुदाये प्यदर्शनात् । नचावयवाः प्र. त्येकं चेतयन्ते, प्रत्येक मह म्बुद्धयभावस्योक्तत्वात् । अनेकचेतनोपलम्भाभावात् । एकस्यैवसर्वावयवावच्छिन्नस्य सुखादिप्रतिसन्धानात् । परस्परपीडाद्यनभिज्ञतया परस्परोपकारभंगप्रसंगात् ॥ एकैकावयवच्छेदे तत्तदनुभूतप्रतिसन्धानानुपपत्तेः । नापदेशादि रख हेतुः । नापि वासनासंक्रमः, अन्य गुणस्या न्यत्र संक्रमणायोगात् । नच संसर्गा सजातीयवासनोत्पत्तिः, मातु सिनया ग.पि तदुत्पत्तिप्रसंगात् । नच प्रत्येकं [म सत संयोगस्यैव समुदाये । सम्भवः, अनेकाश्रितत्वानुपलम्भात । नचैकोवयवी चेतयतामिति । युक्तं, व्यविषंगविशेषव दवयवसंघातातिरिक्तावयव्यसम्भवस्यारम्भणाधिकरणे वक्ष्यमाणत्वात् । तत्सम्भवे प्यवयवगतविशेषगुण | मन्तरेणा चयवविनिविशेषगुणोत्पत्त्ययोगात् । नचात्र चित्रन्यायः, तत्रापि प्रत्येकावयवगतानां सितरक्तपीतादीनां विशेषगुणानामेव चि। बारम्भकत्वात् । सितादीनां चित्रस्य चावान्तरबैजात्येपि रूपत्वेन । गुणावान्तरजान्या समजातीयत्वात् । इह चायवेषु तथा विधविशेष । गुणासम्भवात । नच चूर्णहरिद्रासंसर्गजरागवत प्रत्येक मसतोपि ।________________
+शास्त्रमुक्तावली ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Since only some person has such eminent teaching at a given time, a special designation is possible. A weak designation, which is otherwise explicable, cannot prove an author in the face of stronger evidence such as śruti, smṛti, and the absence of any remembered author. Moreover, in the Kṛta age people, because of their superior capacity, studied all the Vedas. As capacities declined with time, Bhagavān Vāsudeva, assuming the form of Vyāsa and wishing to protect the Veda and Vedic dharma, divided the Veda into branches and taught them to disciples. This happens in every Dvāpara. Thus the Vedic portion studied and taught by a certain sage is specially named after him. This is easy to understand for one who knows the story of Vyāsa. The Śabara explanation fits here: Bhagavān Vaiśampāyana is remembered as having studied all branches, while Kaṭha taught this branch alone. In the presence of those who study many branches, one who studies and teaches one branch alone can become the special basis of naming. If Kāṭha and similar words are explained as naming particular caraṇas, schools, the same conclusion follows. A branch studied by a school is called Kāṭhaka or Kālāpaka because of a lineage of persons bearing that name, not because of authorship. Those who accept the authority of Itihāsa and Purāṇa should accept this usage. Sūtra 1.1.31 - paraṃ tu śruti-sāmānya-mātram "But it is only a resemblance to ordinary expression."
+Since only some person has such eminent teaching at a given time,
 </details>
 
 <details><summary>मूलम्</summary>
 
-शास्त्रमुक्तावली । यत्न धर्मे प्रमाण मनिच्छद्भि देहातिरिक्त आत्मापि नेप्यत इति न तन्मूलं समाधानं शक्य मिति । तत् कि मनिच्छामात्रेणात्मा न.. स्यात ? सतु प्रत्यक्षानुमानागमे रद्धयवसीयमानो नापतोतुं शक्यः । तथाहि - प्रत्यक्षं तावत देहेन्द्रियमनः प्राणधीभ्योन्यमेव प्रत्यगात्मानं प्रकाशयति । योसौ प्रतिक्षेत्र मह मित्युपलभ्यते स न ताव देहः, प्रत्येकसमुदायविकल्पानुपपत्तेः । नपत्र पाणिपादादयः प्रत्येक मह मर्थः , पाणि रह पादोह मित्यादि सामानाधिकरण्यादृष्टेः । पादे में वेदना शिरसि मे सुख मिति व्यतिरेकप्रत्ययदाढ़ाच । नापि समु दायः, अह मर्थस्य चेतनत्वा पाण्यादिसमुदायस्य शरीरस्य चैतन्यसमचायायोगात् । नहि प्रत्येक मसत चैतन्यस्य समुदाये सम्भकः, तन्वादिष्वसतो रूपादे स्तत्समुदाये प्यदर्शनात् । नचावयवाः प्र. त्येकं चेतयन्ते, प्रत्येक मह म्बुद्धयभावस्योक्तत्वात् । अनेकचेतनोपलम्भाभावात् । एकस्यैवसर्वावयवावच्छिन्नस्य सुखादिप्रतिसन्धानात् । परस्परपीडाद्यनभिज्ञतया परस्परोपकारभंगप्रसंगात् ॥ एकैकावयवच्छेदे तत्तदनुभूतप्रतिसन्धानानुपपत्तेः । नापदेशादि रख हेतुः । नापि वासनासंक्रमः, अन्य गुणस्या न्यत्र संक्रमणायोगात् । नच संसर्गा सजातीयवासनोत्पत्तिः, मातु सिनया ग.पि तदुत्पत्तिप्रसंगात् । नच प्रत्येकं [म सत संयोगस्यैव समुदाये । सम्भवः, अनेकाश्रितत्वानुपलम्भात । नचैकोवयवी चेतयतामिति । युक्तं, व्यविषंगविशेषव दवयवसंघातातिरिक्तावयव्यसम्भवस्यारम्भणाधिकरणे वक्ष्यमाणत्वात् । तत्सम्भवे प्यवयवगतविशेषगुण | मन्तरेणा चयवविनिविशेषगुणोत्पत्त्ययोगात् । नचात्र चित्रन्यायः, तत्रापि प्रत्येकावयवगतानां सितरक्तपीतादीनां विशेषगुणानामेव चि। बारम्भकत्वात् । सितादीनां चित्रस्य चावान्तरबैजात्येपि रूपत्वेन । गुणावान्तरजान्या समजातीयत्वात् । इह चायवेषु तथा विधविशेष । गुणासम्भवात । नच चूर्णहरिद्रासंसर्गजरागवत प्रत्येक मसतोपि ।________________
+शास्त्रमुक्तावली ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यत्न धर्मे प्रमाण मनिच्छद्भि देहातिरिक्त आत्मापि नेप्यत इति न तन्मूलं समाधानं शक्य मिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+a special designation is possible.
+</details>
+
+<details><summary>मूलम्</summary>
+
+यत्न धर्मे प्रमाण मनिच्छद्भि देहातिरिक्त आत्मापि नेप्यत इति न तन्मूलं समाधानं शक्य मिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत् कि मनिच्छामात्रेणात्मा न.. स्यात ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+A weak designation, which is otherwise explicable,
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत् कि मनिच्छामात्रेणात्मा न.. स्यात ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सतु प्रत्यक्षानुमानागमे रद्धयवसीयमानो नापतोतुं शक्यः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+cannot prove an author in the face of stronger evidence such as śruti,
+</details>
+
+<details><summary>मूलम्</summary>
+
+सतु प्रत्यक्षानुमानागमे रद्धयवसीयमानो नापतोतुं शक्यः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाहि - प्रत्यक्षं तावत देहेन्द्रियमनः प्राणधीभ्योन्यमेव प्रत्यगात्मानं प्रकाशयति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+smṛti, and the absence of any remembered author.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तथाहि - प्रत्यक्षं तावत देहेन्द्रियमनः प्राणधीभ्योन्यमेव प्रत्यगात्मानं प्रकाशयति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+योसौ प्रतिक्षेत्र मह मित्युपलभ्यते स न ताव देहः, प्रत्येकसमुदायविकल्पानुपपत्तेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Moreover, in the Kṛta age people, because of their superior capacity, studied all the Vedas.
+</details>
+
+<details><summary>मूलम्</summary>
+
+योसौ प्रतिक्षेत्र मह मित्युपलभ्यते स न ताव देहः, प्रत्येकसमुदायविकल्पानुपपत्तेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नपत्र पाणिपादादयः प्रत्येक मह मर्थः , पाणि रह पादोह मित्यादि सामानाधिकरण्यादृष्टेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+As capacities declined with time, Bhagavān Vāsudeva, assuming the form of Vyāsa
+</details>
+
+<details><summary>मूलम्</summary>
+
+नपत्र पाणिपादादयः प्रत्येक मह मर्थः , पाणि रह पादोह मित्यादि सामानाधिकरण्यादृष्टेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पादे में वेदना शिरसि मे सुख मिति व्यतिरेकप्रत्ययदाढ़ाच ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and wishing to protect the Veda and Vedic dharma, divided the Veda into branches and taught them to disciples.
+</details>
+
+<details><summary>मूलम्</summary>
+
+पादे में वेदना शिरसि मे सुख मिति व्यतिरेकप्रत्ययदाढ़ाच ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नापि समु दायः, अह मर्थस्य चेतनत्वा पाण्यादिसमुदायस्य शरीरस्य चैतन्यसमचायायोगात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This happens in every Dvāpara.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नापि समु दायः, अह मर्थस्य चेतनत्वा पाण्यादिसमुदायस्य शरीरस्य चैतन्यसमचायायोगात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नहि प्रत्येक मसत चैतन्यस्य समुदाये सम्भकः, तन्वादिष्वसतो रूपादे स्तत्समुदाये प्यदर्शनात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Thus the Vedic portion studied and taught by a certain sage is specially named after him.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नहि प्रत्येक मसत चैतन्यस्य समुदाये सम्भकः, तन्वादिष्वसतो रूपादे स्तत्समुदाये प्यदर्शनात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचावयवाः प्र. त्येकं चेतयन्ते, प्रत्येक मह म्बुद्धयभावस्योक्तत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+This is easy to understand for one who knows the story of Vyāsa.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नचावयवाः प्र. त्येकं चेतयन्ते, प्रत्येक मह म्बुद्धयभावस्योक्तत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनेकचेतनोपलम्भाभावात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The Śabara explanation fits here:
+</details>
+
+<details><summary>मूलम्</summary>
+
+अनेकचेतनोपलम्भाभावात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एकस्यैवसर्वावयवावच्छिन्नस्य सुखादिप्रतिसन्धानात् ।  
+परस्परपीडाद्यनभिज्ञतया परस्परोपकारभंगप्रसंगात् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Bhagavān Vaiśampāyana is remembered as having studied all branches,
+</details>
+
+<details><summary>मूलम्</summary>
+
+एकस्यैवसर्वावयवावच्छिन्नस्य सुखादिप्रतिसन्धानात् ।  
+परस्परपीडाद्यनभिज्ञतया परस्परोपकारभंगप्रसंगात् ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एकैकावयवच्छेदे तत्तदनुभूतप्रतिसन्धानानुपपत्तेः । नापदेशादि रख हेतुः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+while Kaṭha taught this branch alone.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एकैकावयवच्छेदे तत्तदनुभूतप्रतिसन्धानानुपपत्तेः । नापदेशादि रख हेतुः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नापि वासनासंक्रमः, अन्य गुणस्या न्यत्र संक्रमणायोगात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+In the presence of those who study many branches,
+</details>
+
+<details><summary>मूलम्</summary>
+
+नापि वासनासंक्रमः, अन्य गुणस्या न्यत्र संक्रमणायोगात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच संसर्गा सजातीयवासनोत्पत्तिः, मातु सिनया ग.पि तदुत्पत्तिप्रसंगात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+one who studies and teaches one branch alone can become the special basis of naming.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नच संसर्गा सजातीयवासनोत्पत्तिः, मातु सिनया ग.पि तदुत्पत्तिप्रसंगात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच प्रत्येकं [म सत संयोगस्यैव समुदाये ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+If Kāṭha and similar words are explained as naming particular caraṇas,
+</details>
+
+<details><summary>मूलम्</summary>
+
+नच प्रत्येकं [म सत संयोगस्यैव समुदाये ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सम्भवः, अनेकाश्रितत्वानुपलम्भात ।  
+नचैकोवयवी चेतयतामिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+schools, the same conclusion follows.
+</details>
+
+<details><summary>मूलम्</summary>
+
+सम्भवः, अनेकाश्रितत्वानुपलम्भात ।  
+नचैकोवयवी चेतयतामिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+युक्तं, व्यविषंगविशेषव दवयवसंघातातिरिक्तावयव्यसम्भवस्यारम्भणाधिकरणे वक्ष्यमाणत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+A branch studied by a school is called Kāṭhaka
+</details>
+
+<details><summary>मूलम्</summary>
+
+युक्तं, व्यविषंगविशेषव दवयवसंघातातिरिक्तावयव्यसम्भवस्यारम्भणाधिकरणे वक्ष्यमाणत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्सम्भवे प्यवयवगतविशेषगुण | मन्तरेणा चयवविनिविशेषगुणोत्पत्त्ययोगात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+or Kālāpaka because of a lineage of persons bearing that name, not because of authorship.
+</details>
+
+<details><summary>मूलम्</summary>
+
+तत्सम्भवे प्यवयवगतविशेषगुण | मन्तरेणा चयवविनिविशेषगुणोत्पत्त्ययोगात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचात्र चित्रन्यायः, तत्रापि प्रत्येकावयवगतानां सितरक्तपीतादीनां विशेषगुणानामेव चि। बारम्भकत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Those who accept the authority of Itihāsa and Purāṇa should accept this usage.
+</details>
+
+<details><summary>मूलम्</summary>
+
+नचात्र चित्रन्यायः, तत्रापि प्रत्येकावयवगतानां सितरक्तपीतादीनां विशेषगुणानामेव चि। बारम्भकत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सितादीनां चित्रस्य चावान्तरबैजात्येपि रूपत्वेन ।  
+गुणावान्तरजान्या समजातीयत्वात् । इह चायवेषु तथा विधविशेष । गुणासम्भवात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Sūtra 1.1.31 - paraṃ tu śruti-sāmānya-mātram
+</details>
+
+<details><summary>मूलम्</summary>
+
+सितादीनां चित्रस्य चावान्तरबैजात्येपि रूपत्वेन ।  
+गुणावान्तरजान्या समजातीयत्वात् । इह चायवेषु तथा विधविशेष । गुणासम्भवात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच चूर्णहरिद्रासंसर्गजरागवत प्रत्येक मसतोपि ।________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+"But it is only a resemblance to ordinary expression."
+</details>
+
+<details><summary>मूलम्</summary>
+
+नच चूर्णहरिद्रासंसर्गजरागवत प्रत्येक मसतोपि ।________________
 </details>
 
 </details>
@@ -4432,19 +10521,190 @@ The display of non-eternal meanings such
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संसर्गवशा दुत्पत्तिरिति वाच्यम् , चूर्णहरिद्वाद्योः प्रत्येक मविद्य मानस्यापि संसर्गवशा प्रत्यवयवं पाकजरागोत्पत्तेः । इह चावयवे चैतन्या सम्भवस्थोक्तत्वात् । अतो यदुक्तं लोकायते - " पृथिव्य मजोवायच स्तत्त्वानि, तेभ्य श्चैतन्यं किण्वादिभ्यो मदशक्तिवदि " ति । तदपि प्रत्युक्तं, किण्वादिभ्योपि प्रत्यवयवं परिणामविशेषवशा न्मदशक्त्युत्पतेः । भूयस्त्वाल्पत्वादिभि विकारंतारतम्योपपत्तेश्च । अतोयोसो प्रतिक्षेत्रमहमित्युलभ्यते सएवात्मा पाण्याने स्तरसंघाताच विल क्षणः । एवंस्थिते देवाहं मनुष्योई कृशोहमित्यादि देहधर्मोपष्टम्भेन योसा यह म्प्रत्ययः सपीतशंखादिनयेन निर्वाचः, संसर्मिणि गृह्यमा णे देहे कर्मादिदोषविशेषेण भेदकधांग्रहा तद्धमारोपोपपत्तेः । स्व प्नादि पुन्चात्मानं व्याघ्रादिरूप मभिमन्यन्ते । एवमत्यन्तदवीयस्स्मर्यमा णारोपसम्भवे प्रथक्सियनह प्रत्यक्षीक्रियमाण प्रातिस्विकदेहारोप स्प कहवासम्भव म्मन्यते । गृहादिष्विव मम देहइतिच व्यतिरेकप्रत्य यः सार्बलौकिकः । नवासौ ममात्मेतिवत् रूपविषयः, भात्मशब्दस्य तत्र स्वरूपपर्यायत्वात् , देहशब्दस्य तदभावात । शिलापुत्रकस्प शरीरमिति वत्स्यात् , यदि गत्यन्तरं न स्यात ; इतु देहे चैतन्यास म्भवेन गत्यन्तरं दर्शितम् । एव मप मस्मदादीनामपि देहाव्यतिरेके णरे पलभ्यमाम आत्मा निरुद्धवाह्य करणार्थस्य प्रत्यक्षकर्तृत्वेनो पलम्भा मनसोप्यन्यः। मनसा स्मरामातिच समनस्कार प्रतिपद्यन्ते । एवं धियो प्यतिरिक्तभात्मा, प्रत्यक्ष जनानामिति धर्मधर्मितया प्रतीतेः । क्षणिक ज्ञानसन्तत्यात्मत्वपक्षम्य ज्ञानस्यातिरिक्त मिथ्यावादेव तर्क पदि निराकरिष्यमाणत्वात् । ततएवाह मर्थात्मकल्या बाधितप्रत्यक्षा दिसिद्धस्य दुरपदवरवात् । तदेतत्सर्वमभिप्रेत्य सूत्रितमित्यभ्यधिष्महिपूर्वस्मिन्सूत्रे “पुरुषस्यन्द्रियाणां बुद्धिजन्मे " ति।
+संसर्गवशा दुत्पत्तिरिति वाच्यम् , चूर्णहरिद्वाद्योः प्रत्येक मविद्य मानस्यापि संसर्गवशा प्रत्यवयवं पाकजरागोत्पत्तेः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-as Prāvāhaṇi and Auddālaki was used to support the idea that names are based on authorship. The answer is that, although such words have the sense of descent, there is no connection with a merely non-eternal object, because the streams of Pravāhaṇa, Uddālaka, and their descendants are themselves beginningless. The sūtra says that there is only a resemblance to ordinary expression: just as words are used for non-eternal individuals in ordinary language, so too the words Prāvāhaṇi and Auddālaki are used for particular descendants in beginningless lineage-streams. Some explain these names differently, deriving Prāvāhaṇi from "one who flows" or Babhara from a sound imitation, so that the term would denote an eternal object such as Vāyu. Such interpretations please only half-learned people. Otherwise, how would the verb "desired" be construed? If one changes that too everywhere, why not do the same in all such passages? We shall later establish that arthavādas not contradicted by perception and the like have authority in their literal sense without being reduced to mere figurative praise. Furthermore, passages such as "Bhṛgu, son of Varuṇa, approached Varuṇa his father" and "Śvetaketu Āruṇeya approached; his father said to him" must be accepted as involving ordinary descent.
+as Prāvāhaṇi and Auddālaki was used to support the idea that names are based on authorship.
 </details>
 
 <details><summary>मूलम्</summary>
 
-संसर्गवशा दुत्पत्तिरिति वाच्यम् , चूर्णहरिद्वाद्योः प्रत्येक मविद्य मानस्यापि संसर्गवशा प्रत्यवयवं पाकजरागोत्पत्तेः । इह चावयवे चैतन्या सम्भवस्थोक्तत्वात् । अतो यदुक्तं लोकायते - " पृथिव्य मजोवायच स्तत्त्वानि, तेभ्य श्चैतन्यं किण्वादिभ्यो मदशक्तिवदि " ति । तदपि प्रत्युक्तं, किण्वादिभ्योपि प्रत्यवयवं परिणामविशेषवशा न्मदशक्त्युत्पतेः । भूयस्त्वाल्पत्वादिभि विकारंतारतम्योपपत्तेश्च । अतोयोसो प्रतिक्षेत्रमहमित्युलभ्यते सएवात्मा पाण्याने स्तरसंघाताच विल क्षणः । एवंस्थिते देवाहं मनुष्योई कृशोहमित्यादि देहधर्मोपष्टम्भेन योसा यह म्प्रत्ययः सपीतशंखादिनयेन निर्वाचः, संसर्मिणि गृह्यमा णे देहे कर्मादिदोषविशेषेण भेदकधांग्रहा तद्धमारोपोपपत्तेः । स्व प्नादि पुन्चात्मानं व्याघ्रादिरूप मभिमन्यन्ते । एवमत्यन्तदवीयस्स्मर्यमा णारोपसम्भवे प्रथक्सियनह प्रत्यक्षीक्रियमाण प्रातिस्विकदेहारोप स्प कहवासम्भव म्मन्यते । गृहादिष्विव मम देहइतिच व्यतिरेकप्रत्य यः सार्बलौकिकः । नवासौ ममात्मेतिवत् रूपविषयः, भात्मशब्दस्य तत्र स्वरूपपर्यायत्वात् , देहशब्दस्य तदभावात । शिलापुत्रकस्प शरीरमिति वत्स्यात् , यदि गत्यन्तरं न स्यात ; इतु देहे चैतन्यास म्भवेन गत्यन्तरं दर्शितम् । एव मप मस्मदादीनामपि देहाव्यतिरेके णरे पलभ्यमाम आत्मा निरुद्धवाह्य करणार्थस्य प्रत्यक्षकर्तृत्वेनो पलम्भा मनसोप्यन्यः। मनसा स्मरामातिच समनस्कार प्रतिपद्यन्ते । एवं धियो प्यतिरिक्तभात्मा, प्रत्यक्ष जनानामिति धर्मधर्मितया प्रतीतेः । क्षणिक ज्ञानसन्तत्यात्मत्वपक्षम्य ज्ञानस्यातिरिक्त मिथ्यावादेव तर्क पदि निराकरिष्यमाणत्वात् । ततएवाह मर्थात्मकल्या बाधितप्रत्यक्षा दिसिद्धस्य दुरपदवरवात् । तदेतत्सर्वमभिप्रेत्य सूत्रितमित्यभ्यधिष्महिपूर्वस्मिन्सूत्रे “पुरुषस्यन्द्रियाणां बुद्धिजन्मे " ति।
+संसर्गवशा दुत्पत्तिरिति वाच्यम् , चूर्णहरिद्वाद्योः प्रत्येक मविद्य मानस्यापि संसर्गवशा प्रत्यवयवं पाकजरागोत्पत्तेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इह चावयवे चैतन्या सम्भवस्थोक्तत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The answer is that, although such words have the sense of descent,
+</details>
+
+<details><summary>मूलम्</summary>
+
+इह चावयवे चैतन्या सम्भवस्थोक्तत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो यदुक्तं लोकायते - " पृथिव्य मजोवायच स्तत्त्वानि, तेभ्य श्चैतन्यं किण्वादिभ्यो मदशक्तिवदि " ति । तदपि प्रत्युक्तं, किण्वादिभ्योपि प्रत्यवयवं परिणामविशेषवशा न्मदशक्त्युत्पतेः । भूयस्त्वाल्पत्वादिभि विकारंतारतम्योपपत्तेश्च । अतोयोसो प्रतिक्षेत्रमहमित्युलभ्यते सएवात्मा पाण्याने स्तरसंघाताच विल क्षणः । एवंस्थिते देवाहं मनुष्योई कृशोहमित्यादि देहधर्मोपष्टम्भेन योसा यह म्प्रत्ययः सपीतशंखादिनयेन निर्वाचः, संसर्मिणि गृह्यमा णे देहे कर्मादिदोषविशेषेण भेदकधांग्रहा तद्धमारोपोपपत्तेः । स्व प्नादि पुन्चात्मानं व्याघ्रादिरूप मभिमन्यन्ते । एवमत्यन्तदवीयस्स्मर्यमा णारोपसम्भवे प्रथक्सियनह प्रत्यक्षीक्रियमाण प्रातिस्विकदेहारोप स्प कहवासम्भव म्मन्यते । गृहादिष्विव मम देहइतिच व्यतिरेकप्रत्य यः सार्बलौकिकः । नवासौ ममात्मेतिवत् रूपविषयः, भात्मशब्दस्य तत्र स्वरूपपर्यायत्वात् , देहशब्दस्य तदभावात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+there is no connection with a merely non-eternal object, because the streams of Pravāhaṇa, Uddālaka, and their descendants are themselves beginningless. The sūtra says that there is only a resemblance to ordinary expression:
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतो यदुक्तं लोकायते - " पृथिव्य मजोवायच स्तत्त्वानि, तेभ्य श्चैतन्यं किण्वादिभ्यो मदशक्तिवदि " ति । तदपि प्रत्युक्तं, किण्वादिभ्योपि प्रत्यवयवं परिणामविशेषवशा न्मदशक्त्युत्पतेः । भूयस्त्वाल्पत्वादिभि विकारंतारतम्योपपत्तेश्च । अतोयोसो प्रतिक्षेत्रमहमित्युलभ्यते सएवात्मा पाण्याने स्तरसंघाताच विल क्षणः । एवंस्थिते देवाहं मनुष्योई कृशोहमित्यादि देहधर्मोपष्टम्भेन योसा यह म्प्रत्ययः सपीतशंखादिनयेन निर्वाचः, संसर्मिणि गृह्यमा णे देहे कर्मादिदोषविशेषेण भेदकधांग्रहा तद्धमारोपोपपत्तेः । स्व प्नादि पुन्चात्मानं व्याघ्रादिरूप मभिमन्यन्ते । एवमत्यन्तदवीयस्स्मर्यमा णारोपसम्भवे प्रथक्सियनह प्रत्यक्षीक्रियमाण प्रातिस्विकदेहारोप स्प कहवासम्भव म्मन्यते । गृहादिष्विव मम देहइतिच व्यतिरेकप्रत्य यः सार्बलौकिकः । नवासौ ममात्मेतिवत् रूपविषयः, भात्मशब्दस्य तत्र स्वरूपपर्यायत्वात् , देहशब्दस्य तदभावात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शिलापुत्रकस्प शरीरमिति वत्स्यात् , यदि गत्यन्तरं न स्यात ;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+just as words are used for non-eternal individuals in ordinary language, so too the words Prāvāhaṇi
+</details>
+
+<details><summary>मूलम्</summary>
+
+शिलापुत्रकस्प शरीरमिति वत्स्यात् , यदि गत्यन्तरं न स्यात ;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इतु देहे चैतन्यास म्भवेन गत्यन्तरं दर्शितम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and Auddālaki are used for particular descendants in beginningless lineage-streams.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इतु देहे चैतन्यास म्भवेन गत्यन्तरं दर्शितम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एव मप मस्मदादीनामपि देहाव्यतिरेके णरे पलभ्यमाम आत्मा निरुद्धवाह्य करणार्थस्य प्रत्यक्षकर्तृत्वेनो पलम्भा मनसोप्यन्यः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Some explain these names differently, deriving Prāvāhaṇi from "one who flows" or Babhara from a sound imitation, so that the term would denote an eternal object such as Vāyu.
+</details>
+
+<details><summary>मूलम्</summary>
+
+एव मप मस्मदादीनामपि देहाव्यतिरेके णरे पलभ्यमाम आत्मा निरुद्धवाह्य करणार्थस्य प्रत्यक्षकर्तृत्वेनो पलम्भा मनसोप्यन्यः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मनसा स्मरामातिच समनस्कार प्रतिपद्यन्ते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Such interpretations please only half-learned people.
+</details>
+
+<details><summary>मूलम्</summary>
+
+मनसा स्मरामातिच समनस्कार प्रतिपद्यन्ते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं धियो प्यतिरिक्तभात्मा, प्रत्यक्ष जनानामिति धर्मधर्मितया प्रतीतेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Otherwise, how would the verb "desired" be construed? If one changes that too everywhere, why not do the same in all such passages?
+</details>
+
+<details><summary>मूलम्</summary>
+
+एवं धियो प्यतिरिक्तभात्मा, प्रत्यक्ष जनानामिति धर्मधर्मितया प्रतीतेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क्षणिक ज्ञानसन्तत्यात्मत्वपक्षम्य ज्ञानस्यातिरिक्त मिथ्यावादेव तर्क पदि निराकरिष्यमाणत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+We shall later establish that arthavādas not contradicted by perception and the like have authority in their literal sense without being reduced to mere figurative praise.
+</details>
+
+<details><summary>मूलम्</summary>
+
+क्षणिक ज्ञानसन्तत्यात्मत्वपक्षम्य ज्ञानस्यातिरिक्त मिथ्यावादेव तर्क पदि निराकरिष्यमाणत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ततएवाह मर्थात्मकल्या बाधितप्रत्यक्षा दिसिद्धस्य दुरपदवरवात् । तदेतत्सर्वमभिप्रेत्य सूत्रितमित्यभ्यधिष्महिपूर्वस्मिन्सूत्रे “पुरुषस्यन्द्रियाणां बुद्धिजन्मे " ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Furthermore, passages such as "Bhṛgu, son of Varuṇa, approached Varuṇa his father" and "Śvetaketu Āruṇeya approached; his father said to him" must be accepted as involving ordinary descent.
+</details>
+
+<details><summary>मूलम्</summary>
+
+ततएवाह मर्थात्मकल्या बाधितप्रत्यक्षा दिसिद्धस्य दुरपदवरवात् । तदेतत्सर्वमभिप्रेत्य सूत्रितमित्यभ्यधिष्महिपूर्वस्मिन्सूत्रे “पुरुषस्यन्द्रियाणां बुद्धिजन्मे " ति।
 </details>
 
 </details>
@@ -4717,19 +10977,111 @@ Thus the phrase "because the action is the same" states the sameness of sattra a
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-" अनुभूतित्वमात्रच प्रामाण्यं वदता मिह । व्यर्थ वेदप्रमाणेच स्वतः प्रामाण्यसाधनम् ॥ विपर्ययत्व शंकाया मनुभूतित्वसाधने । अनुस्मृतित्वा दद्धया किं वाक्यजा धीनिरस्यते । सर्वानुभूति मनिंचे तत्तल्य विषया मतिः । पधार्थं वं भवेत्सर्वा सा किमर्थं निरस्यते ॥ स्वतो विशिष्टधी प्राप्ता दोषा द्वेदाग्रहो यदि । कथं तत्रोपकुर्वात त्वदुक्तं मानलक्षणम् ॥ इहचानुपलब्धे ऽथ प्रामाण्यं यदसूत्रयत् । तन्नापूर्वकविषय मोश्वरादों समत्वतः ॥ अतीन्द्रियेथे प्रामाण्य मनुमित्येव चिन्त्यते । शारीरकेतु सिद्धार्थ विशेषे मानता गिराम्॥
+" अनुभूतित्वमात्रच प्रामाण्यं वदता मिह ।  
+व्यर्थ वेदप्रमाणेच स्वतः प्रामाण्यसाधनम् ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>GPT 5.5 Th?</summary>
 
-Therefore the commands included in it, having no possibility of speaker-defects, have their authority well established. The definition "dharma is the object marked by command" has therefore been well declared. The concluding verses state: because the personal designations are otherwise explained, because there is no memory of an author who would have to be remembered, and because śruti and smṛti teach otherwise, the inference to a human author is struck down. Scripture says that the Supreme Person sends forth the Vedas.
+Therefore the commands included in it, having no possibility of speaker-defects, have their authority well established.
 </details>
 
 <details><summary>मूलम्</summary>
 
-" अनुभूतित्वमात्रच प्रामाण्यं वदता मिह । व्यर्थ वेदप्रमाणेच स्वतः प्रामाण्यसाधनम् ॥ विपर्ययत्व शंकाया मनुभूतित्वसाधने । अनुस्मृतित्वा दद्धया किं वाक्यजा धीनिरस्यते । सर्वानुभूति मनिंचे तत्तल्य विषया मतिः । पधार्थं वं भवेत्सर्वा सा किमर्थं निरस्यते ॥ स्वतो विशिष्टधी प्राप्ता दोषा द्वेदाग्रहो यदि । कथं तत्रोपकुर्वात त्वदुक्तं मानलक्षणम् ॥ इहचानुपलब्धे ऽथ प्रामाण्यं यदसूत्रयत् । तन्नापूर्वकविषय मोश्वरादों समत्वतः ॥ अतीन्द्रियेथे प्रामाण्य मनुमित्येव चिन्त्यते । शारीरकेतु सिद्धार्थ विशेषे मानता गिराम्॥
+" अनुभूतित्वमात्रच प्रामाण्यं वदता मिह ।  
+व्यर्थ वेदप्रमाणेच स्वतः प्रामाण्यसाधनम् ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विपर्ययत्व शंकाया मनुभूतित्वसाधने ।  
+अनुस्मृतित्वा दद्धया किं वाक्यजा धीनिरस्यते ।
+
+सर्वानुभूति मनिंचे तत्तल्य विषया मतिः ।  
+पधार्थं वं भवेत्सर्वा सा किमर्थं निरस्यते ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The definition "dharma is the object marked by command" has therefore been well declared.
+</details>
+
+<details><summary>मूलम्</summary>
+
+विपर्ययत्व शंकाया मनुभूतित्वसाधने ।  
+अनुस्मृतित्वा दद्धया किं वाक्यजा धीनिरस्यते ।
+
+सर्वानुभूति मनिंचे तत्तल्य विषया मतिः ।  
+पधार्थं वं भवेत्सर्वा सा किमर्थं निरस्यते ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्वतो विशिष्टधी प्राप्ता दोषा द्वेदाग्रहो यदि ।  
+कथं तत्रोपकुर्वात त्वदुक्तं मानलक्षणम् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+The concluding verses state: because the personal designations are otherwise explained, because there is no memory of an author who would have to be remembered,
+</details>
+
+<details><summary>मूलम्</summary>
+
+स्वतो विशिष्टधी प्राप्ता दोषा द्वेदाग्रहो यदि ।  
+कथं तत्रोपकुर्वात त्वदुक्तं मानलक्षणम् ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इहचानुपलब्धे ऽथ प्रामाण्यं यदसूत्रयत् ।  
+तन्नापूर्वकविषय मोश्वरादों समत्वतः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+and because śruti and smṛti teach otherwise, the inference to a human author is struck down.
+</details>
+
+<details><summary>मूलम्</summary>
+
+इहचानुपलब्धे ऽथ प्रामाण्यं यदसूत्रयत् ।  
+तन्नापूर्वकविषय मोश्वरादों समत्वतः ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतीन्द्रियेथे प्रामाण्य मनुमित्येव चिन्त्यते ।  
+शारीरकेतु सिद्धार्थ विशेषे मानता गिराम्॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>GPT 5.5 Th?</summary>
+
+Scripture says that the Supreme Person sends forth the Vedas.
+</details>
+
+<details><summary>मूलम्</summary>
+
+अतीन्द्रियेथे प्रामाण्य मनुमित्येव चिन्त्यते ।  
+शारीरकेतु सिद्धार्थ विशेषे मानता गिराम्॥
 </details>
 
 </details>
@@ -4850,28 +11202,226 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तदिहैव मुन्थानम् । अकारणत्वेनहि वेदस्य - स्वतः प्रामाण्या पवादशंकानिराखः । अकारणत्वंचासम्भावितम, शब्दार्थ स. म्बन्धस्य सांकेतिकत्वेन सांकेतिकशब्द समुदायस्य वेदस्य सङ्केता पूर्व सद्भावायोगात् । तदेतदभिप्रेत्याह ( कमैके तत्रदर्शना दिति ) एके - वाहिनः । शब्दस्य अर्थेन सम्बन्धं, शब्दस्येति निदिष्टं वाचकत्वमेवबा । कर्म - कार्य, सांकेतिकम् । आहुः । तत्र दर्शनात् - तत्र - संकेते सति, वाचकत्वदर्शनात् । यदि गवादि छान्दानां सामादिमपिण्डादिभि स्सम्बन्ध स्स्वाभाविक स्स्यात् तदा तेषामेव शब्दानां वस्त्वन्तरेषु संकेता द्वाचकत्वं न पश्येम । नहि दाहकस्वभावो बाहः पुरुषेच्छया सेचनक्रियायां विनियुज्येत । नच रूपग्रहणे शक्तं चक्षुः शब्दग्रहणसाधनतया संकेत्येत, तथा सत्य न्धपधिराद्यभावप्रसंगात, तत्तचिकित्सानेरपेक्ष्यप्रसंगात्, अपनत स्सर्वेषां सायप्रसंगाञ्च । अतोन्यबोधकस्वभाव चे च्छब्दो न तदन्यबोधकतया कल्पयितुं शक्यः । अतो न शब्दानां स्वतः केनाप्यन सम्बन्धः । तथापि संकेत एव तत्र तत्रायें धिय मादधाति ।________________
+तदिहैव मुन्थानम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-तदिहैव मुन्थानम् । अकारणत्वेनहि वेदस्य - स्वतः प्रामाण्या पवादशंकानिराखः । अकारणत्वंचासम्भावितम, शब्दार्थ स. म्बन्धस्य सांकेतिकत्वेन सांकेतिकशब्द समुदायस्य वेदस्य सङ्केता पूर्व सद्भावायोगात् । तदेतदभिप्रेत्याह ( कमैके तत्रदर्शना दिति ) एके - वाहिनः । शब्दस्य अर्थेन सम्बन्धं, शब्दस्येति निदिष्टं वाचकत्वमेवबा । कर्म - कार्य, सांकेतिकम् । आहुः । तत्र दर्शनात् - तत्र - संकेते सति, वाचकत्वदर्शनात् । यदि गवादि छान्दानां सामादिमपिण्डादिभि स्सम्बन्ध स्स्वाभाविक स्स्यात् तदा तेषामेव शब्दानां वस्त्वन्तरेषु संकेता द्वाचकत्वं न पश्येम । नहि दाहकस्वभावो बाहः पुरुषेच्छया सेचनक्रियायां विनियुज्येत । नच रूपग्रहणे शक्तं चक्षुः शब्दग्रहणसाधनतया संकेत्येत, तथा सत्य न्धपधिराद्यभावप्रसंगात, तत्तचिकित्सानेरपेक्ष्यप्रसंगात्, अपनत स्सर्वेषां सायप्रसंगाञ्च । अतोन्यबोधकस्वभाव चे च्छब्दो न तदन्यबोधकतया कल्पयितुं शक्यः । अतो न शब्दानां स्वतः केनाप्यन सम्बन्धः । तथापि संकेत एव तत्र तत्रायें धिय मादधाति ।________________
+तदिहैव मुन्थानम् ।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सेश्वरमीमांसा महि दृष्टे नुपपन्नं नाम । आर्यम्लेच्छादिभाषादिषु चैकस्यैव शब्द. स्थानियति दृश्यते । किश्च - यदि शब्दार्थयो स्वाभाविक स्सम्बन्धः, तदा व्युत्पत्तेः पूर्वमपि शब्दो 2 गमयेत् । सम्बन्धज्ञानाभावा सस्यपि सम्बन्धे धूमादिव नगमयिष्यतीति चेत् ? तत्र कोसौ सम्बन्धः? न ताव कार्यकारणभावादिकं, असम्भवात् । नाप्युपश्लेष लक्षणः, अदर्शनात् । नच तुल्यवद्वयपदेशेन तदवगमः, प्रत्यक्षतो वर्णायात्मना सास्नादिमदात्मनाच भेदावगमेन तदसम्भवात् । यदि च शब्दार्थयो रुपलेष इष्यते, क्षुरमोदकशब्दोच्चारणे मुखस्य पाटन पूरणे स्याताम् । नापि स्फोटाख्य शब्दो वर्णाद्यात्मनाच विवर्तत इति तादात्म्यं सम्बन्धः, वातिरिक्ते त्वदभिमते शब्दे प्रमाणाभावात् । न ताव गौरिति शब्दोच्चारणे गकारौकारविसर्जनीयातिरिक्त कंचन शब्द शृणुमः । शब्दा दर्थ प्रतीम इत्येकवचननिर्देशा देक पदमिति कण्ठोक्ते रनेकेभ्यो गकारादिभ्यो ऽधिकं शब्द मुपलब्ध वन्तो व्यवहार इति चेत् ? तन्त्र परिषदासम्भाविताएं - एकेयं परिषदित्यादिष्वपि पुरुषाद्यतिरिक्त परिषदादितत्वपरिकल्पनप्रसंगात् । योग्यानुपलब्ध्या तद्बाध इति चेत् ? तुल्यम् । अयोग्य स्तीसाव स्विति चेत् ? तर्हि परिषदादितत्व मपि तथाविधं कल्पय । कथं वा ऽयोग्य मुपलब्धम् । प्रत्येकसमुदाययोगप द्यादिविकल्पानुपपत्त्या वर्णानां वाचकत्वासिद्धौ गल्यभावा तदतिरिक्तः कश्चि दर्थप्रत्यय हेतुः कल्प्य इति चेत् ? तत्रार्थ प्रत्याययिष्यन् किमिति वर्णा नुचारयसि । अर्थप्रत्यायक स्फोटाभिव्यक्त्यर्थ मिति चेत् ? स्फोटमभि व्यञ्जयन्तो वर्णाः किमेकैकश स्समुदायतो वा क्रमेण युगपद्धति परावृत्य पश्य । अतो यादृशे वर्ण स्फोट स्ते अभिव्यक्तु मिष्टः, तादृशै रर्थ एवाभिव्यज्यता, किमन्तर्गडुनास्फोटेन । तदेतन्मन्दाकिनी मनादृत्य मरीचिकानुधावनं, यत्सकललोकप्रत्यक्षां वात्मिकां वाचं विहाय भत्यन्ता परिदृष्टस्या नुपयुक्तस्या अंतुल्ययोगक्षेमस्फोटाख्य शब्दस्य कल्पनम् ।________________
+अकारणत्वेनहि वेदस्य - स्वतः प्रामाण्या पवादशंकानिराखः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-सेश्वरमीमांसा महि दृष्टे नुपपन्नं नाम । आर्यम्लेच्छादिभाषादिषु चैकस्यैव शब्द. स्थानियति दृश्यते । किश्च - यदि शब्दार्थयो स्वाभाविक स्सम्बन्धः, तदा व्युत्पत्तेः पूर्वमपि शब्दो 2 गमयेत् । सम्बन्धज्ञानाभावा सस्यपि सम्बन्धे धूमादिव नगमयिष्यतीति चेत् ? तत्र कोसौ सम्बन्धः? न ताव कार्यकारणभावादिकं, असम्भवात् । नाप्युपश्लेष लक्षणः, अदर्शनात् । नच तुल्यवद्वयपदेशेन तदवगमः, प्रत्यक्षतो वर्णायात्मना सास्नादिमदात्मनाच भेदावगमेन तदसम्भवात् । यदि च शब्दार्थयो रुपलेष इष्यते, क्षुरमोदकशब्दोच्चारणे मुखस्य पाटन पूरणे स्याताम् । नापि स्फोटाख्य शब्दो वर्णाद्यात्मनाच विवर्तत इति तादात्म्यं सम्बन्धः, वातिरिक्ते त्वदभिमते शब्दे प्रमाणाभावात् । न ताव गौरिति शब्दोच्चारणे गकारौकारविसर्जनीयातिरिक्त कंचन शब्द शृणुमः । शब्दा दर्थ प्रतीम इत्येकवचननिर्देशा देक पदमिति कण्ठोक्ते रनेकेभ्यो गकारादिभ्यो ऽधिकं शब्द मुपलब्ध वन्तो व्यवहार इति चेत् ? तन्त्र परिषदासम्भाविताएं - एकेयं परिषदित्यादिष्वपि पुरुषाद्यतिरिक्त परिषदादितत्वपरिकल्पनप्रसंगात् । योग्यानुपलब्ध्या तद्बाध इति चेत् ? तुल्यम् । अयोग्य स्तीसाव स्विति चेत् ? तर्हि परिषदादितत्व मपि तथाविधं कल्पय । कथं वा ऽयोग्य मुपलब्धम् । प्रत्येकसमुदाययोगप द्यादिविकल्पानुपपत्त्या वर्णानां वाचकत्वासिद्धौ गल्यभावा तदतिरिक्तः कश्चि दर्थप्रत्यय हेतुः कल्प्य इति चेत् ? तत्रार्थ प्रत्याययिष्यन् किमिति वर्णा नुचारयसि । अर्थप्रत्यायक स्फोटाभिव्यक्त्यर्थ मिति चेत् ? स्फोटमभि व्यञ्जयन्तो वर्णाः किमेकैकश स्समुदायतो वा क्रमेण युगपद्धति परावृत्य पश्य । अतो यादृशे वर्ण स्फोट स्ते अभिव्यक्तु मिष्टः, तादृशै रर्थ एवाभिव्यज्यता, किमन्तर्गडुनास्फोटेन । तदेतन्मन्दाकिनी मनादृत्य मरीचिकानुधावनं, यत्सकललोकप्रत्यक्षां वात्मिकां वाचं विहाय भत्यन्ता परिदृष्टस्या नुपयुक्तस्या अंतुल्ययोगक्षेमस्फोटाख्य शब्दस्य कल्पनम् ।________________
+अकारणत्वेनहि वेदस्य - स्वतः प्रामाण्या पवादशंकानिराखः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अकारणत्वंचासम्भावितम, शब्दार्थ स. म्बन्धस्य सांकेतिकत्वेन सांकेतिकशब्द समुदायस्य वेदस्य सङ्केता पूर्व सद्भावायोगात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अकारणत्वंचासम्भावितम, शब्दार्थ स. म्बन्धस्य सांकेतिकत्वेन सांकेतिकशब्द समुदायस्य वेदस्य सङ्केता पूर्व सद्भावायोगात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदेतदभिप्रेत्याह ( कमैके तत्रदर्शना दिति ) एके - वाहिनः ।  
+शब्दस्य अर्थेन सम्बन्धं, शब्दस्येति निदिष्टं वाचकत्वमेवबा । कर्म - कार्य, सांकेतिकम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तदेतदभिप्रेत्याह ( कमैके तत्रदर्शना दिति ) एके - वाहिनः ।  
+शब्दस्य अर्थेन सम्बन्धं, शब्दस्येति निदिष्टं वाचकत्वमेवबा । कर्म - कार्य, सांकेतिकम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आहुः । तत्र दर्शनात् - तत्र - संकेते सति, वाचकत्वदर्शनात् । यदि गवादि छान्दानां सामादिमपिण्डादिभि स्सम्बन्ध स्स्वाभाविक स्स्यात् तदा तेषामेव शब्दानां वस्त्वन्तरेषु संकेता द्वाचकत्वं न पश्येम । नहि दाहकस्वभावो बाहः पुरुषेच्छया सेचनक्रियायां विनियुज्येत । नच रूपग्रहणे शक्तं चक्षुः शब्दग्रहणसाधनतया संकेत्येत, तथा सत्य न्धपधिराद्यभावप्रसंगात, तत्तचिकित्सानेरपेक्ष्यप्रसंगात्, अपनत स्सर्वेषां सायप्रसंगाञ्च । अतोन्यबोधकस्वभाव चे च्छब्दो न तदन्यबोधकतया कल्पयितुं शक्यः । अतो न शब्दानां स्वतः केनाप्यन सम्बन्धः । तथापि संकेत एव तत्र तत्रायें धिय मादधाति ।________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+आहुः । तत्र दर्शनात् - तत्र - संकेते सति, वाचकत्वदर्शनात् । यदि गवादि छान्दानां सामादिमपिण्डादिभि स्सम्बन्ध स्स्वाभाविक स्स्यात् तदा तेषामेव शब्दानां वस्त्वन्तरेषु संकेता द्वाचकत्वं न पश्येम । नहि दाहकस्वभावो बाहः पुरुषेच्छया सेचनक्रियायां विनियुज्येत । नच रूपग्रहणे शक्तं चक्षुः शब्दग्रहणसाधनतया संकेत्येत, तथा सत्य न्धपधिराद्यभावप्रसंगात, तत्तचिकित्सानेरपेक्ष्यप्रसंगात्, अपनत स्सर्वेषां सायप्रसंगाञ्च । अतोन्यबोधकस्वभाव चे च्छब्दो न तदन्यबोधकतया कल्पयितुं शक्यः । अतो न शब्दानां स्वतः केनाप्यन सम्बन्धः । तथापि संकेत एव तत्र तत्रायें धिय मादधाति ।________________
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सेश्वरमीमांसा महि दृष्टे नुपपन्नं नाम ।  
+आर्यम्लेच्छादिभाषादिषु चैकस्यैव शब्द. स्थानियति दृश्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सेश्वरमीमांसा महि दृष्टे नुपपन्नं नाम ।  
+आर्यम्लेच्छादिभाषादिषु चैकस्यैव शब्द. स्थानियति दृश्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+किश्च - यदि शब्दार्थयो स्वाभाविक स्सम्बन्धः, तदा व्युत्पत्तेः पूर्वमपि शब्दो 2 गमयेत् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+किश्च - यदि शब्दार्थयो स्वाभाविक स्सम्बन्धः, तदा व्युत्पत्तेः पूर्वमपि शब्दो 2 गमयेत् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सम्बन्धज्ञानाभावा सस्यपि सम्बन्धे धूमादिव नगमयिष्यतीति चेत् ? तत्र कोसौ सम्बन्धः?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सम्बन्धज्ञानाभावा सस्यपि सम्बन्धे धूमादिव नगमयिष्यतीति चेत् ? तत्र कोसौ सम्बन्धः?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न ताव कार्यकारणभावादिकं, असम्भवात् ।  
+नाप्युपश्लेष लक्षणः, अदर्शनात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+न ताव कार्यकारणभावादिकं, असम्भवात् ।  
+नाप्युपश्लेष लक्षणः, अदर्शनात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच तुल्यवद्वयपदेशेन तदवगमः, प्रत्यक्षतो वर्णायात्मना सास्नादिमदात्मनाच भेदावगमेन तदसम्भवात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नच तुल्यवद्वयपदेशेन तदवगमः, प्रत्यक्षतो वर्णायात्मना सास्नादिमदात्मनाच भेदावगमेन तदसम्भवात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदि च शब्दार्थयो रुपलेष इष्यते, क्षुरमोदकशब्दोच्चारणे मुखस्य पाटन पूरणे स्याताम् ।  
+नापि स्फोटाख्य शब्दो वर्णाद्यात्मनाच विवर्तत इति तादात्म्यं सम्बन्धः, वातिरिक्ते त्वदभिमते शब्दे प्रमाणाभावात् ।  
+न ताव गौरिति शब्दोच्चारणे गकारौकारविसर्जनीयातिरिक्त कंचन शब्द शृणुमः ।  
+शब्दा दर्थ प्रतीम इत्येकवचननिर्देशा देक पदमिति कण्ठोक्ते रनेकेभ्यो गकारादिभ्यो ऽधिकं शब्द मुपलब्ध वन्तो व्यवहार इति चेत् ?  
+तन्त्र परिषदासम्भाविताएं - एकेयं परिषदित्यादिष्वपि पुरुषाद्यतिरिक्त परिषदादितत्वपरिकल्पनप्रसंगात् ।  
+योग्यानुपलब्ध्या तद्बाध इति चेत् ?  
+तुल्यम् ।  
+अयोग्य स्तीसाव स्विति चेत् ?  
+तर्हि परिषदादितत्व मपि तथाविधं कल्पय ।  
+कथं वा ऽयोग्य मुपलब्धम् ।  
+प्रत्येकसमुदाययोगप द्यादिविकल्पानुपपत्त्या वर्णानां वाचकत्वासिद्धौ गल्यभावा तदतिरिक्तः कश्चि दर्थप्रत्यय हेतुः कल्प्य इति चेत् ?  
+तत्रार्थ प्रत्याययिष्यन् किमिति वर्णा नुचारयसि ।  
+अर्थप्रत्यायक स्फोटाभिव्यक्त्यर्थ मिति चेत् ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यदि च शब्दार्थयो रुपलेष इष्यते, क्षुरमोदकशब्दोच्चारणे मुखस्य पाटन पूरणे स्याताम् ।  
+नापि स्फोटाख्य शब्दो वर्णाद्यात्मनाच विवर्तत इति तादात्म्यं सम्बन्धः, वातिरिक्ते त्वदभिमते शब्दे प्रमाणाभावात् ।  
+न ताव गौरिति शब्दोच्चारणे गकारौकारविसर्जनीयातिरिक्त कंचन शब्द शृणुमः ।  
+शब्दा दर्थ प्रतीम इत्येकवचननिर्देशा देक पदमिति कण्ठोक्ते रनेकेभ्यो गकारादिभ्यो ऽधिकं शब्द मुपलब्ध वन्तो व्यवहार इति चेत् ?  
+तन्त्र परिषदासम्भाविताएं - एकेयं परिषदित्यादिष्वपि पुरुषाद्यतिरिक्त परिषदादितत्वपरिकल्पनप्रसंगात् ।  
+योग्यानुपलब्ध्या तद्बाध इति चेत् ?  
+तुल्यम् ।  
+अयोग्य स्तीसाव स्विति चेत् ?  
+तर्हि परिषदादितत्व मपि तथाविधं कल्पय ।  
+कथं वा ऽयोग्य मुपलब्धम् ।  
+प्रत्येकसमुदाययोगप द्यादिविकल्पानुपपत्त्या वर्णानां वाचकत्वासिद्धौ गल्यभावा तदतिरिक्तः कश्चि दर्थप्रत्यय हेतुः कल्प्य इति चेत् ?  
+तत्रार्थ प्रत्याययिष्यन् किमिति वर्णा नुचारयसि ।  
+अर्थप्रत्यायक स्फोटाभिव्यक्त्यर्थ मिति चेत् ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्फोटमभि व्यञ्जयन्तो वर्णाः किमेकैकश स्समुदायतो वा क्रमेण युगपद्धति परावृत्य पश्य ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+स्फोटमभि व्यञ्जयन्तो वर्णाः किमेकैकश स्समुदायतो वा क्रमेण युगपद्धति परावृत्य पश्य ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो यादृशे वर्ण स्फोट स्ते अभिव्यक्तु मिष्टः, तादृशै रर्थ एवाभिव्यज्यता, किमन्तर्गडुनास्फोटेन ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतो यादृशे वर्ण स्फोट स्ते अभिव्यक्तु मिष्टः, तादृशै रर्थ एवाभिव्यज्यता, किमन्तर्गडुनास्फोटेन ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदेतन्मन्दाकिनी मनादृत्य मरीचिकानुधावनं, यत्सकललोकप्रत्यक्षां वात्मिकां वाचं विहाय भत्यन्ता परिदृष्टस्या नुपयुक्तस्या अंतुल्ययोगक्षेमस्फोटाख्य शब्दस्य कल्पनम् ।________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तदेतन्मन्दाकिनी मनादृत्य मरीचिकानुधावनं, यत्सकललोकप्रत्यक्षां वात्मिकां वाचं विहाय भत्यन्ता परिदृष्टस्या नुपयुक्तस्या अंतुल्ययोगक्षेमस्फोटाख्य शब्दस्य कल्पनम् ।________________
 </details>
 
 </details>
@@ -4920,14 +11470,132 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत एकेन चका क्रमनियमेन समुच्चार्यमाणा वी एष पदम् । नच तदा तदर्थों वा छाचि ध्यस्तः, अबाधितरवात् । मच तयो स्संकेत मन्तरेण सम्बन्धं पश्यामः । नच बोध्ययोधकभाव एव सम्बन्धः , तनिमिराभूत सम्बन्धप्रश्ने सएवेत्युक्तावात्माश्रयप्रसंगात् । प्रत्यक्षानुमानयोश्च बोधकयो योधकत्वातिरिक्तस्य सम्बन्धस्य दर्शनात् । भतः परिशेषात् संकेत एव देवदत्तादिशब्देषु बोधनौपाधिकतया दृष्टो न्यत्रापि स्वीकर्तव्य इति । अतएव तद्हणा पूर्व मर्थप्रत्यायकत्वासम्भवा दस्य शब्दस्या य मर्थ इति व्युत्पादय देवदन इति सकतमेव पुरस्कुर्वन्ति । प्रयोगश्च भवत्ति-विप्रतिपन्नाः शब्दा स्साकतिकाः, वाचकत्वात, ढित्यादिशब्दवदित्यादिः । यद्धा तत्र दर्शना दित्यस्या य मर्थः, तत्र-कर्मत्वे । दर्शनात्-श्रुतेः । तथाह्यत्पनास्था र्थस्य पचा नामकर्म समामनन्ति । यथा- "अनपहतपाप्मा वा अहमग्यना हितनामा नाम मे धेही" ति । अतः पदपदार्थसम्बन्धः पौरुषयः ॥
+अत एकेन चका क्रमनियमेन समुच्चार्यमाणा वी एष पदम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-अत एकेन चका क्रमनियमेन समुच्चार्यमाणा वी एष पदम् । नच तदा तदर्थों वा छाचि ध्यस्तः, अबाधितरवात् । मच तयो स्संकेत मन्तरेण सम्बन्धं पश्यामः । नच बोध्ययोधकभाव एव सम्बन्धः , तनिमिराभूत सम्बन्धप्रश्ने सएवेत्युक्तावात्माश्रयप्रसंगात् । प्रत्यक्षानुमानयोश्च बोधकयो योधकत्वातिरिक्तस्य सम्बन्धस्य दर्शनात् । भतः परिशेषात् संकेत एव देवदत्तादिशब्देषु बोधनौपाधिकतया दृष्टो न्यत्रापि स्वीकर्तव्य इति । अतएव तद्हणा पूर्व मर्थप्रत्यायकत्वासम्भवा दस्य शब्दस्या य मर्थ इति व्युत्पादय देवदन इति सकतमेव पुरस्कुर्वन्ति । प्रयोगश्च भवत्ति-विप्रतिपन्नाः शब्दा स्साकतिकाः, वाचकत्वात, ढित्यादिशब्दवदित्यादिः । यद्धा तत्र दर्शना दित्यस्या य मर्थः, तत्र-कर्मत्वे । दर्शनात्-श्रुतेः । तथाह्यत्पनास्था र्थस्य पचा नामकर्म समामनन्ति । यथा- "अनपहतपाप्मा वा अहमग्यना हितनामा नाम मे धेही" ति । अतः पदपदार्थसम्बन्धः पौरुषयः ॥
+अत एकेन चका क्रमनियमेन समुच्चार्यमाणा वी एष पदम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच तदा तदर्थों वा छाचि ध्यस्तः, अबाधितरवात् ।  
+मच तयो स्संकेत मन्तरेण सम्बन्धं पश्यामः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नच तदा तदर्थों वा छाचि ध्यस्तः, अबाधितरवात् ।  
+मच तयो स्संकेत मन्तरेण सम्बन्धं पश्यामः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच बोध्ययोधकभाव एव सम्बन्धः , तनिमिराभूत सम्बन्धप्रश्ने सएवेत्युक्तावात्माश्रयप्रसंगात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नच बोध्ययोधकभाव एव सम्बन्धः , तनिमिराभूत सम्बन्धप्रश्ने सएवेत्युक्तावात्माश्रयप्रसंगात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रत्यक्षानुमानयोश्च बोधकयो योधकत्वातिरिक्तस्य सम्बन्धस्य दर्शनात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+प्रत्यक्षानुमानयोश्च बोधकयो योधकत्वातिरिक्तस्य सम्बन्धस्य दर्शनात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भतः परिशेषात् संकेत एव देवदत्तादिशब्देषु बोधनौपाधिकतया दृष्टो न्यत्रापि स्वीकर्तव्य इति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+भतः परिशेषात् संकेत एव देवदत्तादिशब्देषु बोधनौपाधिकतया दृष्टो न्यत्रापि स्वीकर्तव्य इति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतएव तद्हणा पूर्व मर्थप्रत्यायकत्वासम्भवा दस्य शब्दस्या य मर्थ इति व्युत्पादय देवदन इति सकतमेव पुरस्कुर्वन्ति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतएव तद्हणा पूर्व मर्थप्रत्यायकत्वासम्भवा दस्य शब्दस्या य मर्थ इति व्युत्पादय देवदन इति सकतमेव पुरस्कुर्वन्ति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रयोगश्च भवत्ति-विप्रतिपन्नाः शब्दा स्साकतिकाः, वाचकत्वात, ढित्यादिशब्दवदित्यादिः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+प्रयोगश्च भवत्ति-विप्रतिपन्नाः शब्दा स्साकतिकाः, वाचकत्वात, ढित्यादिशब्दवदित्यादिः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यद्धा तत्र दर्शना दित्यस्या य मर्थः, तत्र-कर्मत्वे । दर्शनात्-श्रुतेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यद्धा तत्र दर्शना दित्यस्या य मर्थः, तत्र-कर्मत्वे । दर्शनात्-श्रुतेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाह्यत्पनास्था र्थस्य पचा नामकर्म समामनन्ति ।  
+यथा- "अनपहतपाप्मा वा अहमग्यना हितनामा नाम मे धेही" ति ।  
+अतः पदपदार्थसम्बन्धः पौरुषयः ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तथाह्यत्पनास्था र्थस्य पचा नामकर्म समामनन्ति ।  
+यथा- "अनपहतपाप्मा वा अहमग्यना हितनामा नाम मे धेही" ति ।  
+अतः पदपदार्थसम्बन्धः पौरुषयः ॥
 </details>
 
 </details>
@@ -4990,14 +11658,88 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-३ ॥ सू - करोति शब्दात् ॥ १-१-८॥(पू. ३) " नामानिकृत्वे " ति करोतिशब्दश्च दृश्यते । नचैप प्राक्तनस्य नाम्नः प्रयोगमात्रे घटादिषु दृष्टः; अपितु देवदत्तादीनां संकेतकरणे । सथोपबृंहणेपि “नापरूपंच भूतानां कृत्यानांच प्रपंचनम् । वेदशब्दे भ्य एवादी देवादीनां चकार सः॥” इति रुपनाम्नोरविशेषेण क रोतिशब्दः प्रयुक्तः । उपबृंहणान्तरेपि “ निर्मम " इत्यकरो दित्यर्थकम् । ततश्च यथारूपेषु जगत्कर्नुः स्वातन्त्र तथा नाम स्वपीति सकृदुचारिता स्करोतिशब्दा निश्चिनुमहे । भपिच " सर्वाणि रूपाणि विचित्य नामानिकृत्वे" ति त्वाप्रत्ययवलेन समानकर्तृत्वं पौर्वापर्यपहायते । तस्मा दौत्पत्तिक स्सम्बन्ध इत्ययुक्तम् ।
+३ ॥ सू - करोति शब्दात् ॥ १-१-८॥ (पू. ३)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-३ ॥ सू - करोति शब्दात् ॥ १-१-८॥(पू. ३) " नामानिकृत्वे " ति करोतिशब्दश्च दृश्यते । नचैप प्राक्तनस्य नाम्नः प्रयोगमात्रे घटादिषु दृष्टः; अपितु देवदत्तादीनां संकेतकरणे । सथोपबृंहणेपि “नापरूपंच भूतानां कृत्यानांच प्रपंचनम् । वेदशब्दे भ्य एवादी देवादीनां चकार सः॥” इति रुपनाम्नोरविशेषेण क रोतिशब्दः प्रयुक्तः । उपबृंहणान्तरेपि “ निर्मम " इत्यकरो दित्यर्थकम् । ततश्च यथारूपेषु जगत्कर्नुः स्वातन्त्र तथा नाम स्वपीति सकृदुचारिता स्करोतिशब्दा निश्चिनुमहे । भपिच " सर्वाणि रूपाणि विचित्य नामानिकृत्वे" ति त्वाप्रत्ययवलेन समानकर्तृत्वं पौर्वापर्यपहायते । तस्मा दौत्पत्तिक स्सम्बन्ध इत्ययुक्तम् ।
+३ ॥ सू - करोति शब्दात् ॥ १-१-८॥ (पू. ३)
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+" नामानिकृत्वे " ति करोतिशब्दश्च दृश्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+" नामानिकृत्वे " ति करोतिशब्दश्च दृश्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचैप प्राक्तनस्य नाम्नः प्रयोगमात्रे घटादिषु दृष्टः;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नचैप प्राक्तनस्य नाम्नः प्रयोगमात्रे घटादिषु दृष्टः;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अपितु देवदत्तादीनां संकेतकरणे ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अपितु देवदत्तादीनां संकेतकरणे ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सथोपबृंहणेपि “नापरूपंच भूतानां कृत्यानांच प्रपंचनम् । वेदशब्दे भ्य एवादी देवादीनां चकार सः॥” इति रुपनाम्नोरविशेषेण क रोतिशब्दः प्रयुक्तः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सथोपबृंहणेपि “नापरूपंच भूतानां कृत्यानांच प्रपंचनम् । वेदशब्दे भ्य एवादी देवादीनां चकार सः॥” इति रुपनाम्नोरविशेषेण क रोतिशब्दः प्रयुक्तः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उपबृंहणान्तरेपि “ निर्मम " इत्यकरो दित्यर्थकम् । ततश्च यथारूपेषु जगत्कर्नुः स्वातन्त्र तथा नाम स्वपीति सकृदुचारिता स्करोतिशब्दा निश्चिनुमहे । भपिच " सर्वाणि रूपाणि विचित्य नामानिकृत्वे" ति त्वाप्रत्ययवलेन समानकर्तृत्वं पौर्वापर्यपहायते ।
+
+तस्मा दौत्पत्तिक स्सम्बन्ध इत्ययुक्तम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+उपबृंहणान्तरेपि “ निर्मम " इत्यकरो दित्यर्थकम् । ततश्च यथारूपेषु जगत्कर्नुः स्वातन्त्र तथा नाम स्वपीति सकृदुचारिता स्करोतिशब्दा निश्चिनुमहे । भपिच " सर्वाणि रूपाणि विचित्य नामानिकृत्वे" ति त्वाप्रत्ययवलेन समानकर्तृत्वं पौर्वापर्यपहायते ।
+
+तस्मा दौत्पत्तिक स्सम्बन्ध इत्ययुक्तम् ।
 </details>
 
 </details>
@@ -5046,14 +11788,88 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शाखामुक्तात्रको । तोभिधत्तेषा स्मारपति वा ने काने वार्था नेकपदं । संकेतोपाधेश्च नियमो दृष्टः । तस्मा सर्वत्र भवितव्यं संकेतेन । अथवा सकृदुचारित शब्दः पदान्तरसमभिव्याहारपरामर्श युगपदने कार्य मभिवते । यथा - "शर्करी पादजिह्वाभ्या मक्षिरोगी विवर्जये " दित्यादि । कथमन्यधा लेपकाव्यं कवयितारः परिष्कुर्युः। यदा - यदा गान्दोग्धीति कश्चिस्प्रयुक्त तदेवान्यो गां कृषतीति, तदयमेकपब गोशब्दो युगप स्परस्प रं विरुद्धे ध्वर्थेषु प्रयुज्यते । यद्येकेन सत्वेनास्य प्रबोधकावल क्षणस्तम्बन्ध स्स्वाभाविकस्या न तद्विरुद्ध प्रयुम्पेत, अस्वाभाषिकत्वेतु एकत्र बहुषु वा यत्र यत्र संके जस्तावत्सु प्रयोगो युक्तः । एकमेवच नामा कर संकायमान मन्पदपि परयामः । आर्यम्लेच्यभाषामुच नि मम्।
+शाखामुक्तात्रको ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-शाखामुक्तात्रको । तोभिधत्तेषा स्मारपति वा ने काने वार्था नेकपदं । संकेतोपाधेश्च नियमो दृष्टः । तस्मा सर्वत्र भवितव्यं संकेतेन । अथवा सकृदुचारित शब्दः पदान्तरसमभिव्याहारपरामर्श युगपदने कार्य मभिवते । यथा - "शर्करी पादजिह्वाभ्या मक्षिरोगी विवर्जये " दित्यादि । कथमन्यधा लेपकाव्यं कवयितारः परिष्कुर्युः। यदा - यदा गान्दोग्धीति कश्चिस्प्रयुक्त तदेवान्यो गां कृषतीति, तदयमेकपब गोशब्दो युगप स्परस्प रं विरुद्धे ध्वर्थेषु प्रयुज्यते । यद्येकेन सत्वेनास्य प्रबोधकावल क्षणस्तम्बन्ध स्स्वाभाविकस्या न तद्विरुद्ध प्रयुम्पेत, अस्वाभाषिकत्वेतु एकत्र बहुषु वा यत्र यत्र संके जस्तावत्सु प्रयोगो युक्तः । एकमेवच नामा कर संकायमान मन्पदपि परयामः । आर्यम्लेच्यभाषामुच नि मम्।
+शाखामुक्तात्रको ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तोभिधत्तेषा स्मारपति वा ने काने वार्था नेकपदं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तोभिधत्तेषा स्मारपति वा ने काने वार्था नेकपदं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+संकेतोपाधेश्च नियमो दृष्टः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+संकेतोपाधेश्च नियमो दृष्टः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्मा सर्वत्र भवितव्यं संकेतेन ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तस्मा सर्वत्र भवितव्यं संकेतेन ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथवा सकृदुचारित शब्दः पदान्तरसमभिव्याहारपरामर्श युगपदने कार्य मभिवते ।  
+यथा - "शर्करी पादजिह्वाभ्या मक्षिरोगी विवर्जये " दित्यादि ।  
+कथमन्यधा लेपकाव्यं कवयितारः परिष्कुर्युः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अथवा सकृदुचारित शब्दः पदान्तरसमभिव्याहारपरामर्श युगपदने कार्य मभिवते ।  
+यथा - "शर्करी पादजिह्वाभ्या मक्षिरोगी विवर्जये " दित्यादि ।  
+कथमन्यधा लेपकाव्यं कवयितारः परिष्कुर्युः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदा - यदा गान्दोग्धीति कश्चिस्प्रयुक्त तदेवान्यो गां कृषतीति, तदयमेकपब गोशब्दो युगप स्परस्प रं विरुद्धे ध्वर्थेषु प्रयुज्यते । यद्येकेन सत्वेनास्य प्रबोधकावल क्षणस्तम्बन्ध स्स्वाभाविकस्या न तद्विरुद्ध प्रयुम्पेत, अस्वाभाषिकत्वेतु एकत्र बहुषु वा यत्र यत्र संके जस्तावत्सु प्रयोगो युक्तः । एकमेवच नामा कर संकायमान मन्पदपि परयामः । आर्यम्लेच्यभाषामुच नि मम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यदा - यदा गान्दोग्धीति कश्चिस्प्रयुक्त तदेवान्यो गां कृषतीति, तदयमेकपब गोशब्दो युगप स्परस्प रं विरुद्धे ध्वर्थेषु प्रयुज्यते । यद्येकेन सत्वेनास्य प्रबोधकावल क्षणस्तम्बन्ध स्स्वाभाविकस्या न तद्विरुद्ध प्रयुम्पेत, अस्वाभाषिकत्वेतु एकत्र बहुषु वा यत्र यत्र संके जस्तावत्सु प्रयोगो युक्तः । एकमेवच नामा कर संकायमान मन्पदपि परयामः । आर्यम्लेच्यभाषामुच नि मम्।
 </details>
 
 </details>
@@ -5144,28 +11960,238 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यापुनरुक्तं - शब्दार्थ सम्बन्धस्व स्वाभाविकरवे व्युत्पत्तेः पूर्व मपि बोधकत्व प्रसंग इति । तदसत, सम्बन्धज्ञानस्य सहकारिस्यात् । भन्यथा सांकेतिकस्वेपि कल्टमसंकेतशब्द संकेतज्ञाना पूर्वमेवार्थ गमयेत । अन्वष व्यतिरेकाभ्यां न ज्ञानस्य सहकारित्वं निश्चितमिति वचनं तुल्यं । कोबसम्बन्धः, कथंचात्रज्ञानस्यान्चय व्यतिरेकाविति घेत ? बोध्यबोधकभावएव सम्बन्धः, तज्ज्ञानस्य सहकारित्वं व्युत्पत्ति पर्यालोचनया सिद्धं । सा व्युत्पत्तिः कार्यार्थ सिद्धार्थवा। प्रथमं ताद ज्ज्ञा यमानशब्दस्था विशेषबोधकत्वज्ञाना पूर्वमर्थ विशेषप्रतीति ने जायते, यांधकत्व ग्रहणात् पश्चादुपदशादिनाया अय शब्दोऽस्पार्थस्प बोधक इत्येवंरूपेण तज्ज्ञान समनन्तर व्यत्पन्नस्य परमयुक्ता तस्मा देनशब्दा तदर्थप्रतीतिजायते, इन्द्रिय लिंगयोरिव सम्बन्ध तरंच किचिन्न दृश्यते, अतो बोधकत्व ग्रहणमेव अर्थज्ञानापयिक________________
+यापुनरुक्तं - शब्दार्थ सम्बन्धस्व स्वाभाविकरवे व्युत्पत्तेः पूर्व मपि बोधकत्व प्रसंग इति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-यापुनरुक्तं - शब्दार्थ सम्बन्धस्व स्वाभाविकरवे व्युत्पत्तेः पूर्व मपि बोधकत्व प्रसंग इति । तदसत, सम्बन्धज्ञानस्य सहकारिस्यात् । भन्यथा सांकेतिकस्वेपि कल्टमसंकेतशब्द संकेतज्ञाना पूर्वमेवार्थ गमयेत । अन्वष व्यतिरेकाभ्यां न ज्ञानस्य सहकारित्वं निश्चितमिति वचनं तुल्यं । कोबसम्बन्धः, कथंचात्रज्ञानस्यान्चय व्यतिरेकाविति घेत ? बोध्यबोधकभावएव सम्बन्धः, तज्ज्ञानस्य सहकारित्वं व्युत्पत्ति पर्यालोचनया सिद्धं । सा व्युत्पत्तिः कार्यार्थ सिद्धार्थवा। प्रथमं ताद ज्ज्ञा यमानशब्दस्था विशेषबोधकत्वज्ञाना पूर्वमर्थ विशेषप्रतीति ने जायते, यांधकत्व ग्रहणात् पश्चादुपदशादिनाया अय शब्दोऽस्पार्थस्प बोधक इत्येवंरूपेण तज्ज्ञान समनन्तर व्यत्पन्नस्य परमयुक्ता तस्मा देनशब्दा तदर्थप्रतीतिजायते, इन्द्रिय लिंगयोरिव सम्बन्ध तरंच किचिन्न दृश्यते, अतो बोधकत्व ग्रहणमेव अर्थज्ञानापयिक________________
+यापुनरुक्तं - शब्दार्थ सम्बन्धस्व स्वाभाविकरवे व्युत्पत्तेः पूर्व मपि बोधकत्व प्रसंग इति ।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शास्त्र मुक्तावली । मन्वयव्यतिरेकावसितं । सांकेतिकेष्व सांकेतिकेषुवा शब्देषु भस्य शब्दस्या य मर्थ इति व्युत्पादयद्भि रपि न संकेतः क्रियते, ज्ञाप्यते घा, अपि स्वयं शब्दो स्य चोधक इति व्यपदिश्पते । अन्यथा स्वेच्छया संकेतकरणे सर्वस्य शब्दस्य सर्वत्र प्रयोगप्रसंगात् । तस्य च लोके निवार्यमाणत्वात् । बहुनां च यथा यथं संकेते लोकस्य परस्परवातीनभिज्ञत्वप्रसंगाच्च । तथा - भयं गोशब्दवाच्य इति वदन्तः पूर्व ममुकेन संकेतित इत्यपि न वदन्ति, तथाविधस्य कस्यचित्संकेतयित्वाप्रसिद्धः । स्वयं चापरि ज्ञानात् । सांकेतिकेष्वपि भाषाशब्देषु वृद्धप्रयोगमात्रमेव व्युत्पाद्यम् । नतु सन्नपि संकेतः, तज्ज्ञान मन्तरेणापि उत्तरोत्तरेषां व्युत्पित्सूना मर्थप्रतीतिदर्शना दविरोधाच्च । तदेव मादिमां द्वितीयां च व्युत्पत्ति पोलोचयद्भि चाँधकत्वग्रहणमेव शब्दस्य स्वार्थप्रत्यायने सहकारी ति निश्चीयत इति ततः पूर्व मानवगतिः परस्ता रुचावगति रुपपद्यते ।
+तदसत, सम्बन्धज्ञानस्य सहकारिस्यात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-शास्त्र मुक्तावली । मन्वयव्यतिरेकावसितं । सांकेतिकेष्व सांकेतिकेषुवा शब्देषु भस्य शब्दस्या य मर्थ इति व्युत्पादयद्भि रपि न संकेतः क्रियते, ज्ञाप्यते घा, अपि स्वयं शब्दो स्य चोधक इति व्यपदिश्पते । अन्यथा स्वेच्छया संकेतकरणे सर्वस्य शब्दस्य सर्वत्र प्रयोगप्रसंगात् । तस्य च लोके निवार्यमाणत्वात् । बहुनां च यथा यथं संकेते लोकस्य परस्परवातीनभिज्ञत्वप्रसंगाच्च । तथा - भयं गोशब्दवाच्य इति वदन्तः पूर्व ममुकेन संकेतित इत्यपि न वदन्ति, तथाविधस्य कस्यचित्संकेतयित्वाप्रसिद्धः । स्वयं चापरि ज्ञानात् । सांकेतिकेष्वपि भाषाशब्देषु वृद्धप्रयोगमात्रमेव व्युत्पाद्यम् । नतु सन्नपि संकेतः, तज्ज्ञान मन्तरेणापि उत्तरोत्तरेषां व्युत्पित्सूना मर्थप्रतीतिदर्शना दविरोधाच्च । तदेव मादिमां द्वितीयां च व्युत्पत्ति पोलोचयद्भि चाँधकत्वग्रहणमेव शब्दस्य स्वार्थप्रत्यायने सहकारी ति निश्चीयत इति ततः पूर्व मानवगतिः परस्ता रुचावगति रुपपद्यते ।
+तदसत, सम्बन्धज्ञानस्य सहकारिस्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भन्यथा सांकेतिकस्वेपि कल्टमसंकेतशब्द संकेतज्ञाना पूर्वमेवार्थ गमयेत ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+भन्यथा सांकेतिकस्वेपि कल्टमसंकेतशब्द संकेतज्ञाना पूर्वमेवार्थ गमयेत ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्वष व्यतिरेकाभ्यां न ज्ञानस्य सहकारित्वं निश्चितमिति वचनं तुल्यं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अन्वष व्यतिरेकाभ्यां न ज्ञानस्य सहकारित्वं निश्चितमिति वचनं तुल्यं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कोबसम्बन्धः, कथंचात्रज्ञानस्यान्चय व्यतिरेकाविति घेत ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+कोबसम्बन्धः, कथंचात्रज्ञानस्यान्चय व्यतिरेकाविति घेत ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+बोध्यबोधकभावएव सम्बन्धः, तज्ज्ञानस्य सहकारित्वं व्युत्पत्ति पर्यालोचनया सिद्धं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+बोध्यबोधकभावएव सम्बन्धः, तज्ज्ञानस्य सहकारित्वं व्युत्पत्ति पर्यालोचनया सिद्धं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सा व्युत्पत्तिः कार्यार्थ सिद्धार्थवा।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सा व्युत्पत्तिः कार्यार्थ सिद्धार्थवा।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रथमं ताद ज्ज्ञा यमानशब्दस्था विशेषबोधकत्वज्ञाना पूर्वमर्थ विशेषप्रतीति ने जायते, यांधकत्व ग्रहणात् पश्चादुपदशादिनाया अय शब्दोऽस्पार्थस्प बोधक इत्येवंरूपेण तज्ज्ञान समनन्तर व्यत्पन्नस्य परमयुक्ता तस्मा देनशब्दा तदर्थप्रतीतिजायते, इन्द्रिय लिंगयोरिव सम्बन्ध तरंच किचिन्न दृश्यते, अतो बोधकत्व ग्रहणमेव अर्थज्ञानापयिक________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+प्रथमं ताद ज्ज्ञा यमानशब्दस्था विशेषबोधकत्वज्ञाना पूर्वमर्थ विशेषप्रतीति ने जायते, यांधकत्व ग्रहणात् पश्चादुपदशादिनाया अय शब्दोऽस्पार्थस्प बोधक इत्येवंरूपेण तज्ज्ञान समनन्तर व्यत्पन्नस्य परमयुक्ता तस्मा देनशब्दा तदर्थप्रतीतिजायते, इन्द्रिय लिंगयोरिव सम्बन्ध तरंच किचिन्न दृश्यते, अतो बोधकत्व ग्रहणमेव अर्थज्ञानापयिक________________
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शास्त्र मुक्तावली । मन्वयव्यतिरेकावसितं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+शास्त्र मुक्तावली । मन्वयव्यतिरेकावसितं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सांकेतिकेष्व सांकेतिकेषुवा शब्देषु भस्य शब्दस्या य मर्थ इति व्युत्पादयद्भि रपि न संकेतः क्रियते, ज्ञाप्यते घा, अपि स्वयं शब्दो स्य चोधक इति व्यपदिश्पते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सांकेतिकेष्व सांकेतिकेषुवा शब्देषु भस्य शब्दस्या य मर्थ इति व्युत्पादयद्भि रपि न संकेतः क्रियते, ज्ञाप्यते घा, अपि स्वयं शब्दो स्य चोधक इति व्यपदिश्पते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यथा स्वेच्छया संकेतकरणे सर्वस्य शब्दस्य सर्वत्र प्रयोगप्रसंगात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा स्वेच्छया संकेतकरणे सर्वस्य शब्दस्य सर्वत्र प्रयोगप्रसंगात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्य च लोके निवार्यमाणत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तस्य च लोके निवार्यमाणत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+बहुनां च यथा यथं संकेते लोकस्य परस्परवातीनभिज्ञत्वप्रसंगाच्च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+बहुनां च यथा यथं संकेते लोकस्य परस्परवातीनभिज्ञत्वप्रसंगाच्च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथा - भयं गोशब्दवाच्य इति वदन्तः पूर्व ममुकेन संकेतित इत्यपि न वदन्ति, तथाविधस्य कस्यचित्संकेतयित्वाप्रसिद्धः । स्वयं चापरि ज्ञानात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तथा - भयं गोशब्दवाच्य इति वदन्तः पूर्व ममुकेन संकेतित इत्यपि न वदन्ति, तथाविधस्य कस्यचित्संकेतयित्वाप्रसिद्धः । स्वयं चापरि ज्ञानात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सांकेतिकेष्वपि भाषाशब्देषु वृद्धप्रयोगमात्रमेव व्युत्पाद्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सांकेतिकेष्वपि भाषाशब्देषु वृद्धप्रयोगमात्रमेव व्युत्पाद्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नतु सन्नपि संकेतः, तज्ज्ञान मन्तरेणापि उत्तरोत्तरेषां व्युत्पित्सूना मर्थप्रतीतिदर्शना दविरोधाच्च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नतु सन्नपि संकेतः, तज्ज्ञान मन्तरेणापि उत्तरोत्तरेषां व्युत्पित्सूना मर्थप्रतीतिदर्शना दविरोधाच्च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदेव मादिमां द्वितीयां च व्युत्पत्ति पोलोचयद्भि चाँधकत्वग्रहणमेव शब्दस्य स्वार्थप्रत्यायने सहकारी ति निश्चीयत इति ततः पूर्व मानवगतिः परस्ता रुचावगति रुपपद्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तदेव मादिमां द्वितीयां च व्युत्पत्ति पोलोचयद्भि चाँधकत्वग्रहणमेव शब्दस्य स्वार्थप्रत्यायने सहकारी ति निश्चीयत इति ततः पूर्व मानवगतिः परस्ता रुचावगति रुपपद्यते ।
 </details>
 
 </details>
@@ -5186,28 +12212,240 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सेश्वरमौमांसा। वस्तुतस्तु विशेष ब्रमः । संस्कृतयोनितयैव तावत्माकृतादी भ्यभियुक्त रनुशिष्यन्ते । नचैवं संस्कृतस्य काचि योनि ईश्यते । प्रादेशिकानि पामरपरिगृहीतानि च तानि । इदन्तु सार्वत्रिकं सत्प रिगृहीतं च । अपभ्रंश इत्येव तेषां व्यवहारः, अस्यतु संस्कृत मित्येव । तदा [था ] हुः- " शास्त्रेषु संस्कृतादन्यदपत्रंशतयोक्त" मिति । नचात्र कश्चित्संकेतयिता स्मर्यते । तेषुतु सन्नपि न स्मये तां, अवान्तरापभ्रंशपारम्पर्यण स्वरूपनिष्पत्ति रुपपद्यते । इहत यदि खंकेतपिता स्यात्, तन्मयस्य वेदसन्दर्भस्यापि स एवान्यो वा कश्चित्कर्तावश्यंभावी, सच स्मर्तव्यत्वे सत्यस्मरणा नास्तीति वक्ष्यामः । एवमनादी संस्कृते वर्तमाने अन्यासां उदयविलयभाजां भाषाणां सम्भवः । नचैव मिदापि तत्तत्पदविशेषाणा मुदयन विलयन सद्भावा त्कालक मेण वेदसन्दर्भस्वापि विप्लवइति शंकनीय; सर्वत सम्प्रदाया बिच्छेदात , व्याकरणाद्यंगोपांगैस्सुरक्षितत्वाच्च । अन्तिमयुगवैयाकुलीच न वैदमत्यन्ता या स्कन्दति । विशिष्टदेशवासिभिश्च महर्षिभि युगान्तरे पुनर्यथावद्वेदः प्रवर्त्यत इति न कश्चिद्दोषः । अतोन्यत्र संकेतेन बोधकत्व दर्शनेपि वृद्धव्यवहार पारम्पर्य व्युत्पन्नस्य संकेतपितृ पुरुषसम्भावना रहितस्य संस्कृतशब्दराशे न सांकेतिकव मुत्प्रेक्षणीयामिति ।
+सेश्वरमौमांसा। वस्तुतस्तु विशेष ब्रमः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-सेश्वरमौमांसा। वस्तुतस्तु विशेष ब्रमः । संस्कृतयोनितयैव तावत्माकृतादी भ्यभियुक्त रनुशिष्यन्ते । नचैवं संस्कृतस्य काचि योनि ईश्यते । प्रादेशिकानि पामरपरिगृहीतानि च तानि । इदन्तु सार्वत्रिकं सत्प रिगृहीतं च । अपभ्रंश इत्येव तेषां व्यवहारः, अस्यतु संस्कृत मित्येव । तदा [था ] हुः- " शास्त्रेषु संस्कृतादन्यदपत्रंशतयोक्त" मिति । नचात्र कश्चित्संकेतयिता स्मर्यते । तेषुतु सन्नपि न स्मये तां, अवान्तरापभ्रंशपारम्पर्यण स्वरूपनिष्पत्ति रुपपद्यते । इहत यदि खंकेतपिता स्यात्, तन्मयस्य वेदसन्दर्भस्यापि स एवान्यो वा कश्चित्कर्तावश्यंभावी, सच स्मर्तव्यत्वे सत्यस्मरणा नास्तीति वक्ष्यामः । एवमनादी संस्कृते वर्तमाने अन्यासां उदयविलयभाजां भाषाणां सम्भवः । नचैव मिदापि तत्तत्पदविशेषाणा मुदयन विलयन सद्भावा त्कालक मेण वेदसन्दर्भस्वापि विप्लवइति शंकनीय; सर्वत सम्प्रदाया बिच्छेदात , व्याकरणाद्यंगोपांगैस्सुरक्षितत्वाच्च । अन्तिमयुगवैयाकुलीच न वैदमत्यन्ता या स्कन्दति । विशिष्टदेशवासिभिश्च महर्षिभि युगान्तरे पुनर्यथावद्वेदः प्रवर्त्यत इति न कश्चिद्दोषः । अतोन्यत्र संकेतेन बोधकत्व दर्शनेपि वृद्धव्यवहार पारम्पर्य व्युत्पन्नस्य संकेतपितृ पुरुषसम्भावना रहितस्य संस्कृतशब्दराशे न सांकेतिकव मुत्प्रेक्षणीयामिति ।
+सेश्वरमौमांसा। वस्तुतस्तु विशेष ब्रमः ।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यच्च नाम्नः कर्तृदर्शन मुदाहारिः तदपि न तन्नामादिमत्त्वानादित्वयो म्समं, नत्वादिमत्वैकान्तम् । यथाभूतसंस्थानविशिष्टस्य पू' वस्मिन् कल्पे यन्नाम, उत्तरस्मिन्नपि कल्पे तथाभूतसंस्थानविशिष्टस्प तदेव नाम क्रियते । तत्र यद्यपि संस्थानादिनि बन्धना स्ते ते शब्दाः, तथापि शोधन (?) संस्कार (रेपि ] विशेषलाभात "अनपढ़तपाप्मावा अहमस्म्यनाहित नामा नाममेघेही" त्याम्नातम् । सच संस्कारः पूर्वपूर्व रुद्रादिप्रयुक्तेनैव नाम्ना निर्वत्यतइति नापूर्व नामकरणम् । स्मृतिरपि वेदशब्दभ्य एव नामरूपव्याकरणं व्याचष्टे -________________
+संस्कृतयोनितयैव तावत्माकृतादी भ्यभियुक्त रनुशिष्यन्ते ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-यच्च नाम्नः कर्तृदर्शन मुदाहारिः तदपि न तन्नामादिमत्त्वानादित्वयो म्समं, नत्वादिमत्वैकान्तम् । यथाभूतसंस्थानविशिष्टस्य पू' वस्मिन् कल्पे यन्नाम, उत्तरस्मिन्नपि कल्पे तथाभूतसंस्थानविशिष्टस्प तदेव नाम क्रियते । तत्र यद्यपि संस्थानादिनि बन्धना स्ते ते शब्दाः, तथापि शोधन (?) संस्कार (रेपि ] विशेषलाभात "अनपढ़तपाप्मावा अहमस्म्यनाहित नामा नाममेघेही" त्याम्नातम् । सच संस्कारः पूर्वपूर्व रुद्रादिप्रयुक्तेनैव नाम्ना निर्वत्यतइति नापूर्व नामकरणम् । स्मृतिरपि वेदशब्दभ्य एव नामरूपव्याकरणं व्याचष्टे -________________
+संस्कृतयोनितयैव तावत्माकृतादी भ्यभियुक्त रनुशिष्यन्ते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचैवं संस्कृतस्य काचि योनि ईश्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नचैवं संस्कृतस्य काचि योनि ईश्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रादेशिकानि पामरपरिगृहीतानि च तानि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+प्रादेशिकानि पामरपरिगृहीतानि च तानि ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इदन्तु सार्वत्रिकं सत्प रिगृहीतं च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+इदन्तु सार्वत्रिकं सत्प रिगृहीतं च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अपभ्रंश इत्येव तेषां व्यवहारः, अस्यतु संस्कृत मित्येव ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अपभ्रंश इत्येव तेषां व्यवहारः, अस्यतु संस्कृत मित्येव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदा [था ] हुः- " शास्त्रेषु संस्कृतादन्यदपत्रंशतयोक्त" मिति ।  
+नचात्र कश्चित्संकेतयिता स्मर्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तदा [था ] हुः- " शास्त्रेषु संस्कृतादन्यदपत्रंशतयोक्त" मिति ।  
+नचात्र कश्चित्संकेतयिता स्मर्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तेषुतु सन्नपि न स्मये तां, अवान्तरापभ्रंशपारम्पर्यण स्वरूपनिष्पत्ति रुपपद्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तेषुतु सन्नपि न स्मये तां, अवान्तरापभ्रंशपारम्पर्यण स्वरूपनिष्पत्ति रुपपद्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इहत यदि खंकेतपिता स्यात्, तन्मयस्य वेदसन्दर्भस्यापि स एवान्यो वा कश्चित्कर्तावश्यंभावी, सच स्मर्तव्यत्वे सत्यस्मरणा नास्तीति वक्ष्यामः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+इहत यदि खंकेतपिता स्यात्, तन्मयस्य वेदसन्दर्भस्यापि स एवान्यो वा कश्चित्कर्तावश्यंभावी, सच स्मर्तव्यत्वे सत्यस्मरणा नास्तीति वक्ष्यामः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवमनादी संस्कृते वर्तमाने अन्यासां उदयविलयभाजां भाषाणां सम्भवः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एवमनादी संस्कृते वर्तमाने अन्यासां उदयविलयभाजां भाषाणां सम्भवः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचैव मिदापि तत्तत्पदविशेषाणा मुदयन विलयन सद्भावा त्कालक मेण वेदसन्दर्भस्वापि विप्लवइति शंकनीय;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नचैव मिदापि तत्तत्पदविशेषाणा मुदयन विलयन सद्भावा त्कालक मेण वेदसन्दर्भस्वापि विप्लवइति शंकनीय;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्वत सम्प्रदाया बिच्छेदात , व्याकरणाद्यंगोपांगैस्सुरक्षितत्वाच्च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सर्वत सम्प्रदाया बिच्छेदात , व्याकरणाद्यंगोपांगैस्सुरक्षितत्वाच्च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्तिमयुगवैयाकुलीच न वैदमत्यन्ता या स्कन्दति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अन्तिमयुगवैयाकुलीच न वैदमत्यन्ता या स्कन्दति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विशिष्टदेशवासिभिश्च महर्षिभि युगान्तरे पुनर्यथावद्वेदः प्रवर्त्यत इति न कश्चिद्दोषः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+विशिष्टदेशवासिभिश्च महर्षिभि युगान्तरे पुनर्यथावद्वेदः प्रवर्त्यत इति न कश्चिद्दोषः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतोन्यत्र संकेतेन बोधकत्व दर्शनेपि वृद्धव्यवहार पारम्पर्य व्युत्पन्नस्य संकेतपितृ पुरुषसम्भावना रहितस्य संस्कृतशब्दराशे न सांकेतिकव मुत्प्रेक्षणीयामिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतोन्यत्र संकेतेन बोधकत्व दर्शनेपि वृद्धव्यवहार पारम्पर्य व्युत्पन्नस्य संकेतपितृ पुरुषसम्भावना रहितस्य संस्कृतशब्दराशे न सांकेतिकव मुत्प्रेक्षणीयामिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यच्च नाम्नः कर्तृदर्शन मुदाहारिः तदपि न तन्नामादिमत्त्वानादित्वयो म्समं, नत्वादिमत्वैकान्तम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यच्च नाम्नः कर्तृदर्शन मुदाहारिः तदपि न तन्नामादिमत्त्वानादित्वयो म्समं, नत्वादिमत्वैकान्तम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथाभूतसंस्थानविशिष्टस्य पू' वस्मिन् कल्पे यन्नाम, उत्तरस्मिन्नपि कल्पे तथाभूतसंस्थानविशिष्टस्प तदेव नाम क्रियते । तत्र यद्यपि संस्थानादिनि बन्धना स्ते ते शब्दाः, तथापि शोधन (?) संस्कार (रेपि ] विशेषलाभात "अनपढ़तपाप्मावा अहमस्म्यनाहित नामा नाममेघेही" त्याम्नातम् । सच संस्कारः पूर्वपूर्व रुद्रादिप्रयुक्तेनैव नाम्ना निर्वत्यतइति नापूर्व नामकरणम् । स्मृतिरपि वेदशब्दभ्य एव नामरूपव्याकरणं व्याचष्टे -________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यथाभूतसंस्थानविशिष्टस्य पू' वस्मिन् कल्पे यन्नाम, उत्तरस्मिन्नपि कल्पे तथाभूतसंस्थानविशिष्टस्प तदेव नाम क्रियते । तत्र यद्यपि संस्थानादिनि बन्धना स्ते ते शब्दाः, तथापि शोधन (?) संस्कार (रेपि ] विशेषलाभात "अनपढ़तपाप्मावा अहमस्म्यनाहित नामा नाममेघेही" त्याम्नातम् । सच संस्कारः पूर्वपूर्व रुद्रादिप्रयुक्तेनैव नाम्ना निर्वत्यतइति नापूर्व नामकरणम् । स्मृतिरपि वेदशब्दभ्य एव नामरूपव्याकरणं व्याचष्टे -________________
 </details>
 
 </details>
@@ -5270,14 +12508,56 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रलयदशाया मपि तजातीयवाचकतये श्वरबुद्धौ सतएव नाम्नः केवल मदर्शनं, घाच्यस्य तदानी मनारम्भात , यदातु - कल्पान्तरे पुन स्तजातीयं वाच्य मारभ्यते, तदा तस्यैव नाम्नः पुन देशनं स्यात् । यथा कुण्डले विलीने कुण्डलनाम न दृश्यते पुनः कुण्डले कृते सदेव नामा गच्छति, एवमिहापि । यत्त घट (यावं] ध्वंसइति तरिक घटनाम तदानी तस्मिन् द्रव्ये वर्तते । निमित्तव्यावृत्या तदपि व्यावृत्तमिति चेत् ? किं तावतातिरिक्त मधीमहे। रूपविभागेहि नामविभाग स्तदभावे तब तन्त्र प्रयुज्यतइत्पभिप्रेत्य " स दन्त व्या कृतमासी तन्नामरूपाभ्यां व्याक्रियत" इत्याम्नातम् ।
+प्रलयदशाया मपि तजातीयवाचकतये श्वरबुद्धौ सतएव नाम्नः केवल मदर्शनं, घाच्यस्य तदानी मनारम्भात , यदातु - कल्पान्तरे पुन स्तजातीयं वाच्य मारभ्यते, तदा तस्यैव नाम्नः पुन देशनं स्यात् । यथा कुण्डले विलीने कुण्डलनाम न दृश्यते पुनः कुण्डले कृते सदेव नामा गच्छति, एवमिहापि । यत्त घट (यावं] ध्वंसइति तरिक घटनाम तदानी तस्मिन् द्रव्ये वर्तते ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-प्रलयदशाया मपि तजातीयवाचकतये श्वरबुद्धौ सतएव नाम्नः केवल मदर्शनं, घाच्यस्य तदानी मनारम्भात , यदातु - कल्पान्तरे पुन स्तजातीयं वाच्य मारभ्यते, तदा तस्यैव नाम्नः पुन देशनं स्यात् । यथा कुण्डले विलीने कुण्डलनाम न दृश्यते पुनः कुण्डले कृते सदेव नामा गच्छति, एवमिहापि । यत्त घट (यावं] ध्वंसइति तरिक घटनाम तदानी तस्मिन् द्रव्ये वर्तते । निमित्तव्यावृत्या तदपि व्यावृत्तमिति चेत् ? किं तावतातिरिक्त मधीमहे। रूपविभागेहि नामविभाग स्तदभावे तब तन्त्र प्रयुज्यतइत्पभिप्रेत्य " स दन्त व्या कृतमासी तन्नामरूपाभ्यां व्याक्रियत" इत्याम्नातम् ।
+प्रलयदशाया मपि तजातीयवाचकतये श्वरबुद्धौ सतएव नाम्नः केवल मदर्शनं, घाच्यस्य तदानी मनारम्भात , यदातु - कल्पान्तरे पुन स्तजातीयं वाच्य मारभ्यते, तदा तस्यैव नाम्नः पुन देशनं स्यात् । यथा कुण्डले विलीने कुण्डलनाम न दृश्यते पुनः कुण्डले कृते सदेव नामा गच्छति, एवमिहापि । यत्त घट (यावं] ध्वंसइति तरिक घटनाम तदानी तस्मिन् द्रव्ये वर्तते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+निमित्तव्यावृत्या तदपि व्यावृत्तमिति चेत् ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+निमित्तव्यावृत्या तदपि व्यावृत्तमिति चेत् ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+किं तावतातिरिक्त मधीमहे।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+किं तावतातिरिक्त मधीमहे।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+रूपविभागेहि नामविभाग स्तदभावे तब तन्त्र प्रयुज्यतइत्पभिप्रेत्य " स दन्त व्या कृतमासी तन्नामरूपाभ्यां व्याक्रियत" इत्याम्नातम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+रूपविभागेहि नामविभाग स्तदभावे तब तन्त्र प्रयुज्यतइत्पभिप्रेत्य " स दन्त व्या कृतमासी तन्नामरूपाभ्यां व्याक्रियत" इत्याम्नातम् ।
 </details>
 
 </details>
@@ -5396,14 +12676,28 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ननु - सामग्रीभेदा त्तत्र स्यात्, अत्रतु न तदिति चेन्नः - अत्रा पि तत्तद्विवर्तिपदान्तर समभिव्याहारादि सामग्रीविशेष मुपजीव्य तत्तदर्थ विशेषबोधनात् । यदात्वकं पदं श्रयते तदानेकार्थे शब्दे विवक्षित विशेषानिश्चया त्सन्देग्धि पुरुषः । नहि वह्निमुपाददाने क. स्मिश्चित्पार्श्वस्थः प्रथम पाकार्थ प्रकाशार्थ भशकार्थ घेति सन्देग्धीति तावता बस्स्वाभाविक्यस्तास्ताश्शक्तयः पराधीनास्युः । विष्फारिता क्षाश्च युगपदेकयैव सामग्रथा प्रदेशभेद नियतान्घट तदभावादीन विरुद्धान् जानन्ति । नच तंत्र सामग्रीभेदः, तदसिद्धेः; युगपदनेकेपां ज्ञानानामनुत्पत्तेश्च । सम्बन्धग्रहणा ग्रहणाभ्याथ पुरुषभेदेन नियतानेक बोधनमनुमा नेपिटं । अतो नसाइतिकत्व निबन्धनमिदं योगपद्यम् ।
+ननु - सामग्रीभेदा त्तत्र स्यात्, अत्रतु न तदिति चेन्नः - अत्रा पि तत्तद्विवर्तिपदान्तर समभिव्याहारादि सामग्रीविशेष मुपजीव्य तत्तदर्थ विशेषबोधनात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-ननु - सामग्रीभेदा त्तत्र स्यात्, अत्रतु न तदिति चेन्नः - अत्रा पि तत्तद्विवर्तिपदान्तर समभिव्याहारादि सामग्रीविशेष मुपजीव्य तत्तदर्थ विशेषबोधनात् । यदात्वकं पदं श्रयते तदानेकार्थे शब्दे विवक्षित विशेषानिश्चया त्सन्देग्धि पुरुषः । नहि वह्निमुपाददाने क. स्मिश्चित्पार्श्वस्थः प्रथम पाकार्थ प्रकाशार्थ भशकार्थ घेति सन्देग्धीति तावता बस्स्वाभाविक्यस्तास्ताश्शक्तयः पराधीनास्युः । विष्फारिता क्षाश्च युगपदेकयैव सामग्रथा प्रदेशभेद नियतान्घट तदभावादीन विरुद्धान् जानन्ति । नच तंत्र सामग्रीभेदः, तदसिद्धेः; युगपदनेकेपां ज्ञानानामनुत्पत्तेश्च । सम्बन्धग्रहणा ग्रहणाभ्याथ पुरुषभेदेन नियतानेक बोधनमनुमा नेपिटं । अतो नसाइतिकत्व निबन्धनमिदं योगपद्यम् ।
+ननु - सामग्रीभेदा त्तत्र स्यात्, अत्रतु न तदिति चेन्नः - अत्रा पि तत्तद्विवर्तिपदान्तर समभिव्याहारादि सामग्रीविशेष मुपजीव्य तत्तदर्थ विशेषबोधनात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदात्वकं पदं श्रयते तदानेकार्थे शब्दे विवक्षित विशेषानिश्चया त्सन्देग्धि पुरुषः । नहि वह्निमुपाददाने क. स्मिश्चित्पार्श्वस्थः प्रथम पाकार्थ प्रकाशार्थ भशकार्थ घेति सन्देग्धीति तावता बस्स्वाभाविक्यस्तास्ताश्शक्तयः पराधीनास्युः । विष्फारिता क्षाश्च युगपदेकयैव सामग्रथा प्रदेशभेद नियतान्घट तदभावादीन विरुद्धान् जानन्ति । नच तंत्र सामग्रीभेदः, तदसिद्धेः; युगपदनेकेपां ज्ञानानामनुत्पत्तेश्च । सम्बन्धग्रहणा ग्रहणाभ्याथ पुरुषभेदेन नियतानेक बोधनमनुमा नेपिटं । अतो नसाइतिकत्व निबन्धनमिदं योगपद्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यदात्वकं पदं श्रयते तदानेकार्थे शब्दे विवक्षित विशेषानिश्चया त्सन्देग्धि पुरुषः । नहि वह्निमुपाददाने क. स्मिश्चित्पार्श्वस्थः प्रथम पाकार्थ प्रकाशार्थ भशकार्थ घेति सन्देग्धीति तावता बस्स्वाभाविक्यस्तास्ताश्शक्तयः पराधीनास्युः । विष्फारिता क्षाश्च युगपदेकयैव सामग्रथा प्रदेशभेद नियतान्घट तदभावादीन विरुद्धान् जानन्ति । नच तंत्र सामग्रीभेदः, तदसिद्धेः; युगपदनेकेपां ज्ञानानामनुत्पत्तेश्च । सम्बन्धग्रहणा ग्रहणाभ्याथ पुरुषभेदेन नियतानेक बोधनमनुमा नेपिटं । अतो नसाइतिकत्व निबन्धनमिदं योगपद्यम् ।
 </details>
 
 </details>
@@ -5704,14 +12998,114 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-॥ १६ ॥ सू - अनपेक्षात् ॥ १ - १ - २१॥ (सि १०) विकल्पानुशासनस्य संकेतानपेक्षत्वात् । नक्षत्र शाकल्यादे स्स वेत उपदिश्यते, अपितु मतम्, सञ्चानादिपेपि वैकल्पिकेषु केषुचि. दभिमते रुपपद्यते । पूजार्थच कचिदाचार्यान्तरकीर्तनम् । देशभेदो पाधिकोपि प्रयोगोऽनादिरेव ज्ञाप्यते, विपर्यये प्रमाणाभावात् । प्राचा देशाभिधानस्य यस्य पदस्या चामादिङ् भवति, तद्धसंज्ञं भवति, तत्र “वृद्धाच्छ” इति छप्रत्ययः, तेनच भोजकटीय इत्यादि पद निष्पत्तिः। तच्च पदं तदर्थविवक्षया सर्वत्र प्रयुज्यन्ते, न केवलं प्राचा देशे । एष मितरबापि । अतो नानन सांकेतिकसंघकन शंका।
+॥ १६ ॥ सू - अनपेक्षात् ॥ १ - १ - २१॥ (सि १०)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-॥ १६ ॥ सू - अनपेक्षात् ॥ १ - १ - २१॥ (सि १०) विकल्पानुशासनस्य संकेतानपेक्षत्वात् । नक्षत्र शाकल्यादे स्स वेत उपदिश्यते, अपितु मतम्, सञ्चानादिपेपि वैकल्पिकेषु केषुचि. दभिमते रुपपद्यते । पूजार्थच कचिदाचार्यान्तरकीर्तनम् । देशभेदो पाधिकोपि प्रयोगोऽनादिरेव ज्ञाप्यते, विपर्यये प्रमाणाभावात् । प्राचा देशाभिधानस्य यस्य पदस्या चामादिङ् भवति, तद्धसंज्ञं भवति, तत्र “वृद्धाच्छ” इति छप्रत्ययः, तेनच भोजकटीय इत्यादि पद निष्पत्तिः। तच्च पदं तदर्थविवक्षया सर्वत्र प्रयुज्यन्ते, न केवलं प्राचा देशे । एष मितरबापि । अतो नानन सांकेतिकसंघकन शंका।
+॥ १६ ॥ सू - अनपेक्षात् ॥ १ - १ - २१॥ (सि १०)
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विकल्पानुशासनस्य संकेतानपेक्षत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+विकल्पानुशासनस्य संकेतानपेक्षत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नक्षत्र शाकल्यादे स्स वेत उपदिश्यते, अपितु मतम्, सञ्चानादिपेपि वैकल्पिकेषु केषुचि. दभिमते रुपपद्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नक्षत्र शाकल्यादे स्स वेत उपदिश्यते, अपितु मतम्, सञ्चानादिपेपि वैकल्पिकेषु केषुचि. दभिमते रुपपद्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पूजार्थच कचिदाचार्यान्तरकीर्तनम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+पूजार्थच कचिदाचार्यान्तरकीर्तनम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देशभेदो पाधिकोपि प्रयोगोऽनादिरेव ज्ञाप्यते, विपर्यये प्रमाणाभावात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+देशभेदो पाधिकोपि प्रयोगोऽनादिरेव ज्ञाप्यते, विपर्यये प्रमाणाभावात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्राचा देशाभिधानस्य यस्य पदस्या चामादिङ् भवति, तद्धसंज्ञं भवति, तत्र “वृद्धाच्छ” इति छप्रत्ययः, तेनच भोजकटीय इत्यादि पद निष्पत्तिः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+प्राचा देशाभिधानस्य यस्य पदस्या चामादिङ् भवति, तद्धसंज्ञं भवति, तत्र “वृद्धाच्छ” इति छप्रत्ययः, तेनच भोजकटीय इत्यादि पद निष्पत्तिः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तच्च पदं तदर्थविवक्षया सर्वत्र प्रयुज्यन्ते, न केवलं प्राचा देशे ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तच्च पदं तदर्थविवक्षया सर्वत्र प्रयुज्यन्ते, न केवलं प्राचा देशे ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एष मितरबापि ।  
+अतो नानन सांकेतिकसंघकन शंका।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एष मितरबापि ।  
+अतो नानन सांकेतिकसंघकन शंका।
 </details>
 
 </details>
@@ -5816,14 +13210,98 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शास्त्रमुक्तावली । येतु वर्णनित्यतापर मिदमधिकरणं वर्णयन्तिः तेषां निरर्थकमिदमधि करणम् , वर्णानाम नित्यत्वेपि पूर्व पूर्व पुरुषोच्चारित क्रम सजातीय क्रमेणैवो तरोतरेषा मुच्चारणमिति पुरुषस्वातन्त्रवाहितानादिव्यवहार उपपद्यते । यथा वाच्यस्य घटादेरनित्यत्वे.पि तज्जातिसंगीताकारणा नम्यव्यभिचारपरिहारः, तथावाचकेपि तत्तद्वर्णादिजातीय संगृहीताकारण उपुत्पत्ति रविरुद्धा । ननु-वाच्य वाचकेच संस्थानातिरिक्ता जाति भवद्भि नभ्युपगम्यते, तत्कथं दृष्टान्तो दाष्टन्ति के गति रिति । उच्यते, यादृशेन संस्थानादिना परेषां जाति रभिव्यज्यते, तादृशेनैव सांवृष्टिकेन तत्तद्वयवहार इति किमत्र दुष्पति । यस्य तु जाति संस्थानाति रेकिणी स कथं तयैव [ संग्र] वर्णनित्यता मभिनिविशते । तत्त जातिकविशेषोच्चारितानां तु तत्तजातीयवर्णानां यथाव्युत्पत्ति तदर्थ बोधकरवमिति नार्थप्रत्ययेपि वर्णनित्यतोपकरिष्यति । सिद्धान्तेच वर्णस्वरूपनित्यत्वोपपादनमपि न वाचकानादित्वोपपादकम् । म्लेच्छा. दिभाषा स्वद्यतनश्च यथारूचि क्रियमाणेषु सांकेतिकेषु शब्देषु वर्णा गादित्व मिच्छतामपि पुरुषस्वातन्ययानुप्रवेशस्या भ्युपगमात । शडदस्वरूपोत्पत्तिविनाशयोश्च सृष्टिप्रलयप्रकरणादिषु बहुशः प्रपंचिपवन दुस्यजत्वात् ।
+शास्त्रमुक्तावली ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-शास्त्रमुक्तावली । येतु वर्णनित्यतापर मिदमधिकरणं वर्णयन्तिः तेषां निरर्थकमिदमधि करणम् , वर्णानाम नित्यत्वेपि पूर्व पूर्व पुरुषोच्चारित क्रम सजातीय क्रमेणैवो तरोतरेषा मुच्चारणमिति पुरुषस्वातन्त्रवाहितानादिव्यवहार उपपद्यते । यथा वाच्यस्य घटादेरनित्यत्वे.पि तज्जातिसंगीताकारणा नम्यव्यभिचारपरिहारः, तथावाचकेपि तत्तद्वर्णादिजातीय संगृहीताकारण उपुत्पत्ति रविरुद्धा । ननु-वाच्य वाचकेच संस्थानातिरिक्ता जाति भवद्भि नभ्युपगम्यते, तत्कथं दृष्टान्तो दाष्टन्ति के गति रिति । उच्यते, यादृशेन संस्थानादिना परेषां जाति रभिव्यज्यते, तादृशेनैव सांवृष्टिकेन तत्तद्वयवहार इति किमत्र दुष्पति । यस्य तु जाति संस्थानाति रेकिणी स कथं तयैव [ संग्र] वर्णनित्यता मभिनिविशते । तत्त जातिकविशेषोच्चारितानां तु तत्तजातीयवर्णानां यथाव्युत्पत्ति तदर्थ बोधकरवमिति नार्थप्रत्ययेपि वर्णनित्यतोपकरिष्यति । सिद्धान्तेच वर्णस्वरूपनित्यत्वोपपादनमपि न वाचकानादित्वोपपादकम् । म्लेच्छा. दिभाषा स्वद्यतनश्च यथारूचि क्रियमाणेषु सांकेतिकेषु शब्देषु वर्णा गादित्व मिच्छतामपि पुरुषस्वातन्ययानुप्रवेशस्या भ्युपगमात । शडदस्वरूपोत्पत्तिविनाशयोश्च सृष्टिप्रलयप्रकरणादिषु बहुशः प्रपंचिपवन दुस्यजत्वात् ।
+शास्त्रमुक्तावली ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+येतु वर्णनित्यतापर मिदमधिकरणं वर्णयन्तिः तेषां निरर्थकमिदमधि करणम् , वर्णानाम नित्यत्वेपि पूर्व पूर्व पुरुषोच्चारित क्रम सजातीय क्रमेणैवो तरोतरेषा मुच्चारणमिति पुरुषस्वातन्त्रवाहितानादिव्यवहार उपपद्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+येतु वर्णनित्यतापर मिदमधिकरणं वर्णयन्तिः तेषां निरर्थकमिदमधि करणम् , वर्णानाम नित्यत्वेपि पूर्व पूर्व पुरुषोच्चारित क्रम सजातीय क्रमेणैवो तरोतरेषा मुच्चारणमिति पुरुषस्वातन्त्रवाहितानादिव्यवहार उपपद्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथा वाच्यस्य घटादेरनित्यत्वे.पि तज्जातिसंगीताकारणा नम्यव्यभिचारपरिहारः, तथावाचकेपि तत्तद्वर्णादिजातीय संगृहीताकारण उपुत्पत्ति रविरुद्धा । ननु-वाच्य वाचकेच संस्थानातिरिक्ता जाति भवद्भि नभ्युपगम्यते, तत्कथं दृष्टान्तो दाष्टन्ति के गति रिति । उच्यते, यादृशेन संस्थानादिना परेषां जाति रभिव्यज्यते, तादृशेनैव सांवृष्टिकेन तत्तद्वयवहार इति किमत्र दुष्पति । यस्य तु जाति संस्थानाति रेकिणी स कथं तयैव [ संग्र] वर्णनित्यता मभिनिविशते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यथा वाच्यस्य घटादेरनित्यत्वे.पि तज्जातिसंगीताकारणा नम्यव्यभिचारपरिहारः, तथावाचकेपि तत्तद्वर्णादिजातीय संगृहीताकारण उपुत्पत्ति रविरुद्धा । ननु-वाच्य वाचकेच संस्थानातिरिक्ता जाति भवद्भि नभ्युपगम्यते, तत्कथं दृष्टान्तो दाष्टन्ति के गति रिति । उच्यते, यादृशेन संस्थानादिना परेषां जाति रभिव्यज्यते, तादृशेनैव सांवृष्टिकेन तत्तद्वयवहार इति किमत्र दुष्पति । यस्य तु जाति संस्थानाति रेकिणी स कथं तयैव [ संग्र] वर्णनित्यता मभिनिविशते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्त जातिकविशेषोच्चारितानां तु तत्तजातीयवर्णानां यथाव्युत्पत्ति तदर्थ बोधकरवमिति नार्थप्रत्ययेपि वर्णनित्यतोपकरिष्यति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तत्त जातिकविशेषोच्चारितानां तु तत्तजातीयवर्णानां यथाव्युत्पत्ति तदर्थ बोधकरवमिति नार्थप्रत्ययेपि वर्णनित्यतोपकरिष्यति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सिद्धान्तेच वर्णस्वरूपनित्यत्वोपपादनमपि न वाचकानादित्वोपपादकम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सिद्धान्तेच वर्णस्वरूपनित्यत्वोपपादनमपि न वाचकानादित्वोपपादकम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+म्लेच्छा. दिभाषा स्वद्यतनश्च यथारूचि क्रियमाणेषु सांकेतिकेषु शब्देषु वर्णा गादित्व मिच्छतामपि पुरुषस्वातन्ययानुप्रवेशस्या भ्युपगमात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+म्लेच्छा. दिभाषा स्वद्यतनश्च यथारूचि क्रियमाणेषु सांकेतिकेषु शब्देषु वर्णा गादित्व मिच्छतामपि पुरुषस्वातन्ययानुप्रवेशस्या भ्युपगमात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शडदस्वरूपोत्पत्तिविनाशयोश्च सृष्टिप्रलयप्रकरणादिषु बहुशः प्रपंचिपवन दुस्यजत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+शडदस्वरूपोत्पत्तिविनाशयोश्च सृष्टिप्रलयप्रकरणादिषु बहुशः प्रपंचिपवन दुस्यजत्वात् ।
 </details>
 
 </details>
@@ -5872,14 +13350,90 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-संकेता दर्शना दन्य काले न्यत्रापि सम्भवात् । धातु यथापुरं सान्न सांकेतिकतागिरी ॥ सजातीयेषु वर्णेषु विजातीय क्रमान्धयात ॥ व्युत्पत्ति दृश्यते तत्र नित्यानित्यकथा वृथा ॥ सांकेतिकेषु शन्देष वेदानां पौरुषेयहा । नान्तरीयकसिद्धेति तंनिरासो य मर्थवान् ॥ पदनियतया बदनित्यत्वं न प्रशास्महे । सदनित्यतया प्राप्ता निषेद्धव्या त्वनित्यता ॥ १६ ॥ इति शब्दनित्यताधिकरणम् ॥६॥
+संकेता दर्शना दन्य काले न्यत्रापि सम्भवात् ।  
+धातु यथापुरं सान्न सांकेतिकतागिरी ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-संकेता दर्शना दन्य काले न्यत्रापि सम्भवात् । धातु यथापुरं सान्न सांकेतिकतागिरी ॥ सजातीयेषु वर्णेषु विजातीय क्रमान्धयात ॥ व्युत्पत्ति दृश्यते तत्र नित्यानित्यकथा वृथा ॥ सांकेतिकेषु शन्देष वेदानां पौरुषेयहा । नान्तरीयकसिद्धेति तंनिरासो य मर्थवान् ॥ पदनियतया बदनित्यत्वं न प्रशास्महे । सदनित्यतया प्राप्ता निषेद्धव्या त्वनित्यता ॥ १६ ॥ इति शब्दनित्यताधिकरणम् ॥६॥
+संकेता दर्शना दन्य काले न्यत्रापि सम्भवात् ।  
+धातु यथापुरं सान्न सांकेतिकतागिरी ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सजातीयेषु वर्णेषु विजातीय क्रमान्धयात ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सजातीयेषु वर्णेषु विजातीय क्रमान्धयात ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+व्युत्पत्ति दृश्यते तत्र नित्यानित्यकथा वृथा ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+व्युत्पत्ति दृश्यते तत्र नित्यानित्यकथा वृथा ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सांकेतिकेषु शन्देष वेदानां पौरुषेयहा ।  
+नान्तरीयकसिद्धेति तंनिरासो य मर्थवान् ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सांकेतिकेषु शन्देष वेदानां पौरुषेयहा ।  
+नान्तरीयकसिद्धेति तंनिरासो य मर्थवान् ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पदनियतया बदनित्यत्वं न प्रशास्महे ।  
+सदनित्यतया प्राप्ता निषेद्धव्या त्वनित्यता ॥ १६ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+पदनियतया बदनित्यत्वं न प्रशास्महे ।  
+सदनित्यतया प्राप्ता निषेद्धव्या त्वनित्यता ॥ १६ ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इति शब्दनित्यताधिकरणम् ॥६॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+इति शब्दनित्यताधिकरणम् ॥६॥
 </details>
 
 </details>
@@ -5956,14 +13510,162 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नसम्भवति, विवक्षित विपरीत व्याश्यपहतत्वात् । तथाहि- यम पि कर्बादे शरीरादिमत्त्वदर्शना दशरीरकर्बनुमानपि विशेषविरो धादिदोषः, तथापि कर्मणां साध्यसाधनभाष भानंत]गवा दृष्टेनवा के नबिहारणेति नियमसिहो नापूर्वद्धार फलसाधनत्वं युक्तं । यथाशश स्य निर्षिषाणत यवोपलम्भा द्विन्ध्याटव्यां शशाशृंगवंत इति वाक्यं सा क्षारप्रत्यक्षादिवाधा दर्शनेपि विपरीतव्याप्त्या [नास्पदंभवति, तथात्रापि । न हि विम्याटव्या म्मद मुदितो मातंगगण स्तिष्ठतीति वाइपमिव तत्र शृंगवन्त शशास्संचरन्तीति वाक्यं विश्वसिमः । भथ राजसेवादिनपेन देवतामीतिद्वारा फलप्रदत्वं सम्भावितमापि वषे, तत्राप्युक्तन्यापेन देवता शब्दितानां चेतनविशेषाण.मलौकिकमतिशयंशब्दःप्रतिपादयितुं न शदना ति। न हि शशविशेषस्य विषाणवत्त्वादी पुरुषविशेषस्य सहस्रनेत्रत्वादी सर्वज्ञत्वादौवा कंचन विशेष पयानः। नहि शुक्ति विशेषेषु मुक्तासम्भव इव पौश्चि दृटपू यमर्थः, येन तत्प्रत्ययादाश्चाए सस्पात । तस्मा दयोग्यपदसमभिव्पाहार रूपाणि वेदवाक्यानी स्पनपेक्षत्व लक्षणम्प्रामाण्य मनुभवितुंनाई नीति पूर्वः पक्षः । तदेत दभिनयाद (उत्पत्तीचा वचना स्स्यु पर्थस्या तन्निमित्तत्वादिति) " उत्पनाच" - सम्बन्धोत्पत्तिकत्वा दोसत्यपि । यद्धा - ज्ञानोत्पत्ती सत्यामपि । “अवचनास्स्यु:"-शदास्तएवसातोपि वेदवाक्यरूप समुदाये लोकोत्तरस्यास्प न प्रमा पकास्म्युः । "हथेस्पा तन्निमित्तत्वात् " - शब्दार्थस्य शब्दमाव निमित्तावाभावा दित्यर्थः । यदि शब्दार्थस्य शब्दमानमेभ निमित्तं स्पालदा शृंगवन्तःशशाइति [वाश्यम्] शब्दोपि शश शृङ्गलत्ता निमित्तं स्यात् । अथ तत्र शशान्तरदृष्टव्याप्ति रनुसरणीये स्पटाकिको तशेषो न वक्तुंशक्यः? तर्हि शब्दस्य दृष्टानुसारो पपेक्षणीय इत्पमपे क्षत्व लक्ष गप्रामाण्यासम्भवा दयुश्ते बादनालक्षणोर्थो धर्मइति ।
+नसम्भवति, विवक्षित विपरीत व्याश्यपहतत्वात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-नसम्भवति, विवक्षित विपरीत व्याश्यपहतत्वात् । तथाहि- यम पि कर्बादे शरीरादिमत्त्वदर्शना दशरीरकर्बनुमानपि विशेषविरो धादिदोषः, तथापि कर्मणां साध्यसाधनभाष भानंत]गवा दृष्टेनवा के नबिहारणेति नियमसिहो नापूर्वद्धार फलसाधनत्वं युक्तं । यथाशश स्य निर्षिषाणत यवोपलम्भा द्विन्ध्याटव्यां शशाशृंगवंत इति वाक्यं सा क्षारप्रत्यक्षादिवाधा दर्शनेपि विपरीतव्याप्त्या [नास्पदंभवति, तथात्रापि । न हि विम्याटव्या म्मद मुदितो मातंगगण स्तिष्ठतीति वाइपमिव तत्र शृंगवन्त शशास्संचरन्तीति वाक्यं विश्वसिमः । भथ राजसेवादिनपेन देवतामीतिद्वारा फलप्रदत्वं सम्भावितमापि वषे, तत्राप्युक्तन्यापेन देवता शब्दितानां चेतनविशेषाण.मलौकिकमतिशयंशब्दःप्रतिपादयितुं न शदना ति। न हि शशविशेषस्य विषाणवत्त्वादी पुरुषविशेषस्य सहस्रनेत्रत्वादी सर्वज्ञत्वादौवा कंचन विशेष पयानः। नहि शुक्ति विशेषेषु मुक्तासम्भव इव पौश्चि दृटपू यमर्थः, येन तत्प्रत्ययादाश्चाए सस्पात । तस्मा दयोग्यपदसमभिव्पाहार रूपाणि वेदवाक्यानी स्पनपेक्षत्व लक्षणम्प्रामाण्य मनुभवितुंनाई नीति पूर्वः पक्षः । तदेत दभिनयाद (उत्पत्तीचा वचना स्स्यु पर्थस्या तन्निमित्तत्वादिति) " उत्पनाच" - सम्बन्धोत्पत्तिकत्वा दोसत्यपि । यद्धा - ज्ञानोत्पत्ती सत्यामपि । “अवचनास्स्यु:"-शदास्तएवसातोपि वेदवाक्यरूप समुदाये लोकोत्तरस्यास्प न प्रमा पकास्म्युः । "हथेस्पा तन्निमित्तत्वात् " - शब्दार्थस्य शब्दमाव निमित्तावाभावा दित्यर्थः । यदि शब्दार्थस्य शब्दमानमेभ निमित्तं स्पालदा शृंगवन्तःशशाइति [वाश्यम्] शब्दोपि शश शृङ्गलत्ता निमित्तं स्यात् । अथ तत्र शशान्तरदृष्टव्याप्ति रनुसरणीये स्पटाकिको तशेषो न वक्तुंशक्यः? तर्हि शब्दस्य दृष्टानुसारो पपेक्षणीय इत्पमपे क्षत्व लक्ष गप्रामाण्यासम्भवा दयुश्ते बादनालक्षणोर्थो धर्मइति ।
+नसम्भवति, विवक्षित विपरीत व्याश्यपहतत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाहि- यम पि कर्बादे शरीरादिमत्त्वदर्शना दशरीरकर्बनुमानपि विशेषविरो धादिदोषः, तथापि कर्मणां साध्यसाधनभाष भानंत]गवा दृष्टेनवा के नबिहारणेति नियमसिहो नापूर्वद्धार फलसाधनत्वं युक्तं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तथाहि- यम पि कर्बादे शरीरादिमत्त्वदर्शना दशरीरकर्बनुमानपि विशेषविरो धादिदोषः, तथापि कर्मणां साध्यसाधनभाष भानंत]गवा दृष्टेनवा के नबिहारणेति नियमसिहो नापूर्वद्धार फलसाधनत्वं युक्तं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथाशश स्य निर्षिषाणत यवोपलम्भा द्विन्ध्याटव्यां शशाशृंगवंत इति वाक्यं सा क्षारप्रत्यक्षादिवाधा दर्शनेपि विपरीतव्याप्त्या [नास्पदंभवति, तथात्रापि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यथाशश स्य निर्षिषाणत यवोपलम्भा द्विन्ध्याटव्यां शशाशृंगवंत इति वाक्यं सा क्षारप्रत्यक्षादिवाधा दर्शनेपि विपरीतव्याप्त्या [नास्पदंभवति, तथात्रापि ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न हि विम्याटव्या म्मद मुदितो मातंगगण स्तिष्ठतीति वाइपमिव तत्र शृंगवन्त शशास्संचरन्तीति वाक्यं विश्वसिमः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+न हि विम्याटव्या म्मद मुदितो मातंगगण स्तिष्ठतीति वाइपमिव तत्र शृंगवन्त शशास्संचरन्तीति वाक्यं विश्वसिमः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भथ राजसेवादिनपेन देवतामीतिद्वारा फलप्रदत्वं सम्भावितमापि वषे, तत्राप्युक्तन्यापेन देवता शब्दितानां चेतनविशेषाण.मलौकिकमतिशयंशब्दःप्रतिपादयितुं न शदना ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+भथ राजसेवादिनपेन देवतामीतिद्वारा फलप्रदत्वं सम्भावितमापि वषे, तत्राप्युक्तन्यापेन देवता शब्दितानां चेतनविशेषाण.मलौकिकमतिशयंशब्दःप्रतिपादयितुं न शदना ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न हि शशविशेषस्य विषाणवत्त्वादी पुरुषविशेषस्य सहस्रनेत्रत्वादी सर्वज्ञत्वादौवा कंचन विशेष पयानः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+न हि शशविशेषस्य विषाणवत्त्वादी पुरुषविशेषस्य सहस्रनेत्रत्वादी सर्वज्ञत्वादौवा कंचन विशेष पयानः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नहि शुक्ति विशेषेषु मुक्तासम्भव इव पौश्चि दृटपू यमर्थः, येन तत्प्रत्ययादाश्चाए सस्पात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नहि शुक्ति विशेषेषु मुक्तासम्भव इव पौश्चि दृटपू यमर्थः, येन तत्प्रत्ययादाश्चाए सस्पात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तस्मा दयोग्यपदसमभिव्पाहार रूपाणि वेदवाक्यानी स्पनपेक्षत्व लक्षणम्प्रामाण्य मनुभवितुंनाई नीति पूर्वः पक्षः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तस्मा दयोग्यपदसमभिव्पाहार रूपाणि वेदवाक्यानी स्पनपेक्षत्व लक्षणम्प्रामाण्य मनुभवितुंनाई नीति पूर्वः पक्षः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदेत दभिनयाद (उत्पत्तीचा वचना स्स्यु पर्थस्या तन्निमित्तत्वादिति) " उत्पनाच" - सम्बन्धोत्पत्तिकत्वा दोसत्यपि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तदेत दभिनयाद (उत्पत्तीचा वचना स्स्यु पर्थस्या तन्निमित्तत्वादिति) " उत्पनाच" - सम्बन्धोत्पत्तिकत्वा दोसत्यपि ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यद्धा - ज्ञानोत्पत्ती सत्यामपि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यद्धा - ज्ञानोत्पत्ती सत्यामपि ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+“अवचनास्स्यु:"-शदास्तएवसातोपि वेदवाक्यरूप समुदाये लोकोत्तरस्यास्प न प्रमा पकास्म्युः । "हथेस्पा तन्निमित्तत्वात् " - शब्दार्थस्य शब्दमाव निमित्तावाभावा दित्यर्थः ।
+
+यदि शब्दार्थस्य शब्दमानमेभ निमित्तं स्पालदा शृंगवन्तःशशाइति [वाश्यम्] शब्दोपि शश शृङ्गलत्ता निमित्तं स्यात् । अथ तत्र शशान्तरदृष्टव्याप्ति रनुसरणीये स्पटाकिको तशेषो न वक्तुंशक्यः?
+
+तर्हि शब्दस्य दृष्टानुसारो पपेक्षणीय इत्पमपे क्षत्व लक्ष गप्रामाण्यासम्भवा दयुश्ते बादनालक्षणोर्थो धर्मइति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+“अवचनास्स्यु:"-शदास्तएवसातोपि वेदवाक्यरूप समुदाये लोकोत्तरस्यास्प न प्रमा पकास्म्युः । "हथेस्पा तन्निमित्तत्वात् " - शब्दार्थस्य शब्दमाव निमित्तावाभावा दित्यर्थः ।
+
+यदि शब्दार्थस्य शब्दमानमेभ निमित्तं स्पालदा शृंगवन्तःशशाइति [वाश्यम्] शब्दोपि शश शृङ्गलत्ता निमित्तं स्यात् । अथ तत्र शशान्तरदृष्टव्याप्ति रनुसरणीये स्पटाकिको तशेषो न वक्तुंशक्यः?
+
+तर्हि शब्दस्य दृष्टानुसारो पपेक्षणीय इत्पमपे क्षत्व लक्ष गप्रामाण्यासम्भवा दयुश्ते बादनालक्षणोर्थो धर्मइति ।
 </details>
 
 </details>
@@ -6026,28 +13728,168 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथादि- वाक्या दर्थप्रत्यये व्याप्ति परामशापेक्षा स्तीति घदता कि तदभावे बोध एवनोत्पद्यत इत्यभिप्रेत, उतरेत्पन्नापि व्यापक निवृत्त्या बाधित विषय इति । नाथः, दिनकर विम्यचौर्यवद श क्यत्वात । स्वदुक्तं वाक्यमपि न किंचिद्दषण बोधयतीति वैयात्य स्प दुर्वारत्व प्रसंगाच्च । शशविषाण वाक्यादाप बोधो जायत एव । नापि द्वितीयः, भसम्भाषित कारणदोषस्य हारपत्रस्प ज्ञानस्य व स्त्वंतर दृष्टासाधारण स्वभावाभाववस्तु विषयतामात्रेण बाधे पाप कोष्ण्प प्रत्ययस्यापि भंगप्रसंगात् । सर्वभावानामपिहि शक्तयः प्रा तिस्विक प्रमाण सामथ्र्य सिद्धा ना पनवमईन्ति । शशविषाण वाक्ये तहिकावार्ता ? वद्विशत्यवाक्य इच दृचाधः । भदृष्टेतु यदिवक्ता नातः, तदाकारणदोष शंकाग्रस्ततया दृष्टव्याप्तया बाध्यतेव । यदित वक्ताप्रत्ययितः, तदाकस्तत्र यात्तद्विषयाप्तवचन[]भावादेव तत्परि त्यागं । अन्यथा मुक्ताशुक्ति वृत्तान्तमपि दूरस्थो बाधेतैष । पर्व ताशरीरकर्तृता विषयं सामान्यतोदृष्टमाप जीवेदिति चन्नव्याप्तिपरामर्श मूलत्वा दनुमानस्य, न्याप्तेश्च वैपरीत्यग्रस्तत्वात । वाक्येत्वाकांक्षा सन्निधि योग्यतानामेव परामर्शनीयत्वात् , तावतैव विशिष्ट ज्ञानोत्पत्ती बहिरंगेनानुमानेन बाधायोगात् । अन्यथा प्रत्य क्षेपि बाधप्रसंगस्य दर्शितत्वात् । ज्वालैक्य प्रत्यक्षादिकन्तु सम्भव दोपजातीयतया बाध्यते ।________________
+तथादि- वाक्या दर्थप्रत्यये व्याप्ति परामशापेक्षा स्तीति घदता कि तदभावे बोध एवनोत्पद्यत इत्यभिप्रेत, उतरेत्पन्नापि व्यापक निवृत्त्या बाधित विषय इति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-तथादि- वाक्या दर्थप्रत्यये व्याप्ति परामशापेक्षा स्तीति घदता कि तदभावे बोध एवनोत्पद्यत इत्यभिप्रेत, उतरेत्पन्नापि व्यापक निवृत्त्या बाधित विषय इति । नाथः, दिनकर विम्यचौर्यवद श क्यत्वात । स्वदुक्तं वाक्यमपि न किंचिद्दषण बोधयतीति वैयात्य स्प दुर्वारत्व प्रसंगाच्च । शशविषाण वाक्यादाप बोधो जायत एव । नापि द्वितीयः, भसम्भाषित कारणदोषस्य हारपत्रस्प ज्ञानस्य व स्त्वंतर दृष्टासाधारण स्वभावाभाववस्तु विषयतामात्रेण बाधे पाप कोष्ण्प प्रत्ययस्यापि भंगप्रसंगात् । सर्वभावानामपिहि शक्तयः प्रा तिस्विक प्रमाण सामथ्र्य सिद्धा ना पनवमईन्ति । शशविषाण वाक्ये तहिकावार्ता ? वद्विशत्यवाक्य इच दृचाधः । भदृष्टेतु यदिवक्ता नातः, तदाकारणदोष शंकाग्रस्ततया दृष्टव्याप्तया बाध्यतेव । यदित वक्ताप्रत्ययितः, तदाकस्तत्र यात्तद्विषयाप्तवचन[]भावादेव तत्परि त्यागं । अन्यथा मुक्ताशुक्ति वृत्तान्तमपि दूरस्थो बाधेतैष । पर्व ताशरीरकर्तृता विषयं सामान्यतोदृष्टमाप जीवेदिति चन्नव्याप्तिपरामर्श मूलत्वा दनुमानस्य, न्याप्तेश्च वैपरीत्यग्रस्तत्वात । वाक्येत्वाकांक्षा सन्निधि योग्यतानामेव परामर्शनीयत्वात् , तावतैव विशिष्ट ज्ञानोत्पत्ती बहिरंगेनानुमानेन बाधायोगात् । अन्यथा प्रत्य क्षेपि बाधप्रसंगस्य दर्शितत्वात् । ज्वालैक्य प्रत्यक्षादिकन्तु सम्भव दोपजातीयतया बाध्यते ।________________
+तथादि- वाक्या दर्थप्रत्यये व्याप्ति परामशापेक्षा स्तीति घदता कि तदभावे बोध एवनोत्पद्यत इत्यभिप्रेत, उतरेत्पन्नापि व्यापक निवृत्त्या बाधित विषय इति ।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शासमुक्तावी । ननु- योग्यतैव विपरीतव्याप्ती नसिद्धयति, यथा - भनिना सिंचे दित्यादौ, इति चेन्न; - तत्र प्रत्यक्षेणैव बाधात । इद्दतु तद भावात् । यत्रच चाधो दृश्यते यूपादित्यादौ, तत्रचा योग्यत्वं चाधं वेच्छामः । तात्पर्यणतु प्रामापं चश्यामः । एत दुक्तम्भवति । पत्र साक्षात्प्रत्यक्षेण बाधः, यनवा भिन्नमभिन्न मियादावव भावा भावाम्मगा साक्षाद्विरोधः, न तस्यप्रमाणता । यत्रत तथाविधा योग्यत्व रहिते दिलक्षणस्वभावे सिद्धे कार्येचा वस्तुनि शब्दाद्धिजन्म, नतत्रानु मानेन बाधः । प्रत्युततेनैव तस्य बाधोयुक्तः । भतएया गमवाधित मनुमानाभासोदाहरण मिति ।
+नाथः, दिनकर विम्यचौर्यवद श क्यत्वात ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-शासमुक्तावी । ननु- योग्यतैव विपरीतव्याप्ती नसिद्धयति, यथा - भनिना सिंचे दित्यादौ, इति चेन्न; - तत्र प्रत्यक्षेणैव बाधात । इद्दतु तद भावात् । यत्रच चाधो दृश्यते यूपादित्यादौ, तत्रचा योग्यत्वं चाधं वेच्छामः । तात्पर्यणतु प्रामापं चश्यामः । एत दुक्तम्भवति । पत्र साक्षात्प्रत्यक्षेण बाधः, यनवा भिन्नमभिन्न मियादावव भावा भावाम्मगा साक्षाद्विरोधः, न तस्यप्रमाणता । यत्रत तथाविधा योग्यत्व रहिते दिलक्षणस्वभावे सिद्धे कार्येचा वस्तुनि शब्दाद्धिजन्म, नतत्रानु मानेन बाधः । प्रत्युततेनैव तस्य बाधोयुक्तः । भतएया गमवाधित मनुमानाभासोदाहरण मिति ।
+नाथः, दिनकर विम्यचौर्यवद श क्यत्वात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्वदुक्तं वाक्यमपि न किंचिद्दषण बोधयतीति वैयात्य स्प दुर्वारत्व प्रसंगाच्च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+स्वदुक्तं वाक्यमपि न किंचिद्दषण बोधयतीति वैयात्य स्प दुर्वारत्व प्रसंगाच्च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शशविषाण वाक्यादाप बोधो जायत एव ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+शशविषाण वाक्यादाप बोधो जायत एव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नापि द्वितीयः, भसम्भाषित कारणदोषस्य हारपत्रस्प ज्ञानस्य व स्त्वंतर दृष्टासाधारण स्वभावाभाववस्तु विषयतामात्रेण बाधे पाप कोष्ण्प प्रत्ययस्यापि भंगप्रसंगात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नापि द्वितीयः, भसम्भाषित कारणदोषस्य हारपत्रस्प ज्ञानस्य व स्त्वंतर दृष्टासाधारण स्वभावाभाववस्तु विषयतामात्रेण बाधे पाप कोष्ण्प प्रत्ययस्यापि भंगप्रसंगात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्वभावानामपिहि शक्तयः प्रा तिस्विक प्रमाण सामथ्र्य सिद्धा ना पनवमईन्ति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सर्वभावानामपिहि शक्तयः प्रा तिस्विक प्रमाण सामथ्र्य सिद्धा ना पनवमईन्ति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शशविषाण वाक्ये तहिकावार्ता ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+शशविषाण वाक्ये तहिकावार्ता ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वद्विशत्यवाक्य इच दृचाधः । भदृष्टेतु यदिवक्ता नातः, तदाकारणदोष शंकाग्रस्ततया दृष्टव्याप्तया बाध्यतेव । यदित वक्ताप्रत्ययितः, तदाकस्तत्र यात्तद्विषयाप्तवचन[]भावादेव तत्परि त्यागं । अन्यथा मुक्ताशुक्ति वृत्तान्तमपि दूरस्थो बाधेतैष । पर्व ताशरीरकर्तृता विषयं सामान्यतोदृष्टमाप जीवेदिति चन्नव्याप्तिपरामर्श मूलत्वा दनुमानस्य, न्याप्तेश्च वैपरीत्यग्रस्तत्वात । वाक्येत्वाकांक्षा सन्निधि योग्यतानामेव परामर्शनीयत्वात् , तावतैव विशिष्ट ज्ञानोत्पत्ती बहिरंगेनानुमानेन बाधायोगात् । अन्यथा प्रत्य क्षेपि बाधप्रसंगस्य दर्शितत्वात् । ज्वालैक्य प्रत्यक्षादिकन्तु सम्भव दोपजातीयतया बाध्यते ।________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+वद्विशत्यवाक्य इच दृचाधः । भदृष्टेतु यदिवक्ता नातः, तदाकारणदोष शंकाग्रस्ततया दृष्टव्याप्तया बाध्यतेव । यदित वक्ताप्रत्ययितः, तदाकस्तत्र यात्तद्विषयाप्तवचन[]भावादेव तत्परि त्यागं । अन्यथा मुक्ताशुक्ति वृत्तान्तमपि दूरस्थो बाधेतैष । पर्व ताशरीरकर्तृता विषयं सामान्यतोदृष्टमाप जीवेदिति चन्नव्याप्तिपरामर्श मूलत्वा दनुमानस्य, न्याप्तेश्च वैपरीत्यग्रस्तत्वात । वाक्येत्वाकांक्षा सन्निधि योग्यतानामेव परामर्शनीयत्वात् , तावतैव विशिष्ट ज्ञानोत्पत्ती बहिरंगेनानुमानेन बाधायोगात् । अन्यथा प्रत्य क्षेपि बाधप्रसंगस्य दर्शितत्वात् । ज्वालैक्य प्रत्यक्षादिकन्तु सम्भव दोपजातीयतया बाध्यते ।________________
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शासमुक्तावी ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+शासमुक्तावी ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ननु- योग्यतैव विपरीतव्याप्ती नसिद्धयति, यथा - भनिना सिंचे दित्यादौ, इति चेन्न;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+ननु- योग्यतैव विपरीतव्याप्ती नसिद्धयति, यथा - भनिना सिंचे दित्यादौ, इति चेन्न;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+- तत्र प्रत्यक्षेणैव बाधात । इद्दतु तद भावात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+- तत्र प्रत्यक्षेणैव बाधात । इद्दतु तद भावात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यत्रच चाधो दृश्यते यूपादित्यादौ, तत्रचा योग्यत्वं चाधं वेच्छामः । तात्पर्यणतु प्रामापं चश्यामः । एत दुक्तम्भवति । पत्र साक्षात्प्रत्यक्षेण बाधः, यनवा भिन्नमभिन्न मियादावव भावा भावाम्मगा साक्षाद्विरोधः, न तस्यप्रमाणता । यत्रत तथाविधा योग्यत्व रहिते दिलक्षणस्वभावे सिद्धे कार्येचा वस्तुनि शब्दाद्धिजन्म, नतत्रानु मानेन बाधः । प्रत्युततेनैव तस्य बाधोयुक्तः । भतएया गमवाधित मनुमानाभासोदाहरण मिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यत्रच चाधो दृश्यते यूपादित्यादौ, तत्रचा योग्यत्वं चाधं वेच्छामः । तात्पर्यणतु प्रामापं चश्यामः । एत दुक्तम्भवति । पत्र साक्षात्प्रत्यक्षेण बाधः, यनवा भिन्नमभिन्न मियादावव भावा भावाम्मगा साक्षाद्विरोधः, न तस्यप्रमाणता । यत्रत तथाविधा योग्यत्व रहिते दिलक्षणस्वभावे सिद्धे कार्येचा वस्तुनि शब्दाद्धिजन्म, नतत्रानु मानेन बाधः । प्रत्युततेनैव तस्य बाधोयुक्तः । भतएया गमवाधित मनुमानाभासोदाहरण मिति ।
 </details>
 
 </details>
@@ -6096,56 +13938,358 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सेश्वरमीमांसा। मर्थः - लोके, प्रयोगः, सनियमः - सम्यनिवन्धनात्मको युक्तः , चक्षुरादिसन्निकर्षात; नतु वेदे, अतीन्द्रियार्थत्वात् । इदंच विषरिणामध्यवदितकल्पनयो साधारण मप्युदाहरणं विपरिणाम स्पोक्तत्वात व्यवधानमाबोदाहरणत्वेनोक्तमिति बेदितव्य" मिति । अध्याहारानन्त्यगुणकल्पनादिकं कथंचि त्सहामहे । विपरिणामन्तु सूत्रान्यथाकरणरूपं कथं मध्येमहि । नच नियमशब्दो निबन्धे प्रसिद्धः । सन्निकर्षशब्दस्पच समनन्तरसूचे बच प्रयुक्तस्य विरूपार्थकल्पन मयुक्तं, तत्र - " सन्निकृष्टाः - कालार्वाचीनाः" इति व्याचख्युः, इहतु “लौषिके प्वर्थेषु प्रत्यक्षेणार्थ मुपलभ्ये " ति चक्षुरादिसत्रिकर्षविवक्षा प्रत्पविन्दन् । अस्मदुक्तयोजनाया स्तू पचारमा सद्य मिति ॥
+सेश्वरमीमांसा।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-सेश्वरमीमांसा। मर्थः - लोके, प्रयोगः, सनियमः - सम्यनिवन्धनात्मको युक्तः , चक्षुरादिसन्निकर्षात; नतु वेदे, अतीन्द्रियार्थत्वात् । इदंच विषरिणामध्यवदितकल्पनयो साधारण मप्युदाहरणं विपरिणाम स्पोक्तत्वात व्यवधानमाबोदाहरणत्वेनोक्तमिति बेदितव्य" मिति । अध्याहारानन्त्यगुणकल्पनादिकं कथंचि त्सहामहे । विपरिणामन्तु सूत्रान्यथाकरणरूपं कथं मध्येमहि । नच नियमशब्दो निबन्धे प्रसिद्धः । सन्निकर्षशब्दस्पच समनन्तरसूचे बच प्रयुक्तस्य विरूपार्थकल्पन मयुक्तं, तत्र - " सन्निकृष्टाः - कालार्वाचीनाः" इति व्याचख्युः, इहतु “लौषिके प्वर्थेषु प्रत्यक्षेणार्थ मुपलभ्ये " ति चक्षुरादिसत्रिकर्षविवक्षा प्रत्पविन्दन् । अस्मदुक्तयोजनाया स्तू पचारमा सद्य मिति ॥
+सेश्वरमीमांसा।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-येपुनरिह पदतत्संघातपदार्थ प्रभृतीनां वाक्यार्थप्रत्ययं प्रति हे तुक्त्वा नुपपत्या सांकेतिकोचा 5 मूलोवा वाक्यार्थप्रतीति रिति पूर्वप क्षेण बेदापामाण्य माशंक्य ; पदैरभिहिताः पदार्था वाक्यार्थ बोध यन्तीति वाक्यार्थस्य समूलतया वेदनापाण्यमाहुः । तेषामिद मधि करणं मीमांसाशास्त्रा दहिष्ठमेवस्यात् , न्याय विस्तरखाध्यस्था दस्या थस्य । तथाहि - अष्टादशतु विद्यास्थानेषु धर्मविद्यास्थानानि चतुर्दश । अवापि हादशोपदेश शास्त्राणि । मीमांसा न्यायविस्तर इत्युभे हेतुशास्त्रे । तयोरपि न्यायविस्तरस्सामान्यन लोक व्यवहार विरुजू सपरिकर प्रमाणचिन्ताया मधिकृतः । आत्मादि प्रमेयचि न्तनन्तु शारीरक कृत्यमपि शास्त्रस्य परमप्रयोजन प्रदर्शनाय क्रियते । तेनैव प्रत्यक्षादिव दागमाख्यमोप प्रमाण साधनीयम् । तदर्थ वाक्यार्थस्य समूढतापि वक्तव्या । एवं स्थिते धर्माधर्मेश्वरादि प्रमेयेषु वेदाख्यशब्दस्य प्रवृत्तिप्रकारो न्यायविस्तर सिद्धसामान्य लक्षणे स्तर्कविशेपै मीमांखया साध्यः । ततश्चास्मि प्रमाणलक्षणे सामा न्यन शब्दप्रामाण्यस्थितेपि घेदस्या प्रामाण्यं यथास्या तथैवपूर्वपक्षी________________
+मर्थः - लोके, प्रयोगः, सनियमः - सम्यनिवन्धनात्मको युक्तः , चक्षुरादिसन्निकर्षात;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-येपुनरिह पदतत्संघातपदार्थ प्रभृतीनां वाक्यार्थप्रत्ययं प्रति हे तुक्त्वा नुपपत्या सांकेतिकोचा 5 मूलोवा वाक्यार्थप्रतीति रिति पूर्वप क्षेण बेदापामाण्य माशंक्य ; पदैरभिहिताः पदार्था वाक्यार्थ बोध यन्तीति वाक्यार्थस्य समूलतया वेदनापाण्यमाहुः । तेषामिद मधि करणं मीमांसाशास्त्रा दहिष्ठमेवस्यात् , न्याय विस्तरखाध्यस्था दस्या थस्य । तथाहि - अष्टादशतु विद्यास्थानेषु धर्मविद्यास्थानानि चतुर्दश । अवापि हादशोपदेश शास्त्राणि । मीमांसा न्यायविस्तर इत्युभे हेतुशास्त्रे । तयोरपि न्यायविस्तरस्सामान्यन लोक व्यवहार विरुजू सपरिकर प्रमाणचिन्ताया मधिकृतः । आत्मादि प्रमेयचि न्तनन्तु शारीरक कृत्यमपि शास्त्रस्य परमप्रयोजन प्रदर्शनाय क्रियते । तेनैव प्रत्यक्षादिव दागमाख्यमोप प्रमाण साधनीयम् । तदर्थ वाक्यार्थस्य समूढतापि वक्तव्या । एवं स्थिते धर्माधर्मेश्वरादि प्रमेयेषु वेदाख्यशब्दस्य प्रवृत्तिप्रकारो न्यायविस्तर सिद्धसामान्य लक्षणे स्तर्कविशेपै मीमांखया साध्यः । ततश्चास्मि प्रमाणलक्षणे सामा न्यन शब्दप्रामाण्यस्थितेपि घेदस्या प्रामाण्यं यथास्या तथैवपूर्वपक्षी________________
+मर्थः - लोके, प्रयोगः, सनियमः - सम्यनिवन्धनात्मको युक्तः , चक्षुरादिसन्निकर्षात;
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शास्त्रमुक्तावली। वक्तव्यः । सिद्धान्तेपि वेदप्रामाण्योपयुक्तं वक्तव्यं, नस्वनधिकृत सामान्यं शब्दप्रामाण्यादिकं । यदि परम्परोपकार मात्रेण तदप्यत्र साधनीयं स्पात , तदा पृथक्पृथक्संख्पातं न्यायविस्तरापं विद्या स्थानं निर्विषय मेवस्यात् । प्रमाण सामान्यादेरपि परम्परयोपकारिणी 5 चिन्तनीयत्वा पात्तात् । किंच कार्यकारणभावा द्यभावे श्रेयस्ता धगत्वादिकं सर्व दुर्वचनं, अतस्तदर्थ मप्पधिकरणानि कल्प्यानि स्युरिति । अत इद मधिकरणं न वाक्यमा प्रामाण्याथ । तथाचोक्तं तत्वरत्नाकरे मीमांसा प्रस्तावे-"तबच प्रथमाध्याये गदेच सर्वप्रामाण्येन अन्येषुच न्यायविस्तर प्रामाण्योपजीवनेन वैदिकेषु वाक्यविशेषात्म केष्व पौरुषेयत्व निवन्धनं प्रामाण्यं यथावर्णितं, तथाशब्दे प्रादीदृशामे" - ति। स्थापितश्चायमास्माभि ायपरिशुद्धौ।
+नतु वेदे, अतीन्द्रियार्थत्वात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-शास्त्रमुक्तावली। वक्तव्यः । सिद्धान्तेपि वेदप्रामाण्योपयुक्तं वक्तव्यं, नस्वनधिकृत सामान्यं शब्दप्रामाण्यादिकं । यदि परम्परोपकार मात्रेण तदप्यत्र साधनीयं स्पात , तदा पृथक्पृथक्संख्पातं न्यायविस्तरापं विद्या स्थानं निर्विषय मेवस्यात् । प्रमाण सामान्यादेरपि परम्परयोपकारिणी 5 चिन्तनीयत्वा पात्तात् । किंच कार्यकारणभावा द्यभावे श्रेयस्ता धगत्वादिकं सर्व दुर्वचनं, अतस्तदर्थ मप्पधिकरणानि कल्प्यानि स्युरिति । अत इद मधिकरणं न वाक्यमा प्रामाण्याथ । तथाचोक्तं तत्वरत्नाकरे मीमांसा प्रस्तावे-"तबच प्रथमाध्याये गदेच सर्वप्रामाण्येन अन्येषुच न्यायविस्तर प्रामाण्योपजीवनेन वैदिकेषु वाक्यविशेषात्म केष्व पौरुषेयत्व निवन्धनं प्रामाण्यं यथावर्णितं, तथाशब्दे प्रादीदृशामे" - ति। स्थापितश्चायमास्माभि ायपरिशुद्धौ।
+नतु वेदे, अतीन्द्रियार्थत्वात् ।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अन्यै स्वाहुः - शब्दसम्बन्धस्य शृद्धव्यवहारसिद्धत्वेपि न घेदि. का पदसमुदायो वृद्धव्यवहारे व्युत्पन्नः, पदसमुदायान्तरस्यैव वृद्ध व्यवहारे व्युत्पन्नत्वात। नचान्यत्र व्युत्पन्नोन्यत्रार्थ बौद्ध मलम् । यपिच पदाना मावापोद्धापवशा पदार्थेषु शक्तिनिष्कर्षः, तावलेषा कांक्षादिवशा समुदायान्तर पन्वितप्रतीतेः, तथाप्याकांक्षादिनिरूपणे प्रमाणान्तर मन्वेषणीयमिति प्रमाणान्तरागोचरार्थ विषयवैदिकपद समुदायस्प विशिष्टधीजननासामर्थात् , प्रमाणान्तरगोचरस्वेच पौरु. पेपतादिशं काग्रस्तत्वा दनपेक्षवलक्षणं प्रामाण्यं न सम्भवतीति पूर्वः पक्षः । सिद्धान्तस्तु - लोकव्युत्पत्तिमूलैब वेदेपि वाक्यार्थावगतिः, पदपदार्थयो रनन्यत्वात् । यद्यपि चावापोद्धापयशा पदार्थस्वरूपमात्रे शक्तिनिश्चयः, तथाप्यन्विताभिधापिपदसमुदायान्तर्गतानां पदाना मवितैकदेशभूतपदार्थेषु शक्तिनिश्चय इति लौकिकानामेव पदानां वैदिकपि वाक्ये स्थिताना कार्यान्वितबोधन मविरुद्धमिति ।
+इदंच विषरिणामध्यवदितकल्पनयो साधारण मप्युदाहरणं विपरिणाम स्पोक्तत्वात व्यवधानमाबोदाहरणत्वेनोक्तमिति बेदितव्य" मिति । अध्याहारानन्त्यगुणकल्पनादिकं कथंचि त्सहामहे । विपरिणामन्तु सूत्रान्यथाकरणरूपं कथं मध्येमहि । नच नियमशब्दो निबन्धे प्रसिद्धः । सन्निकर्षशब्दस्पच समनन्तरसूचे बच प्रयुक्तस्य विरूपार्थकल्पन मयुक्तं, तत्र - " सन्निकृष्टाः - कालार्वाचीनाः" इति व्याचख्युः, इहतु “लौषिके प्वर्थेषु प्रत्यक्षेणार्थ मुपलभ्ये " ति चक्षुरादिसत्रिकर्षविवक्षा प्रत्पविन्दन् ।
+
+अस्मदुक्तयोजनाया स्तू पचारमा सद्य मिति ॥
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-अन्यै स्वाहुः - शब्दसम्बन्धस्य शृद्धव्यवहारसिद्धत्वेपि न घेदि. का पदसमुदायो वृद्धव्यवहारे व्युत्पन्नः, पदसमुदायान्तरस्यैव वृद्ध व्यवहारे व्युत्पन्नत्वात। नचान्यत्र व्युत्पन्नोन्यत्रार्थ बौद्ध मलम् । यपिच पदाना मावापोद्धापवशा पदार्थेषु शक्तिनिष्कर्षः, तावलेषा कांक्षादिवशा समुदायान्तर पन्वितप्रतीतेः, तथाप्याकांक्षादिनिरूपणे प्रमाणान्तर मन्वेषणीयमिति प्रमाणान्तरागोचरार्थ विषयवैदिकपद समुदायस्प विशिष्टधीजननासामर्थात् , प्रमाणान्तरगोचरस्वेच पौरु. पेपतादिशं काग्रस्तत्वा दनपेक्षवलक्षणं प्रामाण्यं न सम्भवतीति पूर्वः पक्षः । सिद्धान्तस्तु - लोकव्युत्पत्तिमूलैब वेदेपि वाक्यार्थावगतिः, पदपदार्थयो रनन्यत्वात् । यद्यपि चावापोद्धापयशा पदार्थस्वरूपमात्रे शक्तिनिश्चयः, तथाप्यन्विताभिधापिपदसमुदायान्तर्गतानां पदाना मवितैकदेशभूतपदार्थेषु शक्तिनिश्चय इति लौकिकानामेव पदानां वैदिकपि वाक्ये स्थिताना कार्यान्वितबोधन मविरुद्धमिति ।
+इदंच विषरिणामध्यवदितकल्पनयो साधारण मप्युदाहरणं विपरिणाम स्पोक्तत्वात व्यवधानमाबोदाहरणत्वेनोक्तमिति बेदितव्य" मिति । अध्याहारानन्त्यगुणकल्पनादिकं कथंचि त्सहामहे । विपरिणामन्तु सूत्रान्यथाकरणरूपं कथं मध्येमहि । नच नियमशब्दो निबन्धे प्रसिद्धः । सन्निकर्षशब्दस्पच समनन्तरसूचे बच प्रयुक्तस्य विरूपार्थकल्पन मयुक्तं, तत्र - " सन्निकृष्टाः - कालार्वाचीनाः" इति व्याचख्युः, इहतु “लौषिके प्वर्थेषु प्रत्यक्षेणार्थ मुपलभ्ये " ति चक्षुरादिसत्रिकर्षविवक्षा प्रत्पविन्दन् ।
+
+अस्मदुक्तयोजनाया स्तू पचारमा सद्य मिति ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+येपुनरिह पदतत्संघातपदार्थ प्रभृतीनां वाक्यार्थप्रत्ययं प्रति हे तुक्त्वा नुपपत्या सांकेतिकोचा 5 मूलोवा वाक्यार्थप्रतीति रिति पूर्वप क्षेण बेदापामाण्य माशंक्य ;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+येपुनरिह पदतत्संघातपदार्थ प्रभृतीनां वाक्यार्थप्रत्ययं प्रति हे तुक्त्वा नुपपत्या सांकेतिकोचा 5 मूलोवा वाक्यार्थप्रतीति रिति पूर्वप क्षेण बेदापामाण्य माशंक्य ;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पदैरभिहिताः पदार्था वाक्यार्थ बोध यन्तीति वाक्यार्थस्य समूलतया वेदनापाण्यमाहुः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+पदैरभिहिताः पदार्था वाक्यार्थ बोध यन्तीति वाक्यार्थस्य समूलतया वेदनापाण्यमाहुः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तेषामिद मधि करणं मीमांसाशास्त्रा दहिष्ठमेवस्यात् , न्याय विस्तरखाध्यस्था दस्या थस्य ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तेषामिद मधि करणं मीमांसाशास्त्रा दहिष्ठमेवस्यात् , न्याय विस्तरखाध्यस्था दस्या थस्य ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाहि - अष्टादशतु विद्यास्थानेषु धर्मविद्यास्थानानि चतुर्दश ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तथाहि - अष्टादशतु विद्यास्थानेषु धर्मविद्यास्थानानि चतुर्दश ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अवापि हादशोपदेश शास्त्राणि ।  
+मीमांसा न्यायविस्तर इत्युभे हेतुशास्त्रे ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अवापि हादशोपदेश शास्त्राणि ।  
+मीमांसा न्यायविस्तर इत्युभे हेतुशास्त्रे ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तयोरपि न्यायविस्तरस्सामान्यन लोक व्यवहार विरुजू सपरिकर प्रमाणचिन्ताया मधिकृतः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तयोरपि न्यायविस्तरस्सामान्यन लोक व्यवहार विरुजू सपरिकर प्रमाणचिन्ताया मधिकृतः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आत्मादि प्रमेयचि न्तनन्तु शारीरक कृत्यमपि शास्त्रस्य परमप्रयोजन प्रदर्शनाय क्रियते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+आत्मादि प्रमेयचि न्तनन्तु शारीरक कृत्यमपि शास्त्रस्य परमप्रयोजन प्रदर्शनाय क्रियते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तेनैव प्रत्यक्षादिव दागमाख्यमोप प्रमाण साधनीयम् ।  
+तदर्थ वाक्यार्थस्य समूढतापि वक्तव्या ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तेनैव प्रत्यक्षादिव दागमाख्यमोप प्रमाण साधनीयम् ।  
+तदर्थ वाक्यार्थस्य समूढतापि वक्तव्या ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं स्थिते धर्माधर्मेश्वरादि प्रमेयेषु वेदाख्यशब्दस्य प्रवृत्तिप्रकारो न्यायविस्तर सिद्धसामान्य लक्षणे स्तर्कविशेपै मीमांखया साध्यः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एवं स्थिते धर्माधर्मेश्वरादि प्रमेयेषु वेदाख्यशब्दस्य प्रवृत्तिप्रकारो न्यायविस्तर सिद्धसामान्य लक्षणे स्तर्कविशेपै मीमांखया साध्यः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ततश्चास्मि प्रमाणलक्षणे सामा न्यन शब्दप्रामाण्यस्थितेपि घेदस्या प्रामाण्यं यथास्या तथैवपूर्वपक्षी________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+ततश्चास्मि प्रमाणलक्षणे सामा न्यन शब्दप्रामाण्यस्थितेपि घेदस्या प्रामाण्यं यथास्या तथैवपूर्वपक्षी________________
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शास्त्रमुक्तावली। वक्तव्यः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+शास्त्रमुक्तावली। वक्तव्यः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सिद्धान्तेपि वेदप्रामाण्योपयुक्तं वक्तव्यं, नस्वनधिकृत सामान्यं शब्दप्रामाण्यादिकं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सिद्धान्तेपि वेदप्रामाण्योपयुक्तं वक्तव्यं, नस्वनधिकृत सामान्यं शब्दप्रामाण्यादिकं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदि परम्परोपकार मात्रेण तदप्यत्र साधनीयं स्पात , तदा पृथक्पृथक्संख्पातं न्यायविस्तरापं विद्या स्थानं निर्विषय मेवस्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यदि परम्परोपकार मात्रेण तदप्यत्र साधनीयं स्पात , तदा पृथक्पृथक्संख्पातं न्यायविस्तरापं विद्या स्थानं निर्विषय मेवस्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रमाण सामान्यादेरपि परम्परयोपकारिणी 5 चिन्तनीयत्वा पात्तात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+प्रमाण सामान्यादेरपि परम्परयोपकारिणी 5 चिन्तनीयत्वा पात्तात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+किंच कार्यकारणभावा द्यभावे श्रेयस्ता धगत्वादिकं सर्व दुर्वचनं, अतस्तदर्थ मप्पधिकरणानि कल्प्यानि स्युरिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+किंच कार्यकारणभावा द्यभावे श्रेयस्ता धगत्वादिकं सर्व दुर्वचनं, अतस्तदर्थ मप्पधिकरणानि कल्प्यानि स्युरिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत इद मधिकरणं न वाक्यमा प्रामाण्याथ ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अत इद मधिकरणं न वाक्यमा प्रामाण्याथ ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाचोक्तं तत्वरत्नाकरे मीमांसा प्रस्तावे-"तबच प्रथमाध्याये गदेच सर्वप्रामाण्येन अन्येषुच न्यायविस्तर प्रामाण्योपजीवनेन वैदिकेषु वाक्यविशेषात्म केष्व पौरुषेयत्व निवन्धनं प्रामाण्यं यथावर्णितं, तथाशब्दे प्रादीदृशामे" - ति।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तथाचोक्तं तत्वरत्नाकरे मीमांसा प्रस्तावे-"तबच प्रथमाध्याये गदेच सर्वप्रामाण्येन अन्येषुच न्यायविस्तर प्रामाण्योपजीवनेन वैदिकेषु वाक्यविशेषात्म केष्व पौरुषेयत्व निवन्धनं प्रामाण्यं यथावर्णितं, तथाशब्दे प्रादीदृशामे" - ति।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्थापितश्चायमास्माभि ायपरिशुद्धौ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+स्थापितश्चायमास्माभि ायपरिशुद्धौ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यै स्वाहुः - शब्दसम्बन्धस्य शृद्धव्यवहारसिद्धत्वेपि न घेदि. का पदसमुदायो वृद्धव्यवहारे व्युत्पन्नः, पदसमुदायान्तरस्यैव वृद्ध व्यवहारे व्युत्पन्नत्वात। नचान्यत्र व्युत्पन्नोन्यत्रार्थ बौद्ध मलम् । यपिच पदाना मावापोद्धापवशा पदार्थेषु शक्तिनिष्कर्षः, तावलेषा कांक्षादिवशा समुदायान्तर पन्वितप्रतीतेः, तथाप्याकांक्षादिनिरूपणे प्रमाणान्तर मन्वेषणीयमिति प्रमाणान्तरागोचरार्थ विषयवैदिकपद समुदायस्प विशिष्टधीजननासामर्थात् , प्रमाणान्तरगोचरस्वेच पौरु. पेपतादिशं काग्रस्तत्वा दनपेक्षवलक्षणं प्रामाण्यं न सम्भवतीति पूर्वः पक्षः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अन्यै स्वाहुः - शब्दसम्बन्धस्य शृद्धव्यवहारसिद्धत्वेपि न घेदि. का पदसमुदायो वृद्धव्यवहारे व्युत्पन्नः, पदसमुदायान्तरस्यैव वृद्ध व्यवहारे व्युत्पन्नत्वात। नचान्यत्र व्युत्पन्नोन्यत्रार्थ बौद्ध मलम् । यपिच पदाना मावापोद्धापवशा पदार्थेषु शक्तिनिष्कर्षः, तावलेषा कांक्षादिवशा समुदायान्तर पन्वितप्रतीतेः, तथाप्याकांक्षादिनिरूपणे प्रमाणान्तर मन्वेषणीयमिति प्रमाणान्तरागोचरार्थ विषयवैदिकपद समुदायस्प विशिष्टधीजननासामर्थात् , प्रमाणान्तरगोचरस्वेच पौरु. पेपतादिशं काग्रस्तत्वा दनपेक्षवलक्षणं प्रामाण्यं न सम्भवतीति पूर्वः पक्षः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सिद्धान्तस्तु - लोकव्युत्पत्तिमूलैब वेदेपि वाक्यार्थावगतिः, पदपदार्थयो रनन्यत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सिद्धान्तस्तु - लोकव्युत्पत्तिमूलैब वेदेपि वाक्यार्थावगतिः, पदपदार्थयो रनन्यत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यद्यपि चावापोद्धापयशा पदार्थस्वरूपमात्रे शक्तिनिश्चयः, तथाप्यन्विताभिधापिपदसमुदायान्तर्गतानां पदाना मवितैकदेशभूतपदार्थेषु शक्तिनिश्चय इति लौकिकानामेव पदानां वैदिकपि वाक्ये स्थिताना कार्यान्वितबोधन मविरुद्धमिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यद्यपि चावापोद्धापयशा पदार्थस्वरूपमात्रे शक्तिनिश्चयः, तथाप्यन्विताभिधापिपदसमुदायान्तर्गतानां पदाना मवितैकदेशभूतपदार्थेषु शक्तिनिश्चय इति लौकिकानामेव पदानां वैदिकपि वाक्ये स्थिताना कार्यान्वितबोधन मविरुद्धमिति ।
 </details>
 
 </details>
@@ -6194,28 +14338,202 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शक्यते । यदि व्युत्पन्नसमुदाया समुदायान्तरत्वमात्रेणा बोधकत्व मिति दांक्यते, तदा प्रतिव्यवहारं पदाना मावापोद्धापभेदेन समुदा यान्तरथसिद्धः परस्परवातानभिज्ञो लोकः स्यात् । अथ व्युत्पन्नपद समुदायैकदेशतया प्रागेवावापोद्धापवशाद्गृहीतशक्तीनां पदानां समुदायान्तरे प्यन्वितबोधकत्व मिति लोकव्यवहाराविरोधं मन्यसे, बर्दै प्ययं न्यायः केन वारितः । प्रमाणान्तरा योग्पाविषयत्वा दिति चेन्न। -लोकपि श्रोतुः प्रमाणान्तरागोचरं द्वीपान्तरविशेषं यदि कश्चि द्भयात् , अन्वितप्रतीति न स्यात् । अथ तत्र प्रमाणान्तरयोग्यत्व मस्ति, घक्तुश्च प्रमाणान्तरसिद्ध इति वषे ? तन्न, अनुपकारक वात् । नदि व्युत्पन्नानां पदानां स्वशक्यान्वितप्रतिपादने श्रीतु कतुर्वा प्रमाणा न्तरयोग्यत्वादिकं क्वचि दुपपुज्यते । अकांक्षासत्तियोग्यतार्थ लोके प्रमाणान्तरं, वदेतु तन्नास्तीति चेत् ? लोकेपि श्रोतुः प्रमाणात राप्रति पन्ने कथ माकांक्ष दिनिश्चयः । पदानां पदार्थानां च प्राचीनत्वा दिति चेत ? तुल्यं वदपि ।
+शक्यते ।
+
+यदि व्युत्पन्नसमुदाया समुदायान्तरत्वमात्रेणा बोधकत्व मिति दांक्यते, तदा प्रतिव्यवहारं पदाना मावापोद्धापभेदेन समुदा यान्तरथसिद्धः परस्परवातानभिज्ञो लोकः स्यात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-शक्यते । यदि व्युत्पन्नसमुदाया समुदायान्तरत्वमात्रेणा बोधकत्व मिति दांक्यते, तदा प्रतिव्यवहारं पदाना मावापोद्धापभेदेन समुदा यान्तरथसिद्धः परस्परवातानभिज्ञो लोकः स्यात् । अथ व्युत्पन्नपद समुदायैकदेशतया प्रागेवावापोद्धापवशाद्गृहीतशक्तीनां पदानां समुदायान्तरे प्यन्वितबोधकत्व मिति लोकव्यवहाराविरोधं मन्यसे, बर्दै प्ययं न्यायः केन वारितः । प्रमाणान्तरा योग्पाविषयत्वा दिति चेन्न। -लोकपि श्रोतुः प्रमाणान्तरागोचरं द्वीपान्तरविशेषं यदि कश्चि द्भयात् , अन्वितप्रतीति न स्यात् । अथ तत्र प्रमाणान्तरयोग्यत्व मस्ति, घक्तुश्च प्रमाणान्तरसिद्ध इति वषे ? तन्न, अनुपकारक वात् । नदि व्युत्पन्नानां पदानां स्वशक्यान्वितप्रतिपादने श्रीतु कतुर्वा प्रमाणा न्तरयोग्यत्वादिकं क्वचि दुपपुज्यते । अकांक्षासत्तियोग्यतार्थ लोके प्रमाणान्तरं, वदेतु तन्नास्तीति चेत् ? लोकेपि श्रोतुः प्रमाणात राप्रति पन्ने कथ माकांक्ष दिनिश्चयः । पदानां पदार्थानां च प्राचीनत्वा दिति चेत ? तुल्यं वदपि ।
+शक्यते ।
+
+यदि व्युत्पन्नसमुदाया समुदायान्तरत्वमात्रेणा बोधकत्व मिति दांक्यते, तदा प्रतिव्यवहारं पदाना मावापोद्धापभेदेन समुदा यान्तरथसिद्धः परस्परवातानभिज्ञो लोकः स्यात् ।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अथ मतं, अलौकिक कार्य मपूर्वाख्यं वेदवाक्यप्रतिपादितं, तत्र न लोके व्युत्पत्तिः, क्रियाकार्यमावविषयत्वात्तस्याः; अतोन्विताभिधानशक्ता नामपूर्वकार्यान्वितं स्वार्थाभिधानं न लोके व्युत्पत्तिसिद्धं, इत्यबोधकत्वमेव चदस्योते । एवं तहीहशस्य पूर्वपक्षस्या नुतरमेव सिद्धान्तः देयतानुग्रहा दतिरिक्तस्पा पूर्वस्प कल्पने प्रमाणाभावात, तत्कल्पनेपि तद्राच्यत्व कलले निरर्थकत्वात , लिखादीनां च सत्र व्युत्पती पदान्त राणां तदन्वित प्रतिपादनाविरोधात । अव्युत्पत्तौ तु तदन्वितशक्तिविचारस्पानुत्था नात् । अत्रैव च तद्रयत्पत्ता बन्ये न्याश्रयणात् । अन्वपघट्यपरिहाराया पूर्वाख्यवाच्यक्लप्तिः, तत स्तद्वयत्पत्तिसमनन्तरमेव तदन्धिताभिधान मित्यपूर्वव्युत्पत्ति रपूर्वाधिकरण इति भवद्भि रेवोक्तम् ।। अतो बा स्म दुक्सावेव पूर्वपक्षसिद्धान्तौ ।________________
+अथ व्युत्पन्नपद समुदायैकदेशतया प्रागेवावापोद्धापवशाद्गृहीतशक्तीनां पदानां समुदायान्तरे प्यन्वितबोधकत्व मिति लोकव्यवहाराविरोधं मन्यसे, बर्दै प्ययं न्यायः केन वारितः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-अथ मतं, अलौकिक कार्य मपूर्वाख्यं वेदवाक्यप्रतिपादितं, तत्र न लोके व्युत्पत्तिः, क्रियाकार्यमावविषयत्वात्तस्याः; अतोन्विताभिधानशक्ता नामपूर्वकार्यान्वितं स्वार्थाभिधानं न लोके व्युत्पत्तिसिद्धं, इत्यबोधकत्वमेव चदस्योते । एवं तहीहशस्य पूर्वपक्षस्या नुतरमेव सिद्धान्तः देयतानुग्रहा दतिरिक्तस्पा पूर्वस्प कल्पने प्रमाणाभावात, तत्कल्पनेपि तद्राच्यत्व कलले निरर्थकत्वात , लिखादीनां च सत्र व्युत्पती पदान्त राणां तदन्वित प्रतिपादनाविरोधात । अव्युत्पत्तौ तु तदन्वितशक्तिविचारस्पानुत्था नात् । अत्रैव च तद्रयत्पत्ता बन्ये न्याश्रयणात् । अन्वपघट्यपरिहाराया पूर्वाख्यवाच्यक्लप्तिः, तत स्तद्वयत्पत्तिसमनन्तरमेव तदन्धिताभिधान मित्यपूर्वव्युत्पत्ति रपूर्वाधिकरण इति भवद्भि रेवोक्तम् ।। अतो बा स्म दुक्सावेव पूर्वपक्षसिद्धान्तौ ।________________
+अथ व्युत्पन्नपद समुदायैकदेशतया प्रागेवावापोद्धापवशाद्गृहीतशक्तीनां पदानां समुदायान्तरे प्यन्वितबोधकत्व मिति लोकव्यवहाराविरोधं मन्यसे, बर्दै प्ययं न्यायः केन वारितः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रमाणान्तरा योग्पाविषयत्वा दिति चेन्न।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+प्रमाणान्तरा योग्पाविषयत्वा दिति चेन्न।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+-लोकपि श्रोतुः प्रमाणान्तरागोचरं द्वीपान्तरविशेषं यदि कश्चि द्भयात् , अन्वितप्रतीति न स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+-लोकपि श्रोतुः प्रमाणान्तरागोचरं द्वीपान्तरविशेषं यदि कश्चि द्भयात् , अन्वितप्रतीति न स्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथ तत्र प्रमाणान्तरयोग्यत्व मस्ति, घक्तुश्च प्रमाणान्तरसिद्ध इति वषे ? तन्न, अनुपकारक वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अथ तत्र प्रमाणान्तरयोग्यत्व मस्ति, घक्तुश्च प्रमाणान्तरसिद्ध इति वषे ? तन्न, अनुपकारक वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नदि व्युत्पन्नानां पदानां स्वशक्यान्वितप्रतिपादने श्रीतु कतुर्वा प्रमाणा न्तरयोग्यत्वादिकं क्वचि दुपपुज्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नदि व्युत्पन्नानां पदानां स्वशक्यान्वितप्रतिपादने श्रीतु कतुर्वा प्रमाणा न्तरयोग्यत्वादिकं क्वचि दुपपुज्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अकांक्षासत्तियोग्यतार्थ लोके प्रमाणान्तरं, वदेतु तन्नास्तीति चेत् ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अकांक्षासत्तियोग्यतार्थ लोके प्रमाणान्तरं, वदेतु तन्नास्तीति चेत् ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+लोकेपि श्रोतुः प्रमाणात राप्रति पन्ने कथ माकांक्ष दिनिश्चयः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+लोकेपि श्रोतुः प्रमाणात राप्रति पन्ने कथ माकांक्ष दिनिश्चयः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पदानां पदार्थानां च प्राचीनत्वा दिति चेत ? तुल्यं वदपि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+पदानां पदार्थानां च प्राचीनत्वा दिति चेत ? तुल्यं वदपि ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथ मतं, अलौकिक कार्य मपूर्वाख्यं वेदवाक्यप्रतिपादितं, तत्र न लोके व्युत्पत्तिः, क्रियाकार्यमावविषयत्वात्तस्याः;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अथ मतं, अलौकिक कार्य मपूर्वाख्यं वेदवाक्यप्रतिपादितं, तत्र न लोके व्युत्पत्तिः, क्रियाकार्यमावविषयत्वात्तस्याः;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतोन्विताभिधानशक्ता नामपूर्वकार्यान्वितं स्वार्थाभिधानं न लोके व्युत्पत्तिसिद्धं, इत्यबोधकत्वमेव चदस्योते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतोन्विताभिधानशक्ता नामपूर्वकार्यान्वितं स्वार्थाभिधानं न लोके व्युत्पत्तिसिद्धं, इत्यबोधकत्वमेव चदस्योते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं तहीहशस्य पूर्वपक्षस्या नुतरमेव सिद्धान्तः देयतानुग्रहा दतिरिक्तस्पा पूर्वस्प कल्पने प्रमाणाभावात, तत्कल्पनेपि तद्राच्यत्व कलले निरर्थकत्वात , लिखादीनां च सत्र व्युत्पती पदान्त राणां तदन्वित प्रतिपादनाविरोधात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एवं तहीहशस्य पूर्वपक्षस्या नुतरमेव सिद्धान्तः देयतानुग्रहा दतिरिक्तस्पा पूर्वस्प कल्पने प्रमाणाभावात, तत्कल्पनेपि तद्राच्यत्व कलले निरर्थकत्वात , लिखादीनां च सत्र व्युत्पती पदान्त राणां तदन्वित प्रतिपादनाविरोधात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अव्युत्पत्तौ तु तदन्वितशक्तिविचारस्पानुत्था नात् ।  
+अत्रैव च तद्रयत्पत्ता बन्ये न्याश्रयणात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अव्युत्पत्तौ तु तदन्वितशक्तिविचारस्पानुत्था नात् ।  
+अत्रैव च तद्रयत्पत्ता बन्ये न्याश्रयणात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्वपघट्यपरिहाराया पूर्वाख्यवाच्यक्लप्तिः, तत स्तद्वयत्पत्तिसमनन्तरमेव तदन्धिताभिधान मित्यपूर्वव्युत्पत्ति रपूर्वाधिकरण इति भवद्भि रेवोक्तम् ।। अतो बा स्म दुक्सावेव पूर्वपक्षसिद्धान्तौ ।________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अन्वपघट्यपरिहाराया पूर्वाख्यवाच्यक्लप्तिः, तत स्तद्वयत्पत्तिसमनन्तरमेव तदन्धिताभिधान मित्यपूर्वव्युत्पत्ति रपूर्वाधिकरण इति भवद्भि रेवोक्तम् ।। अतो बा स्म दुक्सावेव पूर्वपक्षसिद्धान्तौ ।________________
 </details>
 
 </details>
@@ -6292,28 +14610,150 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवमिह पूर्वपक्षः, यद्य प्यस्मदादीना म्परतन्त्रतयोच्चारणा नवेद कर्तृत्वं, यद्यपि चान्यः कश्चित् कर्तानदृष्टः । तथापि बचनान्तर सा मान्या स्कर्तातावत्सामान्यत संपवते । वेदवाक्यानि पौषयाणि, वा क्यत्वाद, रथ्या पुरुषवाक्यव, दिति । नचात्र स्मर्तव्यस्य कतुरम्मर नवाधः, कणादप्रभूतिभिः कश्चित् स्मरणेन सर्वे रस्मर्यमाणत्वासिद्धेः । स्मरन्तिके महर्षयः -"प्रतिमन्वन्तरं चैपा [पां] श्रुति रन्याविधीयते ।। इति । श्रुतयश्च-"तस्मा द्यज्ञा सर्व हुतः । ऋचस्सामानिजज्ञिरे । छन्दा सिजज्ञिरे तस्मात् । यजुस्तस्मा दजायत" " तस्य हवा एतस्य महतो________________
+एवमिह पूर्वपक्षः, यद्य प्यस्मदादीना म्परतन्त्रतयोच्चारणा नवेद कर्तृत्वं, यद्यपि चान्यः कश्चित् कर्तानदृष्टः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-एवमिह पूर्वपक्षः, यद्य प्यस्मदादीना म्परतन्त्रतयोच्चारणा नवेद कर्तृत्वं, यद्यपि चान्यः कश्चित् कर्तानदृष्टः । तथापि बचनान्तर सा मान्या स्कर्तातावत्सामान्यत संपवते । वेदवाक्यानि पौषयाणि, वा क्यत्वाद, रथ्या पुरुषवाक्यव, दिति । नचात्र स्मर्तव्यस्य कतुरम्मर नवाधः, कणादप्रभूतिभिः कश्चित् स्मरणेन सर्वे रस्मर्यमाणत्वासिद्धेः । स्मरन्तिके महर्षयः -"प्रतिमन्वन्तरं चैपा [पां] श्रुति रन्याविधीयते ।। इति । श्रुतयश्च-"तस्मा द्यज्ञा सर्व हुतः । ऋचस्सामानिजज्ञिरे । छन्दा सिजज्ञिरे तस्मात् । यजुस्तस्मा दजायत" " तस्य हवा एतस्य महतो________________
+एवमिह पूर्वपक्षः, यद्य प्यस्मदादीना म्परतन्त्रतयोच्चारणा नवेद कर्तृत्वं, यद्यपि चान्यः कश्चित् कर्तानदृष्टः ।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सेश्वरमीमांसा । भूतस्य निश्वसितमेत यदृग्वेदः, विश्वामित्र सूबतं भवति""नमऋषिभ्यो मन्त्रकृयः " इत्यादिकाः । काठकं कालापकं पैप्पलादक मित्पादयः समाख्या विशेषादृश्यन्ते । नचैते " तेन प्रोक्त " मिति प्रवचननिमित्ताः, बहुषु प्रवक्तृचु सत्सु विशेषनिर्देशा सम्भवात् । असाधारणेनहि विशेषण युक्तं । नाप्याद्य प्रदचननिमित्ताः, नित्यत्व पक्षे तदयोगात् । ना प्यन्य शाखा प्रवचन व्यवच्छेदार्थः, महर्षीणां शाखान्तर प्रयचना भावे प्रमाणाभावात् । अद्यापि केचिदनेकशाखाप्रवचनं श्यते । अतः परिशेण 'कृते ग्रन्ध'इति कर्तृविशेष निमित्ता इति निश्चीयन्ते । कृतेश्चासाधारण्यं युक्तं । यो यथापुरुषान्त रोच्चरित महमपि तथैवो चारयामीत्यभिसन्धिमन्तरेण स्वातन्वेचण स्वेष्टक्रमेण पदानि वाक्य तया नियध्नाति सहि वाक्येषु कर्तेत्युच्यते । नचेदृश स्वातन्त्रच मे कस्मिन्वाक्ये नेकेषांदृष्टं । यदृच्छया सम्भवदपि नमहति ग्रन्थरा शौ। अतः कर्तृविशेषणं युक्तम् ।
+तथापि बचनान्तर सा मान्या स्कर्तातावत्सामान्यत संपवते ।  
+वेदवाक्यानि पौषयाणि, वा क्यत्वाद, रथ्या पुरुषवाक्यव, दिति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-सेश्वरमीमांसा । भूतस्य निश्वसितमेत यदृग्वेदः, विश्वामित्र सूबतं भवति""नमऋषिभ्यो मन्त्रकृयः " इत्यादिकाः । काठकं कालापकं पैप्पलादक मित्पादयः समाख्या विशेषादृश्यन्ते । नचैते " तेन प्रोक्त " मिति प्रवचननिमित्ताः, बहुषु प्रवक्तृचु सत्सु विशेषनिर्देशा सम्भवात् । असाधारणेनहि विशेषण युक्तं । नाप्याद्य प्रदचननिमित्ताः, नित्यत्व पक्षे तदयोगात् । ना प्यन्य शाखा प्रवचन व्यवच्छेदार्थः, महर्षीणां शाखान्तर प्रयचना भावे प्रमाणाभावात् । अद्यापि केचिदनेकशाखाप्रवचनं श्यते । अतः परिशेण 'कृते ग्रन्ध'इति कर्तृविशेष निमित्ता इति निश्चीयन्ते । कृतेश्चासाधारण्यं युक्तं । यो यथापुरुषान्त रोच्चरित महमपि तथैवो चारयामीत्यभिसन्धिमन्तरेण स्वातन्वेचण स्वेष्टक्रमेण पदानि वाक्य तया नियध्नाति सहि वाक्येषु कर्तेत्युच्यते । नचेदृश स्वातन्त्रच मे कस्मिन्वाक्ये नेकेषांदृष्टं । यदृच्छया सम्भवदपि नमहति ग्रन्थरा शौ। अतः कर्तृविशेषणं युक्तम् ।
+तथापि बचनान्तर सा मान्या स्कर्तातावत्सामान्यत संपवते ।  
+वेदवाक्यानि पौषयाणि, वा क्यत्वाद, रथ्या पुरुषवाक्यव, दिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचात्र स्मर्तव्यस्य कतुरम्मर नवाधः, कणादप्रभूतिभिः कश्चित् स्मरणेन सर्वे रस्मर्यमाणत्वासिद्धेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नचात्र स्मर्तव्यस्य कतुरम्मर नवाधः, कणादप्रभूतिभिः कश्चित् स्मरणेन सर्वे रस्मर्यमाणत्वासिद्धेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्मरन्तिके महर्षयः -"प्रतिमन्वन्तरं चैपा [पां] श्रुति रन्याविधीयते ।। इति । श्रुतयश्च-"तस्मा द्यज्ञा सर्व हुतः । ऋचस्सामानिजज्ञिरे ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+स्मरन्तिके महर्षयः -"प्रतिमन्वन्तरं चैपा [पां] श्रुति रन्याविधीयते ।। इति । श्रुतयश्च-"तस्मा द्यज्ञा सर्व हुतः । ऋचस्सामानिजज्ञिरे ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+छन्दा सिजज्ञिरे तस्मात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+छन्दा सिजज्ञिरे तस्मात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यजुस्तस्मा दजायत" " तस्य हवा एतस्य महतो________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यजुस्तस्मा दजायत" " तस्य हवा एतस्य महतो________________
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सेश्वरमीमांसा ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सेश्वरमीमांसा ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भूतस्य निश्वसितमेत यदृग्वेदः, विश्वामित्र सूबतं भवति""नमऋषिभ्यो मन्त्रकृयः " इत्यादिकाः । काठकं कालापकं पैप्पलादक मित्पादयः समाख्या विशेषादृश्यन्ते । नचैते " तेन प्रोक्त " मिति प्रवचननिमित्ताः, बहुषु प्रवक्तृचु सत्सु विशेषनिर्देशा सम्भवात् ।
+
+असाधारणेनहि विशेषण युक्तं ।  
+नाप्याद्य प्रदचननिमित्ताः, नित्यत्व पक्षे तदयोगात् ।
+
+ना प्यन्य शाखा प्रवचन व्यवच्छेदार्थः, महर्षीणां शाखान्तर प्रयचना भावे प्रमाणाभावात् ।
+
+अद्यापि केचिदनेकशाखाप्रवचनं श्यते ।
+
+अतः परिशेण 'कृते ग्रन्ध'इति कर्तृविशेष निमित्ता इति निश्चीयन्ते ।
+
+कृतेश्चासाधारण्यं युक्तं ।
+
+यो यथापुरुषान्त रोच्चरित महमपि तथैवो चारयामीत्यभिसन्धिमन्तरेण स्वातन्वेचण स्वेष्टक्रमेण पदानि वाक्य तया नियध्नाति सहि वाक्येषु कर्तेत्युच्यते ।
+
+नचेदृश स्वातन्त्रच मे कस्मिन्वाक्ये नेकेषांदृष्टं ।
+
+यदृच्छया सम्भवदपि नमहति ग्रन्थरा शौ।  
+अतः कर्तृविशेषणं युक्तम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+भूतस्य निश्वसितमेत यदृग्वेदः, विश्वामित्र सूबतं भवति""नमऋषिभ्यो मन्त्रकृयः " इत्यादिकाः । काठकं कालापकं पैप्पलादक मित्पादयः समाख्या विशेषादृश्यन्ते । नचैते " तेन प्रोक्त " मिति प्रवचननिमित्ताः, बहुषु प्रवक्तृचु सत्सु विशेषनिर्देशा सम्भवात् ।
+
+असाधारणेनहि विशेषण युक्तं ।  
+नाप्याद्य प्रदचननिमित्ताः, नित्यत्व पक्षे तदयोगात् ।
+
+ना प्यन्य शाखा प्रवचन व्यवच्छेदार्थः, महर्षीणां शाखान्तर प्रयचना भावे प्रमाणाभावात् ।
+
+अद्यापि केचिदनेकशाखाप्रवचनं श्यते ।
+
+अतः परिशेण 'कृते ग्रन्ध'इति कर्तृविशेष निमित्ता इति निश्चीयन्ते ।
+
+कृतेश्चासाधारण्यं युक्तं ।
+
+यो यथापुरुषान्त रोच्चरित महमपि तथैवो चारयामीत्यभिसन्धिमन्तरेण स्वातन्वेचण स्वेष्टक्रमेण पदानि वाक्य तया नियध्नाति सहि वाक्येषु कर्तेत्युच्यते ।
+
+नचेदृश स्वातन्त्रच मे कस्मिन्वाक्ये नेकेषांदृष्टं ।
+
+यदृच्छया सम्भवदपि नमहति ग्रन्थरा शौ।  
+अतः कर्तृविशेषणं युक्तम् ।
 </details>
 
 </details>
@@ -6362,14 +14802,100 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नन्वस्तु वदानामनित्यत्वं स कत्रकरवथ, तथापि महाजनपरिग्रह निमित्तभूताप्त प्रामाण्येन वेदाना मप्रामाण्यशंका निराक्रियतामिति चेत् ? नैवं, शास्त्रमन्तरे णाप्तप्रणीतत्वे प्रमाणाभावात् । शास्त्रप्रामाण्य निश्चयपूर्वकरवा च्चाप्तप्रामाण्या ध्यवसायस्य । नावं विधेयर्वाचीनाना मुपलम्भशक्ति रस्तीति सम्भावयामः । प्रत्युत विप्रलम्भा द्यभिप्राय मूलतबैव सम्भाव्यते । ततएव परिग्रहोषि भ्रान्तिमूलए वस्पात् । ईश्वरस्पचा नुमाना गोचरत्वं शारीर के वक्ष्यति । अतो यद्यपि वेदवाक्य वाक्यार्थप्रत्ययो जायते, यद्यपिच - प्रत्ययानां स्वतः प्रामाण्यं, तथ पि स कर्तृकेषु वेषु तत्कदोषशंकया बाध्यतइति कथं चोदना लर णार्थों धर्मइति । तत्राद
+नन्वस्तु वदानामनित्यत्वं स कत्रकरवथ, तथापि महाजनपरिग्रह निमित्तभूताप्त प्रामाण्येन वेदाना मप्रामाण्यशंका निराक्रियतामिति चेत् ?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-नन्वस्तु वदानामनित्यत्वं स कत्रकरवथ, तथापि महाजनपरिग्रह निमित्तभूताप्त प्रामाण्येन वेदाना मप्रामाण्यशंका निराक्रियतामिति चेत् ? नैवं, शास्त्रमन्तरे णाप्तप्रणीतत्वे प्रमाणाभावात् । शास्त्रप्रामाण्य निश्चयपूर्वकरवा च्चाप्तप्रामाण्या ध्यवसायस्य । नावं विधेयर्वाचीनाना मुपलम्भशक्ति रस्तीति सम्भावयामः । प्रत्युत विप्रलम्भा द्यभिप्राय मूलतबैव सम्भाव्यते । ततएव परिग्रहोषि भ्रान्तिमूलए वस्पात् । ईश्वरस्पचा नुमाना गोचरत्वं शारीर के वक्ष्यति । अतो यद्यपि वेदवाक्य वाक्यार्थप्रत्ययो जायते, यद्यपिच - प्रत्ययानां स्वतः प्रामाण्यं, तथ पि स कर्तृकेषु वेषु तत्कदोषशंकया बाध्यतइति कथं चोदना लर णार्थों धर्मइति । तत्राद
+नन्वस्तु वदानामनित्यत्वं स कत्रकरवथ, तथापि महाजनपरिग्रह निमित्तभूताप्त प्रामाण्येन वेदाना मप्रामाण्यशंका निराक्रियतामिति चेत् ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नैवं, शास्त्रमन्तरे णाप्तप्रणीतत्वे प्रमाणाभावात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नैवं, शास्त्रमन्तरे णाप्तप्रणीतत्वे प्रमाणाभावात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शास्त्रप्रामाण्य निश्चयपूर्वकरवा च्चाप्तप्रामाण्या ध्यवसायस्य ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+शास्त्रप्रामाण्य निश्चयपूर्वकरवा च्चाप्तप्रामाण्या ध्यवसायस्य ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नावं विधेयर्वाचीनाना मुपलम्भशक्ति रस्तीति सम्भावयामः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नावं विधेयर्वाचीनाना मुपलम्भशक्ति रस्तीति सम्भावयामः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रत्युत विप्रलम्भा द्यभिप्राय मूलतबैव सम्भाव्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+प्रत्युत विप्रलम्भा द्यभिप्राय मूलतबैव सम्भाव्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ततएव परिग्रहोषि भ्रान्तिमूलए वस्पात् ।  
+ईश्वरस्पचा नुमाना गोचरत्वं शारीर के वक्ष्यति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+ततएव परिग्रहोषि भ्रान्तिमूलए वस्पात् ।  
+ईश्वरस्पचा नुमाना गोचरत्वं शारीर के वक्ष्यति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो यद्यपि वेदवाक्य वाक्यार्थप्रत्ययो जायते, यद्यपिच - प्रत्ययानां स्वतः प्रामाण्यं, तथ पि स कर्तृकेषु वेषु तत्कदोषशंकया बाध्यतइति कथं चोदना लर णार्थों धर्मइति । तत्राद
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतो यद्यपि वेदवाक्य वाक्यार्थप्रत्ययो जायते, यद्यपिच - प्रत्ययानां स्वतः प्रामाण्यं, तथ पि स कर्तृकेषु वेषु तत्कदोषशंकया बाध्यतइति कथं चोदना लर णार्थों धर्मइति । तत्राद
 </details>
 
 </details>
@@ -6390,14 +14916,28 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्ताव द्वाक्यत्वा पौरुषेयत्वा नुमानं, तद्विपक्षे बाधकाभावेत निरस्तम् । यदि वेदवाक्पान्य पौरुषेयाणि किं तवापहीयते । कतार मन्तरेणरचना कस्यादितिचत्र - अध्ययनरूपस्य पारतन्वयेण रचन स्याद्यत्वय सर्वस्पोपपत्तेः । स्वतन्त्र पुरुषबुद्धिरचनाया स्सिसाध विषितस्पेन तदभावस्य प्रसञ्जनीयत्वासम्भवात् । प्रमाणसिद्धस्य हि परित्यागः प्रसंजनीयः । महाजनपरिग्रहाभाव स्तस्पप्रखज्यत तिचे? अप्रामाण्यं विवक्षतोमहाजनपरिग्रहमूलतया कतरिसाधित्ते कथं विवक्षितं सिद्धं । यस्तु प्रामाण्यमिच्छन्नाप्तमणीतत्वमन्तरेण बहुजनपरि ग्रहोनस्यादिति मन्यते; तंप्रतित्रमः, यद्यनादितयैव वक्तृदोष शंकानि________________
+यत्ताव द्वाक्यत्वा पौरुषेयत्वा नुमानं, तद्विपक्षे बाधकाभावेत निरस्तम् । यदि वेदवाक्पान्य पौरुषेयाणि किं तवापहीयते । कतार मन्तरेणरचना कस्यादितिचत्र - अध्ययनरूपस्य पारतन्वयेण रचन स्याद्यत्वय सर्वस्पोपपत्तेः । स्वतन्त्र पुरुषबुद्धिरचनाया स्सिसाध विषितस्पेन तदभावस्य प्रसञ्जनीयत्वासम्भवात् । प्रमाणसिद्धस्य हि परित्यागः प्रसंजनीयः । महाजनपरिग्रहाभाव स्तस्पप्रखज्यत तिचे? अप्रामाण्यं विवक्षतोमहाजनपरिग्रहमूलतया कतरिसाधित्ते कथं विवक्षितं सिद्धं । यस्तु प्रामाण्यमिच्छन्नाप्तमणीतत्वमन्तरेण बहुजनपरि ग्रहोनस्यादिति मन्यते;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-यत्ताव द्वाक्यत्वा पौरुषेयत्वा नुमानं, तद्विपक्षे बाधकाभावेत निरस्तम् । यदि वेदवाक्पान्य पौरुषेयाणि किं तवापहीयते । कतार मन्तरेणरचना कस्यादितिचत्र - अध्ययनरूपस्य पारतन्वयेण रचन स्याद्यत्वय सर्वस्पोपपत्तेः । स्वतन्त्र पुरुषबुद्धिरचनाया स्सिसाध विषितस्पेन तदभावस्य प्रसञ्जनीयत्वासम्भवात् । प्रमाणसिद्धस्य हि परित्यागः प्रसंजनीयः । महाजनपरिग्रहाभाव स्तस्पप्रखज्यत तिचे? अप्रामाण्यं विवक्षतोमहाजनपरिग्रहमूलतया कतरिसाधित्ते कथं विवक्षितं सिद्धं । यस्तु प्रामाण्यमिच्छन्नाप्तमणीतत्वमन्तरेण बहुजनपरि ग्रहोनस्यादिति मन्यते; तंप्रतित्रमः, यद्यनादितयैव वक्तृदोष शंकानि________________
+यत्ताव द्वाक्यत्वा पौरुषेयत्वा नुमानं, तद्विपक्षे बाधकाभावेत निरस्तम् । यदि वेदवाक्पान्य पौरुषेयाणि किं तवापहीयते । कतार मन्तरेणरचना कस्यादितिचत्र - अध्ययनरूपस्य पारतन्वयेण रचन स्याद्यत्वय सर्वस्पोपपत्तेः । स्वतन्त्र पुरुषबुद्धिरचनाया स्सिसाध विषितस्पेन तदभावस्य प्रसञ्जनीयत्वासम्भवात् । प्रमाणसिद्धस्य हि परित्यागः प्रसंजनीयः । महाजनपरिग्रहाभाव स्तस्पप्रखज्यत तिचे? अप्रामाण्यं विवक्षतोमहाजनपरिग्रहमूलतया कतरिसाधित्ते कथं विवक्षितं सिद्धं । यस्तु प्रामाण्यमिच्छन्नाप्तमणीतत्वमन्तरेण बहुजनपरि ग्रहोनस्यादिति मन्यते;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तंप्रतित्रमः, यद्यनादितयैव वक्तृदोष शंकानि________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तंप्रतित्रमः, यद्यनादितयैव वक्तृदोष शंकानि________________
 </details>
 
 </details>
@@ -6418,14 +14958,244 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-७१ वर्तते, ततएवच परिग्रहः सेत्स्यति? किमनेगान कल्पितेन । नहि चोदनावाक्यान्नजायते प्रत्ययः । नच संशयात्मा । नच प्रत्यक्षादि भि धितम्भवः । अतः कारणदोष शंकामात्रमेव निराकर्तव्यं । तत्र वक्तुरभावादेव यदि वक्तुदोषानस्युः, कि मनेन वपतृदोषण कल्पितेन । यथाहि कारणाभावादेवं तदोपरहिता परमेश्वरतुद्धिः प्र. मेतिवस्सिद्धान्तः, एवं वक्तुरभावादेवासम्भव दक्तृदोषावेदाः प्रमाण मिति किन पश्यसि । एनयादिशाविपक्षेचाधनास्ति, अस्तितु पक्षेवा धकं । नाखो कर्ताऽस्मदादिभिरुपलभ्यते । बुद्धादिग्रन्धेतु परम्पर पास्मयंते । नच जीर्णकूपा रामदिवदनुपयोगा स्कर्तुरस्मरण मिति चाच्यम्। प्रमाणान्तरागोचर कालान्तरभावि फलसाधन बहुवित्तव्य यकायक्लेशादि पूर्वकम वृत्तिसाध्ये वक्तृप्रत्ययमन्तरेण प्रेक्षावतामनुष्ठा नासम्भवात । जीर्णकूपाविषतु देशोच्छेदादिना पुरुषविच्छेदात्प्रयोज नाभावाच कर्वस्मरणं । इहत्वनन्तैः पुरुषैरस्खलितमाया स्वरवर्णस. न्दर्भ मध्ये परम्परया धीयमानेसति प्रयोजनवतिच कर्तुविस्मरण न युक्तं । अतोवश्यस्मर्तब्यस्प कर्तुरस्मरणादवगम्यते नासावस्तीति । यत्त शषिकादिस्मरणं, न तदनुष्ठानोपथिकमहाजनस्मरणं। [तदनुष्ठा भोपर्तमहाजनस्मरण । ] नाध्यतृ परम्परया कर्तृविशेषस्य स्मरण तेरपि वक्तुं शक्यम् , अपितु केनचिसामान्यतो दृष्टेनानुमितः कर्ता यौक्तिकैस्तदनुसारिभिश्च कैश्चिदनुम्मयते । अतएव हितेषां कर्तृविशेष विवादः प्रजापतिर्चा पशुपतिर्वा हिरण्यगर्भवेति । परम्परया सर्वत्र समयमाणोदि कर्ताबुद्धादिवन्मन्वादिवञ्च नविहीयेत । अतोत्यादर्श नचापितमेवेद मनुमानं ।
+७१ वर्तते, ततएवच परिग्रहः सेत्स्यति?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-७१ वर्तते, ततएवच परिग्रहः सेत्स्यति? किमनेगान कल्पितेन । नहि चोदनावाक्यान्नजायते प्रत्ययः । नच संशयात्मा । नच प्रत्यक्षादि भि धितम्भवः । अतः कारणदोष शंकामात्रमेव निराकर्तव्यं । तत्र वक्तुरभावादेव यदि वक्तुदोषानस्युः, कि मनेन वपतृदोषण कल्पितेन । यथाहि कारणाभावादेवं तदोपरहिता परमेश्वरतुद्धिः प्र. मेतिवस्सिद्धान्तः, एवं वक्तुरभावादेवासम्भव दक्तृदोषावेदाः प्रमाण मिति किन पश्यसि । एनयादिशाविपक्षेचाधनास्ति, अस्तितु पक्षेवा धकं । नाखो कर्ताऽस्मदादिभिरुपलभ्यते । बुद्धादिग्रन्धेतु परम्पर पास्मयंते । नच जीर्णकूपा रामदिवदनुपयोगा स्कर्तुरस्मरण मिति चाच्यम्। प्रमाणान्तरागोचर कालान्तरभावि फलसाधन बहुवित्तव्य यकायक्लेशादि पूर्वकम वृत्तिसाध्ये वक्तृप्रत्ययमन्तरेण प्रेक्षावतामनुष्ठा नासम्भवात । जीर्णकूपाविषतु देशोच्छेदादिना पुरुषविच्छेदात्प्रयोज नाभावाच कर्वस्मरणं । इहत्वनन्तैः पुरुषैरस्खलितमाया स्वरवर्णस. न्दर्भ मध्ये परम्परया धीयमानेसति प्रयोजनवतिच कर्तुविस्मरण न युक्तं । अतोवश्यस्मर्तब्यस्प कर्तुरस्मरणादवगम्यते नासावस्तीति । यत्त शषिकादिस्मरणं, न तदनुष्ठानोपथिकमहाजनस्मरणं। [तदनुष्ठा भोपर्तमहाजनस्मरण । ] नाध्यतृ परम्परया कर्तृविशेषस्य स्मरण तेरपि वक्तुं शक्यम् , अपितु केनचिसामान्यतो दृष्टेनानुमितः कर्ता यौक्तिकैस्तदनुसारिभिश्च कैश्चिदनुम्मयते । अतएव हितेषां कर्तृविशेष विवादः प्रजापतिर्चा पशुपतिर्वा हिरण्यगर्भवेति । परम्परया सर्वत्र समयमाणोदि कर्ताबुद्धादिवन्मन्वादिवञ्च नविहीयेत । अतोत्यादर्श नचापितमेवेद मनुमानं ।
+७१ वर्तते, ततएवच परिग्रहः सेत्स्यति?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+किमनेगान कल्पितेन ।  
+नहि चोदनावाक्यान्नजायते प्रत्ययः । नच संशयात्मा ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+किमनेगान कल्पितेन ।  
+नहि चोदनावाक्यान्नजायते प्रत्ययः । नच संशयात्मा ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच प्रत्यक्षादि भि धितम्भवः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नच प्रत्यक्षादि भि धितम्भवः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतः कारणदोष शंकामात्रमेव निराकर्तव्यं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतः कारणदोष शंकामात्रमेव निराकर्तव्यं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र वक्तुरभावादेव यदि वक्तुदोषानस्युः, कि मनेन वपतृदोषण कल्पितेन ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तत्र वक्तुरभावादेव यदि वक्तुदोषानस्युः, कि मनेन वपतृदोषण कल्पितेन ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथाहि कारणाभावादेवं तदोपरहिता परमेश्वरतुद्धिः प्र. मेतिवस्सिद्धान्तः, एवं वक्तुरभावादेवासम्भव दक्तृदोषावेदाः प्रमाण मिति किन पश्यसि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यथाहि कारणाभावादेवं तदोपरहिता परमेश्वरतुद्धिः प्र. मेतिवस्सिद्धान्तः, एवं वक्तुरभावादेवासम्भव दक्तृदोषावेदाः प्रमाण मिति किन पश्यसि ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एनयादिशाविपक्षेचाधनास्ति, अस्तितु पक्षेवा धकं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एनयादिशाविपक्षेचाधनास्ति, अस्तितु पक्षेवा धकं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नाखो कर्ताऽस्मदादिभिरुपलभ्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नाखो कर्ताऽस्मदादिभिरुपलभ्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+बुद्धादिग्रन्धेतु परम्पर पास्मयंते ।  
+नच जीर्णकूपा रामदिवदनुपयोगा स्कर्तुरस्मरण मिति चाच्यम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+बुद्धादिग्रन्धेतु परम्पर पास्मयंते ।  
+नच जीर्णकूपा रामदिवदनुपयोगा स्कर्तुरस्मरण मिति चाच्यम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रमाणान्तरागोचर कालान्तरभावि फलसाधन बहुवित्तव्य यकायक्लेशादि पूर्वकम वृत्तिसाध्ये वक्तृप्रत्ययमन्तरेण प्रेक्षावतामनुष्ठा नासम्भवात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+प्रमाणान्तरागोचर कालान्तरभावि फलसाधन बहुवित्तव्य यकायक्लेशादि पूर्वकम वृत्तिसाध्ये वक्तृप्रत्ययमन्तरेण प्रेक्षावतामनुष्ठा नासम्भवात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+जीर्णकूपाविषतु देशोच्छेदादिना पुरुषविच्छेदात्प्रयोज नाभावाच कर्वस्मरणं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+जीर्णकूपाविषतु देशोच्छेदादिना पुरुषविच्छेदात्प्रयोज नाभावाच कर्वस्मरणं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इहत्वनन्तैः पुरुषैरस्खलितमाया स्वरवर्णस. न्दर्भ मध्ये परम्परया धीयमानेसति प्रयोजनवतिच कर्तुविस्मरण न युक्तं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+इहत्वनन्तैः पुरुषैरस्खलितमाया स्वरवर्णस. न्दर्भ मध्ये परम्परया धीयमानेसति प्रयोजनवतिच कर्तुविस्मरण न युक्तं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतोवश्यस्मर्तब्यस्प कर्तुरस्मरणादवगम्यते नासावस्तीति ।  
+यत्त शषिकादिस्मरणं, न तदनुष्ठानोपथिकमहाजनस्मरणं।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतोवश्यस्मर्तब्यस्प कर्तुरस्मरणादवगम्यते नासावस्तीति ।  
+यत्त शषिकादिस्मरणं, न तदनुष्ठानोपथिकमहाजनस्मरणं।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+[तदनुष्ठा भोपर्तमहाजनस्मरण । ] नाध्यतृ परम्परया कर्तृविशेषस्य स्मरण तेरपि वक्तुं शक्यम् , अपितु केनचिसामान्यतो दृष्टेनानुमितः कर्ता यौक्तिकैस्तदनुसारिभिश्च कैश्चिदनुम्मयते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+[तदनुष्ठा भोपर्तमहाजनस्मरण । ] नाध्यतृ परम्परया कर्तृविशेषस्य स्मरण तेरपि वक्तुं शक्यम् , अपितु केनचिसामान्यतो दृष्टेनानुमितः कर्ता यौक्तिकैस्तदनुसारिभिश्च कैश्चिदनुम्मयते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतएव हितेषां कर्तृविशेष विवादः प्रजापतिर्चा पशुपतिर्वा हिरण्यगर्भवेति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतएव हितेषां कर्तृविशेष विवादः प्रजापतिर्चा पशुपतिर्वा हिरण्यगर्भवेति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+परम्परया सर्वत्र समयमाणोदि कर्ताबुद्धादिवन्मन्वादिवञ्च नविहीयेत ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+परम्परया सर्वत्र समयमाणोदि कर्ताबुद्धादिवन्मन्वादिवञ्च नविहीयेत ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतोत्यादर्श नचापितमेवेद मनुमानं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतोत्यादर्श नचापितमेवेद मनुमानं ।
 </details>
 
 </details>
@@ -6502,14 +15272,32 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्पुन चंदा एव बेदानां सकर्तृकत्व माहु रित्युक्तम् । तद प्यसत् “ अजाहन्वै पृश्नी स्तपस्यमानान् अक्षा स्वयंभ्वभ्यानर्ष" दिति वेदनित्यत्वश्रुतेः । अत एव “ऋच स्वामानि जज्ञिर" इत्यादिकमपि तत्तद्वेदाभिमानिदेवतोत्पत्तिपरम् तादाविकप्रादुर्भावपरंवा । न खल्वीन्चर स्व शक्तस्यापि क्रमान्तरकल्पने प्रमाण मस्ति । प्रत्युत “ यथा पूर्व मकल्पय" दिति न्याय स्सर्वत्र सञ्चारणीयः, प्रागुक्तश्रुतिस्मृ स्पनुसारात् । अत एव ऋषीणां सूत्रकाण्डमन्त्रकृत्त्वमपि प्राचीन कर्मानुगुणं प्रजापतिप्रयुक्तशक्तिविशेषाणां तत्तदधिकारानुगुण मन धीतवेदभागसाक्षात्करणमेव ! तदेवं न वेदकति सर्वदा परतन्त्र पुरुषपरम्पराधीता एव वेदाः । तदेतत्सर्व मभिसन्धाय सूचितम् - " उक्तन्तु शब्दपूर्वस्व " मिति। तुशब्दः पक्षव्यावर्तकः । सर्वेषा मध्येतणां वेदोच्चारणप्रवाहस्य पूर्वपूर्वोच्चारणरूप शब्दपूर्वत्व मुक्तम् ।। भस्मयमाणकर्तृकरवादीनां पदस्य सांकेतिकत्वप्रतिक्षेपनयन दूषणमुक्त प्रायमित्यर्थः । अथवा मरणबाधितस्य कर्तुरनुमानासम्भवा जगत्कार मुपस्थापयन्ती श्रुतिरेव कर्तृसद्भावाप प्रमाणमितिस्यात , ततश्च बेदक। सम्भवं साधयता वेदाख्य शब्दस्य, पूर्ववं-अनादित्व मुक्तस्यादिति स्वय चन विरोधः । यदा याभिः श्रुतिभि चेदानां सकट कन्वं सिसाधयिषसि ।________________
+यत्पुन चंदा एव बेदानां सकर्तृकत्व माहु रित्युक्तम् । तद प्यसत् “ अजाहन्वै पृश्नी स्तपस्यमानान् अक्षा स्वयंभ्वभ्यानर्ष" दिति वेदनित्यत्वश्रुतेः । अत एव “ऋच स्वामानि जज्ञिर" इत्यादिकमपि तत्तद्वेदाभिमानिदेवतोत्पत्तिपरम् तादाविकप्रादुर्भावपरंवा । न खल्वीन्चर स्व शक्तस्यापि क्रमान्तरकल्पने प्रमाण मस्ति ।
+
+प्रत्युत “ यथा पूर्व मकल्पय" दिति न्याय स्सर्वत्र सञ्चारणीयः, प्रागुक्तश्रुतिस्मृ स्पनुसारात् । अत एव ऋषीणां सूत्रकाण्डमन्त्रकृत्त्वमपि प्राचीन कर्मानुगुणं प्रजापतिप्रयुक्तशक्तिविशेषाणां तत्तदधिकारानुगुण मन धीतवेदभागसाक्षात्करणमेव ! तदेवं न वेदकति सर्वदा परतन्त्र पुरुषपरम्पराधीता एव वेदाः । तदेतत्सर्व मभिसन्धाय सूचितम् - " उक्तन्तु शब्दपूर्वस्व " मिति। तुशब्दः पक्षव्यावर्तकः । सर्वेषा मध्येतणां वेदोच्चारणप्रवाहस्य पूर्वपूर्वोच्चारणरूप शब्दपूर्वत्व मुक्तम् ।। भस्मयमाणकर्तृकरवादीनां पदस्य सांकेतिकत्वप्रतिक्षेपनयन दूषणमुक्त प्रायमित्यर्थः । अथवा मरणबाधितस्य कर्तुरनुमानासम्भवा जगत्कार मुपस्थापयन्ती श्रुतिरेव कर्तृसद्भावाप प्रमाणमितिस्यात , ततश्च बेदक। सम्भवं साधयता वेदाख्य शब्दस्य, पूर्ववं-अनादित्व मुक्तस्यादिति स्वय चन विरोधः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-यत्पुन चंदा एव बेदानां सकर्तृकत्व माहु रित्युक्तम् । तद प्यसत् “ अजाहन्वै पृश्नी स्तपस्यमानान् अक्षा स्वयंभ्वभ्यानर्ष" दिति वेदनित्यत्वश्रुतेः । अत एव “ऋच स्वामानि जज्ञिर" इत्यादिकमपि तत्तद्वेदाभिमानिदेवतोत्पत्तिपरम् तादाविकप्रादुर्भावपरंवा । न खल्वीन्चर स्व शक्तस्यापि क्रमान्तरकल्पने प्रमाण मस्ति । प्रत्युत “ यथा पूर्व मकल्पय" दिति न्याय स्सर्वत्र सञ्चारणीयः, प्रागुक्तश्रुतिस्मृ स्पनुसारात् । अत एव ऋषीणां सूत्रकाण्डमन्त्रकृत्त्वमपि प्राचीन कर्मानुगुणं प्रजापतिप्रयुक्तशक्तिविशेषाणां तत्तदधिकारानुगुण मन धीतवेदभागसाक्षात्करणमेव ! तदेवं न वेदकति सर्वदा परतन्त्र पुरुषपरम्पराधीता एव वेदाः । तदेतत्सर्व मभिसन्धाय सूचितम् - " उक्तन्तु शब्दपूर्वस्व " मिति। तुशब्दः पक्षव्यावर्तकः । सर्वेषा मध्येतणां वेदोच्चारणप्रवाहस्य पूर्वपूर्वोच्चारणरूप शब्दपूर्वत्व मुक्तम् ।। भस्मयमाणकर्तृकरवादीनां पदस्य सांकेतिकत्वप्रतिक्षेपनयन दूषणमुक्त प्रायमित्यर्थः । अथवा मरणबाधितस्य कर्तुरनुमानासम्भवा जगत्कार मुपस्थापयन्ती श्रुतिरेव कर्तृसद्भावाप प्रमाणमितिस्यात , ततश्च बेदक। सम्भवं साधयता वेदाख्य शब्दस्य, पूर्ववं-अनादित्व मुक्तस्यादिति स्वय चन विरोधः । यदा याभिः श्रुतिभि चेदानां सकट कन्वं सिसाधयिषसि ।________________
+यत्पुन चंदा एव बेदानां सकर्तृकत्व माहु रित्युक्तम् । तद प्यसत् “ अजाहन्वै पृश्नी स्तपस्यमानान् अक्षा स्वयंभ्वभ्यानर्ष" दिति वेदनित्यत्वश्रुतेः । अत एव “ऋच स्वामानि जज्ञिर" इत्यादिकमपि तत्तद्वेदाभिमानिदेवतोत्पत्तिपरम् तादाविकप्रादुर्भावपरंवा । न खल्वीन्चर स्व शक्तस्यापि क्रमान्तरकल्पने प्रमाण मस्ति ।
+
+प्रत्युत “ यथा पूर्व मकल्पय" दिति न्याय स्सर्वत्र सञ्चारणीयः, प्रागुक्तश्रुतिस्मृ स्पनुसारात् । अत एव ऋषीणां सूत्रकाण्डमन्त्रकृत्त्वमपि प्राचीन कर्मानुगुणं प्रजापतिप्रयुक्तशक्तिविशेषाणां तत्तदधिकारानुगुण मन धीतवेदभागसाक्षात्करणमेव ! तदेवं न वेदकति सर्वदा परतन्त्र पुरुषपरम्पराधीता एव वेदाः । तदेतत्सर्व मभिसन्धाय सूचितम् - " उक्तन्तु शब्दपूर्वस्व " मिति। तुशब्दः पक्षव्यावर्तकः । सर्वेषा मध्येतणां वेदोच्चारणप्रवाहस्य पूर्वपूर्वोच्चारणरूप शब्दपूर्वत्व मुक्तम् ।। भस्मयमाणकर्तृकरवादीनां पदस्य सांकेतिकत्वप्रतिक्षेपनयन दूषणमुक्त प्रायमित्यर्थः । अथवा मरणबाधितस्य कर्तुरनुमानासम्भवा जगत्कार मुपस्थापयन्ती श्रुतिरेव कर्तृसद्भावाप प्रमाणमितिस्यात , ततश्च बेदक। सम्भवं साधयता वेदाख्य शब्दस्य, पूर्ववं-अनादित्व मुक्तस्यादिति स्वय चन विरोधः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदा याभिः श्रुतिभि चेदानां सकट कन्वं सिसाधयिषसि ।________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यदा याभिः श्रुतिभि चेदानां सकट कन्वं सिसाधयिषसि ।________________
 </details>
 
 </details>
@@ -6572,14 +15360,90 @@ The word śruti is established here in the sense "eternal," and all Vedas declar
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-'काठकादिसमाख्या । प्रवचनात् - प्रकृष्टा द्वचनात् , निमित्ता देव । प्रकृष्ट हि वचन मद्यत्व इव कस्यचिदेव भवतीत्यसाधारण्या परेन निर्देशः । नहि योग्यानुपलब्धिनिराकृतसद्भावं कार मन्यथा प्युपपन्ना श्रुत्थाद्यपेक्षया दुर्बलाच समाख्या साधयितु मल मिति भावः । किंच कार्त युगाः पुरुषा शत्यतिशया त्सर्वा वेदानधीतवन्तः, ततः कालक्रमेणापचीयमानशक्ती न्पुरुषा नालोक्य वेदा वैदिकंच धर्म मभिरक्षितुकामेन वैयासिकी व्यक्ति मातिष्ठता भगवता वासुदेवेन व्यस्तशाखा वेदा शिध्यानध्यापिताः । एवं प्रतिद्वापरम् । ततश्व यो वेदांशो येनाधीतोध्यापितश्च स तेन विशिष्य समाख्यायत इति व्यासवृत्तान्तविदा सुगमोय मर्थः । तेनात्र शावरमपि संगतम् । पथाह - स्मयंतेचा भगवान् ] वेशम्पायनः सर्वशाखाध्यायी, कठस्त्विमा मकों [ कठः पुन रिमां केवल ] शाखा मध्यापयांबभूवे ति, [स] बहुशाखाध्यायिनां सन्निधावेकशाखाध्यायी अन्याः [न्यां ] शाखा [म ] अनधीयाना, तस्यांच प्रकृष्टरवा दसाधारण मुपपद्यत विशेषणम् ।" इति । एवंच व्यासादिवत्कठादिप्रवाही प्यनादिरिति -नित्यं तेन तेन ससोशो निर्दिश्यते ।
+'काठकादिसमाख्या ।  
+प्रवचनात् - प्रकृष्टा द्वचनात् , निमित्ता देव ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-'काठकादिसमाख्या । प्रवचनात् - प्रकृष्टा द्वचनात् , निमित्ता देव । प्रकृष्ट हि वचन मद्यत्व इव कस्यचिदेव भवतीत्यसाधारण्या परेन निर्देशः । नहि योग्यानुपलब्धिनिराकृतसद्भावं कार मन्यथा प्युपपन्ना श्रुत्थाद्यपेक्षया दुर्बलाच समाख्या साधयितु मल मिति भावः । किंच कार्त युगाः पुरुषा शत्यतिशया त्सर्वा वेदानधीतवन्तः, ततः कालक्रमेणापचीयमानशक्ती न्पुरुषा नालोक्य वेदा वैदिकंच धर्म मभिरक्षितुकामेन वैयासिकी व्यक्ति मातिष्ठता भगवता वासुदेवेन व्यस्तशाखा वेदा शिध्यानध्यापिताः । एवं प्रतिद्वापरम् । ततश्व यो वेदांशो येनाधीतोध्यापितश्च स तेन विशिष्य समाख्यायत इति व्यासवृत्तान्तविदा सुगमोय मर्थः । तेनात्र शावरमपि संगतम् । पथाह - स्मयंतेचा भगवान् ] वेशम्पायनः सर्वशाखाध्यायी, कठस्त्विमा मकों [ कठः पुन रिमां केवल ] शाखा मध्यापयांबभूवे ति, [स] बहुशाखाध्यायिनां सन्निधावेकशाखाध्यायी अन्याः [न्यां ] शाखा [म ] अनधीयाना, तस्यांच प्रकृष्टरवा दसाधारण मुपपद्यत विशेषणम् ।" इति । एवंच व्यासादिवत्कठादिप्रवाही प्यनादिरिति -नित्यं तेन तेन ससोशो निर्दिश्यते ।
+'काठकादिसमाख्या ।  
+प्रवचनात् - प्रकृष्टा द्वचनात् , निमित्ता देव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रकृष्ट हि वचन मद्यत्व इव कस्यचिदेव भवतीत्यसाधारण्या परेन निर्देशः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+प्रकृष्ट हि वचन मद्यत्व इव कस्यचिदेव भवतीत्यसाधारण्या परेन निर्देशः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नहि योग्यानुपलब्धिनिराकृतसद्भावं कार मन्यथा प्युपपन्ना श्रुत्थाद्यपेक्षया दुर्बलाच समाख्या साधयितु मल मिति भावः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नहि योग्यानुपलब्धिनिराकृतसद्भावं कार मन्यथा प्युपपन्ना श्रुत्थाद्यपेक्षया दुर्बलाच समाख्या साधयितु मल मिति भावः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+किंच कार्त युगाः पुरुषा शत्यतिशया त्सर्वा वेदानधीतवन्तः, ततः कालक्रमेणापचीयमानशक्ती न्पुरुषा नालोक्य वेदा वैदिकंच धर्म मभिरक्षितुकामेन वैयासिकी व्यक्ति मातिष्ठता भगवता वासुदेवेन व्यस्तशाखा वेदा शिध्यानध्यापिताः । एवं प्रतिद्वापरम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+किंच कार्त युगाः पुरुषा शत्यतिशया त्सर्वा वेदानधीतवन्तः, ततः कालक्रमेणापचीयमानशक्ती न्पुरुषा नालोक्य वेदा वैदिकंच धर्म मभिरक्षितुकामेन वैयासिकी व्यक्ति मातिष्ठता भगवता वासुदेवेन व्यस्तशाखा वेदा शिध्यानध्यापिताः । एवं प्रतिद्वापरम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ततश्व यो वेदांशो येनाधीतोध्यापितश्च स तेन विशिष्य समाख्यायत इति व्यासवृत्तान्तविदा सुगमोय मर्थः । तेनात्र शावरमपि संगतम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+ततश्व यो वेदांशो येनाधीतोध्यापितश्च स तेन विशिष्य समाख्यायत इति व्यासवृत्तान्तविदा सुगमोय मर्थः । तेनात्र शावरमपि संगतम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पथाह - स्मयंतेचा भगवान् ] वेशम्पायनः सर्वशाखाध्यायी, कठस्त्विमा मकों [ कठः पुन रिमां केवल ] शाखा मध्यापयांबभूवे ति, [स] बहुशाखाध्यायिनां सन्निधावेकशाखाध्यायी अन्याः [न्यां ] शाखा [म ] अनधीयाना, तस्यांच प्रकृष्टरवा दसाधारण मुपपद्यत विशेषणम् । " इति ।
+
+एवंच व्यासादिवत्कठादिप्रवाही प्यनादिरिति -नित्यं तेन तेन ससोशो निर्दिश्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+पथाह - स्मयंतेचा भगवान् ] वेशम्पायनः सर्वशाखाध्यायी, कठस्त्विमा मकों [ कठः पुन रिमां केवल ] शाखा मध्यापयांबभूवे ति, [स] बहुशाखाध्यायिनां सन्निधावेकशाखाध्यायी अन्याः [न्यां ] शाखा [म ] अनधीयाना, तस्यांच प्रकृष्टरवा दसाधारण मुपपद्यत विशेषणम् । " इति ।
+
+एवंच व्यासादिवत्कठादिप्रवाही प्यनादिरिति -नित्यं तेन तेन ससोशो निर्दिश्यते ।
 </details>
 
 </details>
@@ -6754,14 +15618,100 @@ ROB यत्त कठादिशब्दा श्वरणविशेष�
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-वशंकानिवृत्त्यर्थः । बालोन्मत्तादिकृते चोदनावाक्येसति, अ विनियोगस्यात् । विनियोगोत्राकांक्षा योग्यतासन्निधिभिः परस्परेण सम्बन्धः । एव मिवाह चोदनावाक्य मुपलभामहे - इदं कलय, एभिः करणैः, एतदर्थ, इति । नानामिनासिचे दित्यादिवलोकतो विरोधं पश्यामः । नचा लौकिके कालान्तरभावि फलसाधनत्वे बाध सम्भावनापि । तदेवं परस्परसमन्वितायें पदसमुदाय यद्यमत्तादि कृतत्वशंका, अय मबाधितो विनियोगानस्यात् । तदेव मान्यतार्थ चोदनावर्ग सन्निधियोगे रुमाप्रक्षिप्त काष्ठ लवणभावन्यायन " वनस्पतय स्सत्रमासते " स्यादीन्यपि प्रमाणीकृत्याग्निष्टामादिना सनकर्मणस्सम स्वात, तस्तुत्यर्थ, वनस्पतयोपि नामा चेतनास्सत्र मासत किं पु नरितरे विद्धांसोब्राह्मणा' इत्युच्यत इति शायरस्सामाधिः।
+वशंकानिवृत्त्यर्थः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-वशंकानिवृत्त्यर्थः । बालोन्मत्तादिकृते चोदनावाक्येसति, अ विनियोगस्यात् । विनियोगोत्राकांक्षा योग्यतासन्निधिभिः परस्परेण सम्बन्धः । एव मिवाह चोदनावाक्य मुपलभामहे - इदं कलय, एभिः करणैः, एतदर्थ, इति । नानामिनासिचे दित्यादिवलोकतो विरोधं पश्यामः । नचा लौकिके कालान्तरभावि फलसाधनत्वे बाध सम्भावनापि । तदेवं परस्परसमन्वितायें पदसमुदाय यद्यमत्तादि कृतत्वशंका, अय मबाधितो विनियोगानस्यात् । तदेव मान्यतार्थ चोदनावर्ग सन्निधियोगे रुमाप्रक्षिप्त काष्ठ लवणभावन्यायन " वनस्पतय स्सत्रमासते " स्यादीन्यपि प्रमाणीकृत्याग्निष्टामादिना सनकर्मणस्सम स्वात, तस्तुत्यर्थ, वनस्पतयोपि नामा चेतनास्सत्र मासत किं पु नरितरे विद्धांसोब्राह्मणा' इत्युच्यत इति शायरस्सामाधिः।
+वशंकानिवृत्त्यर्थः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+बालोन्मत्तादिकृते चोदनावाक्येसति, अ विनियोगस्यात् ।  
+विनियोगोत्राकांक्षा योग्यतासन्निधिभिः परस्परेण सम्बन्धः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+बालोन्मत्तादिकृते चोदनावाक्येसति, अ विनियोगस्यात् ।  
+विनियोगोत्राकांक्षा योग्यतासन्निधिभिः परस्परेण सम्बन्धः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एव मिवाह चोदनावाक्य मुपलभामहे - इदं कलय, एभिः करणैः, एतदर्थ, इति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एव मिवाह चोदनावाक्य मुपलभामहे - इदं कलय, एभिः करणैः, एतदर्थ, इति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नानामिनासिचे दित्यादिवलोकतो विरोधं पश्यामः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नानामिनासिचे दित्यादिवलोकतो विरोधं पश्यामः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचा लौकिके कालान्तरभावि फलसाधनत्वे बाध सम्भावनापि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नचा लौकिके कालान्तरभावि फलसाधनत्वे बाध सम्भावनापि ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदेवं परस्परसमन्वितायें पदसमुदाय यद्यमत्तादि कृतत्वशंका, अय मबाधितो विनियोगानस्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तदेवं परस्परसमन्वितायें पदसमुदाय यद्यमत्तादि कृतत्वशंका, अय मबाधितो विनियोगानस्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदेव मान्यतार्थ चोदनावर्ग सन्निधियोगे रुमाप्रक्षिप्त काष्ठ लवणभावन्यायन " वनस्पतय स्सत्रमासते " स्यादीन्यपि प्रमाणीकृत्याग्निष्टामादिना सनकर्मणस्सम स्वात, तस्तुत्यर्थ, वनस्पतयोपि नामा चेतनास्सत्र मासत किं पु नरितरे विद्धांसोब्राह्मणा' इत्युच्यत इति शायरस्सामाधिः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तदेव मान्यतार्थ चोदनावर्ग सन्निधियोगे रुमाप्रक्षिप्त काष्ठ लवणभावन्यायन " वनस्पतय स्सत्रमासते " स्यादीन्यपि प्रमाणीकृत्याग्निष्टामादिना सनकर्मणस्सम स्वात, तस्तुत्यर्थ, वनस्पतयोपि नामा चेतनास्सत्र मासत किं पु नरितरे विद्धांसोब्राह्मणा' इत्युच्यत इति शायरस्सामाधिः।
 </details>
 
 </details>
@@ -7062,14 +16012,130 @@ BY
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सशिरस्क वेदप्रतिपाद्यकर्मोपासनात्मक धर्मसमुदाये चोदनानां प्रामाण्य मुपपादितम् । तदर्थोपक्षिप्तकारणदोषाद्यभावाविशेषणा र्थवादानामपि प्रामाण्य मुपन्यस्तम् । तदिदानी मुखान्तरेणा क्षिप्य समाधीयते । यद्धा वेदाना मप्रामाण्यं बाह्यहेतुमूलकं निरस्यते । प्रागुक्तास्तु नगमिक्यः पूर्वपक्षयुक्तयो बाह्यहेत्वनुग्राहकत्वेन प्रदर्शि ता इति मन्तव्यम् । किंच - उद्भटापराधोपेक्षायोगात् पौरुषेयत्वा दय स्पष्टतरा दोषाः पूर्व परिहताः, अथ तथैव स्पष्टास्पष्टतरशंकाः परिहियन्त इति क्रमः । तत्रास्मि पादे विध्युद्देशव्यतिरिक्तस्य। कृत्स्नस्य वेदभागस्य सनयोजनार्थबोधनेन प्रामाण्य मुपपद्यते । नामधेयानान्तु विध्युद्देशान्तर्गततया पादास्तरीयता । तत एवानित्य दर्शनादिभिः प्रस्तुतत्वा दर्थवादानाम् । विधिविश्रमेण विधिपरतयाच प्रकृतमनुबदन्त्यर्थवादाः, ता नधिकृत्य विचार्यते । किं ते प्रमाणं नवेति ।
+सशिरस्क वेदप्रतिपाद्यकर्मोपासनात्मक धर्मसमुदाये चोदनानां प्रामाण्य मुपपादितम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-सशिरस्क वेदप्रतिपाद्यकर्मोपासनात्मक धर्मसमुदाये चोदनानां प्रामाण्य मुपपादितम् । तदर्थोपक्षिप्तकारणदोषाद्यभावाविशेषणा र्थवादानामपि प्रामाण्य मुपन्यस्तम् । तदिदानी मुखान्तरेणा क्षिप्य समाधीयते । यद्धा वेदाना मप्रामाण्यं बाह्यहेतुमूलकं निरस्यते । प्रागुक्तास्तु नगमिक्यः पूर्वपक्षयुक्तयो बाह्यहेत्वनुग्राहकत्वेन प्रदर्शि ता इति मन्तव्यम् । किंच - उद्भटापराधोपेक्षायोगात् पौरुषेयत्वा दय स्पष्टतरा दोषाः पूर्व परिहताः, अथ तथैव स्पष्टास्पष्टतरशंकाः परिहियन्त इति क्रमः । तत्रास्मि पादे विध्युद्देशव्यतिरिक्तस्य। कृत्स्नस्य वेदभागस्य सनयोजनार्थबोधनेन प्रामाण्य मुपपद्यते । नामधेयानान्तु विध्युद्देशान्तर्गततया पादास्तरीयता । तत एवानित्य दर्शनादिभिः प्रस्तुतत्वा दर्थवादानाम् । विधिविश्रमेण विधिपरतयाच प्रकृतमनुबदन्त्यर्थवादाः, ता नधिकृत्य विचार्यते । किं ते प्रमाणं नवेति ।
+सशिरस्क वेदप्रतिपाद्यकर्मोपासनात्मक धर्मसमुदाये चोदनानां प्रामाण्य मुपपादितम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदर्थोपक्षिप्तकारणदोषाद्यभावाविशेषणा र्थवादानामपि प्रामाण्य मुपन्यस्तम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तदर्थोपक्षिप्तकारणदोषाद्यभावाविशेषणा र्थवादानामपि प्रामाण्य मुपन्यस्तम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदिदानी मुखान्तरेणा क्षिप्य समाधीयते ।  
+यद्धा वेदाना मप्रामाण्यं बाह्यहेतुमूलकं निरस्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तदिदानी मुखान्तरेणा क्षिप्य समाधीयते ।  
+यद्धा वेदाना मप्रामाण्यं बाह्यहेतुमूलकं निरस्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रागुक्तास्तु नगमिक्यः पूर्वपक्षयुक्तयो बाह्यहेत्वनुग्राहकत्वेन प्रदर्शि ता इति मन्तव्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+प्रागुक्तास्तु नगमिक्यः पूर्वपक्षयुक्तयो बाह्यहेत्वनुग्राहकत्वेन प्रदर्शि ता इति मन्तव्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+किंच - उद्भटापराधोपेक्षायोगात् पौरुषेयत्वा दय स्पष्टतरा दोषाः पूर्व परिहताः, अथ तथैव स्पष्टास्पष्टतरशंकाः परिहियन्त इति क्रमः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+किंच - उद्भटापराधोपेक्षायोगात् पौरुषेयत्वा दय स्पष्टतरा दोषाः पूर्व परिहताः, अथ तथैव स्पष्टास्पष्टतरशंकाः परिहियन्त इति क्रमः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्रास्मि पादे विध्युद्देशव्यतिरिक्तस्य।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तत्रास्मि पादे विध्युद्देशव्यतिरिक्तस्य।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कृत्स्नस्य वेदभागस्य सनयोजनार्थबोधनेन प्रामाण्य मुपपद्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+कृत्स्नस्य वेदभागस्य सनयोजनार्थबोधनेन प्रामाण्य मुपपद्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नामधेयानान्तु विध्युद्देशान्तर्गततया पादास्तरीयता ।  
+तत एवानित्य दर्शनादिभिः प्रस्तुतत्वा दर्थवादानाम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नामधेयानान्तु विध्युद्देशान्तर्गततया पादास्तरीयता ।  
+तत एवानित्य दर्शनादिभिः प्रस्तुतत्वा दर्थवादानाम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विधिविश्रमेण विधिपरतयाच प्रकृतमनुबदन्त्यर्थवादाः, ता नधिकृत्य विचार्यते । किं ते प्रमाणं नवेति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+विधिविश्रमेण विधिपरतयाच प्रकृतमनुबदन्त्यर्थवादाः, ता नधिकृत्य विचार्यते । किं ते प्रमाणं नवेति ।
 </details>
 
 </details>
@@ -7160,14 +16226,140 @@ Co
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शास्त्र मुक्तावली । मन्देवमपि विध्येक वाक्यतया बार्थवादानां प्रामाण्यमुपपाद्यते "विधिनात्येक वाक्याया" दित्यादिना, " तत्तसमन्वया" दिति प्रवृत्ति निवृत्ति परत्व मन्तरेण स्यरूपे विश्रमसाधयिष्यते, अतः पूर्वापर विरोधोवा सेवामिहा निकपणंदा प्राप्तमिति । मैवं, इहहिनिष्प्रयोजन मृपावाद रूपतया थंवादागा मप्रामाण्ये प्रवक्ते समयोजन सत्यार्थ विषयतया प्रामाण्यं वक्तव्यं । तबकेषां चिद्विध्यक व.क्यतया स्तु त्याद्यत्वेन केषांचि स्वतः प्रयोजनभूत ब्रह्मप्रतिपादनेनेव सार्थकत्व मिति विभज्योत्तरे वक्तव्ये गढ़ाभिप्राय स्सूत्रकारी प्रामाण्यं यावता सर्वत्र कायतुं शक्यं तदिहासूत्रयत् । विध्येक वाक्यतया तावत्केषां चित्मामाय बक्तव्यं, इतरेषांतूपासन विध्येकवाक्यतया भिन्न वाक्य तया प्रामाण्यानुवचनं, तत्रयोकहेलया वेदाप्रामाण्यवादी निराकर्नु शक्यः, किमस्य सहसा ब्रह्मणोप दिष्टेनेति मन्यानो विध्येक वाक्यत्वमुखेन सार्थकतां समर्थितवान् । अतो न विरोध इति । म तदिहवं पूर्वपक्षः- यद्यपि प्रमाणानां स्वतः प्राप्तं प्रामाण्यं, शब्दार्थ सम्बन्धश्च स्वाभाविका, पदानिच लोकोत्तरमर्थ प्रतिपादयितुं शक वन्ति, वक्तृदोषोपि चंदेदुर्लभः । तथापि तदेकदेशभूते वर्थवादेषु प्रामाण्यं दुरुपपाद, निष्प्रयोजन मृपावादप्रायवाद । तथाहि - " सो रोदीद्यदरोदीत्तद्रुद्रस्य रुद्रत्वं " " सआत्मनोवपा मुदखिदत् " "देवावे देवयजनमध्यवसाय दिशो न प्राजानन् " "वायुर्वेक्षेपिष्ठां देवता" इत्येवमादीन्यर्थवाद वाक्यानि कि विध्युद्देशेनैकीभवन्ति प्र माणं, उतपृथग्भवन्ति । नाद्यः, अनुपयोगात् । यदिहि विध्युद्देश एव स्वार्थ विदधीत पुरुषोपि ततएव प्रवत्स्यति, कृतमर्थवादैः । नामी करणेति कर्तव्यतादि विधेयकोटि घटितं कं चिदर्थमुपस्थापयति । न द्वितीयः, " आम्रायस्य क्रियार्थत्वात् "। यद्यपि प्रमाणान्तराणि स्वविषयावबोधपर्यवसितानि प्रवृत्तिनिवृत्त्यनुपयुक्तमपि शिलाशकलादिकं चौधयन्ति, तथाप्यागमाख्येन प्रमाणेन प्रवृत्तिनिवृत्तिपर्य________________
+शास्त्र मुक्तावली ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-शास्त्र मुक्तावली । मन्देवमपि विध्येक वाक्यतया बार्थवादानां प्रामाण्यमुपपाद्यते "विधिनात्येक वाक्याया" दित्यादिना, " तत्तसमन्वया" दिति प्रवृत्ति निवृत्ति परत्व मन्तरेण स्यरूपे विश्रमसाधयिष्यते, अतः पूर्वापर विरोधोवा सेवामिहा निकपणंदा प्राप्तमिति । मैवं, इहहिनिष्प्रयोजन मृपावाद रूपतया थंवादागा मप्रामाण्ये प्रवक्ते समयोजन सत्यार्थ विषयतया प्रामाण्यं वक्तव्यं । तबकेषां चिद्विध्यक व.क्यतया स्तु त्याद्यत्वेन केषांचि स्वतः प्रयोजनभूत ब्रह्मप्रतिपादनेनेव सार्थकत्व मिति विभज्योत्तरे वक्तव्ये गढ़ाभिप्राय स्सूत्रकारी प्रामाण्यं यावता सर्वत्र कायतुं शक्यं तदिहासूत्रयत् । विध्येक वाक्यतया तावत्केषां चित्मामाय बक्तव्यं, इतरेषांतूपासन विध्येकवाक्यतया भिन्न वाक्य तया प्रामाण्यानुवचनं, तत्रयोकहेलया वेदाप्रामाण्यवादी निराकर्नु शक्यः, किमस्य सहसा ब्रह्मणोप दिष्टेनेति मन्यानो विध्येक वाक्यत्वमुखेन सार्थकतां समर्थितवान् । अतो न विरोध इति । म तदिहवं पूर्वपक्षः- यद्यपि प्रमाणानां स्वतः प्राप्तं प्रामाण्यं, शब्दार्थ सम्बन्धश्च स्वाभाविका, पदानिच लोकोत्तरमर्थ प्रतिपादयितुं शक वन्ति, वक्तृदोषोपि चंदेदुर्लभः । तथापि तदेकदेशभूते वर्थवादेषु प्रामाण्यं दुरुपपाद, निष्प्रयोजन मृपावादप्रायवाद । तथाहि - " सो रोदीद्यदरोदीत्तद्रुद्रस्य रुद्रत्वं " " सआत्मनोवपा मुदखिदत् " "देवावे देवयजनमध्यवसाय दिशो न प्राजानन् " "वायुर्वेक्षेपिष्ठां देवता" इत्येवमादीन्यर्थवाद वाक्यानि कि विध्युद्देशेनैकीभवन्ति प्र माणं, उतपृथग्भवन्ति । नाद्यः, अनुपयोगात् । यदिहि विध्युद्देश एव स्वार्थ विदधीत पुरुषोपि ततएव प्रवत्स्यति, कृतमर्थवादैः । नामी करणेति कर्तव्यतादि विधेयकोटि घटितं कं चिदर्थमुपस्थापयति । न द्वितीयः, " आम्रायस्य क्रियार्थत्वात् "। यद्यपि प्रमाणान्तराणि स्वविषयावबोधपर्यवसितानि प्रवृत्तिनिवृत्त्यनुपयुक्तमपि शिलाशकलादिकं चौधयन्ति, तथाप्यागमाख्येन प्रमाणेन प्रवृत्तिनिवृत्तिपर्य________________
+शास्त्र मुक्तावली ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मन्देवमपि विध्येक वाक्यतया बार्थवादानां प्रामाण्यमुपपाद्यते "विधिनात्येक वाक्याया" दित्यादिना, " तत्तसमन्वया" दिति प्रवृत्ति निवृत्ति परत्व मन्तरेण स्यरूपे विश्रमसाधयिष्यते, अतः पूर्वापर विरोधोवा सेवामिहा निकपणंदा प्राप्तमिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+मन्देवमपि विध्येक वाक्यतया बार्थवादानां प्रामाण्यमुपपाद्यते "विधिनात्येक वाक्याया" दित्यादिना, " तत्तसमन्वया" दिति प्रवृत्ति निवृत्ति परत्व मन्तरेण स्यरूपे विश्रमसाधयिष्यते, अतः पूर्वापर विरोधोवा सेवामिहा निकपणंदा प्राप्तमिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मैवं, इहहिनिष्प्रयोजन मृपावाद रूपतया थंवादागा मप्रामाण्ये प्रवक्ते समयोजन सत्यार्थ विषयतया प्रामाण्यं वक्तव्यं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+मैवं, इहहिनिष्प्रयोजन मृपावाद रूपतया थंवादागा मप्रामाण्ये प्रवक्ते समयोजन सत्यार्थ विषयतया प्रामाण्यं वक्तव्यं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तबकेषां चिद्विध्यक व.क्यतया स्तु त्याद्यत्वेन केषांचि स्वतः प्रयोजनभूत ब्रह्मप्रतिपादनेनेव सार्थकत्व मिति विभज्योत्तरे वक्तव्ये गढ़ाभिप्राय स्सूत्रकारी प्रामाण्यं यावता सर्वत्र कायतुं शक्यं तदिहासूत्रयत् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तबकेषां चिद्विध्यक व.क्यतया स्तु त्याद्यत्वेन केषांचि स्वतः प्रयोजनभूत ब्रह्मप्रतिपादनेनेव सार्थकत्व मिति विभज्योत्तरे वक्तव्ये गढ़ाभिप्राय स्सूत्रकारी प्रामाण्यं यावता सर्वत्र कायतुं शक्यं तदिहासूत्रयत् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विध्येक वाक्यतया तावत्केषां चित्मामाय बक्तव्यं, इतरेषांतूपासन विध्येकवाक्यतया भिन्न वाक्य तया प्रामाण्यानुवचनं, तत्रयोकहेलया वेदाप्रामाण्यवादी निराकर्नु शक्यः, किमस्य सहसा ब्रह्मणोप दिष्टेनेति मन्यानो विध्येक वाक्यत्वमुखेन सार्थकतां समर्थितवान् । अतो न विरोध इति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+विध्येक वाक्यतया तावत्केषां चित्मामाय बक्तव्यं, इतरेषांतूपासन विध्येकवाक्यतया भिन्न वाक्य तया प्रामाण्यानुवचनं, तत्रयोकहेलया वेदाप्रामाण्यवादी निराकर्नु शक्यः, किमस्य सहसा ब्रह्मणोप दिष्टेनेति मन्यानो विध्येक वाक्यत्वमुखेन सार्थकतां समर्थितवान् । अतो न विरोध इति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+म तदिहवं पूर्वपक्षः- यद्यपि प्रमाणानां स्वतः प्राप्तं प्रामाण्यं, शब्दार्थ सम्बन्धश्च स्वाभाविका, पदानिच लोकोत्तरमर्थ प्रतिपादयितुं शक वन्ति, वक्तृदोषोपि चंदेदुर्लभः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+म तदिहवं पूर्वपक्षः- यद्यपि प्रमाणानां स्वतः प्राप्तं प्रामाण्यं, शब्दार्थ सम्बन्धश्च स्वाभाविका, पदानिच लोकोत्तरमर्थ प्रतिपादयितुं शक वन्ति, वक्तृदोषोपि चंदेदुर्लभः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथापि तदेकदेशभूते वर्थवादेषु प्रामाण्यं दुरुपपाद, निष्प्रयोजन मृपावादप्रायवाद ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तथापि तदेकदेशभूते वर्थवादेषु प्रामाण्यं दुरुपपाद, निष्प्रयोजन मृपावादप्रायवाद ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाहि - " सो रोदीद्यदरोदीत्तद्रुद्रस्य रुद्रत्वं " " सआत्मनोवपा मुदखिदत् " "देवावे देवयजनमध्यवसाय दिशो न प्राजानन् " "वायुर्वेक्षेपिष्ठां देवता" इत्येवमादीन्यर्थवाद वाक्यानि कि विध्युद्देशेनैकीभवन्ति प्र माणं, उतपृथग्भवन्ति । नाद्यः, अनुपयोगात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तथाहि - " सो रोदीद्यदरोदीत्तद्रुद्रस्य रुद्रत्वं " " सआत्मनोवपा मुदखिदत् " "देवावे देवयजनमध्यवसाय दिशो न प्राजानन् " "वायुर्वेक्षेपिष्ठां देवता" इत्येवमादीन्यर्थवाद वाक्यानि कि विध्युद्देशेनैकीभवन्ति प्र माणं, उतपृथग्भवन्ति । नाद्यः, अनुपयोगात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदिहि विध्युद्देश एव स्वार्थ विदधीत पुरुषोपि ततएव प्रवत्स्यति, कृतमर्थवादैः । नामी करणेति कर्तव्यतादि विधेयकोटि घटितं कं चिदर्थमुपस्थापयति । न द्वितीयः, " आम्रायस्य क्रियार्थत्वात् "।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यदिहि विध्युद्देश एव स्वार्थ विदधीत पुरुषोपि ततएव प्रवत्स्यति, कृतमर्थवादैः । नामी करणेति कर्तव्यतादि विधेयकोटि घटितं कं चिदर्थमुपस्थापयति । न द्वितीयः, " आम्रायस्य क्रियार्थत्वात् "।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यद्यपि प्रमाणान्तराणि स्वविषयावबोधपर्यवसितानि प्रवृत्तिनिवृत्त्यनुपयुक्तमपि शिलाशकलादिकं चौधयन्ति, तथाप्यागमाख्येन प्रमाणेन प्रवृत्तिनिवृत्तिपर्य________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यद्यपि प्रमाणान्तराणि स्वविषयावबोधपर्यवसितानि प्रवृत्तिनिवृत्त्यनुपयुक्तमपि शिलाशकलादिकं चौधयन्ति, तथाप्यागमाख्येन प्रमाणेन प्रवृत्तिनिवृत्तिपर्य________________
 </details>
 
 </details>
@@ -7188,14 +16380,162 @@ Co
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-न्ताभिधायिना भावितव्यम् । अन्यथा वक्तृश्रोत्रो बचन श्रवणादि प्रवृत्तिवेयर्थप्रसंगात् । नाच गीतवच्छन्द एव स्वदत इति शृणोति । नच नाट्यच इसात्मततया बदधत्ते । अतः प्रमाणेन सता भागमेन श्रोतृप्रवृत्तिनिवृत्युपयोग्यर्थाभिधापिना भवितव्यम् । ततश्च भूतान्याख्यानमाचे वर्थवादवाक्येषु वायसरदनवाक्ये विव कवा प्रवतेत, कुतोवानिवर्तेत । अतः, “ मतदानां " - प्रवृत्तिनिवृत्त्यन्वयविरहिणां अर्थवादवाक्यानां । " आनर्थक्यं " - निष्ण योजनत्वं । तस्मा दर्थवादवाक्यं, “ अनित्य मुच्यते "। नपुंसकतया सामान्यवचनं सर्वार्थवादसंग्रहसूचनार्थम् । तन्मुखेन कृत्ववेदाक्षेप सूचनार्थं वा । एकदेशमुखेन कृनाक्षेप शारीरकत्रिपाद्यामिया बापि नानुपपन्नः । तब चोक्तं दीपे -“ द्वितीयतृतीयचतुर्थपादेषु कानिचि द्वेदान्तवाक्यानि प्रधानादिप्रतिपादनपराणीतिवन्मुखेन सर्वाक्षेप माशंक्य तान्यपि ब्रह्मपराणीत्युक्तं ” इति । नित्यत्वे वेदस्य प्रामाण्यं समस्ति, अनित्यत्वेवा पुम्प्रत्ययाभावादप्रामाण्यमिति कार्योद्दे शेन कारण मुक्तम् । इह चौपचारिकमेवानित्यत्वं परै रभ्युपगतम् । यथा भाषितं - " यद्यपि नित्यानि, तथाप्यनित्यकार्यमपि कुर्वन्ती" ति । आहच भवनाथः - "नित्यहि हेत्वनपेक्षं स्वरूपे अन्यदपि हेत्व नपेक्ष मर्थे गौणं नित्यं, तन्नेत्यनित्य " मिति । अध्याहारविपरिणामगुणकल्पनादिभि विधिपरत्व माश्रीयेत? अव्यवस्थिति स्यात् । रुद्ररोदनवाक्येहि शिष्टाचारोपन्यासा द्रवद्रोदितव्य मिति कवयेम । पदा- महतामपि तथाविधं प्रमादं प्रकाश्य प्रयत्नेन वर्जनीय मिति । भतो यथारुचि कल्पना दव्यवस्था । अशक्यविधानताच । नहीष्ट विनियोगादिक मन्तरेण विधिमावप्रेरितेन रोदितुं शक्यम् । नय प्रजापविवदात्मनो वपोखेदनं, तस्याश्च स्वय मग्नौ प्रेरणं, ततस्तूवर पशूत्थापनं, तेनच स्वयं यजन मित्यादीनीदानींतनेषु घटते; नच देव पजनाध्यवसानसमनन्तरं स्वेच्छया दिमोह स्साधयितुं शक्यः ।________________
+न्ताभिधायिना भावितव्यम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-न्ताभिधायिना भावितव्यम् । अन्यथा वक्तृश्रोत्रो बचन श्रवणादि प्रवृत्तिवेयर्थप्रसंगात् । नाच गीतवच्छन्द एव स्वदत इति शृणोति । नच नाट्यच इसात्मततया बदधत्ते । अतः प्रमाणेन सता भागमेन श्रोतृप्रवृत्तिनिवृत्युपयोग्यर्थाभिधापिना भवितव्यम् । ततश्च भूतान्याख्यानमाचे वर्थवादवाक्येषु वायसरदनवाक्ये विव कवा प्रवतेत, कुतोवानिवर्तेत । अतः, “ मतदानां " - प्रवृत्तिनिवृत्त्यन्वयविरहिणां अर्थवादवाक्यानां । " आनर्थक्यं " - निष्ण योजनत्वं । तस्मा दर्थवादवाक्यं, “ अनित्य मुच्यते "। नपुंसकतया सामान्यवचनं सर्वार्थवादसंग्रहसूचनार्थम् । तन्मुखेन कृत्ववेदाक्षेप सूचनार्थं वा । एकदेशमुखेन कृनाक्षेप शारीरकत्रिपाद्यामिया बापि नानुपपन्नः । तब चोक्तं दीपे -“ द्वितीयतृतीयचतुर्थपादेषु कानिचि द्वेदान्तवाक्यानि प्रधानादिप्रतिपादनपराणीतिवन्मुखेन सर्वाक्षेप माशंक्य तान्यपि ब्रह्मपराणीत्युक्तं ” इति । नित्यत्वे वेदस्य प्रामाण्यं समस्ति, अनित्यत्वेवा पुम्प्रत्ययाभावादप्रामाण्यमिति कार्योद्दे शेन कारण मुक्तम् । इह चौपचारिकमेवानित्यत्वं परै रभ्युपगतम् । यथा भाषितं - " यद्यपि नित्यानि, तथाप्यनित्यकार्यमपि कुर्वन्ती" ति । आहच भवनाथः - "नित्यहि हेत्वनपेक्षं स्वरूपे अन्यदपि हेत्व नपेक्ष मर्थे गौणं नित्यं, तन्नेत्यनित्य " मिति । अध्याहारविपरिणामगुणकल्पनादिभि विधिपरत्व माश्रीयेत? अव्यवस्थिति स्यात् । रुद्ररोदनवाक्येहि शिष्टाचारोपन्यासा द्रवद्रोदितव्य मिति कवयेम । पदा- महतामपि तथाविधं प्रमादं प्रकाश्य प्रयत्नेन वर्जनीय मिति । भतो यथारुचि कल्पना दव्यवस्था । अशक्यविधानताच । नहीष्ट विनियोगादिक मन्तरेण विधिमावप्रेरितेन रोदितुं शक्यम् । नय प्रजापविवदात्मनो वपोखेदनं, तस्याश्च स्वय मग्नौ प्रेरणं, ततस्तूवर पशूत्थापनं, तेनच स्वयं यजन मित्यादीनीदानींतनेषु घटते; नच देव पजनाध्यवसानसमनन्तरं स्वेच्छया दिमोह स्साधयितुं शक्यः ।________________
+न्ताभिधायिना भावितव्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यथा वक्तृश्रोत्रो बचन श्रवणादि प्रवृत्तिवेयर्थप्रसंगात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा वक्तृश्रोत्रो बचन श्रवणादि प्रवृत्तिवेयर्थप्रसंगात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नाच गीतवच्छन्द एव स्वदत इति शृणोति ।  
+नच नाट्यच इसात्मततया बदधत्ते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नाच गीतवच्छन्द एव स्वदत इति शृणोति ।  
+नच नाट्यच इसात्मततया बदधत्ते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतः प्रमाणेन सता भागमेन श्रोतृप्रवृत्तिनिवृत्युपयोग्यर्थाभिधापिना भवितव्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतः प्रमाणेन सता भागमेन श्रोतृप्रवृत्तिनिवृत्युपयोग्यर्थाभिधापिना भवितव्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ततश्च भूतान्याख्यानमाचे वर्थवादवाक्येषु वायसरदनवाक्ये विव कवा प्रवतेत, कुतोवानिवर्तेत ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+ततश्च भूतान्याख्यानमाचे वर्थवादवाक्येषु वायसरदनवाक्ये विव कवा प्रवतेत, कुतोवानिवर्तेत ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतः, “ मतदानां " - प्रवृत्तिनिवृत्त्यन्वयविरहिणां अर्थवादवाक्यानां । " आनर्थक्यं " - निष्ण योजनत्वं । तस्मा दर्थवादवाक्यं, “ अनित्य मुच्यते "। नपुंसकतया सामान्यवचनं सर्वार्थवादसंग्रहसूचनार्थम् । तन्मुखेन कृत्ववेदाक्षेप सूचनार्थं वा । एकदेशमुखेन कृनाक्षेप शारीरकत्रिपाद्यामिया बापि नानुपपन्नः । तब चोक्तं दीपे -“ द्वितीयतृतीयचतुर्थपादेषु कानिचि द्वेदान्तवाक्यानि प्रधानादिप्रतिपादनपराणीतिवन्मुखेन सर्वाक्षेप माशंक्य तान्यपि ब्रह्मपराणीत्युक्तं ” इति ।
+
+नित्यत्वे वेदस्य प्रामाण्यं समस्ति, अनित्यत्वेवा पुम्प्रत्ययाभावादप्रामाण्यमिति कार्योद्दे शेन कारण मुक्तम् ।
+
+इह चौपचारिकमेवानित्यत्वं परै रभ्युपगतम् ।  
+यथा भाषितं - " यद्यपि नित्यानि, तथाप्यनित्यकार्यमपि कुर्वन्ती" ति ।  
+आहच भवनाथः - "नित्यहि हेत्वनपेक्षं स्वरूपे अन्यदपि हेत्व नपेक्ष मर्थे गौणं नित्यं, तन्नेत्यनित्य " मिति ।  
+अध्याहारविपरिणामगुणकल्पनादिभि विधिपरत्व माश्रीयेत?  
+अव्यवस्थिति स्यात् ।  
+रुद्ररोदनवाक्येहि शिष्टाचारोपन्यासा द्रवद्रोदितव्य मिति कवयेम ।  
+पदा- महतामपि तथाविधं प्रमादं प्रकाश्य प्रयत्नेन वर्जनीय मिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतः, “ मतदानां " - प्रवृत्तिनिवृत्त्यन्वयविरहिणां अर्थवादवाक्यानां । " आनर्थक्यं " - निष्ण योजनत्वं । तस्मा दर्थवादवाक्यं, “ अनित्य मुच्यते "। नपुंसकतया सामान्यवचनं सर्वार्थवादसंग्रहसूचनार्थम् । तन्मुखेन कृत्ववेदाक्षेप सूचनार्थं वा । एकदेशमुखेन कृनाक्षेप शारीरकत्रिपाद्यामिया बापि नानुपपन्नः । तब चोक्तं दीपे -“ द्वितीयतृतीयचतुर्थपादेषु कानिचि द्वेदान्तवाक्यानि प्रधानादिप्रतिपादनपराणीतिवन्मुखेन सर्वाक्षेप माशंक्य तान्यपि ब्रह्मपराणीत्युक्तं ” इति ।
+
+नित्यत्वे वेदस्य प्रामाण्यं समस्ति, अनित्यत्वेवा पुम्प्रत्ययाभावादप्रामाण्यमिति कार्योद्दे शेन कारण मुक्तम् ।
+
+इह चौपचारिकमेवानित्यत्वं परै रभ्युपगतम् ।  
+यथा भाषितं - " यद्यपि नित्यानि, तथाप्यनित्यकार्यमपि कुर्वन्ती" ति ।  
+आहच भवनाथः - "नित्यहि हेत्वनपेक्षं स्वरूपे अन्यदपि हेत्व नपेक्ष मर्थे गौणं नित्यं, तन्नेत्यनित्य " मिति ।  
+अध्याहारविपरिणामगुणकल्पनादिभि विधिपरत्व माश्रीयेत?  
+अव्यवस्थिति स्यात् ।  
+रुद्ररोदनवाक्येहि शिष्टाचारोपन्यासा द्रवद्रोदितव्य मिति कवयेम ।  
+पदा- महतामपि तथाविधं प्रमादं प्रकाश्य प्रयत्नेन वर्जनीय मिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भतो यथारुचि कल्पना दव्यवस्था । अशक्यविधानताच ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+भतो यथारुचि कल्पना दव्यवस्था । अशक्यविधानताच ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नहीष्ट विनियोगादिक मन्तरेण विधिमावप्रेरितेन रोदितुं शक्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नहीष्ट विनियोगादिक मन्तरेण विधिमावप्रेरितेन रोदितुं शक्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नय प्रजापविवदात्मनो वपोखेदनं, तस्याश्च स्वय मग्नौ प्रेरणं, ततस्तूवर पशूत्थापनं, तेनच स्वयं यजन मित्यादीनीदानींतनेषु घटते;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नय प्रजापविवदात्मनो वपोखेदनं, तस्याश्च स्वय मग्नौ प्रेरणं, ततस्तूवर पशूत्थापनं, तेनच स्वयं यजन मित्यादीनीदानींतनेषु घटते;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच देव पजनाध्यवसानसमनन्तरं स्वेच्छया दिमोह स्साधयितुं शक्यः ।________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नच देव पजनाध्यवसानसमनन्तरं स्वेच्छया दिमोह स्साधयितुं शक्यः ।________________
 </details>
 
 </details>
@@ -7216,14 +16556,198 @@ Co
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शास्त्रमुक्तावली । भत एव आतीयकानि दूरं गत्वापि नैरर्थक्या सिद्धमापर्यवसिता न्येव । तत्र यदि सिद्ध मर्थ प्रमिमीमहि ततः किम् । यदि च ज, ततोपि वा किम् । किश्च - प्रामाण्ये निश्चिते प्रयोजनवदर्थपर्यवसान कल्पनं, तत्कल्पनेन तनिश्चय इत्यन्योन्याश्रयणम् । नच सिद्धप्रति पादने निष्प्रयोजने सति अतहानेना अयमाणप्रयोजनव दर्थान्तरपरता बल्टप्ति युक्ता । यथोक्तं यामुनाचार्यैः - " नखलु काकाबलोकन मनभिमतमिति कनकावलोकनता कल्प्येते " ति । नच प्रयोजनानु गुणा प्रमाणव्यवस्था, प्रयोजनंहि प्रमाणानुगुणं, स्वविषयावबोध पर्यवसायित्वा सर्वप्रमाणानाम् । अन्यथोपेक्षादिफलेषु तृणकण्टकादिविषयेषु प्रमाणेधू पादानोचितार्थक्लप्तिप्रसंगात । नच तर्हि तृणादिप्रत्यक्षवदेव प्रामाण्य मस्त्विति वक्तुं शक्यं, पुरुषव्यापारनेरथंक्यप्रसंगस्योक्तत्वात । नच तत एव प्रसंगा स्प्रयोजनविश्रमः , भ्रात्यापि तद्भयापारोपपत्ते चीक्षदन्तेयत्तावाक्यस्येव प्रामाण्यस्थापनस्यैवा युफ्तत्वात् । नच वाच्यं, स्वाध्यायविधिना कृत्स्नस्य वेदस्य पुरुषार्थाय नियम्पमानत्वा दर्थवादेष्वपि प्रयोजनेन भवितव्य मिति । शक्यमेवहि विधिना प्रयोजन मुपादीत । नच सिद्धार्थ ज्ञानमा प्रयोजनं, वैषयिकज्ञानव स्वयं स्वादुत्वादर्शनात् । दर्शनेपि ज्ञानमात्रे प्रीत्युत्पत्ता वर्थसत्यताया मनिबन्धात् । नचात्र कार्य दर्शनं क्लप्पित शक्यत इत्युक्तम् । दृष्टार्थत्वासम्भवे चाध्ययनस्यैव वर मदृष्टार्थ कल्पयितुं, नंतु तदलेना शक्यदृष्टक्लप्तिः। अध्ययन विधिश्च नार्थज्ञानपर्यन्त इति साधित मादौ । अक्षरग्रहणस्य प्रयोज नवत्त्व मर्थवादभागाना मर्थपरत्वाभावेपि पारायणाद्यदृष्टेनापि सिद्धयेत् । नच तब प्रामाण्यापेक्षा, शुमादिसमानयोगक्षेमत्वात् । यथाच हुमादीनां स्तोभाक्षराणा मर्थज्ञान मन्तरेणापि ऋगाधभिव्याप्त सामभागपूरणेनं सप्रयोजनता वत्स्य [क्ष्य ] ते , एवं मिहाप्यर्थवादानां अर्थशानेतरप्रयोजनवत्तापा मध्ययनविधेः का हानिः । मचैव मस्त्वि________________
+शास्त्रमुक्तावली ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-शास्त्रमुक्तावली । भत एव आतीयकानि दूरं गत्वापि नैरर्थक्या सिद्धमापर्यवसिता न्येव । तत्र यदि सिद्ध मर्थ प्रमिमीमहि ततः किम् । यदि च ज, ततोपि वा किम् । किश्च - प्रामाण्ये निश्चिते प्रयोजनवदर्थपर्यवसान कल्पनं, तत्कल्पनेन तनिश्चय इत्यन्योन्याश्रयणम् । नच सिद्धप्रति पादने निष्प्रयोजने सति अतहानेना अयमाणप्रयोजनव दर्थान्तरपरता बल्टप्ति युक्ता । यथोक्तं यामुनाचार्यैः - " नखलु काकाबलोकन मनभिमतमिति कनकावलोकनता कल्प्येते " ति । नच प्रयोजनानु गुणा प्रमाणव्यवस्था, प्रयोजनंहि प्रमाणानुगुणं, स्वविषयावबोध पर्यवसायित्वा सर्वप्रमाणानाम् । अन्यथोपेक्षादिफलेषु तृणकण्टकादिविषयेषु प्रमाणेधू पादानोचितार्थक्लप्तिप्रसंगात । नच तर्हि तृणादिप्रत्यक्षवदेव प्रामाण्य मस्त्विति वक्तुं शक्यं, पुरुषव्यापारनेरथंक्यप्रसंगस्योक्तत्वात । नच तत एव प्रसंगा स्प्रयोजनविश्रमः , भ्रात्यापि तद्भयापारोपपत्ते चीक्षदन्तेयत्तावाक्यस्येव प्रामाण्यस्थापनस्यैवा युफ्तत्वात् । नच वाच्यं, स्वाध्यायविधिना कृत्स्नस्य वेदस्य पुरुषार्थाय नियम्पमानत्वा दर्थवादेष्वपि प्रयोजनेन भवितव्य मिति । शक्यमेवहि विधिना प्रयोजन मुपादीत । नच सिद्धार्थ ज्ञानमा प्रयोजनं, वैषयिकज्ञानव स्वयं स्वादुत्वादर्शनात् । दर्शनेपि ज्ञानमात्रे प्रीत्युत्पत्ता वर्थसत्यताया मनिबन्धात् । नचात्र कार्य दर्शनं क्लप्पित शक्यत इत्युक्तम् । दृष्टार्थत्वासम्भवे चाध्ययनस्यैव वर मदृष्टार्थ कल्पयितुं, नंतु तदलेना शक्यदृष्टक्लप्तिः। अध्ययन विधिश्च नार्थज्ञानपर्यन्त इति साधित मादौ । अक्षरग्रहणस्य प्रयोज नवत्त्व मर्थवादभागाना मर्थपरत्वाभावेपि पारायणाद्यदृष्टेनापि सिद्धयेत् । नच तब प्रामाण्यापेक्षा, शुमादिसमानयोगक्षेमत्वात् । यथाच हुमादीनां स्तोभाक्षराणा मर्थज्ञान मन्तरेणापि ऋगाधभिव्याप्त सामभागपूरणेनं सप्रयोजनता वत्स्य [क्ष्य ] ते , एवं मिहाप्यर्थवादानां अर्थशानेतरप्रयोजनवत्तापा मध्ययनविधेः का हानिः । मचैव मस्त्वि________________
+शास्त्रमुक्तावली ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भत एव आतीयकानि दूरं गत्वापि नैरर्थक्या सिद्धमापर्यवसिता न्येव ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+भत एव आतीयकानि दूरं गत्वापि नैरर्थक्या सिद्धमापर्यवसिता न्येव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र यदि सिद्ध मर्थ प्रमिमीमहि ततः किम् ।  
+यदि च ज, ततोपि वा किम् ।  
+किश्च - प्रामाण्ये निश्चिते प्रयोजनवदर्थपर्यवसान कल्पनं, तत्कल्पनेन तनिश्चय इत्यन्योन्याश्रयणम् ।  
+नच सिद्धप्रति पादने निष्प्रयोजने सति अतहानेना अयमाणप्रयोजनव दर्थान्तरपरता बल्टप्ति युक्ता ।  
+यथोक्तं यामुनाचार्यैः - " नखलु काकाबलोकन मनभिमतमिति कनकावलोकनता कल्प्येते " ति ।  
+नच प्रयोजनानु गुणा प्रमाणव्यवस्था, प्रयोजनंहि प्रमाणानुगुणं, स्वविषयावबोध पर्यवसायित्वा सर्वप्रमाणानाम् ।  
+अन्यथोपेक्षादिफलेषु तृणकण्टकादिविषयेषु प्रमाणेधू पादानोचितार्थक्लप्तिप्रसंगात ।  
+नच तर्हि तृणादिप्रत्यक्षवदेव प्रामाण्य मस्त्विति वक्तुं शक्यं, पुरुषव्यापारनेरथंक्यप्रसंगस्योक्तत्वात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तत्र यदि सिद्ध मर्थ प्रमिमीमहि ततः किम् ।  
+यदि च ज, ततोपि वा किम् ।  
+किश्च - प्रामाण्ये निश्चिते प्रयोजनवदर्थपर्यवसान कल्पनं, तत्कल्पनेन तनिश्चय इत्यन्योन्याश्रयणम् ।  
+नच सिद्धप्रति पादने निष्प्रयोजने सति अतहानेना अयमाणप्रयोजनव दर्थान्तरपरता बल्टप्ति युक्ता ।  
+यथोक्तं यामुनाचार्यैः - " नखलु काकाबलोकन मनभिमतमिति कनकावलोकनता कल्प्येते " ति ।  
+नच प्रयोजनानु गुणा प्रमाणव्यवस्था, प्रयोजनंहि प्रमाणानुगुणं, स्वविषयावबोध पर्यवसायित्वा सर्वप्रमाणानाम् ।  
+अन्यथोपेक्षादिफलेषु तृणकण्टकादिविषयेषु प्रमाणेधू पादानोचितार्थक्लप्तिप्रसंगात ।  
+नच तर्हि तृणादिप्रत्यक्षवदेव प्रामाण्य मस्त्विति वक्तुं शक्यं, पुरुषव्यापारनेरथंक्यप्रसंगस्योक्तत्वात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच तत एव प्रसंगा स्प्रयोजनविश्रमः , भ्रात्यापि तद्भयापारोपपत्ते चीक्षदन्तेयत्तावाक्यस्येव प्रामाण्यस्थापनस्यैवा युफ्तत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नच तत एव प्रसंगा स्प्रयोजनविश्रमः , भ्रात्यापि तद्भयापारोपपत्ते चीक्षदन्तेयत्तावाक्यस्येव प्रामाण्यस्थापनस्यैवा युफ्तत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच वाच्यं, स्वाध्यायविधिना कृत्स्नस्य वेदस्य पुरुषार्थाय नियम्पमानत्वा दर्थवादेष्वपि प्रयोजनेन भवितव्य मिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नच वाच्यं, स्वाध्यायविधिना कृत्स्नस्य वेदस्य पुरुषार्थाय नियम्पमानत्वा दर्थवादेष्वपि प्रयोजनेन भवितव्य मिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शक्यमेवहि विधिना प्रयोजन मुपादीत ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+शक्यमेवहि विधिना प्रयोजन मुपादीत ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच सिद्धार्थ ज्ञानमा प्रयोजनं, वैषयिकज्ञानव स्वयं स्वादुत्वादर्शनात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नच सिद्धार्थ ज्ञानमा प्रयोजनं, वैषयिकज्ञानव स्वयं स्वादुत्वादर्शनात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+दर्शनेपि ज्ञानमात्रे प्रीत्युत्पत्ता वर्थसत्यताया मनिबन्धात् ।  
+नचात्र कार्य दर्शनं क्लप्पित शक्यत इत्युक्तम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+दर्शनेपि ज्ञानमात्रे प्रीत्युत्पत्ता वर्थसत्यताया मनिबन्धात् ।  
+नचात्र कार्य दर्शनं क्लप्पित शक्यत इत्युक्तम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+दृष्टार्थत्वासम्भवे चाध्ययनस्यैव वर मदृष्टार्थ कल्पयितुं, नंतु तदलेना शक्यदृष्टक्लप्तिः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+दृष्टार्थत्वासम्भवे चाध्ययनस्यैव वर मदृष्टार्थ कल्पयितुं, नंतु तदलेना शक्यदृष्टक्लप्तिः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अध्ययन विधिश्च नार्थज्ञानपर्यन्त इति साधित मादौ ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अध्ययन विधिश्च नार्थज्ञानपर्यन्त इति साधित मादौ ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अक्षरग्रहणस्य प्रयोज नवत्त्व मर्थवादभागाना मर्थपरत्वाभावेपि पारायणाद्यदृष्टेनापि सिद्धयेत् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अक्षरग्रहणस्य प्रयोज नवत्त्व मर्थवादभागाना मर्थपरत्वाभावेपि पारायणाद्यदृष्टेनापि सिद्धयेत् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच तब प्रामाण्यापेक्षा, शुमादिसमानयोगक्षेमत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नच तब प्रामाण्यापेक्षा, शुमादिसमानयोगक्षेमत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथाच हुमादीनां स्तोभाक्षराणा मर्थज्ञान मन्तरेणापि ऋगाधभिव्याप्त सामभागपूरणेनं सप्रयोजनता वत्स्य [क्ष्य ] ते , एवं मिहाप्यर्थवादानां अर्थशानेतरप्रयोजनवत्तापा मध्ययनविधेः का हानिः । मचैव मस्त्वि________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यथाच हुमादीनां स्तोभाक्षराणा मर्थज्ञान मन्तरेणापि ऋगाधभिव्याप्त सामभागपूरणेनं सप्रयोजनता वत्स्य [क्ष्य ] ते , एवं मिहाप्यर्थवादानां अर्थशानेतरप्रयोजनवत्तापा मध्ययनविधेः का हानिः । मचैव मस्त्वि________________
 </details>
 
 </details>
@@ -7244,14 +16768,112 @@ Co
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ति वाच्यम, अपौरुषेयस्या नन्तस्य वाक्यराशेः प्रतीति मुत्पादयतो प्यविवक्षितार्थत्वे शिष्टे प्यनाश्वासप्रसंगात । भवतु वा ऽध्ययनधिधे दृष्टार्थत्वबला दसम्भवदृष्टाना मर्थवादानां स्वाध्यायबहिर्भावः । सन्ति चाख्यानरुचीना मुपाध्यायानां मन्दप्रऐचनार्थ मा [ वा ] छापाः । इदन्तनेष्विव ग्रन्थेषु परिग्राह्यतया प्रधितेन केनचि प्रक्षेपाच सदुपझं परिग्रहपारम्पर्योपपत्तिः । एतदपि सूचितं " तस्मा दनित्य मुच्यत ” इति । “ तदेषाभ्युक्ता" " तदुक्त मुषिणे " त्यादीनि चार्थवादवाक्यानि मन्त्रान् संवादयन्ति । अतोप्य वगच्छामो मन्बे. भ्यो वाचीनता मर्थवादवाक्यानाम् । अतः कृत्स्नस्य वेदस्यापौर षयत्वं प्रामाण्यश्च दुर्वच मिति । नचानर्थक्यमावा दप्रामाण्यं, अपितु वाधाञ्चेत्याह -
+ति वाच्यम, अपौरुषेयस्या नन्तस्य वाक्यराशेः प्रतीति मुत्पादयतो प्यविवक्षितार्थत्वे शिष्टे प्यनाश्वासप्रसंगात ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-ति वाच्यम, अपौरुषेयस्या नन्तस्य वाक्यराशेः प्रतीति मुत्पादयतो प्यविवक्षितार्थत्वे शिष्टे प्यनाश्वासप्रसंगात । भवतु वा ऽध्ययनधिधे दृष्टार्थत्वबला दसम्भवदृष्टाना मर्थवादानां स्वाध्यायबहिर्भावः । सन्ति चाख्यानरुचीना मुपाध्यायानां मन्दप्रऐचनार्थ मा [ वा ] छापाः । इदन्तनेष्विव ग्रन्थेषु परिग्राह्यतया प्रधितेन केनचि प्रक्षेपाच सदुपझं परिग्रहपारम्पर्योपपत्तिः । एतदपि सूचितं " तस्मा दनित्य मुच्यत ” इति । “ तदेषाभ्युक्ता" " तदुक्त मुषिणे " त्यादीनि चार्थवादवाक्यानि मन्त्रान् संवादयन्ति । अतोप्य वगच्छामो मन्बे. भ्यो वाचीनता मर्थवादवाक्यानाम् । अतः कृत्स्नस्य वेदस्यापौर षयत्वं प्रामाण्यश्च दुर्वच मिति । नचानर्थक्यमावा दप्रामाण्यं, अपितु वाधाञ्चेत्याह -
+ति वाच्यम, अपौरुषेयस्या नन्तस्य वाक्यराशेः प्रतीति मुत्पादयतो प्यविवक्षितार्थत्वे शिष्टे प्यनाश्वासप्रसंगात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भवतु वा ऽध्ययनधिधे दृष्टार्थत्वबला दसम्भवदृष्टाना मर्थवादानां स्वाध्यायबहिर्भावः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+भवतु वा ऽध्ययनधिधे दृष्टार्थत्वबला दसम्भवदृष्टाना मर्थवादानां स्वाध्यायबहिर्भावः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सन्ति चाख्यानरुचीना मुपाध्यायानां मन्दप्रऐचनार्थ मा [ वा ] छापाः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सन्ति चाख्यानरुचीना मुपाध्यायानां मन्दप्रऐचनार्थ मा [ वा ] छापाः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इदन्तनेष्विव ग्रन्थेषु परिग्राह्यतया प्रधितेन केनचि प्रक्षेपाच सदुपझं परिग्रहपारम्पर्योपपत्तिः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+इदन्तनेष्विव ग्रन्थेषु परिग्राह्यतया प्रधितेन केनचि प्रक्षेपाच सदुपझं परिग्रहपारम्पर्योपपत्तिः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतदपि सूचितं " तस्मा दनित्य मुच्यत ” इति । “ तदेषाभ्युक्ता" " तदुक्त मुषिणे " त्यादीनि चार्थवादवाक्यानि मन्त्रान् संवादयन्ति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एतदपि सूचितं " तस्मा दनित्य मुच्यत ” इति । “ तदेषाभ्युक्ता" " तदुक्त मुषिणे " त्यादीनि चार्थवादवाक्यानि मन्त्रान् संवादयन्ति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतोप्य वगच्छामो मन्बे. भ्यो वाचीनता मर्थवादवाक्यानाम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतोप्य वगच्छामो मन्बे. भ्यो वाचीनता मर्थवादवाक्यानाम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतः कृत्स्नस्य वेदस्यापौर षयत्वं प्रामाण्यश्च दुर्वच मिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतः कृत्स्नस्य वेदस्यापौर षयत्वं प्रामाण्यश्च दुर्वच मिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचानर्थक्यमावा दप्रामाण्यं, अपितु वाधाञ्चेत्याह -
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नचानर्थक्यमावा दप्रामाण्यं, अपितु वाधाञ्चेत्याह -
 </details>
 
 </details>
@@ -7342,28 +16964,270 @@ Co
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-a अथ शास्त्रदृष्टविरोधः - " नचै तद्वियोमानणावा स्मोवयं ना झणावे" ति [ मचेतद्धिोधयं ब्राह्मणावास्मो ब्राह्मणावेति ] ब्राह्मण्यं विशिष्ट माता पितृ सम्बन्धविशेषरूपोपाधिः, सच क्वचि दृष्टः क्वचिदनुमेय इत्येके । मातापितृसम्बन्धविशेषसहकृत चक्षुर्मायो जातिविशेष इत्यपरे । अत उभयेषा मप्येतदृष्टविरोधोदाहरणं । चयन्तु ब्रमः शास्त्रविरोधस्यैवैतदुदाहरणमिति । नहि वयं गवादि वराह्मणक्षत्रियादिविभाग मापाततोध्यक्षयामः, नच रत्नतत्वमिवाभ्यास पाटवादिना । नच देशान्तरागतमुपदेशात्पूर्व मयं ब्राह्मणइति निश्चि नुमः । नच ब्रह्मसूत्रादिलिंगभेदान्निश्चयः, दुष्टशूद्रादिभिव्यभिचारात । अतएव न लिंगविशेष एघेवत् । एते नाचारविशेषो ब्राह्मण्यमित्यपि दत्तोत्तरं । " चण्डालमाप वृत्तस्थं" " तन्देवाब्राह्मणविदु" रित्या दितु क्रियास्तुतिपरमेव, अन्यथा सर्वसंक्षोभप्रसंगात् । किंच ब्राम ग्यादिजातिविशेषमधिकृत्य क्रियाविधिः, साचेत्तत , आत्माश्रयस्स्या त् । एते नाचारविशेषाभिव्यंग्यत्वमपि निरस्तं । अथ विशिष्ट माता पितृसम्बन्धरूपं? किं तद्वैशिष्टचं नाम? नतावदाचारादिकं, उक्तदो। पानतिक्रमणात् । नापि मातापित ब्राह्मण्यमेव, पूर्वपूर्व माता पितु ब्राण्य निरूपणोप पूर्व पूर्व माता पित ब्राह्मण्य निरूपणसापेक्षत्वादिना नवस्थानात् । माता पित ब्राह्मण्यस्योपदेश सि द्धत्वान्नानवस्थेति चेन्नः- तद्राह्मण्यमपि पदिश्यमानं ब्राह्मणेन ब्राहा________________
+a अथ शास्त्रदृष्टविरोधः - " नचै तद्वियोमानणावा स्मोवयं ना झणावे" ति [ मचेतद्धिोधयं ब्राह्मणावास्मो ब्राह्मणावेति ] ब्राह्मण्यं विशिष्ट माता पितृ सम्बन्धविशेषरूपोपाधिः, सच क्वचि दृष्टः क्वचिदनुमेय इत्येके ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-a अथ शास्त्रदृष्टविरोधः - " नचै तद्वियोमानणावा स्मोवयं ना झणावे" ति [ मचेतद्धिोधयं ब्राह्मणावास्मो ब्राह्मणावेति ] ब्राह्मण्यं विशिष्ट माता पितृ सम्बन्धविशेषरूपोपाधिः, सच क्वचि दृष्टः क्वचिदनुमेय इत्येके । मातापितृसम्बन्धविशेषसहकृत चक्षुर्मायो जातिविशेष इत्यपरे । अत उभयेषा मप्येतदृष्टविरोधोदाहरणं । चयन्तु ब्रमः शास्त्रविरोधस्यैवैतदुदाहरणमिति । नहि वयं गवादि वराह्मणक्षत्रियादिविभाग मापाततोध्यक्षयामः, नच रत्नतत्वमिवाभ्यास पाटवादिना । नच देशान्तरागतमुपदेशात्पूर्व मयं ब्राह्मणइति निश्चि नुमः । नच ब्रह्मसूत्रादिलिंगभेदान्निश्चयः, दुष्टशूद्रादिभिव्यभिचारात । अतएव न लिंगविशेष एघेवत् । एते नाचारविशेषो ब्राह्मण्यमित्यपि दत्तोत्तरं । " चण्डालमाप वृत्तस्थं" " तन्देवाब्राह्मणविदु" रित्या दितु क्रियास्तुतिपरमेव, अन्यथा सर्वसंक्षोभप्रसंगात् । किंच ब्राम ग्यादिजातिविशेषमधिकृत्य क्रियाविधिः, साचेत्तत , आत्माश्रयस्स्या त् । एते नाचारविशेषाभिव्यंग्यत्वमपि निरस्तं । अथ विशिष्ट माता पितृसम्बन्धरूपं? किं तद्वैशिष्टचं नाम? नतावदाचारादिकं, उक्तदो। पानतिक्रमणात् । नापि मातापित ब्राह्मण्यमेव, पूर्वपूर्व माता पितु ब्राण्य निरूपणोप पूर्व पूर्व माता पित ब्राह्मण्य निरूपणसापेक्षत्वादिना नवस्थानात् । माता पित ब्राह्मण्यस्योपदेश सि द्धत्वान्नानवस्थेति चेन्नः- तद्राह्मण्यमपि पदिश्यमानं ब्राह्मणेन ब्राहा________________
+a अथ शास्त्रदृष्टविरोधः - " नचै तद्वियोमानणावा स्मोवयं ना झणावे" ति [ मचेतद्धिोधयं ब्राह्मणावास्मो ब्राह्मणावेति ] ब्राह्मण्यं विशिष्ट माता पितृ सम्बन्धविशेषरूपोपाधिः, सच क्वचि दृष्टः क्वचिदनुमेय इत्येके ।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सेश्वरमीमांसा च्या मुत्पत्तिरूपं, ततश्चोत्पत्ति मात्रमति प्रसंगि । तदतिरिक्तंतु ब्रा हाशशब्दनिमित्तं पूर्वपूर्वेष्वपि नसिद्धयतीति निरालम्बन स्तद्वयवहारः। अथ ब्राह्मण्याख्यो जातिविशेषो मातापित्रोः प्रत्यक्षः, तत्सम्बन्धज्ञानेन पुचे तदभिव्यक्तिरिति । तदपिन, मातापित ब्राह्मण्येपि तन्मातापित ब्राह्मण्यसापेक्षत्वेना नवस्थानात । पूर्वपूर्व प्रत्यक्षमूलोपदेश परम्परया नदोष इति चेन्न:- उपदेश परम्परातिरिक्त प्रत्यक्षपरम्परायां प्रमाणा भावात् । नहिं विशिष्ट मातापितृ प्रसूतोय मित्युक्तेपि तद्वाक्यार्थ निश्चया दधिका क्षत्रियादिव्यावृत्तिधी रध्यक्षा जायते । यस्तु वि शिष्टमातापितु प्रसूतत्वा ब्राह्मणोयमिति व्यवसायः, सोपि ब्राह्मणेन ब्राह्मण्यामुत्पन्नो ब्राह्मण इति सामान्योपदेश मूल इति नाध्यक्षमूलः । संकरजातानां तूत्कर्षापकर्षाभ्यां सप्तमे पश्चमेवा न्यवर्णतापत्ति रित्य चत्वागम एवं शरणमिति सर्वैरभ्युपगतं । तथाच यथा तणारणि मणिभ्यो जायमानस्या शुशुक्षणेः कारणवैषम्या परिज्ञानेप्यवान्तर जातिर प्रत्यक्षा, एव मिदापि । तत्रापिचे जातिभेदः प्रत्यक्ष इध्येत अनयैव दिशा द्रव्यादीनां धर्मत्वं प्रत्यक्षं भविष्यति देवानां प्रियस्य । एतेन 'नाह यद्भिरिशंगमारुह्य गृह्यते तदप्रत्यक्षं'इत्यादीनि स्त्रीपुंस्कोकिल विभागो दाहरण विषयाणि विषयवाक्यानि निरस्तानि । किंच यदि माता पित सम्बन्ध विशेष स्तदभिव्यंग्यावा जाति ब्राह्मण्यादि, ततः कथं परमपुरुष मुखबादादि जातानामन्येषांच मानसानामगस्य वाल्मीकि द्रौपदी धृष्टद्यम्नादीना मयोनिजानां जातिविशेषा व्यवतिष्ठेरन् । मन्च तेनसन्ति, प्रत्यक्षाद्यविरुद्ध विषये अर्थवादादे रितिहासाश्च भामाण्पस्या भ्युपगमात । अतोयोनिजायोनिजसाधारण मन्य देव ब्राह्मण्यादिकं । यथा गोमयप्रसूते वृश्चिकप्रसूतेच वृश्चिकत्वमविशिष्टं तथा योनिजेप्य योनिजेषुच ब्राह्मण्यादिकं । अनियत हेतुकंच ब्राम ण्यादि संकरेषु सप्तमेपंचमेवा न्यतरवोत्पत्ती दृष्टं । तञ्च ब्राह्मण्या. दिकं सर्व प्रसवितुः परस्य पुंसः प्रजापति प्रभृतीना मृषीणांच प्रत्यक्ष, इतरेषान्तु प्राक्तनप्रत्यक्षादि सिद्ध गोवप्रवरा द्यपदेश पारम्पर्य नि यत सम्बन्धावस्नेय मित्यौपदेशिकं । यथास्मरन्ति -________________
+मातापितृसम्बन्धविशेषसहकृत चक्षुर्मायो जातिविशेष इत्यपरे ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-सेश्वरमीमांसा च्या मुत्पत्तिरूपं, ततश्चोत्पत्ति मात्रमति प्रसंगि । तदतिरिक्तंतु ब्रा हाशशब्दनिमित्तं पूर्वपूर्वेष्वपि नसिद्धयतीति निरालम्बन स्तद्वयवहारः। अथ ब्राह्मण्याख्यो जातिविशेषो मातापित्रोः प्रत्यक्षः, तत्सम्बन्धज्ञानेन पुचे तदभिव्यक्तिरिति । तदपिन, मातापित ब्राह्मण्येपि तन्मातापित ब्राह्मण्यसापेक्षत्वेना नवस्थानात । पूर्वपूर्व प्रत्यक्षमूलोपदेश परम्परया नदोष इति चेन्न:- उपदेश परम्परातिरिक्त प्रत्यक्षपरम्परायां प्रमाणा भावात् । नहिं विशिष्ट मातापितृ प्रसूतोय मित्युक्तेपि तद्वाक्यार्थ निश्चया दधिका क्षत्रियादिव्यावृत्तिधी रध्यक्षा जायते । यस्तु वि शिष्टमातापितु प्रसूतत्वा ब्राह्मणोयमिति व्यवसायः, सोपि ब्राह्मणेन ब्राह्मण्यामुत्पन्नो ब्राह्मण इति सामान्योपदेश मूल इति नाध्यक्षमूलः । संकरजातानां तूत्कर्षापकर्षाभ्यां सप्तमे पश्चमेवा न्यवर्णतापत्ति रित्य चत्वागम एवं शरणमिति सर्वैरभ्युपगतं । तथाच यथा तणारणि मणिभ्यो जायमानस्या शुशुक्षणेः कारणवैषम्या परिज्ञानेप्यवान्तर जातिर प्रत्यक्षा, एव मिदापि । तत्रापिचे जातिभेदः प्रत्यक्ष इध्येत अनयैव दिशा द्रव्यादीनां धर्मत्वं प्रत्यक्षं भविष्यति देवानां प्रियस्य । एतेन 'नाह यद्भिरिशंगमारुह्य गृह्यते तदप्रत्यक्षं'इत्यादीनि स्त्रीपुंस्कोकिल विभागो दाहरण विषयाणि विषयवाक्यानि निरस्तानि । किंच यदि माता पित सम्बन्ध विशेष स्तदभिव्यंग्यावा जाति ब्राह्मण्यादि, ततः कथं परमपुरुष मुखबादादि जातानामन्येषांच मानसानामगस्य वाल्मीकि द्रौपदी धृष्टद्यम्नादीना मयोनिजानां जातिविशेषा व्यवतिष्ठेरन् । मन्च तेनसन्ति, प्रत्यक्षाद्यविरुद्ध विषये अर्थवादादे रितिहासाश्च भामाण्पस्या भ्युपगमात । अतोयोनिजायोनिजसाधारण मन्य देव ब्राह्मण्यादिकं । यथा गोमयप्रसूते वृश्चिकप्रसूतेच वृश्चिकत्वमविशिष्टं तथा योनिजेप्य योनिजेषुच ब्राह्मण्यादिकं । अनियत हेतुकंच ब्राम ण्यादि संकरेषु सप्तमेपंचमेवा न्यतरवोत्पत्ती दृष्टं । तञ्च ब्राह्मण्या. दिकं सर्व प्रसवितुः परस्य पुंसः प्रजापति प्रभृतीना मृषीणांच प्रत्यक्ष, इतरेषान्तु प्राक्तनप्रत्यक्षादि सिद्ध गोवप्रवरा द्यपदेश पारम्पर्य नि यत सम्बन्धावस्नेय मित्यौपदेशिकं । यथास्मरन्ति -________________
+मातापितृसम्बन्धविशेषसहकृत चक्षुर्मायो जातिविशेष इत्यपरे ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत उभयेषा मप्येतदृष्टविरोधोदाहरणं ।  
+चयन्तु ब्रमः शास्त्रविरोधस्यैवैतदुदाहरणमिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अत उभयेषा मप्येतदृष्टविरोधोदाहरणं ।  
+चयन्तु ब्रमः शास्त्रविरोधस्यैवैतदुदाहरणमिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नहि वयं गवादि वराह्मणक्षत्रियादिविभाग मापाततोध्यक्षयामः, नच रत्नतत्वमिवाभ्यास पाटवादिना ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नहि वयं गवादि वराह्मणक्षत्रियादिविभाग मापाततोध्यक्षयामः, नच रत्नतत्वमिवाभ्यास पाटवादिना ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच देशान्तरागतमुपदेशात्पूर्व मयं ब्राह्मणइति निश्चि नुमः ।  
+नच ब्रह्मसूत्रादिलिंगभेदान्निश्चयः, दुष्टशूद्रादिभिव्यभिचारात । अतएव न लिंगविशेष एघेवत् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नच देशान्तरागतमुपदेशात्पूर्व मयं ब्राह्मणइति निश्चि नुमः ।  
+नच ब्रह्मसूत्रादिलिंगभेदान्निश्चयः, दुष्टशूद्रादिभिव्यभिचारात । अतएव न लिंगविशेष एघेवत् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एते नाचारविशेषो ब्राह्मण्यमित्यपि दत्तोत्तरं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एते नाचारविशेषो ब्राह्मण्यमित्यपि दत्तोत्तरं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+" चण्डालमाप वृत्तस्थं" " तन्देवाब्राह्मणविदु" रित्या दितु क्रियास्तुतिपरमेव, अन्यथा सर्वसंक्षोभप्रसंगात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+" चण्डालमाप वृत्तस्थं" " तन्देवाब्राह्मणविदु" रित्या दितु क्रियास्तुतिपरमेव, अन्यथा सर्वसंक्षोभप्रसंगात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+किंच ब्राम ग्यादिजातिविशेषमधिकृत्य क्रियाविधिः, साचेत्तत , आत्माश्रयस्स्या त् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+किंच ब्राम ग्यादिजातिविशेषमधिकृत्य क्रियाविधिः, साचेत्तत , आत्माश्रयस्स्या त् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एते नाचारविशेषाभिव्यंग्यत्वमपि निरस्तं । अथ विशिष्ट माता पितृसम्बन्धरूपं? किं तद्वैशिष्टचं नाम? नतावदाचारादिकं, उक्तदो। पानतिक्रमणात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एते नाचारविशेषाभिव्यंग्यत्वमपि निरस्तं । अथ विशिष्ट माता पितृसम्बन्धरूपं? किं तद्वैशिष्टचं नाम? नतावदाचारादिकं, उक्तदो। पानतिक्रमणात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नापि मातापित ब्राह्मण्यमेव, पूर्वपूर्व माता पितु ब्राण्य निरूपणोप पूर्व पूर्व माता पित ब्राह्मण्य निरूपणसापेक्षत्वादिना नवस्थानात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नापि मातापित ब्राह्मण्यमेव, पूर्वपूर्व माता पितु ब्राण्य निरूपणोप पूर्व पूर्व माता पित ब्राह्मण्य निरूपणसापेक्षत्वादिना नवस्थानात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+माता पित ब्राह्मण्यस्योपदेश सि द्धत्वान्नानवस्थेति चेन्नः- तद्राह्मण्यमपि पदिश्यमानं ब्राह्मणेन ब्राहा________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+माता पित ब्राह्मण्यस्योपदेश सि द्धत्वान्नानवस्थेति चेन्नः- तद्राह्मण्यमपि पदिश्यमानं ब्राह्मणेन ब्राहा________________
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सेश्वरमीमांसा च्या मुत्पत्तिरूपं, ततश्चोत्पत्ति मात्रमति प्रसंगि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सेश्वरमीमांसा च्या मुत्पत्तिरूपं, ततश्चोत्पत्ति मात्रमति प्रसंगि ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदतिरिक्तंतु ब्रा हाशशब्दनिमित्तं पूर्वपूर्वेष्वपि नसिद्धयतीति निरालम्बन स्तद्वयवहारः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तदतिरिक्तंतु ब्रा हाशशब्दनिमित्तं पूर्वपूर्वेष्वपि नसिद्धयतीति निरालम्बन स्तद्वयवहारः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथ ब्राह्मण्याख्यो जातिविशेषो मातापित्रोः प्रत्यक्षः, तत्सम्बन्धज्ञानेन पुचे तदभिव्यक्तिरिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अथ ब्राह्मण्याख्यो जातिविशेषो मातापित्रोः प्रत्यक्षः, तत्सम्बन्धज्ञानेन पुचे तदभिव्यक्तिरिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदपिन, मातापित ब्राह्मण्येपि तन्मातापित ब्राह्मण्यसापेक्षत्वेना नवस्थानात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तदपिन, मातापित ब्राह्मण्येपि तन्मातापित ब्राह्मण्यसापेक्षत्वेना नवस्थानात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पूर्वपूर्व प्रत्यक्षमूलोपदेश परम्परया नदोष इति चेन्न:- उपदेश परम्परातिरिक्त प्रत्यक्षपरम्परायां प्रमाणा भावात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+पूर्वपूर्व प्रत्यक्षमूलोपदेश परम्परया नदोष इति चेन्न:- उपदेश परम्परातिरिक्त प्रत्यक्षपरम्परायां प्रमाणा भावात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नहिं विशिष्ट मातापितृ प्रसूतोय मित्युक्तेपि तद्वाक्यार्थ निश्चया दधिका क्षत्रियादिव्यावृत्तिधी रध्यक्षा जायते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नहिं विशिष्ट मातापितृ प्रसूतोय मित्युक्तेपि तद्वाक्यार्थ निश्चया दधिका क्षत्रियादिव्यावृत्तिधी रध्यक्षा जायते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यस्तु वि शिष्टमातापितु प्रसूतत्वा ब्राह्मणोयमिति व्यवसायः, सोपि ब्राह्मणेन ब्राह्मण्यामुत्पन्नो ब्राह्मण इति सामान्योपदेश मूल इति नाध्यक्षमूलः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यस्तु वि शिष्टमातापितु प्रसूतत्वा ब्राह्मणोयमिति व्यवसायः, सोपि ब्राह्मणेन ब्राह्मण्यामुत्पन्नो ब्राह्मण इति सामान्योपदेश मूल इति नाध्यक्षमूलः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+संकरजातानां तूत्कर्षापकर्षाभ्यां सप्तमे पश्चमेवा न्यवर्णतापत्ति रित्य चत्वागम एवं शरणमिति सर्वैरभ्युपगतं । तथाच यथा तणारणि मणिभ्यो जायमानस्या शुशुक्षणेः कारणवैषम्या परिज्ञानेप्यवान्तर जातिर प्रत्यक्षा, एव मिदापि । तत्रापिचे जातिभेदः प्रत्यक्ष इध्येत अनयैव दिशा द्रव्यादीनां धर्मत्वं प्रत्यक्षं भविष्यति देवानां प्रियस्य । एतेन 'नाह यद्भिरिशंगमारुह्य गृह्यते तदप्रत्यक्षं'इत्यादीनि स्त्रीपुंस्कोकिल विभागो दाहरण विषयाणि विषयवाक्यानि निरस्तानि । किंच यदि माता पित सम्बन्ध विशेष स्तदभिव्यंग्यावा जाति ब्राह्मण्यादि, ततः कथं परमपुरुष मुखबादादि जातानामन्येषांच मानसानामगस्य वाल्मीकि द्रौपदी धृष्टद्यम्नादीना मयोनिजानां जातिविशेषा व्यवतिष्ठेरन् । मन्च तेनसन्ति, प्रत्यक्षाद्यविरुद्ध विषये अर्थवादादे रितिहासाश्च भामाण्पस्या भ्युपगमात । अतोयोनिजायोनिजसाधारण मन्य देव ब्राह्मण्यादिकं । यथा गोमयप्रसूते वृश्चिकप्रसूतेच वृश्चिकत्वमविशिष्टं तथा योनिजेप्य योनिजेषुच ब्राह्मण्यादिकं । अनियत हेतुकंच ब्राम ण्यादि संकरेषु सप्तमेपंचमेवा न्यतरवोत्पत्ती दृष्टं । तञ्च ब्राह्मण्या. दिकं सर्व प्रसवितुः परस्य पुंसः प्रजापति प्रभृतीना मृषीणांच प्रत्यक्ष, इतरेषान्तु प्राक्तनप्रत्यक्षादि सिद्ध गोवप्रवरा द्यपदेश पारम्पर्य नि यत सम्बन्धावस्नेय मित्यौपदेशिकं । यथास्मरन्ति -________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+संकरजातानां तूत्कर्षापकर्षाभ्यां सप्तमे पश्चमेवा न्यवर्णतापत्ति रित्य चत्वागम एवं शरणमिति सर्वैरभ्युपगतं । तथाच यथा तणारणि मणिभ्यो जायमानस्या शुशुक्षणेः कारणवैषम्या परिज्ञानेप्यवान्तर जातिर प्रत्यक्षा, एव मिदापि । तत्रापिचे जातिभेदः प्रत्यक्ष इध्येत अनयैव दिशा द्रव्यादीनां धर्मत्वं प्रत्यक्षं भविष्यति देवानां प्रियस्य । एतेन 'नाह यद्भिरिशंगमारुह्य गृह्यते तदप्रत्यक्षं'इत्यादीनि स्त्रीपुंस्कोकिल विभागो दाहरण विषयाणि विषयवाक्यानि निरस्तानि । किंच यदि माता पित सम्बन्ध विशेष स्तदभिव्यंग्यावा जाति ब्राह्मण्यादि, ततः कथं परमपुरुष मुखबादादि जातानामन्येषांच मानसानामगस्य वाल्मीकि द्रौपदी धृष्टद्यम्नादीना मयोनिजानां जातिविशेषा व्यवतिष्ठेरन् । मन्च तेनसन्ति, प्रत्यक्षाद्यविरुद्ध विषये अर्थवादादे रितिहासाश्च भामाण्पस्या भ्युपगमात । अतोयोनिजायोनिजसाधारण मन्य देव ब्राह्मण्यादिकं । यथा गोमयप्रसूते वृश्चिकप्रसूतेच वृश्चिकत्वमविशिष्टं तथा योनिजेप्य योनिजेषुच ब्राह्मण्यादिकं । अनियत हेतुकंच ब्राम ण्यादि संकरेषु सप्तमेपंचमेवा न्यतरवोत्पत्ती दृष्टं । तञ्च ब्राह्मण्या. दिकं सर्व प्रसवितुः परस्य पुंसः प्रजापति प्रभृतीना मृषीणांच प्रत्यक्ष, इतरेषान्तु प्राक्तनप्रत्यक्षादि सिद्ध गोवप्रवरा द्यपदेश पारम्पर्य नि यत सम्बन्धावस्नेय मित्यौपदेशिकं । यथास्मरन्ति -________________
 </details>
 
 </details>
@@ -7398,14 +17262,86 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ननु कासी ब्राह्मण्यादिजातिः ? नतावत्संस्थानातिरिक्ता पराभिमता जातिभवद्भिर भ्युपगम्यते । यथोक्तं भाष्ये - "संस्थाना तिरेकिणो ऽ नेकेष्वेकाकार बुद्धिबोध्यस्या दर्शनात्तावतैव गोत्यादिजाति व्यवहारोपपत्ते रतिरेकवादेपि संप्रतिपन्नत्वाञ्च संस्थानमेव जाति" रिति । नचाच मनुष्यत्वातिरिक्तं क्षत्रियादिव्यावृत्तं ब्राह्मणादिष संस्थानं पश्यामः । नच निपुण निरूपणेपि दोषधातुषु रूपादिपुवा गुणेषु भयादिधुवा विकारेषु वैषम्य मुपलभ्यते । नच आयुर्वेदादिषु भेषजादि विधिभेदः । अतोऽध्यवस्यामः सांकेतिक एवायं ब्राह्म णादि विभाग इति । अपिच
+ननु कासी ब्राह्मण्यादिजातिः ?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-ननु कासी ब्राह्मण्यादिजातिः ? नतावत्संस्थानातिरिक्ता पराभिमता जातिभवद्भिर भ्युपगम्यते । यथोक्तं भाष्ये - "संस्थाना तिरेकिणो ऽ नेकेष्वेकाकार बुद्धिबोध्यस्या दर्शनात्तावतैव गोत्यादिजाति व्यवहारोपपत्ते रतिरेकवादेपि संप्रतिपन्नत्वाञ्च संस्थानमेव जाति" रिति । नचाच मनुष्यत्वातिरिक्तं क्षत्रियादिव्यावृत्तं ब्राह्मणादिष संस्थानं पश्यामः । नच निपुण निरूपणेपि दोषधातुषु रूपादिपुवा गुणेषु भयादिधुवा विकारेषु वैषम्य मुपलभ्यते । नच आयुर्वेदादिषु भेषजादि विधिभेदः । अतोऽध्यवस्यामः सांकेतिक एवायं ब्राह्म णादि विभाग इति । अपिच
+ननु कासी ब्राह्मण्यादिजातिः ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नतावत्संस्थानातिरिक्ता पराभिमता जातिभवद्भिर भ्युपगम्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नतावत्संस्थानातिरिक्ता पराभिमता जातिभवद्भिर भ्युपगम्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथोक्तं भाष्ये - "संस्थाना तिरेकिणो ऽ नेकेष्वेकाकार बुद्धिबोध्यस्या दर्शनात्तावतैव गोत्यादिजाति व्यवहारोपपत्ते रतिरेकवादेपि संप्रतिपन्नत्वाञ्च संस्थानमेव जाति" रिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यथोक्तं भाष्ये - "संस्थाना तिरेकिणो ऽ नेकेष्वेकाकार बुद्धिबोध्यस्या दर्शनात्तावतैव गोत्यादिजाति व्यवहारोपपत्ते रतिरेकवादेपि संप्रतिपन्नत्वाञ्च संस्थानमेव जाति" रिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचाच मनुष्यत्वातिरिक्तं क्षत्रियादिव्यावृत्तं ब्राह्मणादिष संस्थानं पश्यामः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नचाच मनुष्यत्वातिरिक्तं क्षत्रियादिव्यावृत्तं ब्राह्मणादिष संस्थानं पश्यामः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच निपुण निरूपणेपि दोषधातुषु रूपादिपुवा गुणेषु भयादिधुवा विकारेषु वैषम्य मुपलभ्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नच निपुण निरूपणेपि दोषधातुषु रूपादिपुवा गुणेषु भयादिधुवा विकारेषु वैषम्य मुपलभ्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच आयुर्वेदादिषु भेषजादि विधिभेदः ।  
+अतोऽध्यवस्यामः सांकेतिक एवायं ब्राह्म णादि विभाग इति । अपिच
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नच आयुर्वेदादिषु भेषजादि विधिभेदः ।  
+अतोऽध्यवस्यामः सांकेतिक एवायं ब्राह्म णादि विभाग इति । अपिच
 </details>
 
 </details>
@@ -7510,28 +17446,154 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ब्राह्मणक्षत्रिय विशां स्वीयोभावस्वभावः, ब्राहाणादिजन्महेतुभूतं प्राचीनं कर्मत्यर्थः । तत्प्रभवास्तत्वादयोगुणाः । ब्राह्मणस्य स्वभा वप्रभवो , रजस्तमोभिभवेनोद्भतस्सत्वगुणः, क्षत्रियस्यस्वभाव प्रभवस्त मस्सत्त्वाभिभवनोद्भतो रजोगुणः, वैश्यस्य स्वभावप्रभव स्सत्वरजोभि भवेनोद्रिक्त स्तमोगुणः, शूद्रस्य स्वभावप्रभवस्तु रजस्सत्वाभि भवेनोद्रिक्त म्तमोगुणः, एभिस्वभावप्रभवै गुणस्सह प्रविभक्तानि कर्माणि शास्त्रैः प्रतिपादिनानि । ब्राह्मणादयएवं गुणकाः, तेषाञ्चतानि कर्माणि, वृत्तयश्चैता, इतिहि विभज्यप्रतिपादयन्ति शास्त्राणीति ।
+ब्राह्मणक्षत्रिय विशां स्वीयोभावस्वभावः, ब्राहाणादिजन्महेतुभूतं प्राचीनं कर्मत्यर्थः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-ब्राह्मणक्षत्रिय विशां स्वीयोभावस्वभावः, ब्राहाणादिजन्महेतुभूतं प्राचीनं कर्मत्यर्थः । तत्प्रभवास्तत्वादयोगुणाः । ब्राह्मणस्य स्वभा वप्रभवो , रजस्तमोभिभवेनोद्भतस्सत्वगुणः, क्षत्रियस्यस्वभाव प्रभवस्त मस्सत्त्वाभिभवनोद्भतो रजोगुणः, वैश्यस्य स्वभावप्रभव स्सत्वरजोभि भवेनोद्रिक्त स्तमोगुणः, शूद्रस्य स्वभावप्रभवस्तु रजस्सत्वाभि भवेनोद्रिक्त म्तमोगुणः, एभिस्वभावप्रभवै गुणस्सह प्रविभक्तानि कर्माणि शास्त्रैः प्रतिपादिनानि । ब्राह्मणादयएवं गुणकाः, तेषाञ्चतानि कर्माणि, वृत्तयश्चैता, इतिहि विभज्यप्रतिपादयन्ति शास्त्राणीति ।
+ब्राह्मणक्षत्रिय विशां स्वीयोभावस्वभावः, ब्राहाणादिजन्महेतुभूतं प्राचीनं कर्मत्यर्थः ।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नचावयवसन्निवेशएव सर्वत्रजातिरित्यस्माभि रंगीकृतं? यथोक्तं भाष्यएव - "संस्थानं नाम स्वासाधारणं रूपमिति यथावस्तु संस्थान मनुसन्धेय " मिति । याच कामिनीमूलत्यादिरूपप्लवाशका; सासर्वप्रवृत्तिविघातिनी, अतिशंकाया स्सर्वत्रसुलभत्वात् , दर्शनस्य चाविशिष्टत्वात् , अनुमानस्यचागमादिविरोधे विपक्षे बाधकाभावेचा नुदयात् । नचनचपराधमात्रेण पुरुषस्यान्यप्रसूतत्वमनुमानुशक्यं, अपराधिनीनामपि भनिमित्तप्रसवस्यापि दर्शनेनाने कास्यात् । सव णेन चान्येनसंयोगेसंकराभावात् । संकरजातानामप्युत्कर्षा [ दीनां ] दिना सप्तमेपंचमेवावर्णान्तरापत्तिस्मरणाञ्च ।
+तत्प्रभवास्तत्वादयोगुणाः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-नचावयवसन्निवेशएव सर्वत्रजातिरित्यस्माभि रंगीकृतं? यथोक्तं भाष्यएव - "संस्थानं नाम स्वासाधारणं रूपमिति यथावस्तु संस्थान मनुसन्धेय " मिति । याच कामिनीमूलत्यादिरूपप्लवाशका; सासर्वप्रवृत्तिविघातिनी, अतिशंकाया स्सर्वत्रसुलभत्वात् , दर्शनस्य चाविशिष्टत्वात् , अनुमानस्यचागमादिविरोधे विपक्षे बाधकाभावेचा नुदयात् । नचनचपराधमात्रेण पुरुषस्यान्यप्रसूतत्वमनुमानुशक्यं, अपराधिनीनामपि भनिमित्तप्रसवस्यापि दर्शनेनाने कास्यात् । सव णेन चान्येनसंयोगेसंकराभावात् । संकरजातानामप्युत्कर्षा [ दीनां ] दिना सप्तमेपंचमेवावर्णान्तरापत्तिस्मरणाञ्च ।
+तत्प्रभवास्तत्वादयोगुणाः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ब्राह्मणस्य स्वभा वप्रभवो , रजस्तमोभिभवेनोद्भतस्सत्वगुणः, क्षत्रियस्यस्वभाव प्रभवस्त मस्सत्त्वाभिभवनोद्भतो रजोगुणः, वैश्यस्य स्वभावप्रभव स्सत्वरजोभि भवेनोद्रिक्त स्तमोगुणः, शूद्रस्य स्वभावप्रभवस्तु रजस्सत्वाभि भवेनोद्रिक्त म्तमोगुणः, एभिस्वभावप्रभवै गुणस्सह प्रविभक्तानि कर्माणि शास्त्रैः प्रतिपादिनानि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+ब्राह्मणस्य स्वभा वप्रभवो , रजस्तमोभिभवेनोद्भतस्सत्वगुणः, क्षत्रियस्यस्वभाव प्रभवस्त मस्सत्त्वाभिभवनोद्भतो रजोगुणः, वैश्यस्य स्वभावप्रभव स्सत्वरजोभि भवेनोद्रिक्त स्तमोगुणः, शूद्रस्य स्वभावप्रभवस्तु रजस्सत्वाभि भवेनोद्रिक्त म्तमोगुणः, एभिस्वभावप्रभवै गुणस्सह प्रविभक्तानि कर्माणि शास्त्रैः प्रतिपादिनानि ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ब्राह्मणादयएवं गुणकाः, तेषाञ्चतानि कर्माणि, वृत्तयश्चैता, इतिहि विभज्यप्रतिपादयन्ति शास्त्राणीति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+ब्राह्मणादयएवं गुणकाः, तेषाञ्चतानि कर्माणि, वृत्तयश्चैता, इतिहि विभज्यप्रतिपादयन्ति शास्त्राणीति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचावयवसन्निवेशएव सर्वत्रजातिरित्यस्माभि रंगीकृतं?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नचावयवसन्निवेशएव सर्वत्रजातिरित्यस्माभि रंगीकृतं?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथोक्तं भाष्यएव - "संस्थानं नाम स्वासाधारणं रूपमिति यथावस्तु संस्थान मनुसन्धेय " मिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यथोक्तं भाष्यएव - "संस्थानं नाम स्वासाधारणं रूपमिति यथावस्तु संस्थान मनुसन्धेय " मिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+याच कामिनीमूलत्यादिरूपप्लवाशका;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+याच कामिनीमूलत्यादिरूपप्लवाशका;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सासर्वप्रवृत्तिविघातिनी, अतिशंकाया स्सर्वत्रसुलभत्वात् , दर्शनस्य चाविशिष्टत्वात् , अनुमानस्यचागमादिविरोधे विपक्षे बाधकाभावेचा नुदयात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सासर्वप्रवृत्तिविघातिनी, अतिशंकाया स्सर्वत्रसुलभत्वात् , दर्शनस्य चाविशिष्टत्वात् , अनुमानस्यचागमादिविरोधे विपक्षे बाधकाभावेचा नुदयात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचनचपराधमात्रेण पुरुषस्यान्यप्रसूतत्वमनुमानुशक्यं, अपराधिनीनामपि भनिमित्तप्रसवस्यापि दर्शनेनाने कास्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नचनचपराधमात्रेण पुरुषस्यान्यप्रसूतत्वमनुमानुशक्यं, अपराधिनीनामपि भनिमित्तप्रसवस्यापि दर्शनेनाने कास्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सव णेन चान्येनसंयोगेसंकराभावात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सव णेन चान्येनसंयोगेसंकराभावात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+संकरजातानामप्युत्कर्षा [ दीनां ] दिना सप्तमेपंचमेवावर्णान्तरापत्तिस्मरणाञ्च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+संकरजातानामप्युत्कर्षा [ दीनां ] दिना सप्तमेपंचमेवावर्णान्तरापत्तिस्मरणाञ्च ।
 </details>
 
 </details>
@@ -7664,14 +17726,46 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-भन्यानर्थक्यासंगादित्यर्थः । “ पूर्णाहुत्या सर्वा कामा नया-1 जोति, सर्चा लोकापशुबन्धया ज्यभिजपत्ति [ पशुबन्धयाजी सर्वान् लोकानभिजयति ] तरति मृत्यू, तरति पाप्मानं, तरति ब्रह्महत्या यो श्वमेधेन यजते, य उचैनमेवं वेद " इत्यादिषु यदि पूर्णाहुत्यादिभि स्सर्वकामादिखिद्धिः, अन्येषा मनिहोबसोमाश्वमेधादीना मानर्थक्यं स्यात्, पूर्णाहुत्यादिव्यतिरेकेण तेषा मननुष्ठानात । यानि पुन रेकफलसाधनान्यपि परस्परनिरपेक्षाणि कर्मा प्युपासनानि वा तब महीधरस्थमध्वर्थ मार्गभेदेन गमनव यथारुचि परिग्रहा बानर्थक्पम् अनित्यफलेषु देशकालस्वरूपा अतिशयापेक्षया समुच्चयोपिस्यात् यथा शारीरके साधनलक्षणे वक्ष्यते । काम्यास्तु यथा काम समुच्चीयेरन्या पूर्वदेव भावादिति । इहतु न विकल्पः, पूर्णाहुत्याधकरणे तदुत्तरकर्मा नधिकारात । नापि समुचयः, प्रथमेनेघ सर्वफलसिद्धया तदुत्तर नैरर्थक्यात् । नच फल विशेषेणोत्तरेषां सार्थता, विशेषश्रवणे कर्मविशेषे ध्यप्रत्यक्षस्य सतः फलविशेषस्य कल्पने प्रमाणाभावात । असताच स्तुति सम्भवतीत्युक्तं ।
+भन्यानर्थक्यासंगादित्यर्थः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-भन्यानर्थक्यासंगादित्यर्थः । “ पूर्णाहुत्या सर्वा कामा नया-1 जोति, सर्चा लोकापशुबन्धया ज्यभिजपत्ति [ पशुबन्धयाजी सर्वान् लोकानभिजयति ] तरति मृत्यू, तरति पाप्मानं, तरति ब्रह्महत्या यो श्वमेधेन यजते, य उचैनमेवं वेद " इत्यादिषु यदि पूर्णाहुत्यादिभि स्सर्वकामादिखिद्धिः, अन्येषा मनिहोबसोमाश्वमेधादीना मानर्थक्यं स्यात्, पूर्णाहुत्यादिव्यतिरेकेण तेषा मननुष्ठानात । यानि पुन रेकफलसाधनान्यपि परस्परनिरपेक्षाणि कर्मा प्युपासनानि वा तब महीधरस्थमध्वर्थ मार्गभेदेन गमनव यथारुचि परिग्रहा बानर्थक्पम् अनित्यफलेषु देशकालस्वरूपा अतिशयापेक्षया समुच्चयोपिस्यात् यथा शारीरके साधनलक्षणे वक्ष्यते । काम्यास्तु यथा काम समुच्चीयेरन्या पूर्वदेव भावादिति । इहतु न विकल्पः, पूर्णाहुत्याधकरणे तदुत्तरकर्मा नधिकारात । नापि समुचयः, प्रथमेनेघ सर्वफलसिद्धया तदुत्तर नैरर्थक्यात् । नच फल विशेषेणोत्तरेषां सार्थता, विशेषश्रवणे कर्मविशेषे ध्यप्रत्यक्षस्य सतः फलविशेषस्य कल्पने प्रमाणाभावात । असताच स्तुति सम्भवतीत्युक्तं ।
+भन्यानर्थक्यासंगादित्यर्थः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+“ पूर्णाहुत्या सर्वा कामा नया-1 जोति, सर्चा लोकापशुबन्धया ज्यभिजपत्ति [ पशुबन्धयाजी सर्वान् लोकानभिजयति ] तरति मृत्यू, तरति पाप्मानं, तरति ब्रह्महत्या यो श्वमेधेन यजते, य उचैनमेवं वेद " इत्यादिषु यदि पूर्णाहुत्यादिभि स्सर्वकामादिखिद्धिः, अन्येषा मनिहोबसोमाश्वमेधादीना मानर्थक्यं स्यात्, पूर्णाहुत्यादिव्यतिरेकेण तेषा मननुष्ठानात ।
+
+यानि पुन रेकफलसाधनान्यपि परस्परनिरपेक्षाणि कर्मा प्युपासनानि वा तब महीधरस्थमध्वर्थ मार्गभेदेन गमनव यथारुचि परिग्रहा बानर्थक्पम् अनित्यफलेषु देशकालस्वरूपा अतिशयापेक्षया समुच्चयोपिस्यात् यथा शारीरके साधनलक्षणे वक्ष्यते ।  
+काम्यास्तु यथा काम समुच्चीयेरन्या पूर्वदेव भावादिति ।  
+इहतु न विकल्पः, पूर्णाहुत्याधकरणे तदुत्तरकर्मा नधिकारात ।  
+नापि समुचयः, प्रथमेनेघ सर्वफलसिद्धया तदुत्तर नैरर्थक्यात् ।
+
+नच फल विशेषेणोत्तरेषां सार्थता, विशेषश्रवणे कर्मविशेषे ध्यप्रत्यक्षस्य सतः फलविशेषस्य कल्पने प्रमाणाभावात ।
+
+असताच स्तुति सम्भवतीत्युक्तं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+“ पूर्णाहुत्या सर्वा कामा नया-1 जोति, सर्चा लोकापशुबन्धया ज्यभिजपत्ति [ पशुबन्धयाजी सर्वान् लोकानभिजयति ] तरति मृत्यू, तरति पाप्मानं, तरति ब्रह्महत्या यो श्वमेधेन यजते, य उचैनमेवं वेद " इत्यादिषु यदि पूर्णाहुत्यादिभि स्सर्वकामादिखिद्धिः, अन्येषा मनिहोबसोमाश्वमेधादीना मानर्थक्यं स्यात्, पूर्णाहुत्यादिव्यतिरेकेण तेषा मननुष्ठानात ।
+
+यानि पुन रेकफलसाधनान्यपि परस्परनिरपेक्षाणि कर्मा प्युपासनानि वा तब महीधरस्थमध्वर्थ मार्गभेदेन गमनव यथारुचि परिग्रहा बानर्थक्पम् अनित्यफलेषु देशकालस्वरूपा अतिशयापेक्षया समुच्चयोपिस्यात् यथा शारीरके साधनलक्षणे वक्ष्यते ।  
+काम्यास्तु यथा काम समुच्चीयेरन्या पूर्वदेव भावादिति ।  
+इहतु न विकल्पः, पूर्णाहुत्याधकरणे तदुत्तरकर्मा नधिकारात ।  
+नापि समुचयः, प्रथमेनेघ सर्वफलसिद्धया तदुत्तर नैरर्थक्यात् ।
+
+नच फल विशेषेणोत्तरेषां सार्थता, विशेषश्रवणे कर्मविशेषे ध्यप्रत्यक्षस्य सतः फलविशेषस्य कल्पने प्रमाणाभावात ।
+
+असताच स्तुति सम्भवतीत्युक्तं ।
 </details>
 
 </details>
@@ -7692,14 +17786,114 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-प्रतिषेधाभागिनः प्रतिषेधाव । प्रसक्तं हि प्रतिषेधभागिभवति । नचान्तरिक्ष दिविधा चयनं मसक्तं, येन " नपृथिव्या मग्निश्चेतव्यो नान्तरिक्ष नदिवी " ति प्रतिषिद्धयेत । तेन नैषनित्यानुवादः, अकियार्थत्वेनानर्थक्यात् । नापि पर्युदासः, पर्युदासितव्याभावादेव । नान्त रिक्षे नदिविचेति यद्विध्यर्थं पर्युदस्यते तच्च पृथिवी चयनं नित्य प्राप्तमिति नविधेयम् । विधीयमानमपि नपृथिव्या मग्निश्चेतव्य इत्येष यदिविवक्षा सदाचपनविधिनायाधः । नचानेनतद्वाधा, अरागप्राप्तः । विधिप्राप्तेतु तदुपजीविनोस्यैव दुर्वलत्वात् । मात्र विकल्पसम्भवः,
+प्रतिषेधाभागिनः प्रतिषेधाव ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-प्रतिषेधाभागिनः प्रतिषेधाव । प्रसक्तं हि प्रतिषेधभागिभवति । नचान्तरिक्ष दिविधा चयनं मसक्तं, येन " नपृथिव्या मग्निश्चेतव्यो नान्तरिक्ष नदिवी " ति प्रतिषिद्धयेत । तेन नैषनित्यानुवादः, अकियार्थत्वेनानर्थक्यात् । नापि पर्युदासः, पर्युदासितव्याभावादेव । नान्त रिक्षे नदिविचेति यद्विध्यर्थं पर्युदस्यते तच्च पृथिवी चयनं नित्य प्राप्तमिति नविधेयम् । विधीयमानमपि नपृथिव्या मग्निश्चेतव्य इत्येष यदिविवक्षा सदाचपनविधिनायाधः । नचानेनतद्वाधा, अरागप्राप्तः । विधिप्राप्तेतु तदुपजीविनोस्यैव दुर्वलत्वात् । मात्र विकल्पसम्भवः,
+प्रतिषेधाभागिनः प्रतिषेधाव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रसक्तं हि प्रतिषेधभागिभवति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+प्रसक्तं हि प्रतिषेधभागिभवति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचान्तरिक्ष दिविधा चयनं मसक्तं, येन " नपृथिव्या मग्निश्चेतव्यो नान्तरिक्ष नदिवी " ति प्रतिषिद्धयेत ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नचान्तरिक्ष दिविधा चयनं मसक्तं, येन " नपृथिव्या मग्निश्चेतव्यो नान्तरिक्ष नदिवी " ति प्रतिषिद्धयेत ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तेन नैषनित्यानुवादः, अकियार्थत्वेनानर्थक्यात् ।  
+नापि पर्युदासः, पर्युदासितव्याभावादेव ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तेन नैषनित्यानुवादः, अकियार्थत्वेनानर्थक्यात् ।  
+नापि पर्युदासः, पर्युदासितव्याभावादेव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नान्त रिक्षे नदिविचेति यद्विध्यर्थं पर्युदस्यते तच्च पृथिवी चयनं नित्य प्राप्तमिति नविधेयम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नान्त रिक्षे नदिविचेति यद्विध्यर्थं पर्युदस्यते तच्च पृथिवी चयनं नित्य प्राप्तमिति नविधेयम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विधीयमानमपि नपृथिव्या मग्निश्चेतव्य इत्येष यदिविवक्षा सदाचपनविधिनायाधः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+विधीयमानमपि नपृथिव्या मग्निश्चेतव्य इत्येष यदिविवक्षा सदाचपनविधिनायाधः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचानेनतद्वाधा, अरागप्राप्तः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नचानेनतद्वाधा, अरागप्राप्तः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विधिप्राप्तेतु तदुपजीविनोस्यैव दुर्वलत्वात् । मात्र विकल्पसम्भवः,
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+विधिप्राप्तेतु तदुपजीविनोस्यैव दुर्वलत्वात् । मात्र विकल्पसम्भवः,
 </details>
 
 </details>
@@ -7762,14 +17956,146 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-॥६॥ - अनित्य संयोगात् ॥ १-२ - ६॥(पू - ६) पूर्वस्मिन्नधिकरणे वेदप्रामाण्यं सिद्धं कृत्वैवानित्यसंयोगस्य श्रुतिसामान्यमानेण परिहारउक्तः, इहतूक्तैहेतुभिरर्थवादांशस्याक्षेपे तदुपष्टंभकतया पुनरुत्थाप्यते । यद्धा - प्रक्षिप्तस्य पुनरुत्थापनं मन्दं । नचार्थवादे ध्वधिकाशंकास्ति । सत्यपि तत्रैवपरिहर्तव्या। असाधारण्ये नच तत्रैव व्याख्यातमस्माभिः । अतोन्यथा व्याकुर्मः । उक्तै तुभि भंवत्वनित्य मर्थवाद वाक्यजातं, तथापि चौदनाभागे किमायातमिति यदि कश्चि या प्रत्याह " अनित्य संयोगादि" ति । उक्तप्रकारेणा नित्य लक्षणापन्नरर्थवादवाक्पैः संयोगा दन्यत्रा प्यनाश्वासइति । अथवा विध्यर्थवादयो भित्रवाक्यतापक्षेह्यानर्थक्यादि दूषणमुक्तं । अथैकवाक्य तापक्ष प्रतिक्षिपति “ अनित्यसंयोगादि" ति । नित्यसंयोगाभावो नित्यसंयोगः । नहि विध्यर्थवादयो नित्यसंयोगः, परस्पराकांक्षायांहित योस्सम्बन्धनियमस्स्यात् । नचात्रसास्ति, अर्थवादान्वय मन्तरेण विध्युदेशस्य प्रवर्तकत्वशक्तेः; यथार्थवादरहितस्य । नार्थवादस्सर्वेषु विधिषु सार्वभौमः, “बसन्तायकपिचलागलभेत " इत्यादिषु तदभावा प्रधान विधिवपि । नचांगांगिनो रन्योन्यार्थवादेनसार्थकत्वं, अन्य विषय प्ररोचनाया अन्यत्र प्रवृत्ति हेतुत्वा भावात । अर्थवादानां च भूतान्वारायान मात्र विश्रान्त्या निराकक्षित्वात् । प्रयोजनार्थ विध्य नुधाचनस्य प्राक्तनदूषणं । विध्युपयुक्तस्यच फलकरणादेरन्यत________________
+॥६॥ - अनित्य संयोगात् ॥ १-२ - ६॥ (पू - ६)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-॥६॥ - अनित्य संयोगात् ॥ १-२ - ६॥(पू - ६) पूर्वस्मिन्नधिकरणे वेदप्रामाण्यं सिद्धं कृत्वैवानित्यसंयोगस्य श्रुतिसामान्यमानेण परिहारउक्तः, इहतूक्तैहेतुभिरर्थवादांशस्याक्षेपे तदुपष्टंभकतया पुनरुत्थाप्यते । यद्धा - प्रक्षिप्तस्य पुनरुत्थापनं मन्दं । नचार्थवादे ध्वधिकाशंकास्ति । सत्यपि तत्रैवपरिहर्तव्या। असाधारण्ये नच तत्रैव व्याख्यातमस्माभिः । अतोन्यथा व्याकुर्मः । उक्तै तुभि भंवत्वनित्य मर्थवाद वाक्यजातं, तथापि चौदनाभागे किमायातमिति यदि कश्चि या प्रत्याह " अनित्य संयोगादि" ति । उक्तप्रकारेणा नित्य लक्षणापन्नरर्थवादवाक्पैः संयोगा दन्यत्रा प्यनाश्वासइति । अथवा विध्यर्थवादयो भित्रवाक्यतापक्षेह्यानर्थक्यादि दूषणमुक्तं । अथैकवाक्य तापक्ष प्रतिक्षिपति “ अनित्यसंयोगादि" ति । नित्यसंयोगाभावो नित्यसंयोगः । नहि विध्यर्थवादयो नित्यसंयोगः, परस्पराकांक्षायांहित योस्सम्बन्धनियमस्स्यात् । नचात्रसास्ति, अर्थवादान्वय मन्तरेण विध्युदेशस्य प्रवर्तकत्वशक्तेः; यथार्थवादरहितस्य । नार्थवादस्सर्वेषु विधिषु सार्वभौमः, “बसन्तायकपिचलागलभेत " इत्यादिषु तदभावा प्रधान विधिवपि । नचांगांगिनो रन्योन्यार्थवादेनसार्थकत्वं, अन्य विषय प्ररोचनाया अन्यत्र प्रवृत्ति हेतुत्वा भावात । अर्थवादानां च भूतान्वारायान मात्र विश्रान्त्या निराकक्षित्वात् । प्रयोजनार्थ विध्य नुधाचनस्य प्राक्तनदूषणं । विध्युपयुक्तस्यच फलकरणादेरन्यत________________
+॥६॥ - अनित्य संयोगात् ॥ १-२ - ६॥ (पू - ६)
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पूर्वस्मिन्नधिकरणे वेदप्रामाण्यं सिद्धं कृत्वैवानित्यसंयोगस्य श्रुतिसामान्यमानेण परिहारउक्तः, इहतूक्तैहेतुभिरर्थवादांशस्याक्षेपे तदुपष्टंभकतया पुनरुत्थाप्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+पूर्वस्मिन्नधिकरणे वेदप्रामाण्यं सिद्धं कृत्वैवानित्यसंयोगस्य श्रुतिसामान्यमानेण परिहारउक्तः, इहतूक्तैहेतुभिरर्थवादांशस्याक्षेपे तदुपष्टंभकतया पुनरुत्थाप्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यद्धा - प्रक्षिप्तस्य पुनरुत्थापनं मन्दं ।  
+नचार्थवादे ध्वधिकाशंकास्ति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यद्धा - प्रक्षिप्तस्य पुनरुत्थापनं मन्दं ।  
+नचार्थवादे ध्वधिकाशंकास्ति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सत्यपि तत्रैवपरिहर्तव्या।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सत्यपि तत्रैवपरिहर्तव्या।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+असाधारण्ये नच तत्रैव व्याख्यातमस्माभिः ।  
+अतोन्यथा व्याकुर्मः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+असाधारण्ये नच तत्रैव व्याख्यातमस्माभिः ।  
+अतोन्यथा व्याकुर्मः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उक्तै तुभि भंवत्वनित्य मर्थवाद वाक्यजातं, तथापि चौदनाभागे किमायातमिति यदि कश्चि या प्रत्याह " अनित्य संयोगादि" ति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+उक्तै तुभि भंवत्वनित्य मर्थवाद वाक्यजातं, तथापि चौदनाभागे किमायातमिति यदि कश्चि या प्रत्याह " अनित्य संयोगादि" ति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उक्तप्रकारेणा नित्य लक्षणापन्नरर्थवादवाक्पैः संयोगा दन्यत्रा प्यनाश्वासइति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+उक्तप्रकारेणा नित्य लक्षणापन्नरर्थवादवाक्पैः संयोगा दन्यत्रा प्यनाश्वासइति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथवा विध्यर्थवादयो भित्रवाक्यतापक्षेह्यानर्थक्यादि दूषणमुक्तं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अथवा विध्यर्थवादयो भित्रवाक्यतापक्षेह्यानर्थक्यादि दूषणमुक्तं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथैकवाक्य तापक्ष प्रतिक्षिपति “ अनित्यसंयोगादि" ति । नित्यसंयोगाभावो नित्यसंयोगः । नहि विध्यर्थवादयो नित्यसंयोगः, परस्पराकांक्षायांहित योस्सम्बन्धनियमस्स्यात् । नचात्रसास्ति, अर्थवादान्वय मन्तरेण विध्युदेशस्य प्रवर्तकत्वशक्तेः; यथार्थवादरहितस्य । नार्थवादस्सर्वेषु विधिषु सार्वभौमः, “बसन्तायकपिचलागलभेत " इत्यादिषु तदभावा प्रधान विधिवपि ।
+
+नचांगांगिनो रन्योन्यार्थवादेनसार्थकत्वं, अन्य विषय प्ररोचनाया अन्यत्र प्रवृत्ति हेतुत्वा भावात ।
+
+अर्थवादानां च भूतान्वारायान मात्र विश्रान्त्या निराकक्षित्वात् ।
+
+प्रयोजनार्थ विध्य नुधाचनस्य प्राक्तनदूषणं ।
+
+विध्युपयुक्तस्यच फलकरणादेरन्यत________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अथैकवाक्य तापक्ष प्रतिक्षिपति “ अनित्यसंयोगादि" ति । नित्यसंयोगाभावो नित्यसंयोगः । नहि विध्यर्थवादयो नित्यसंयोगः, परस्पराकांक्षायांहित योस्सम्बन्धनियमस्स्यात् । नचात्रसास्ति, अर्थवादान्वय मन्तरेण विध्युदेशस्य प्रवर्तकत्वशक्तेः; यथार्थवादरहितस्य । नार्थवादस्सर्वेषु विधिषु सार्वभौमः, “बसन्तायकपिचलागलभेत " इत्यादिषु तदभावा प्रधान विधिवपि ।
+
+नचांगांगिनो रन्योन्यार्थवादेनसार्थकत्वं, अन्य विषय प्ररोचनाया अन्यत्र प्रवृत्ति हेतुत्वा भावात ।
+
+अर्थवादानां च भूतान्वारायान मात्र विश्रान्त्या निराकक्षित्वात् ।
+
+प्रयोजनार्थ विध्य नुधाचनस्य प्राक्तनदूषणं ।
+
+विध्युपयुक्तस्यच फलकरणादेरन्यत________________
 </details>
 
 </details>
@@ -7846,28 +18172,142 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शास्त्रमुक्तावली । सत्र समभिव्याहत निमन्त्रणादि समानयोगक्षेमतया विधिशब्द निर्दिष्टस्य प्रेरणस्य शब्दवाच्यत्वं । तथाच सांख्याधिकरण भाष्य" स्वशासनावबोधिशास्त्रंच प्रदिश्ये " ति । अवशासनंहि शास्त्रेणां वोधनीयमुक्तं । शासनमेवहि प्रेषणं । अयमेवच विधिशब्दार्थों वेदानामभिमतइति, परेपि केचिदनुवदन्ति । तत्वरनाकरकारैश्चोक्तम् । एवंच प्रेषणे शाब्दे तस्य निर्विषयस्य बोधयितुमशक्यत्वात् , धारव. भंस्य कर्तव्यत्व मप्यध्यवसितमेव । अथापि प्रेषणविषयस्य धात्वर्थस्य साध्यत्वाभिधानं नकेवलस्य । तदभिप्रायेण शारीरकायेभाष्य - " विधिवाक्येषु धात्वर्थस्य कर्तृव्यापार साध्यतामात्र शब्दानुशासन सिद्धं लिङादे ाच्यमित्यध्यवसीयत" इति । एतदेवच वेदार्थसंग्रहेप्युक्तम् - " लिकादेः कोयमर्थः परिगृहीतो भवति ? यजदेवपूजायामिति देवताराधनरूपयागादेः प्रकृत्यर्थस्य कर्तृव्यापारसाध्यता व्युत्पत्तिसिद्धां लिङादयोभिदधतीति न किश्चिदनुपपन्नम् । कवाचिनां प्रत्ययानां प्रकृत्यर्थस्य कर्तृव्यापार सम्बन्धप्रकारोहिवाच्यः । भूतवर्तमानतादिमन्येवदन्ति । लिङादयस्तुकर्तृव्यापार साध्यतां वद
+शास्त्रमुक्तावली ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-शास्त्रमुक्तावली । सत्र समभिव्याहत निमन्त्रणादि समानयोगक्षेमतया विधिशब्द निर्दिष्टस्य प्रेरणस्य शब्दवाच्यत्वं । तथाच सांख्याधिकरण भाष्य" स्वशासनावबोधिशास्त्रंच प्रदिश्ये " ति । अवशासनंहि शास्त्रेणां वोधनीयमुक्तं । शासनमेवहि प्रेषणं । अयमेवच विधिशब्दार्थों वेदानामभिमतइति, परेपि केचिदनुवदन्ति । तत्वरनाकरकारैश्चोक्तम् । एवंच प्रेषणे शाब्दे तस्य निर्विषयस्य बोधयितुमशक्यत्वात् , धारव. भंस्य कर्तव्यत्व मप्यध्यवसितमेव । अथापि प्रेषणविषयस्य धात्वर्थस्य साध्यत्वाभिधानं नकेवलस्य । तदभिप्रायेण शारीरकायेभाष्य - " विधिवाक्येषु धात्वर्थस्य कर्तृव्यापार साध्यतामात्र शब्दानुशासन सिद्धं लिङादे ाच्यमित्यध्यवसीयत" इति । एतदेवच वेदार्थसंग्रहेप्युक्तम् - " लिकादेः कोयमर्थः परिगृहीतो भवति ? यजदेवपूजायामिति देवताराधनरूपयागादेः प्रकृत्यर्थस्य कर्तृव्यापारसाध्यता व्युत्पत्तिसिद्धां लिङादयोभिदधतीति न किश्चिदनुपपन्नम् । कवाचिनां प्रत्ययानां प्रकृत्यर्थस्य कर्तृव्यापार सम्बन्धप्रकारोहिवाच्यः । भूतवर्तमानतादिमन्येवदन्ति । लिङादयस्तुकर्तृव्यापार साध्यतां वद
+शास्त्रमुक्तावली ।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ती" ति । तत्रैव द्रविडभाष्यमुपा - " स्वशासनानुवर्तिनं शास्वाकारु [ ण्या सभगवान् वर्धयत ] ण्यस्वभावाच्च वर्धयेतविद्धाकर्मदक्षः । ” इति । अनन्तरंच भगवद्गीताया मेवायमर्थों दर्शितः " येमेमतमिदं नित्य मनुतिष्ठन्ति मानवाः । श्रद्धावन्तो नसूयन्तो मुच्यन्ते तेपि कर्मभिः । येत्वे तदभ्यसूयन्तो ना नुतिष्ठन्ति मे मतं । सर्वज्ञानविमूढां स्ता विद्धिनष्टा नचेतसः ॥” इति स्वाज्ञानुवर्तिनः प्रशस्य विपरीतान्बिनिन्ध, पुनरपि स्वाज्ञानुपालनमकुर्वतामासुर प्रकृत्यन्त व मभिधायाधमागतिश्चोक्ता" इति । यत्तदीपे कर्तृधिकरणे प्रोक्तं " यजेतोपातीतेतिहि कर्तृलकारः, अतः कारमेवबोधयति । शाखं " इति । तदात्मनः कर्तृत्वं श्रुतिखिद्ध मित्येतदर्थ, मतु लि | कादिप्रत्यय वाच्यविशेषनिष्कर्षपरं । यदा-यजेत्यादी स्वव्यापार________________
+सत्र समभिव्याहत निमन्त्रणादि समानयोगक्षेमतया विधिशब्द निर्दिष्टस्य प्रेरणस्य शब्दवाच्यत्वं ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-ती" ति । तत्रैव द्रविडभाष्यमुपा - " स्वशासनानुवर्तिनं शास्वाकारु [ ण्या सभगवान् वर्धयत ] ण्यस्वभावाच्च वर्धयेतविद्धाकर्मदक्षः । ” इति । अनन्तरंच भगवद्गीताया मेवायमर्थों दर्शितः " येमेमतमिदं नित्य मनुतिष्ठन्ति मानवाः । श्रद्धावन्तो नसूयन्तो मुच्यन्ते तेपि कर्मभिः । येत्वे तदभ्यसूयन्तो ना नुतिष्ठन्ति मे मतं । सर्वज्ञानविमूढां स्ता विद्धिनष्टा नचेतसः ॥” इति स्वाज्ञानुवर्तिनः प्रशस्य विपरीतान्बिनिन्ध, पुनरपि स्वाज्ञानुपालनमकुर्वतामासुर प्रकृत्यन्त व मभिधायाधमागतिश्चोक्ता" इति । यत्तदीपे कर्तृधिकरणे प्रोक्तं " यजेतोपातीतेतिहि कर्तृलकारः, अतः कारमेवबोधयति । शाखं " इति । तदात्मनः कर्तृत्वं श्रुतिखिद्ध मित्येतदर्थ, मतु लि | कादिप्रत्यय वाच्यविशेषनिष्कर्षपरं । यदा-यजेत्यादी स्वव्यापार________________
+सत्र समभिव्याहत निमन्त्रणादि समानयोगक्षेमतया विधिशब्द निर्दिष्टस्य प्रेरणस्य शब्दवाच्यत्वं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाच सांख्याधिकरण भाष्य" स्वशासनावबोधिशास्त्रंच प्रदिश्ये " ति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तथाच सांख्याधिकरण भाष्य" स्वशासनावबोधिशास्त्रंच प्रदिश्ये " ति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अवशासनंहि शास्त्रेणां वोधनीयमुक्तं ।  
+शासनमेवहि प्रेषणं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अवशासनंहि शास्त्रेणां वोधनीयमुक्तं ।  
+शासनमेवहि प्रेषणं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अयमेवच विधिशब्दार्थों वेदानामभिमतइति, परेपि केचिदनुवदन्ति । तत्वरनाकरकारैश्चोक्तम् । एवंच प्रेषणे शाब्दे तस्य निर्विषयस्य बोधयितुमशक्यत्वात् , धारव. भंस्य कर्तव्यत्व मप्यध्यवसितमेव । अथापि प्रेषणविषयस्य धात्वर्थस्य साध्यत्वाभिधानं नकेवलस्य । तदभिप्रायेण शारीरकायेभाष्य - " विधिवाक्येषु धात्वर्थस्य कर्तृव्यापार साध्यतामात्र शब्दानुशासन सिद्धं लिङादे ाच्यमित्यध्यवसीयत" इति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अयमेवच विधिशब्दार्थों वेदानामभिमतइति, परेपि केचिदनुवदन्ति । तत्वरनाकरकारैश्चोक्तम् । एवंच प्रेषणे शाब्दे तस्य निर्विषयस्य बोधयितुमशक्यत्वात् , धारव. भंस्य कर्तव्यत्व मप्यध्यवसितमेव । अथापि प्रेषणविषयस्य धात्वर्थस्य साध्यत्वाभिधानं नकेवलस्य । तदभिप्रायेण शारीरकायेभाष्य - " विधिवाक्येषु धात्वर्थस्य कर्तृव्यापार साध्यतामात्र शब्दानुशासन सिद्धं लिङादे ाच्यमित्यध्यवसीयत" इति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतदेवच वेदार्थसंग्रहेप्युक्तम् - " लिकादेः कोयमर्थः परिगृहीतो भवति ?
+
+यजदेवपूजायामिति देवताराधनरूपयागादेः प्रकृत्यर्थस्य कर्तृव्यापारसाध्यता व्युत्पत्तिसिद्धां लिङादयोभिदधतीति न किश्चिदनुपपन्नम् ।
+
+कवाचिनां प्रत्ययानां प्रकृत्यर्थस्य कर्तृव्यापार सम्बन्धप्रकारोहिवाच्यः ।
+
+भूतवर्तमानतादिमन्येवदन्ति । लिङादयस्तुकर्तृव्यापार साध्यतां वद
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एतदेवच वेदार्थसंग्रहेप्युक्तम् - " लिकादेः कोयमर्थः परिगृहीतो भवति ?
+
+यजदेवपूजायामिति देवताराधनरूपयागादेः प्रकृत्यर्थस्य कर्तृव्यापारसाध्यता व्युत्पत्तिसिद्धां लिङादयोभिदधतीति न किश्चिदनुपपन्नम् ।
+
+कवाचिनां प्रत्ययानां प्रकृत्यर्थस्य कर्तृव्यापार सम्बन्धप्रकारोहिवाच्यः ।
+
+भूतवर्तमानतादिमन्येवदन्ति । लिङादयस्तुकर्तृव्यापार साध्यतां वद
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+ती" ति । तत्रैव द्रविडभाष्यमुपा - " स्वशासनानुवर्तिनं शास्वाकारु [ ण्या सभगवान् वर्धयत ] ण्यस्वभावाच्च वर्धयेतविद्धाकर्मदक्षः ।
+” इति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+ती" ति । तत्रैव द्रविडभाष्यमुपा - " स्वशासनानुवर्तिनं शास्वाकारु [ ण्या सभगवान् वर्धयत ] ण्यस्वभावाच्च वर्धयेतविद्धाकर्मदक्षः ।
+” इति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनन्तरंच भगवद्गीताया मेवायमर्थों दर्शितः " येमेमतमिदं नित्य मनुतिष्ठन्ति मानवाः । श्रद्धावन्तो नसूयन्तो मुच्यन्ते तेपि कर्मभिः । येत्वे तदभ्यसूयन्तो ना नुतिष्ठन्ति मे मतं । सर्वज्ञानविमूढां स्ता विद्धिनष्टा नचेतसः ॥” इति स्वाज्ञानुवर्तिनः प्रशस्य विपरीतान्बिनिन्ध, पुनरपि स्वाज्ञानुपालनमकुर्वतामासुर प्रकृत्यन्त व मभिधायाधमागतिश्चोक्ता" इति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अनन्तरंच भगवद्गीताया मेवायमर्थों दर्शितः " येमेमतमिदं नित्य मनुतिष्ठन्ति मानवाः । श्रद्धावन्तो नसूयन्तो मुच्यन्ते तेपि कर्मभिः । येत्वे तदभ्यसूयन्तो ना नुतिष्ठन्ति मे मतं । सर्वज्ञानविमूढां स्ता विद्धिनष्टा नचेतसः ॥” इति स्वाज्ञानुवर्तिनः प्रशस्य विपरीतान्बिनिन्ध, पुनरपि स्वाज्ञानुपालनमकुर्वतामासुर प्रकृत्यन्त व मभिधायाधमागतिश्चोक्ता" इति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यत्तदीपे कर्तृधिकरणे प्रोक्तं " यजेतोपातीतेतिहि कर्तृलकारः, अतः कारमेवबोधयति । शाखं " इति । तदात्मनः कर्तृत्वं श्रुतिखिद्ध मित्येतदर्थ, मतु लि | कादिप्रत्यय वाच्यविशेषनिष्कर्षपरं । यदा-यजेत्यादी स्वव्यापार________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यत्तदीपे कर्तृधिकरणे प्रोक्तं " यजेतोपातीतेतिहि कर्तृलकारः, अतः कारमेवबोधयति । शाखं " इति । तदात्मनः कर्तृत्वं श्रुतिखिद्ध मित्येतदर्थ, मतु लि | कादिप्रत्यय वाच्यविशेषनिष्कर्षपरं । यदा-यजेत्यादी स्वव्यापार________________
 </details>
 
 </details>
@@ -7888,28 +18328,148 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-साध्ययागादि विशिष्टइति कर्तृप्राधान्येन चोधनमाभितम्, कर्ताचा ख्यातान्तर साधारणत्वान्न लिङादे विशेषत्तोर्थः । एवं - " स्वर्गका "मायजेत । [ इत्येवमा ] इत्यादिषु कारवाच्य [चक ] कर्तृविशे पसमर्प [ णपराणां ] काणां स्वर्गकामादिपदानां नियोज्यसमर्प [ णपर त्वं ] कत्वं शब्दानुशासन विरुद्ध" मिति वेदार्थसंग्रहोपि । इत्थं प्रेष णस्य शाब्दत्वपक्षे निर्वाहः । गम्यमानत्वपक्षे प्येषां अन्थानां नकश्चि द्विरोधः । अनुशासनं तु कथंचिन्नेयम् । अतोविधिः प्रेषणं, तदर्थ स्वा ल्लिकादिरिहविधिः । यद्वा विधीयते - कर्तव्यतया बोध्यते, विशि टोयागादि रनेनेलिचोदनावाक्यमेवविधिः । स्वर्गकामस्साध्ययागादि विशिष्ट इतिहिविध्युदेशार्थः । अतश्चोदनावाक्ये नार्थवादाना मेकवा क्यत्वात् । अर्थवादाः, विधीनां, स्तुत्यर्थेन, स्युः । स्तुत्यानिन्दाप्युप लक्षिता । विधिनेत्युपक्रम्य विधीनामिति बहुवचन विध्यन्तर्गतेन येन केनचि दंशन स्तावकतया ऽन्वयद्योतनार्थ ।।
+साध्ययागादि विशिष्टइति कर्तृप्राधान्येन चोधनमाभितम्, कर्ताचा ख्यातान्तर साधारणत्वान्न लिङादे विशेषत्तोर्थः । एवं - " स्वर्गका "मायजेत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-साध्ययागादि विशिष्टइति कर्तृप्राधान्येन चोधनमाभितम्, कर्ताचा ख्यातान्तर साधारणत्वान्न लिङादे विशेषत्तोर्थः । एवं - " स्वर्गका "मायजेत । [ इत्येवमा ] इत्यादिषु कारवाच्य [चक ] कर्तृविशे पसमर्प [ णपराणां ] काणां स्वर्गकामादिपदानां नियोज्यसमर्प [ णपर त्वं ] कत्वं शब्दानुशासन विरुद्ध" मिति वेदार्थसंग्रहोपि । इत्थं प्रेष णस्य शाब्दत्वपक्षे निर्वाहः । गम्यमानत्वपक्षे प्येषां अन्थानां नकश्चि द्विरोधः । अनुशासनं तु कथंचिन्नेयम् । अतोविधिः प्रेषणं, तदर्थ स्वा ल्लिकादिरिहविधिः । यद्वा विधीयते - कर्तव्यतया बोध्यते, विशि टोयागादि रनेनेलिचोदनावाक्यमेवविधिः । स्वर्गकामस्साध्ययागादि विशिष्ट इतिहिविध्युदेशार्थः । अतश्चोदनावाक्ये नार्थवादाना मेकवा क्यत्वात् । अर्थवादाः, विधीनां, स्तुत्यर्थेन, स्युः । स्तुत्यानिन्दाप्युप लक्षिता । विधिनेत्युपक्रम्य विधीनामिति बहुवचन विध्यन्तर्गतेन येन केनचि दंशन स्तावकतया ऽन्वयद्योतनार्थ ।।
+साध्ययागादि विशिष्टइति कर्तृप्राधान्येन चोधनमाभितम्, कर्ताचा ख्यातान्तर साधारणत्वान्न लिङादे विशेषत्तोर्थः । एवं - " स्वर्गका "मायजेत ।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतदुक्तं भवति । यदुक्तं विध्युद्देशे नैकवाक्यतयाचार्थवादानां प्रामाण्यं न सिद्धयतीति । तत्रतिष्ठतु तावत्प्रादेशिकीस्वायसर साध्या भिन्नवाक्यता । सामान्येनैकवाक्यतायां तावदानर्थक्यं न पश्यामः, स्तुत्यादिमुखेन सप्रयोजनत्वात् । तत्र या न्यसम्भवत्स्वार्थानि दर्शिता नि तानि विचारयिष्यामः । यानिपुनरविरुद्धस्वार्थानि तानि तावद जहत्स्वार्थानि स्तावकतयैकवाक्यत्वंलभन्ते । यथा-"वायव्यं श्वेतमालभेत भूतिकामोचायुर्वे क्षेपिष्ठा देवता वायुमेवस्वेनभागधेयेनोपधावति स एवैनं भूतिं गमयती" त्यादि । इह किल राजसेवादिवाक्ये राज गुणवर्णनव (देवपूजाविधायिनि वाक्ये देवतास्तुति लोंक व्युत्पत्ति प्रकारानविक्रमेण समन्वतीति सांप्रत्ययिकाय पन्थाः । क्षिप्रदेवताकंच कर्म क्षिप्रफलदं भवतीति कर्म प्ररोचितं भवति । यद्यपि विधिवलादेव पुरुषः प्रवर्तते, तथाप्येव मर्थवादैः परीचितं कर्म शीव्र मनुष्ठानाय घटत इत्यपि लोकमसि.________________
+[ इत्येवमा ] इत्यादिषु कारवाच्य [चक ] कर्तृविशे पसमर्प [ णपराणां ] काणां स्वर्गकामादिपदानां नियोज्यसमर्प [ णपर त्वं ] कत्वं शब्दानुशासन विरुद्ध" मिति वेदार्थसंग्रहोपि ।
+
+इत्थं प्रेष णस्य शाब्दत्वपक्षे निर्वाहः ।  
+गम्यमानत्वपक्षे प्येषां अन्थानां नकश्चि द्विरोधः ।
+
+अनुशासनं तु कथंचिन्नेयम् ।
+
+अतोविधिः प्रेषणं, तदर्थ स्वा ल्लिकादिरिहविधिः ।
+
+यद्वा विधीयते - कर्तव्यतया बोध्यते, विशि टोयागादि रनेनेलिचोदनावाक्यमेवविधिः ।
+
+स्वर्गकामस्साध्ययागादि विशिष्ट इतिहिविध्युदेशार्थः ।
+
+अतश्चोदनावाक्ये नार्थवादाना मेकवा क्यत्वात् ।  
+अर्थवादाः, विधीनां, स्तुत्यर्थेन, स्युः ।
+
+स्तुत्यानिन्दाप्युप लक्षिता ।
+
+विधिनेत्युपक्रम्य विधीनामिति बहुवचन विध्यन्तर्गतेन येन केनचि दंशन स्तावकतया ऽन्वयद्योतनार्थ ।।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-एतदुक्तं भवति । यदुक्तं विध्युद्देशे नैकवाक्यतयाचार्थवादानां प्रामाण्यं न सिद्धयतीति । तत्रतिष्ठतु तावत्प्रादेशिकीस्वायसर साध्या भिन्नवाक्यता । सामान्येनैकवाक्यतायां तावदानर्थक्यं न पश्यामः, स्तुत्यादिमुखेन सप्रयोजनत्वात् । तत्र या न्यसम्भवत्स्वार्थानि दर्शिता नि तानि विचारयिष्यामः । यानिपुनरविरुद्धस्वार्थानि तानि तावद जहत्स्वार्थानि स्तावकतयैकवाक्यत्वंलभन्ते । यथा-"वायव्यं श्वेतमालभेत भूतिकामोचायुर्वे क्षेपिष्ठा देवता वायुमेवस्वेनभागधेयेनोपधावति स एवैनं भूतिं गमयती" त्यादि । इह किल राजसेवादिवाक्ये राज गुणवर्णनव (देवपूजाविधायिनि वाक्ये देवतास्तुति लोंक व्युत्पत्ति प्रकारानविक्रमेण समन्वतीति सांप्रत्ययिकाय पन्थाः । क्षिप्रदेवताकंच कर्म क्षिप्रफलदं भवतीति कर्म प्ररोचितं भवति । यद्यपि विधिवलादेव पुरुषः प्रवर्तते, तथाप्येव मर्थवादैः परीचितं कर्म शीव्र मनुष्ठानाय घटत इत्यपि लोकमसि.________________
+[ इत्येवमा ] इत्यादिषु कारवाच्य [चक ] कर्तृविशे पसमर्प [ णपराणां ] काणां स्वर्गकामादिपदानां नियोज्यसमर्प [ णपर त्वं ] कत्वं शब्दानुशासन विरुद्ध" मिति वेदार्थसंग्रहोपि ।
+
+इत्थं प्रेष णस्य शाब्दत्वपक्षे निर्वाहः ।  
+गम्यमानत्वपक्षे प्येषां अन्थानां नकश्चि द्विरोधः ।
+
+अनुशासनं तु कथंचिन्नेयम् ।
+
+अतोविधिः प्रेषणं, तदर्थ स्वा ल्लिकादिरिहविधिः ।
+
+यद्वा विधीयते - कर्तव्यतया बोध्यते, विशि टोयागादि रनेनेलिचोदनावाक्यमेवविधिः ।
+
+स्वर्गकामस्साध्ययागादि विशिष्ट इतिहिविध्युदेशार्थः ।
+
+अतश्चोदनावाक्ये नार्थवादाना मेकवा क्यत्वात् ।  
+अर्थवादाः, विधीनां, स्तुत्यर्थेन, स्युः ।
+
+स्तुत्यानिन्दाप्युप लक्षिता ।
+
+विधिनेत्युपक्रम्य विधीनामिति बहुवचन विध्यन्तर्गतेन येन केनचि दंशन स्तावकतया ऽन्वयद्योतनार्थ ।।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतदुक्तं भवति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एतदुक्तं भवति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदुक्तं विध्युद्देशे नैकवाक्यतयाचार्थवादानां प्रामाण्यं न सिद्धयतीति । तत्रतिष्ठतु तावत्प्रादेशिकीस्वायसर साध्या भिन्नवाक्यता । सामान्येनैकवाक्यतायां तावदानर्थक्यं न पश्यामः, स्तुत्यादिमुखेन सप्रयोजनत्वात् । तत्र या न्यसम्भवत्स्वार्थानि दर्शिता नि तानि विचारयिष्यामः । यानिपुनरविरुद्धस्वार्थानि तानि तावद जहत्स्वार्थानि स्तावकतयैकवाक्यत्वंलभन्ते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यदुक्तं विध्युद्देशे नैकवाक्यतयाचार्थवादानां प्रामाण्यं न सिद्धयतीति । तत्रतिष्ठतु तावत्प्रादेशिकीस्वायसर साध्या भिन्नवाक्यता । सामान्येनैकवाक्यतायां तावदानर्थक्यं न पश्यामः, स्तुत्यादिमुखेन सप्रयोजनत्वात् । तत्र या न्यसम्भवत्स्वार्थानि दर्शिता नि तानि विचारयिष्यामः । यानिपुनरविरुद्धस्वार्थानि तानि तावद जहत्स्वार्थानि स्तावकतयैकवाक्यत्वंलभन्ते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यथा-"वायव्यं श्वेतमालभेत भूतिकामोचायुर्वे क्षेपिष्ठा देवता वायुमेवस्वेनभागधेयेनोपधावति स एवैनं भूतिं गमयती" त्यादि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यथा-"वायव्यं श्वेतमालभेत भूतिकामोचायुर्वे क्षेपिष्ठा देवता वायुमेवस्वेनभागधेयेनोपधावति स एवैनं भूतिं गमयती" त्यादि ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इह किल राजसेवादिवाक्ये राज गुणवर्णनव (देवपूजाविधायिनि वाक्ये देवतास्तुति लोंक व्युत्पत्ति प्रकारानविक्रमेण समन्वतीति सांप्रत्ययिकाय पन्थाः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+इह किल राजसेवादिवाक्ये राज गुणवर्णनव (देवपूजाविधायिनि वाक्ये देवतास्तुति लोंक व्युत्पत्ति प्रकारानविक्रमेण समन्वतीति सांप्रत्ययिकाय पन्थाः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क्षिप्रदेवताकंच कर्म क्षिप्रफलदं भवतीति कर्म प्ररोचितं भवति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+क्षिप्रदेवताकंच कर्म क्षिप्रफलदं भवतीति कर्म प्ररोचितं भवति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यद्यपि विधिवलादेव पुरुषः प्रवर्तते, तथाप्येव मर्थवादैः परीचितं कर्म शीव्र मनुष्ठानाय घटत इत्यपि लोकमसि.________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यद्यपि विधिवलादेव पुरुषः प्रवर्तते, तथाप्येव मर्थवादैः परीचितं कर्म शीव्र मनुष्ठानाय घटत इत्यपि लोकमसि.________________
 </details>
 
 </details>
@@ -8014,14 +18574,172 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-|सू - तुल्यंच साम्प्रदायिकम् ॥१-२-८॥ (सि - २) च शंकानिवृत्त्यर्थः । यद्धा विध्येकवाक्यतया सह सांप्रदापिकतुल्यत्वं समुच्चिनोति । सम्प्रदायप्रयोजकं सर्व विधिभागेन तुल्य मर्थवादानाम् । नानादिनिधनाविच्छिन्न सम्प्रदायतया ऽनन्तै रध्वतृभि रभ्यस्यमाने स्वरादिमात्राम्यथाकरणेपि बहुभि निवार्यमाणे 5र्थवादांशे प्रक्षेपसम्भवः । अन्यथा विधिष्वप्यनाश्वासः । समंचा स्मर्यमाणकर्तृकत्वं विध्यर्थवादयोः । नचार्थवादा नवधूय स्वाध्यायो ऽध्येतव्य इत्युच्यते । नच तथा प्रेक्षावद्भि रप्यनुष्ठीयते । अध्याया नध्यायाचार्योच्चारणानूच्चारण शिष्याचार्यभावादि स्तुल्य एवार्थवाद भागेपि । नच निरर्थके क्वचिदेव मादर स्तम्भवति । अविनार्था चैते नियमाः, अध्ययनसम्बन्धस्मृते स्सन्निहितप्रयोजनव दध्ययनपरि. स्यागे इत्वभावात । तत्र चाविनस्या पेक्षितत्वात् । दृष्टे सम्भवत्यदृष्ट क्लप्तवयोगात् । क्रतुसाधनस्वरूपेण नियमे चिन् रत्वापकारित्वप्रसंगा________________
+|सू - तुल्यंच साम्प्रदायिकम् ॥१-२-८॥ (सि - २) च शंकानिवृत्त्यर्थः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-|सू - तुल्यंच साम्प्रदायिकम् ॥१-२-८॥ (सि - २) च शंकानिवृत्त्यर्थः । यद्धा विध्येकवाक्यतया सह सांप्रदापिकतुल्यत्वं समुच्चिनोति । सम्प्रदायप्रयोजकं सर्व विधिभागेन तुल्य मर्थवादानाम् । नानादिनिधनाविच्छिन्न सम्प्रदायतया ऽनन्तै रध्वतृभि रभ्यस्यमाने स्वरादिमात्राम्यथाकरणेपि बहुभि निवार्यमाणे 5र्थवादांशे प्रक्षेपसम्भवः । अन्यथा विधिष्वप्यनाश्वासः । समंचा स्मर्यमाणकर्तृकत्वं विध्यर्थवादयोः । नचार्थवादा नवधूय स्वाध्यायो ऽध्येतव्य इत्युच्यते । नच तथा प्रेक्षावद्भि रप्यनुष्ठीयते । अध्याया नध्यायाचार्योच्चारणानूच्चारण शिष्याचार्यभावादि स्तुल्य एवार्थवाद भागेपि । नच निरर्थके क्वचिदेव मादर स्तम्भवति । अविनार्था चैते नियमाः, अध्ययनसम्बन्धस्मृते स्सन्निहितप्रयोजनव दध्ययनपरि. स्यागे इत्वभावात । तत्र चाविनस्या पेक्षितत्वात् । दृष्टे सम्भवत्यदृष्ट क्लप्तवयोगात् । क्रतुसाधनस्वरूपेण नियमे चिन् रत्वापकारित्वप्रसंगा________________
+|सू - तुल्यंच साम्प्रदायिकम् ॥१-२-८॥ (सि - २) च शंकानिवृत्त्यर्थः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यद्धा विध्येकवाक्यतया सह सांप्रदापिकतुल्यत्वं समुच्चिनोति ।  
+सम्प्रदायप्रयोजकं सर्व विधिभागेन तुल्य मर्थवादानाम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यद्धा विध्येकवाक्यतया सह सांप्रदापिकतुल्यत्वं समुच्चिनोति ।  
+सम्प्रदायप्रयोजकं सर्व विधिभागेन तुल्य मर्थवादानाम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नानादिनिधनाविच्छिन्न सम्प्रदायतया ऽनन्तै रध्वतृभि रभ्यस्यमाने स्वरादिमात्राम्यथाकरणेपि बहुभि निवार्यमाणे 5र्थवादांशे प्रक्षेपसम्भवः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नानादिनिधनाविच्छिन्न सम्प्रदायतया ऽनन्तै रध्वतृभि रभ्यस्यमाने स्वरादिमात्राम्यथाकरणेपि बहुभि निवार्यमाणे 5र्थवादांशे प्रक्षेपसम्भवः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्यथा विधिष्वप्यनाश्वासः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अन्यथा विधिष्वप्यनाश्वासः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+समंचा स्मर्यमाणकर्तृकत्वं विध्यर्थवादयोः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+समंचा स्मर्यमाणकर्तृकत्वं विध्यर्थवादयोः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचार्थवादा नवधूय स्वाध्यायो ऽध्येतव्य इत्युच्यते ।  
+नच तथा प्रेक्षावद्भि रप्यनुष्ठीयते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नचार्थवादा नवधूय स्वाध्यायो ऽध्येतव्य इत्युच्यते ।  
+नच तथा प्रेक्षावद्भि रप्यनुष्ठीयते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अध्याया नध्यायाचार्योच्चारणानूच्चारण शिष्याचार्यभावादि स्तुल्य एवार्थवाद भागेपि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अध्याया नध्यायाचार्योच्चारणानूच्चारण शिष्याचार्यभावादि स्तुल्य एवार्थवाद भागेपि ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच निरर्थके क्वचिदेव मादर स्तम्भवति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नच निरर्थके क्वचिदेव मादर स्तम्भवति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अविनार्था चैते नियमाः, अध्ययनसम्बन्धस्मृते स्सन्निहितप्रयोजनव दध्ययनपरि. स्यागे इत्वभावात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अविनार्था चैते नियमाः, अध्ययनसम्बन्धस्मृते स्सन्निहितप्रयोजनव दध्ययनपरि. स्यागे इत्वभावात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र चाविनस्या पेक्षितत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तत्र चाविनस्या पेक्षितत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+दृष्टे सम्भवत्यदृष्ट क्लप्तवयोगात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+दृष्टे सम्भवत्यदृष्ट क्लप्तवयोगात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+क्रतुसाधनस्वरूपेण नियमे चिन् रत्वापकारित्वप्रसंगा________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+क्रतुसाधनस्वरूपेण नियमे चिन् रत्वापकारित्वप्रसंगा________________
 </details>
 
 </details>
@@ -8070,14 +18788,92 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-योगभूत स्तस्मादुपपद्येत ॥ १.२.१॥ (सि-३) वस्तादर्थे तदविरोधं समुच्चिनोति । यासारोदनात्मवपोखे । दन स्तेयानृतवादादिषु शास्त्रविरोधात्मिकानुपपत्ति रुक्ता, सात्र प्ररोचनार्थत्वपक्षे न । स्तेयादेः, प्रयोगे अनुष्ठाने हि, अर्थवादानां विवक्षिते प्रत्यक्षया सत्तनिषेधश्रुत्या विरोध स्स्यात् । नचार्थवादरूपशब्दस्य अर्थ सवनुष्ठानात्मा दृश्यते । तस्मा दुपपद्येत, अर्थवादप्रामाण्यम् । 'अप्राप्तां चानुपपत्ति । 'अमाप्त चानुपपत्ति ' मित्यन्यौ पाठी अध्याहारादिपरिग्रहक्लेशात् , “सा न प्राप्नोती" ति शाबरयोजनाननु रूपत्वात, प्रथमान्तपाठस्यापि सर्वै स्वीकृतत्वाच्चानादरणीयौ । प्रक्षे पबुद्धयैव वातिककृतापि पाठान्तरद्धयं व्याख्यातम् ।
+योगभूत स्तस्मादुपपद्येत ॥ १.२.१॥ (सि-३)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-योगभूत स्तस्मादुपपद्येत ॥ १.२.१॥ (सि-३) वस्तादर्थे तदविरोधं समुच्चिनोति । यासारोदनात्मवपोखे । दन स्तेयानृतवादादिषु शास्त्रविरोधात्मिकानुपपत्ति रुक्ता, सात्र प्ररोचनार्थत्वपक्षे न । स्तेयादेः, प्रयोगे अनुष्ठाने हि, अर्थवादानां विवक्षिते प्रत्यक्षया सत्तनिषेधश्रुत्या विरोध स्स्यात् । नचार्थवादरूपशब्दस्य अर्थ सवनुष्ठानात्मा दृश्यते । तस्मा दुपपद्येत, अर्थवादप्रामाण्यम् । 'अप्राप्तां चानुपपत्ति । 'अमाप्त चानुपपत्ति ' मित्यन्यौ पाठी अध्याहारादिपरिग्रहक्लेशात् , “सा न प्राप्नोती" ति शाबरयोजनाननु रूपत्वात, प्रथमान्तपाठस्यापि सर्वै स्वीकृतत्वाच्चानादरणीयौ । प्रक्षे पबुद्धयैव वातिककृतापि पाठान्तरद्धयं व्याख्यातम् ।
+योगभूत स्तस्मादुपपद्येत ॥ १.२.१॥ (सि-३)
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+वस्तादर्थे तदविरोधं समुच्चिनोति ।  
+यासारोदनात्मवपोखे ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+वस्तादर्थे तदविरोधं समुच्चिनोति ।  
+यासारोदनात्मवपोखे ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+दन स्तेयानृतवादादिषु शास्त्रविरोधात्मिकानुपपत्ति रुक्ता, सात्र प्ररोचनार्थत्वपक्षे न ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+दन स्तेयानृतवादादिषु शास्त्रविरोधात्मिकानुपपत्ति रुक्ता, सात्र प्ररोचनार्थत्वपक्षे न ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्तेयादेः, प्रयोगे अनुष्ठाने हि, अर्थवादानां विवक्षिते प्रत्यक्षया सत्तनिषेधश्रुत्या विरोध स्स्यात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+स्तेयादेः, प्रयोगे अनुष्ठाने हि, अर्थवादानां विवक्षिते प्रत्यक्षया सत्तनिषेधश्रुत्या विरोध स्स्यात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचार्थवादरूपशब्दस्य अर्थ सवनुष्ठानात्मा दृश्यते ।  
+तस्मा दुपपद्येत, अर्थवादप्रामाण्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नचार्थवादरूपशब्दस्य अर्थ सवनुष्ठानात्मा दृश्यते ।  
+तस्मा दुपपद्येत, अर्थवादप्रामाण्यम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+'अप्राप्तां चानुपपत्ति । 'अमाप्त चानुपपत्ति ' मित्यन्यौ पाठी अध्याहारादिपरिग्रहक्लेशात् , “सा न प्राप्नोती" ति शाबरयोजनाननु रूपत्वात, प्रथमान्तपाठस्यापि सर्वै स्वीकृतत्वाच्चानादरणीयौ ।
+
+प्रक्षे पबुद्धयैव वातिककृतापि पाठान्तरद्धयं व्याख्यातम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+'अप्राप्तां चानुपपत्ति । 'अमाप्त चानुपपत्ति ' मित्यन्यौ पाठी अध्याहारादिपरिग्रहक्लेशात् , “सा न प्राप्नोती" ति शाबरयोजनाननु रूपत्वात, प्रथमान्तपाठस्यापि सर्वै स्वीकृतत्वाच्चानादरणीयौ ।
+
+प्रक्षे पबुद्धयैव वातिककृतापि पाठान्तरद्धयं व्याख्यातम् ।
 </details>
 
 </details>
@@ -8154,28 +18950,166 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तु शब्द श्वोचं व्यावर्तयत्ति । गुणवादः - भमुख्यवाद इत्यर्थः । एतदुक्तं भवति - यत्रार्थवादे साक्षादभिधेयार्थसमन्वयेन विध्येकवाक्यता नसम्भवति, तत्र लोकव गौण्यालक्षणयावा वृत्त्या विध्यन्वययोग्यं कंचिदयमुपस्थाप्य तन्मुखेन प्ररोचना देकवाक्यत्वं भवति । एतेनैव सामान्यत स्सर्वविरोधे गमनिकोक्ता । तत्र य देतसावकयो विधीयमानयो रपां स्तुती वैयधिकरण्य मुक्तम् , तत स्तयोरेव तथास्तुतिः " तदभिजाते ह्येतेस्वाभिजनस्तुत्यास्तुते भवतः , शान्तानामपां विकारभूतेहि ते स्व प्रकृत्यानुगुण्येन शान्ति हेतुतया यजमानस्य कष्टं शमयिष्यत" इति ।
+तु शब्द श्वोचं व्यावर्तयत्ति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-तु शब्द श्वोचं व्यावर्तयत्ति । गुणवादः - भमुख्यवाद इत्यर्थः । एतदुक्तं भवति - यत्रार्थवादे साक्षादभिधेयार्थसमन्वयेन विध्येकवाक्यता नसम्भवति, तत्र लोकव गौण्यालक्षणयावा वृत्त्या विध्यन्वययोग्यं कंचिदयमुपस्थाप्य तन्मुखेन प्ररोचना देकवाक्यत्वं भवति । एतेनैव सामान्यत स्सर्वविरोधे गमनिकोक्ता । तत्र य देतसावकयो विधीयमानयो रपां स्तुती वैयधिकरण्य मुक्तम् , तत स्तयोरेव तथास्तुतिः " तदभिजाते ह्येतेस्वाभिजनस्तुत्यास्तुते भवतः , शान्तानामपां विकारभूतेहि ते स्व प्रकृत्यानुगुण्येन शान्ति हेतुतया यजमानस्य कष्टं शमयिष्यत" इति ।
+तु शब्द श्वोचं व्यावर्तयत्ति ।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यानि रुद्ररोदनादिवाक्यानि तेश्चपि पूर्वापर परामर्शा स्परस्परसाकांक्षः पदैः स्तुतिनिन्दामुखेन विध्येकवाक्यत्वं सुव्यक्तं । तत्र रोदनाधसम्भवमात्रं परिहतव्यम् । न ताव दृद्रस्य रोदन मसम्भवि, तस्यापि शतपथब्राह्मणादिषु शतश स्तद्धेतोः प्रतिपादनात् । अत्र रुद्रशब्दनिदिष्टस्याग्ने देववर्गनिक्षिप्तधनप्रत्यर्पणनिमित्तशोकस्य रोदमहेतोः प्रामा णिकत्वात् । नचाशरीरस्य कथं रोदना पातादि रिति वाच्यम् । देवताविग्रहादे समर्थयिष्यमाणत्वात् । नच तदश्रणो रजताख्यपरि णामे काचि दनुपपत्तिः, वस्तुशक्तेः प्रतिनियतस्वात; द्रवादीनां परि णामविशेषताशा काठिन्यादियोगस्य करकादिष्यपि दृष्टेः; गोमयवृद्धि कादिनयेन विलक्षणादपि कार्योत्पत्ते नविलक्षणयाधिकरणे समर्थयि ध्यमाणत्यात तृणारणिमणिजाशिव दश्रप्रसूतानश्रप्रसूत रजताभेदस्य सम्भवात् । शब्दप्रमाणके चार्थ शब्देतरस्मा द्वाधायोगात्। द्रव्य विशेषाणां च तत्तद्धातुरूपेण परिणामस्या न्यत्रापि दृष्टः। महषिभि श्वानुमतत्वात् । रुद्रशरीरस्य तेक्ष्यविशेषा सर्वधातूपादानावं युक्तम् ।________________
+गुणवादः - भमुख्यवाद इत्यर्थः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-यानि रुद्ररोदनादिवाक्यानि तेश्चपि पूर्वापर परामर्शा स्परस्परसाकांक्षः पदैः स्तुतिनिन्दामुखेन विध्येकवाक्यत्वं सुव्यक्तं । तत्र रोदनाधसम्भवमात्रं परिहतव्यम् । न ताव दृद्रस्य रोदन मसम्भवि, तस्यापि शतपथब्राह्मणादिषु शतश स्तद्धेतोः प्रतिपादनात् । अत्र रुद्रशब्दनिदिष्टस्याग्ने देववर्गनिक्षिप्तधनप्रत्यर्पणनिमित्तशोकस्य रोदमहेतोः प्रामा णिकत्वात् । नचाशरीरस्य कथं रोदना पातादि रिति वाच्यम् । देवताविग्रहादे समर्थयिष्यमाणत्वात् । नच तदश्रणो रजताख्यपरि णामे काचि दनुपपत्तिः, वस्तुशक्तेः प्रतिनियतस्वात; द्रवादीनां परि णामविशेषताशा काठिन्यादियोगस्य करकादिष्यपि दृष्टेः; गोमयवृद्धि कादिनयेन विलक्षणादपि कार्योत्पत्ते नविलक्षणयाधिकरणे समर्थयि ध्यमाणत्यात तृणारणिमणिजाशिव दश्रप्रसूतानश्रप्रसूत रजताभेदस्य सम्भवात् । शब्दप्रमाणके चार्थ शब्देतरस्मा द्वाधायोगात्। द्रव्य विशेषाणां च तत्तद्धातुरूपेण परिणामस्या न्यत्रापि दृष्टः। महषिभि श्वानुमतत्वात् । रुद्रशरीरस्य तेक्ष्यविशेषा सर्वधातूपादानावं युक्तम् ।________________
+गुणवादः - भमुख्यवाद इत्यर्थः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतदुक्तं भवति - यत्रार्थवादे साक्षादभिधेयार्थसमन्वयेन विध्येकवाक्यता नसम्भवति, तत्र लोकव गौण्यालक्षणयावा वृत्त्या विध्यन्वययोग्यं कंचिदयमुपस्थाप्य तन्मुखेन प्ररोचना देकवाक्यत्वं भवति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एतदुक्तं भवति - यत्रार्थवादे साक्षादभिधेयार्थसमन्वयेन विध्येकवाक्यता नसम्भवति, तत्र लोकव गौण्यालक्षणयावा वृत्त्या विध्यन्वययोग्यं कंचिदयमुपस्थाप्य तन्मुखेन प्ररोचना देकवाक्यत्वं भवति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतेनैव सामान्यत स्सर्वविरोधे गमनिकोक्ता ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एतेनैव सामान्यत स्सर्वविरोधे गमनिकोक्ता ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र य देतसावकयो विधीयमानयो रपां स्तुती वैयधिकरण्य मुक्तम् , तत स्तयोरेव तथास्तुतिः " तदभिजाते ह्येतेस्वाभिजनस्तुत्यास्तुते भवतः , शान्तानामपां विकारभूतेहि ते स्व प्रकृत्यानुगुण्येन शान्ति हेतुतया यजमानस्य कष्टं शमयिष्यत" इति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तत्र य देतसावकयो विधीयमानयो रपां स्तुती वैयधिकरण्य मुक्तम् , तत स्तयोरेव तथास्तुतिः " तदभिजाते ह्येतेस्वाभिजनस्तुत्यास्तुते भवतः , शान्तानामपां विकारभूतेहि ते स्व प्रकृत्यानुगुण्येन शान्ति हेतुतया यजमानस्य कष्टं शमयिष्यत" इति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यानि रुद्ररोदनादिवाक्यानि तेश्चपि पूर्वापर परामर्शा स्परस्परसाकांक्षः पदैः स्तुतिनिन्दामुखेन विध्येकवाक्यत्वं सुव्यक्तं ।  
+तत्र रोदनाधसम्भवमात्रं परिहतव्यम् ।  
+न ताव दृद्रस्य रोदन मसम्भवि, तस्यापि शतपथब्राह्मणादिषु शतश स्तद्धेतोः प्रतिपादनात् ।  
+अत्र रुद्रशब्दनिदिष्टस्याग्ने देववर्गनिक्षिप्तधनप्रत्यर्पणनिमित्तशोकस्य रोदमहेतोः प्रामा णिकत्वात् ।  
+नचाशरीरस्य कथं रोदना पातादि रिति वाच्यम् ।  
+देवताविग्रहादे समर्थयिष्यमाणत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यानि रुद्ररोदनादिवाक्यानि तेश्चपि पूर्वापर परामर्शा स्परस्परसाकांक्षः पदैः स्तुतिनिन्दामुखेन विध्येकवाक्यत्वं सुव्यक्तं ।  
+तत्र रोदनाधसम्भवमात्रं परिहतव्यम् ।  
+न ताव दृद्रस्य रोदन मसम्भवि, तस्यापि शतपथब्राह्मणादिषु शतश स्तद्धेतोः प्रतिपादनात् ।  
+अत्र रुद्रशब्दनिदिष्टस्याग्ने देववर्गनिक्षिप्तधनप्रत्यर्पणनिमित्तशोकस्य रोदमहेतोः प्रामा णिकत्वात् ।  
+नचाशरीरस्य कथं रोदना पातादि रिति वाच्यम् ।  
+देवताविग्रहादे समर्थयिष्यमाणत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच तदश्रणो रजताख्यपरि णामे काचि दनुपपत्तिः, वस्तुशक्तेः प्रतिनियतस्वात;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नच तदश्रणो रजताख्यपरि णामे काचि दनुपपत्तिः, वस्तुशक्तेः प्रतिनियतस्वात;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+द्रवादीनां परि णामविशेषताशा काठिन्यादियोगस्य करकादिष्यपि दृष्टेः;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+द्रवादीनां परि णामविशेषताशा काठिन्यादियोगस्य करकादिष्यपि दृष्टेः;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+गोमयवृद्धि कादिनयेन विलक्षणादपि कार्योत्पत्ते नविलक्षणयाधिकरणे समर्थयि ध्यमाणत्यात तृणारणिमणिजाशिव दश्रप्रसूतानश्रप्रसूत रजताभेदस्य सम्भवात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+गोमयवृद्धि कादिनयेन विलक्षणादपि कार्योत्पत्ते नविलक्षणयाधिकरणे समर्थयि ध्यमाणत्यात तृणारणिमणिजाशिव दश्रप्रसूतानश्रप्रसूत रजताभेदस्य सम्भवात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शब्दप्रमाणके चार्थ शब्देतरस्मा द्वाधायोगात्।  
+द्रव्य विशेषाणां च तत्तद्धातुरूपेण परिणामस्या न्यत्रापि दृष्टः। महषिभि श्वानुमतत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+शब्दप्रमाणके चार्थ शब्देतरस्मा द्वाधायोगात्।  
+द्रव्य विशेषाणां च तत्तद्धातुरूपेण परिणामस्या न्यत्रापि दृष्टः। महषिभि श्वानुमतत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+रुद्रशरीरस्य तेक्ष्यविशेषा सर्वधातूपादानावं युक्तम् ।________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+रुद्रशरीरस्य तेक्ष्यविशेषा सर्वधातूपादानावं युक्तम् ।________________
 </details>
 
 </details>
@@ -8224,28 +19158,238 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एवं प्रजापते रात्मवपोत्खननं लोकोत्तरशक्ते न विरुद्धं । तथापि तस्यजीवनं, तेनैवानौ वपायाःप्रहरण मित्यादिकन शक्त्यतिशयादेव । विश्वसृजः प्रजापतेः कर्मसामथ्याच्च तथा तूबरपशूत्पत्ते नं विरोधः । सर्वचैत रकर्मस्तुत्यर्थभवति; "अग्नौमहतमात्रायां प्रजापते पाया मजातूबर उदगात, इत्थंनाम बहवोपि पशव स्समभूवन तदिदं कर्मण स्लामर्थ्य " मिति । प्राजापत्यादिक्रमेण प्राजापत्यताच प्रतिपादिताभवति । अतः ' यः प्रजाकामः पशुकामस्स्या त्सएतं प्राजापत्यं तूबरमालभेत ' इत्यनेन विधिनैकवाक्यतया वपोखेदनादिवाक्यं प्रमाणम् । यदपि " देवावैदेवयजनमध्यवसाय दिशोनमाजानन् ” इत्यादि , इदमपि " आदित्यः प्रायणीयश्चक रादित्य उदयनीय " इत्यस्यविधेः शेषतया। नकेवरलं वृत्तान्याख्यानपरं नापि विध्यन्तरकल्पकं, येनोक्तदोष________________
+एवं प्रजापते रात्मवपोत्खननं लोकोत्तरशक्ते न विरुद्धं ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-एवं प्रजापते रात्मवपोत्खननं लोकोत्तरशक्ते न विरुद्धं । तथापि तस्यजीवनं, तेनैवानौ वपायाःप्रहरण मित्यादिकन शक्त्यतिशयादेव । विश्वसृजः प्रजापतेः कर्मसामथ्याच्च तथा तूबरपशूत्पत्ते नं विरोधः । सर्वचैत रकर्मस्तुत्यर्थभवति; "अग्नौमहतमात्रायां प्रजापते पाया मजातूबर उदगात, इत्थंनाम बहवोपि पशव स्समभूवन तदिदं कर्मण स्लामर्थ्य " मिति । प्राजापत्यादिक्रमेण प्राजापत्यताच प्रतिपादिताभवति । अतः ' यः प्रजाकामः पशुकामस्स्या त्सएतं प्राजापत्यं तूबरमालभेत ' इत्यनेन विधिनैकवाक्यतया वपोखेदनादिवाक्यं प्रमाणम् । यदपि " देवावैदेवयजनमध्यवसाय दिशोनमाजानन् ” इत्यादि , इदमपि " आदित्यः प्रायणीयश्चक रादित्य उदयनीय " इत्यस्यविधेः शेषतया। नकेवरलं वृत्तान्याख्यानपरं नापि विध्यन्तरकल्पकं, येनोक्तदोष________________
+एवं प्रजापते रात्मवपोत्खननं लोकोत्तरशक्ते न विरुद्धं ।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सेश्वर मीमांसा । स्यात। किन्तु दिङमोहमाप शमयत्यसाविति सर्वव्यामोहशमनत्वेने ष्टिः स्तूपते । नचेद मसदन्वाख्यान, देवताना मतिशयितज्ञानशक्तीना मपि कर्मवश्यतया कदाचि द्रजस्तमोभिभवादिदोषसम्भवेन दिक मोहादी विरोधाभावात् । नच तेषां देवयजनाध्यवसानमेव दिमोह कारणत्वेनोच्यते, येनास्मदादिष्वनुपलम्भेन विरोध शंक्येत; देवय जना ध्यवसानानन्तरं तेषां कदाचि स्वकारणेन दिनोड स्तंषर्तते, स चानेन कर्मणा शमितः, इत्थं नाम प्रशस्तमिदं कर्म, भत इदकर्तव्य मित्यस्मदादिष्व प्यस्य कर्मणो मोहनशमन हेतुतायां न विरोधः । नहि निवर्तनीयेन मोहेन तदानीन्तनेन भवितव्यमि स्वस्ति नियमः । बङ्गेषु च फलं प्रधानाविरुद्ध नात्यन्ताय परिहार्य [प्यं ], करिष्य माणेच दर्शपूर्णमासयो रनभ्यस्तसौमिके भवति कर्मकला ध्यामोहशमन मपेक्षितं । तत्राभ्यस्तचरकोपस्थानेना नभ्य स्तावधारणावकाशदायिनो प्यदितियागस्य दृष्टद्धारा प्यवधारणापाधिक खे न कश्चिद्दोषः । आदित्येनैव ज्ञापितमिति स्तुतिः । एव मेताहशेष्व वादेषु स्मुतिपरेष्वपि स्वार्थसत्यत्व मविरुद्धं । यत्रतु स्पष्टः प्रमाणविरोधः, हत्रगुणवाद इति ।
+तथापि तस्यजीवनं, तेनैवानौ वपायाःप्रहरण मित्यादिकन शक्त्यतिशयादेव ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-सेश्वर मीमांसा । स्यात। किन्तु दिङमोहमाप शमयत्यसाविति सर्वव्यामोहशमनत्वेने ष्टिः स्तूपते । नचेद मसदन्वाख्यान, देवताना मतिशयितज्ञानशक्तीना मपि कर्मवश्यतया कदाचि द्रजस्तमोभिभवादिदोषसम्भवेन दिक मोहादी विरोधाभावात् । नच तेषां देवयजनाध्यवसानमेव दिमोह कारणत्वेनोच्यते, येनास्मदादिष्वनुपलम्भेन विरोध शंक्येत; देवय जना ध्यवसानानन्तरं तेषां कदाचि स्वकारणेन दिनोड स्तंषर्तते, स चानेन कर्मणा शमितः, इत्थं नाम प्रशस्तमिदं कर्म, भत इदकर्तव्य मित्यस्मदादिष्व प्यस्य कर्मणो मोहनशमन हेतुतायां न विरोधः । नहि निवर्तनीयेन मोहेन तदानीन्तनेन भवितव्यमि स्वस्ति नियमः । बङ्गेषु च फलं प्रधानाविरुद्ध नात्यन्ताय परिहार्य [प्यं ], करिष्य माणेच दर्शपूर्णमासयो रनभ्यस्तसौमिके भवति कर्मकला ध्यामोहशमन मपेक्षितं । तत्राभ्यस्तचरकोपस्थानेना नभ्य स्तावधारणावकाशदायिनो प्यदितियागस्य दृष्टद्धारा प्यवधारणापाधिक खे न कश्चिद्दोषः । आदित्येनैव ज्ञापितमिति स्तुतिः । एव मेताहशेष्व वादेषु स्मुतिपरेष्वपि स्वार्थसत्यत्व मविरुद्धं । यत्रतु स्पष्टः प्रमाणविरोधः, हत्रगुणवाद इति ।
+तथापि तस्यजीवनं, तेनैवानौ वपायाःप्रहरण मित्यादिकन शक्त्यतिशयादेव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विश्वसृजः प्रजापतेः कर्मसामथ्याच्च तथा तूबरपशूत्पत्ते नं विरोधः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+विश्वसृजः प्रजापतेः कर्मसामथ्याच्च तथा तूबरपशूत्पत्ते नं विरोधः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सर्वचैत रकर्मस्तुत्यर्थभवति;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सर्वचैत रकर्मस्तुत्यर्थभवति;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+"अग्नौमहतमात्रायां प्रजापते पाया मजातूबर उदगात, इत्थंनाम बहवोपि पशव स्समभूवन तदिदं कर्मण स्लामर्थ्य " मिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+"अग्नौमहतमात्रायां प्रजापते पाया मजातूबर उदगात, इत्थंनाम बहवोपि पशव स्समभूवन तदिदं कर्मण स्लामर्थ्य " मिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्राजापत्यादिक्रमेण प्राजापत्यताच प्रतिपादिताभवति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+प्राजापत्यादिक्रमेण प्राजापत्यताच प्रतिपादिताभवति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतः ' यः प्रजाकामः पशुकामस्स्या त्सएतं प्राजापत्यं तूबरमालभेत ' इत्यनेन विधिनैकवाक्यतया वपोखेदनादिवाक्यं प्रमाणम् । यदपि " देवावैदेवयजनमध्यवसाय दिशोनमाजानन् ” इत्यादि , इदमपि " आदित्यः प्रायणीयश्चक रादित्य उदयनीय " इत्यस्यविधेः शेषतया। नकेवरलं वृत्तान्याख्यानपरं नापि विध्यन्तरकल्पकं, येनोक्तदोष________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतः ' यः प्रजाकामः पशुकामस्स्या त्सएतं प्राजापत्यं तूबरमालभेत ' इत्यनेन विधिनैकवाक्यतया वपोखेदनादिवाक्यं प्रमाणम् । यदपि " देवावैदेवयजनमध्यवसाय दिशोनमाजानन् ” इत्यादि , इदमपि " आदित्यः प्रायणीयश्चक रादित्य उदयनीय " इत्यस्यविधेः शेषतया। नकेवरलं वृत्तान्याख्यानपरं नापि विध्यन्तरकल्पकं, येनोक्तदोष________________
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सेश्वर मीमांसा । स्यात।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सेश्वर मीमांसा । स्यात।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+किन्तु दिङमोहमाप शमयत्यसाविति सर्वव्यामोहशमनत्वेने ष्टिः स्तूपते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+किन्तु दिङमोहमाप शमयत्यसाविति सर्वव्यामोहशमनत्वेने ष्टिः स्तूपते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचेद मसदन्वाख्यान, देवताना मतिशयितज्ञानशक्तीना मपि कर्मवश्यतया कदाचि द्रजस्तमोभिभवादिदोषसम्भवेन दिक मोहादी विरोधाभावात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नचेद मसदन्वाख्यान, देवताना मतिशयितज्ञानशक्तीना मपि कर्मवश्यतया कदाचि द्रजस्तमोभिभवादिदोषसम्भवेन दिक मोहादी विरोधाभावात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच तेषां देवयजनाध्यवसानमेव दिमोह कारणत्वेनोच्यते, येनास्मदादिष्वनुपलम्भेन विरोध शंक्येत;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नच तेषां देवयजनाध्यवसानमेव दिमोह कारणत्वेनोच्यते, येनास्मदादिष्वनुपलम्भेन विरोध शंक्येत;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+देवय जना ध्यवसानानन्तरं तेषां कदाचि स्वकारणेन दिनोड स्तंषर्तते, स चानेन कर्मणा शमितः, इत्थं नाम प्रशस्तमिदं कर्म, भत इदकर्तव्य मित्यस्मदादिष्व प्यस्य कर्मणो मोहनशमन हेतुतायां न विरोधः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+देवय जना ध्यवसानानन्तरं तेषां कदाचि स्वकारणेन दिनोड स्तंषर्तते, स चानेन कर्मणा शमितः, इत्थं नाम प्रशस्तमिदं कर्म, भत इदकर्तव्य मित्यस्मदादिष्व प्यस्य कर्मणो मोहनशमन हेतुतायां न विरोधः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नहि निवर्तनीयेन मोहेन तदानीन्तनेन भवितव्यमि स्वस्ति नियमः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नहि निवर्तनीयेन मोहेन तदानीन्तनेन भवितव्यमि स्वस्ति नियमः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+बङ्गेषु च फलं प्रधानाविरुद्ध नात्यन्ताय परिहार्य [प्यं ], करिष्य माणेच दर्शपूर्णमासयो रनभ्यस्तसौमिके भवति कर्मकला ध्यामोहशमन मपेक्षितं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+बङ्गेषु च फलं प्रधानाविरुद्ध नात्यन्ताय परिहार्य [प्यं ], करिष्य माणेच दर्शपूर्णमासयो रनभ्यस्तसौमिके भवति कर्मकला ध्यामोहशमन मपेक्षितं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्राभ्यस्तचरकोपस्थानेना नभ्य स्तावधारणावकाशदायिनो प्यदितियागस्य दृष्टद्धारा प्यवधारणापाधिक खे न कश्चिद्दोषः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तत्राभ्यस्तचरकोपस्थानेना नभ्य स्तावधारणावकाशदायिनो प्यदितियागस्य दृष्टद्धारा प्यवधारणापाधिक खे न कश्चिद्दोषः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+आदित्येनैव ज्ञापितमिति स्तुतिः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+आदित्येनैव ज्ञापितमिति स्तुतिः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एव मेताहशेष्व वादेषु स्मुतिपरेष्वपि स्वार्थसत्यत्व मविरुद्धं । यत्रतु स्पष्टः प्रमाणविरोधः, हत्रगुणवाद इति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एव मेताहशेष्व वादेषु स्मुतिपरेष्वपि स्वार्थसत्यत्व मविरुद्धं । यत्रतु स्पष्टः प्रमाणविरोधः, हत्रगुणवाद इति ।
 </details>
 
 </details>
@@ -8322,14 +19466,42 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्त स्तुता वाख्यानादि सत्यत्व मतं कृत्वाप्युक्तं- "शुक्तिकावत्त किश्चिदालम्बनं अतिसामान्य मात्रेण सर्वत्रयोजनीयं, यथेह महाभूतानिप्रजा इति प्रजापतिशब्दनोच्यते वायुरादित्य आकाशोवा, तेषांमध्यवर्ति नः सारा वपाशब्देनोच्यन्ते, यथासंख्यं वर्ष रश्मि पुर्वा, तादृश्याश्च वपाया भग्नौ प्रहरणं च वैद्यते वर्षस्य, तस्य तत्सम्बन्धप्रसिद्धः, लोकि के रश्मेः, ततस्य तदाप्यायकत्वात, शरीरान्तर्वतिनि [आचिषे]वानोः, तस्या न्तश्चरस्व सामान्यात, तेजोज इत्यजशब्देनान्नं चीजं वीरुदादि घोच्यते, जायमानानामपि तेषां सामान्येना नादित्वात् । तदालम्भ स्तत्प्रकाश नम् । ततः प्रजानां पशूनां चोत्पत्ति स्पर्धासां प्रजानां पशूनां च वीह्यादिपरिणामस्वात् । इत्थं काश कुशावलम्बनेन सर्वत्रालम्बन" । मिति । एतस्मा परिक्शा द्वरं चित्रकथावस्तूना मिव मिथ्यात्वमेव । नहि सम कथंचि दित्थ मालम्बनं कल्प्यते, नच तदकल्पनपि विवक्षितं रसादि न सिद्धयति । एव मिहापि स्तुत्यादि ।
+यत्त स्तुता वाख्यानादि सत्यत्व मतं कृत्वाप्युक्तं- "शुक्तिकावत्त किश्चिदालम्बनं अतिसामान्य मात्रेण सर्वत्रयोजनीयं, यथेह महाभूतानिप्रजा इति प्रजापतिशब्दनोच्यते वायुरादित्य आकाशोवा, तेषांमध्यवर्ति नः सारा वपाशब्देनोच्यन्ते, यथासंख्यं वर्ष रश्मि पुर्वा, तादृश्याश्च वपाया भग्नौ प्रहरणं च वैद्यते वर्षस्य, तस्य तत्सम्बन्धप्रसिद्धः, लोकि के रश्मेः, ततस्य तदाप्यायकत्वात, शरीरान्तर्वतिनि [आचिषे]वानोः, तस्या न्तश्चरस्व सामान्यात, तेजोज इत्यजशब्देनान्नं चीजं वीरुदादि घोच्यते, जायमानानामपि तेषां सामान्येना नादित्वात् । तदालम्भ स्तत्प्रकाश नम् । ततः प्रजानां पशूनां चोत्पत्ति स्पर्धासां प्रजानां पशूनां च वीह्यादिपरिणामस्वात् । इत्थं काश कुशावलम्बनेन सर्वत्रालम्बन" । मिति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-यत्त स्तुता वाख्यानादि सत्यत्व मतं कृत्वाप्युक्तं- "शुक्तिकावत्त किश्चिदालम्बनं अतिसामान्य मात्रेण सर्वत्रयोजनीयं, यथेह महाभूतानिप्रजा इति प्रजापतिशब्दनोच्यते वायुरादित्य आकाशोवा, तेषांमध्यवर्ति नः सारा वपाशब्देनोच्यन्ते, यथासंख्यं वर्ष रश्मि पुर्वा, तादृश्याश्च वपाया भग्नौ प्रहरणं च वैद्यते वर्षस्य, तस्य तत्सम्बन्धप्रसिद्धः, लोकि के रश्मेः, ततस्य तदाप्यायकत्वात, शरीरान्तर्वतिनि [आचिषे]वानोः, तस्या न्तश्चरस्व सामान्यात, तेजोज इत्यजशब्देनान्नं चीजं वीरुदादि घोच्यते, जायमानानामपि तेषां सामान्येना नादित्वात् । तदालम्भ स्तत्प्रकाश नम् । ततः प्रजानां पशूनां चोत्पत्ति स्पर्धासां प्रजानां पशूनां च वीह्यादिपरिणामस्वात् । इत्थं काश कुशावलम्बनेन सर्वत्रालम्बन" । मिति । एतस्मा परिक्शा द्वरं चित्रकथावस्तूना मिव मिथ्यात्वमेव । नहि सम कथंचि दित्थ मालम्बनं कल्प्यते, नच तदकल्पनपि विवक्षितं रसादि न सिद्धयति । एव मिहापि स्तुत्यादि ।
+यत्त स्तुता वाख्यानादि सत्यत्व मतं कृत्वाप्युक्तं- "शुक्तिकावत्त किश्चिदालम्बनं अतिसामान्य मात्रेण सर्वत्रयोजनीयं, यथेह महाभूतानिप्रजा इति प्रजापतिशब्दनोच्यते वायुरादित्य आकाशोवा, तेषांमध्यवर्ति नः सारा वपाशब्देनोच्यन्ते, यथासंख्यं वर्ष रश्मि पुर्वा, तादृश्याश्च वपाया भग्नौ प्रहरणं च वैद्यते वर्षस्य, तस्य तत्सम्बन्धप्रसिद्धः, लोकि के रश्मेः, ततस्य तदाप्यायकत्वात, शरीरान्तर्वतिनि [आचिषे]वानोः, तस्या न्तश्चरस्व सामान्यात, तेजोज इत्यजशब्देनान्नं चीजं वीरुदादि घोच्यते, जायमानानामपि तेषां सामान्येना नादित्वात् । तदालम्भ स्तत्प्रकाश नम् । ततः प्रजानां पशूनां चोत्पत्ति स्पर्धासां प्रजानां पशूनां च वीह्यादिपरिणामस्वात् । इत्थं काश कुशावलम्बनेन सर्वत्रालम्बन" । मिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतस्मा परिक्शा द्वरं चित्रकथावस्तूना मिव मिथ्यात्वमेव ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एतस्मा परिक्शा द्वरं चित्रकथावस्तूना मिव मिथ्यात्वमेव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नहि सम कथंचि दित्थ मालम्बनं कल्प्यते, नच तदकल्पनपि विवक्षितं रसादि न सिद्धयति । एव मिहापि स्तुत्यादि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नहि सम कथंचि दित्थ मालम्बनं कल्प्यते, नच तदकल्पनपि विवक्षितं रसादि न सिद्धयति । एव मिहापि स्तुत्यादि ।
 </details>
 
 </details>
@@ -8462,14 +19634,70 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-तथापि तेजसो मिथ संक्रमण हेतुत्व मयुक्त; नहि दूरस्थै रनुपलभ्य मानानि वस्त्वन्तरेषु संक्रामान्त । माभू संक्रमणं, असंक्रान्तेपि सं कान्तवाचोयुक्ति गौणी, अतिवादमूललोकानुपलम्भानुसारेण स्तु: स्यालम्बनात । अतएवा तीन्द्रिय देवताकार संक्रमण विवक्षायामाप नदोषः । एवञ्च " अग्निज्योतिज्योति स्सूर्यः सूर्योज्योति ज्योतिरग्नि" रिति मिश्रलिंगयोः “ अग्नि ज्योति ज्योति रग्नि स्सूर्यों ज्योतिज्योति स्सूर्य" इति केवलयोश्चा ग्निहोत्र मन्त्रयो देवताद्वय सन्निधि विवक्षया संक्रान्त्या न्यतर सन्निध्यविवक्षयाच विधानं स्तुतं मन्येमाई । भथ"नचैतद्विद्मो ऽब्राह्मणावास्मो वयं ब्राह्मणावे" त्यत्र विरोधं परिहरति
+तथापि तेजसो मिथ संक्रमण हेतुत्व मयुक्त;
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-तथापि तेजसो मिथ संक्रमण हेतुत्व मयुक्त; नहि दूरस्थै रनुपलभ्य मानानि वस्त्वन्तरेषु संक्रामान्त । माभू संक्रमणं, असंक्रान्तेपि सं कान्तवाचोयुक्ति गौणी, अतिवादमूललोकानुपलम्भानुसारेण स्तु: स्यालम्बनात । अतएवा तीन्द्रिय देवताकार संक्रमण विवक्षायामाप नदोषः । एवञ्च " अग्निज्योतिज्योति स्सूर्यः सूर्योज्योति ज्योतिरग्नि" रिति मिश्रलिंगयोः “ अग्नि ज्योति ज्योति रग्नि स्सूर्यों ज्योतिज्योति स्सूर्य" इति केवलयोश्चा ग्निहोत्र मन्त्रयो देवताद्वय सन्निधि विवक्षया संक्रान्त्या न्यतर सन्निध्यविवक्षयाच विधानं स्तुतं मन्येमाई । भथ"नचैतद्विद्मो ऽब्राह्मणावास्मो वयं ब्राह्मणावे" त्यत्र विरोधं परिहरति
+तथापि तेजसो मिथ संक्रमण हेतुत्व मयुक्त;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नहि दूरस्थै रनुपलभ्य मानानि वस्त्वन्तरेषु संक्रामान्त ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नहि दूरस्थै रनुपलभ्य मानानि वस्त्वन्तरेषु संक्रामान्त ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+माभू संक्रमणं, असंक्रान्तेपि सं कान्तवाचोयुक्ति गौणी, अतिवादमूललोकानुपलम्भानुसारेण स्तु: स्यालम्बनात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+माभू संक्रमणं, असंक्रान्तेपि सं कान्तवाचोयुक्ति गौणी, अतिवादमूललोकानुपलम्भानुसारेण स्तु: स्यालम्बनात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतएवा तीन्द्रिय देवताकार संक्रमण विवक्षायामाप नदोषः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतएवा तीन्द्रिय देवताकार संक्रमण विवक्षायामाप नदोषः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवञ्च " अग्निज्योतिज्योति स्सूर्यः सूर्योज्योति ज्योतिरग्नि" रिति मिश्रलिंगयोः “ अग्नि ज्योति ज्योति रग्नि स्सूर्यों ज्योतिज्योति स्सूर्य" इति केवलयोश्चा ग्निहोत्र मन्त्रयो देवताद्वय सन्निधि विवक्षया संक्रान्त्या न्यतर सन्निध्यविवक्षयाच विधानं स्तुतं मन्येमाई । भथ"नचैतद्विद्मो ऽब्राह्मणावास्मो वयं ब्राह्मणावे" त्यत्र विरोधं परिहरति
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एवञ्च " अग्निज्योतिज्योति स्सूर्यः सूर्योज्योति ज्योतिरग्नि" रिति मिश्रलिंगयोः “ अग्नि ज्योति ज्योति रग्नि स्सूर्यों ज्योतिज्योति स्सूर्य" इति केवलयोश्चा ग्निहोत्र मन्त्रयो देवताद्वय सन्निधि विवक्षया संक्रान्त्या न्यतर सन्निध्यविवक्षयाच विधानं स्तुतं मन्येमाई । भथ"नचैतद्विद्मो ऽब्राह्मणावास्मो वयं ब्राह्मणावे" त्यत्र विरोधं परिहरति
 </details>
 
 </details>
@@ -8490,14 +19718,74 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नेदं ब्राह्मण्यप्रतिषेधार्थ, येन विरोधस्स्यात्, अपितर्हि ब्राह्मण्यस्य दुनिता प्रतिपादनार्थ, दुर्ज्ञानत्वंच स्वयपराधात् , कर्तुश्च पुत्रदर्श नात । मनपराधायां हि स्त्रियाँ क्षेत्रिणएव धर्मपुत्रइति निश्चेष्यामः, साचेदपराध्येत - तत्कर्तुरेवायंस्यात् , कर्ताच क्षेत्रीवान्योवेतिदुर्ज्ञानं, भन्योपि ब्राह्मणदतरोवति । अतएवहि श्रयते - " अप्रमत्तारक्षर्थतन्तु मेत" मिति । प्रमादेहि प्रजातन्तुच्छेदोत्र प्रतीयते । स्मरतिच" माताभखाजनयितुः पुत्र' इति । अतएव क्वाचिक दुनिमात्रात् " नचैतद्विम" इत्याधज्ञानवचनं । अज्ञातेप्यज्ञातत्ववचनं किमर्थ? प्रवरा नुमन्त्रण प्रशंसा) । प्रवरेण द ब्रियमाणेन अब्राह्मणापि ब्राह्मणो भवेदिति प्रवरानुमन्त्रणं प्रशस्यते । साचप्रशंसा प्रसिद्ध ब्राह्मणानां ब्राह्मण्य प्रसिद्धयपदवसापेक्षेति तदर्थोप मज्ञानार्थवादः ।
+नेदं ब्राह्मण्यप्रतिषेधार्थ, येन विरोधस्स्यात्, अपितर्हि ब्राह्मण्यस्य दुनिता प्रतिपादनार्थ, दुर्ज्ञानत्वंच स्वयपराधात् , कर्तुश्च पुत्रदर्श नात ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-नेदं ब्राह्मण्यप्रतिषेधार्थ, येन विरोधस्स्यात्, अपितर्हि ब्राह्मण्यस्य दुनिता प्रतिपादनार्थ, दुर्ज्ञानत्वंच स्वयपराधात् , कर्तुश्च पुत्रदर्श नात । मनपराधायां हि स्त्रियाँ क्षेत्रिणएव धर्मपुत्रइति निश्चेष्यामः, साचेदपराध्येत - तत्कर्तुरेवायंस्यात् , कर्ताच क्षेत्रीवान्योवेतिदुर्ज्ञानं, भन्योपि ब्राह्मणदतरोवति । अतएवहि श्रयते - " अप्रमत्तारक्षर्थतन्तु मेत" मिति । प्रमादेहि प्रजातन्तुच्छेदोत्र प्रतीयते । स्मरतिच" माताभखाजनयितुः पुत्र' इति । अतएव क्वाचिक दुनिमात्रात् " नचैतद्विम" इत्याधज्ञानवचनं । अज्ञातेप्यज्ञातत्ववचनं किमर्थ? प्रवरा नुमन्त्रण प्रशंसा) । प्रवरेण द ब्रियमाणेन अब्राह्मणापि ब्राह्मणो भवेदिति प्रवरानुमन्त्रणं प्रशस्यते । साचप्रशंसा प्रसिद्ध ब्राह्मणानां ब्राह्मण्य प्रसिद्धयपदवसापेक्षेति तदर्थोप मज्ञानार्थवादः ।
+नेदं ब्राह्मण्यप्रतिषेधार्थ, येन विरोधस्स्यात्, अपितर्हि ब्राह्मण्यस्य दुनिता प्रतिपादनार्थ, दुर्ज्ञानत्वंच स्वयपराधात् , कर्तुश्च पुत्रदर्श नात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मनपराधायां हि स्त्रियाँ क्षेत्रिणएव धर्मपुत्रइति निश्चेष्यामः, साचेदपराध्येत - तत्कर्तुरेवायंस्यात् , कर्ताच क्षेत्रीवान्योवेतिदुर्ज्ञानं, भन्योपि ब्राह्मणदतरोवति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+मनपराधायां हि स्त्रियाँ क्षेत्रिणएव धर्मपुत्रइति निश्चेष्यामः, साचेदपराध्येत - तत्कर्तुरेवायंस्यात् , कर्ताच क्षेत्रीवान्योवेतिदुर्ज्ञानं, भन्योपि ब्राह्मणदतरोवति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतएवहि श्रयते - " अप्रमत्तारक्षर्थतन्तु मेत" मिति ।  
+प्रमादेहि प्रजातन्तुच्छेदोत्र प्रतीयते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतएवहि श्रयते - " अप्रमत्तारक्षर्थतन्तु मेत" मिति ।  
+प्रमादेहि प्रजातन्तुच्छेदोत्र प्रतीयते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्मरतिच" माताभखाजनयितुः पुत्र' इति । अतएव क्वाचिक दुनिमात्रात् " नचैतद्विम" इत्याधज्ञानवचनं ।
+
+अज्ञातेप्यज्ञातत्ववचनं किमर्थ?
+
+प्रवरा नुमन्त्रण प्रशंसा) ।
+
+प्रवरेण द ब्रियमाणेन अब्राह्मणापि ब्राह्मणो भवेदिति प्रवरानुमन्त्रणं प्रशस्यते ।
+
+साचप्रशंसा प्रसिद्ध ब्राह्मणानां ब्राह्मण्य प्रसिद्धयपदवसापेक्षेति तदर्थोप मज्ञानार्थवादः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+स्मरतिच" माताभखाजनयितुः पुत्र' इति । अतएव क्वाचिक दुनिमात्रात् " नचैतद्विम" इत्याधज्ञानवचनं ।
+
+अज्ञातेप्यज्ञातत्ववचनं किमर्थ?
+
+प्रवरा नुमन्त्रण प्रशंसा) ।
+
+प्रवरेण द ब्रियमाणेन अब्राह्मणापि ब्राह्मणो भवेदिति प्रवरानुमन्त्रणं प्रशस्यते ।
+
+साचप्रशंसा प्रसिद्ध ब्राह्मणानां ब्राह्मण्य प्रसिद्धयपदवसापेक्षेति तदर्थोप मज्ञानार्थवादः ।
 </details>
 
 </details>
@@ -8672,14 +19960,42 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्र फलस्य कर्मभ्योनिष्पत्ति विवक्षिता, तत्र तेषां कर्मणां लौकिक कर्मणामिव परिमाणानुसारेण फलतारतम्यं स्यात । एतदुक्तं भवति। यथा कोकेकृष्यादि कर्मणां ब्रीह्यायेक फलसाधनानामपि कर्मतारतम्पानुसारेण फलतारतम्यं, एवमिहापि । यद्यपि लोकेऽस्पेन रत्नवाणिज्यादिनामहत्तरं, महताच कृष्यादिना 5 ल्पतरं फलं, दृश्यते ; तथापि वदे नैवमुत्प्रेक्षितुं शक्यं, अधिकारे ऽविशेषे [ यविशेषात् ] लयौ स्थिते गुरौ नियमेना प्रवृत्ति प्रसंगात । अतो यथा फलाश्रवणेपि विश्वजिदादी फलंकल्पित, एवं फलविशेषाश्रवणेपि गुरतरेकर्मणि विधिवलादेव फलभूमा कल्प्यः । सम्भवतिच देशकालस्वरूपै स्वर्गादि फलेषु तारतम्यं । अनुशिष्यतेच श्र. स्यादिभिः । एवं गुरुतरोपासन विधिवेय्यर्थ्य परिहाराय " अक्षय्य हवै चातुर्मास्यपाजिन स्सुकृतम्भवति" “ अपाम सोम ममृता अभूम" इत्यादिकं “ वायुश्चान्तरिक्षंचे" त्यादिकंचा अपेक्षिकं मन्तव्यं । चातुर्मास्येवेव फलतारतम्प मधीमहे, वेदनरहितानांच सर्वेषां कर्म णां बहूनि वर्षसहस्त्रा ण्यभ्यस्तानाम प्यन्तवत्फलत्व मुपनिषदि घुम्य ते, अतो वेदनसम्बन्धदशायां भव दक्षयफलत्वं स्तुत्यर्थ मभिव्याप्तया निर्दिष्ट मित्यपि निर्वोढुं शक्यम् ।
+यत्र फलस्य कर्मभ्योनिष्पत्ति विवक्षिता, तत्र तेषां कर्मणां लौकिक कर्मणामिव परिमाणानुसारेण फलतारतम्यं स्यात ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-यत्र फलस्य कर्मभ्योनिष्पत्ति विवक्षिता, तत्र तेषां कर्मणां लौकिक कर्मणामिव परिमाणानुसारेण फलतारतम्यं स्यात । एतदुक्तं भवति। यथा कोकेकृष्यादि कर्मणां ब्रीह्यायेक फलसाधनानामपि कर्मतारतम्पानुसारेण फलतारतम्यं, एवमिहापि । यद्यपि लोकेऽस्पेन रत्नवाणिज्यादिनामहत्तरं, महताच कृष्यादिना 5 ल्पतरं फलं, दृश्यते ; तथापि वदे नैवमुत्प्रेक्षितुं शक्यं, अधिकारे ऽविशेषे [ यविशेषात् ] लयौ स्थिते गुरौ नियमेना प्रवृत्ति प्रसंगात । अतो यथा फलाश्रवणेपि विश्वजिदादी फलंकल्पित, एवं फलविशेषाश्रवणेपि गुरतरेकर्मणि विधिवलादेव फलभूमा कल्प्यः । सम्भवतिच देशकालस्वरूपै स्वर्गादि फलेषु तारतम्यं । अनुशिष्यतेच श्र. स्यादिभिः । एवं गुरुतरोपासन विधिवेय्यर्थ्य परिहाराय " अक्षय्य हवै चातुर्मास्यपाजिन स्सुकृतम्भवति" “ अपाम सोम ममृता अभूम" इत्यादिकं “ वायुश्चान्तरिक्षंचे" त्यादिकंचा अपेक्षिकं मन्तव्यं । चातुर्मास्येवेव फलतारतम्प मधीमहे, वेदनरहितानांच सर्वेषां कर्म णां बहूनि वर्षसहस्त्रा ण्यभ्यस्तानाम प्यन्तवत्फलत्व मुपनिषदि घुम्य ते, अतो वेदनसम्बन्धदशायां भव दक्षयफलत्वं स्तुत्यर्थ मभिव्याप्तया निर्दिष्ट मित्यपि निर्वोढुं शक्यम् ।
+यत्र फलस्य कर्मभ्योनिष्पत्ति विवक्षिता, तत्र तेषां कर्मणां लौकिक कर्मणामिव परिमाणानुसारेण फलतारतम्यं स्यात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतदुक्तं भवति। यथा कोकेकृष्यादि कर्मणां ब्रीह्यायेक फलसाधनानामपि कर्मतारतम्पानुसारेण फलतारतम्यं, एवमिहापि । यद्यपि लोकेऽस्पेन रत्नवाणिज्यादिनामहत्तरं, महताच कृष्यादिना 5 ल्पतरं फलं, दृश्यते ; तथापि वदे नैवमुत्प्रेक्षितुं शक्यं, अधिकारे ऽविशेषे [ यविशेषात् ] लयौ स्थिते गुरौ नियमेना प्रवृत्ति प्रसंगात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एतदुक्तं भवति। यथा कोकेकृष्यादि कर्मणां ब्रीह्यायेक फलसाधनानामपि कर्मतारतम्पानुसारेण फलतारतम्यं, एवमिहापि । यद्यपि लोकेऽस्पेन रत्नवाणिज्यादिनामहत्तरं, महताच कृष्यादिना 5 ल्पतरं फलं, दृश्यते ; तथापि वदे नैवमुत्प्रेक्षितुं शक्यं, अधिकारे ऽविशेषे [ यविशेषात् ] लयौ स्थिते गुरौ नियमेना प्रवृत्ति प्रसंगात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो यथा फलाश्रवणेपि विश्वजिदादी फलंकल्पित, एवं फलविशेषाश्रवणेपि गुरतरेकर्मणि विधिवलादेव फलभूमा कल्प्यः । सम्भवतिच देशकालस्वरूपै स्वर्गादि फलेषु तारतम्यं । अनुशिष्यतेच श्र. स्यादिभिः । एवं गुरुतरोपासन विधिवेय्यर्थ्य परिहाराय " अक्षय्य हवै चातुर्मास्यपाजिन स्सुकृतम्भवति" “ अपाम सोम ममृता अभूम" इत्यादिकं “ वायुश्चान्तरिक्षंचे" त्यादिकंचा अपेक्षिकं मन्तव्यं । चातुर्मास्येवेव फलतारतम्प मधीमहे, वेदनरहितानांच सर्वेषां कर्म णां बहूनि वर्षसहस्त्रा ण्यभ्यस्तानाम प्यन्तवत्फलत्व मुपनिषदि घुम्य ते, अतो वेदनसम्बन्धदशायां भव दक्षयफलत्वं स्तुत्यर्थ मभिव्याप्तया निर्दिष्ट मित्यपि निर्वोढुं शक्यम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतो यथा फलाश्रवणेपि विश्वजिदादी फलंकल्पित, एवं फलविशेषाश्रवणेपि गुरतरेकर्मणि विधिवलादेव फलभूमा कल्प्यः । सम्भवतिच देशकालस्वरूपै स्वर्गादि फलेषु तारतम्यं । अनुशिष्यतेच श्र. स्यादिभिः । एवं गुरुतरोपासन विधिवेय्यर्थ्य परिहाराय " अक्षय्य हवै चातुर्मास्यपाजिन स्सुकृतम्भवति" “ अपाम सोम ममृता अभूम" इत्यादिकं “ वायुश्चान्तरिक्षंचे" त्यादिकंचा अपेक्षिकं मन्तव्यं । चातुर्मास्येवेव फलतारतम्प मधीमहे, वेदनरहितानांच सर्वेषां कर्म णां बहूनि वर्षसहस्त्रा ण्यभ्यस्तानाम प्यन्तवत्फलत्व मुपनिषदि घुम्य ते, अतो वेदनसम्बन्धदशायां भव दक्षयफलत्वं स्तुत्यर्थ मभिव्याप्तया निर्दिष्ट मित्यपि निर्वोढुं शक्यम् ।
 </details>
 
 </details>
@@ -8742,14 +20058,56 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-नन्वेवं यदि सर्वत्रैव कर्मणा मल्पास्थिरत्व मबधारितं, अथेदानी मुमुक्षु ब्रह्मविचार मारभता? मैवं, अद्धचायशेषमन्तरेण कृत्स्न वेदमामाण्यस्या निर्वहणात् । ततः परम प्यविदित स्वरूपाणां कर्मणां स्वतन्त्राङ्ग भेदयोः फलभेदस्य दुर्ग्रहत्वात् । स्वरूपादिकं सिद्धं कृत्वा सङ्गत्वन्तराणां शास्त्रादी दर्शितत्त्वात् । अतो निरूपितेषुकर्म स्विममेव सूत्रार्थ यथाव प्रतिसन्धाय परं निर्धेदमेष्यति, यमेनं श्रतिराह - "परीक्षचछोकान कर्मचितान ब्राह्मणो निर्वेदमाया नास्त्यकृतः कृतेने " ति । तथाच शारीरकाद्यभाष्ये - " तब कर्मविधिस्वरूपे निरूपिते कर्मणा - मल्पास्थिरफलत्वं दृष्टे ” दि । केचित् - " इदं सूत्र, कर्मा बान्तार भेदविषयं, कोपासनयोः फलविवेकस्तु शारीरका विशिष्ट शास्त्रारम्भ हेत्वेकदेशानुभवेशेन साधनीय” इति वर्णयन्ति । तमाप चपक्षं तत्रैव स्थापयिष्यामः । यैः पुन रिदं सूचं फलान्यारोहणा न्या नर्थक्यपरिहारपरमिव नीतं, तेः स्वतन्त्र कर्मफल निर्देशमूल मन्यानर्थक्यं कथं परिहतं? । निरूपितकर्मस्वरूपतारतम्यस्पतु पश्चा द्वयक्ति भवि. व्यति, अस्मिन् पक्षे 'कर्मविधिस्वरूप' इत्यादि भाष्यम प्पविरुखमिति । अथाभागि प्रतिषेध चोद्य स्योत्तरमाह -
+नन्वेवं यदि सर्वत्रैव कर्मणा मल्पास्थिरत्व मबधारितं, अथेदानी मुमुक्षु ब्रह्मविचार मारभता? मैवं, अद्धचायशेषमन्तरेण कृत्स्न वेदमामाण्यस्या निर्वहणात् । ततः परम प्यविदित स्वरूपाणां कर्मणां स्वतन्त्राङ्ग भेदयोः फलभेदस्य दुर्ग्रहत्वात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-नन्वेवं यदि सर्वत्रैव कर्मणा मल्पास्थिरत्व मबधारितं, अथेदानी मुमुक्षु ब्रह्मविचार मारभता? मैवं, अद्धचायशेषमन्तरेण कृत्स्न वेदमामाण्यस्या निर्वहणात् । ततः परम प्यविदित स्वरूपाणां कर्मणां स्वतन्त्राङ्ग भेदयोः फलभेदस्य दुर्ग्रहत्वात् । स्वरूपादिकं सिद्धं कृत्वा सङ्गत्वन्तराणां शास्त्रादी दर्शितत्त्वात् । अतो निरूपितेषुकर्म स्विममेव सूत्रार्थ यथाव प्रतिसन्धाय परं निर्धेदमेष्यति, यमेनं श्रतिराह - "परीक्षचछोकान कर्मचितान ब्राह्मणो निर्वेदमाया नास्त्यकृतः कृतेने " ति । तथाच शारीरकाद्यभाष्ये - " तब कर्मविधिस्वरूपे निरूपिते कर्मणा - मल्पास्थिरफलत्वं दृष्टे ” दि । केचित् - " इदं सूत्र, कर्मा बान्तार भेदविषयं, कोपासनयोः फलविवेकस्तु शारीरका विशिष्ट शास्त्रारम्भ हेत्वेकदेशानुभवेशेन साधनीय” इति वर्णयन्ति । तमाप चपक्षं तत्रैव स्थापयिष्यामः । यैः पुन रिदं सूचं फलान्यारोहणा न्या नर्थक्यपरिहारपरमिव नीतं, तेः स्वतन्त्र कर्मफल निर्देशमूल मन्यानर्थक्यं कथं परिहतं? । निरूपितकर्मस्वरूपतारतम्यस्पतु पश्चा द्वयक्ति भवि. व्यति, अस्मिन् पक्षे 'कर्मविधिस्वरूप' इत्यादि भाष्यम प्पविरुखमिति । अथाभागि प्रतिषेध चोद्य स्योत्तरमाह -
+नन्वेवं यदि सर्वत्रैव कर्मणा मल्पास्थिरत्व मबधारितं, अथेदानी मुमुक्षु ब्रह्मविचार मारभता? मैवं, अद्धचायशेषमन्तरेण कृत्स्न वेदमामाण्यस्या निर्वहणात् । ततः परम प्यविदित स्वरूपाणां कर्मणां स्वतन्त्राङ्ग भेदयोः फलभेदस्य दुर्ग्रहत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्वरूपादिकं सिद्धं कृत्वा सङ्गत्वन्तराणां शास्त्रादी दर्शितत्त्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+स्वरूपादिकं सिद्धं कृत्वा सङ्गत्वन्तराणां शास्त्रादी दर्शितत्त्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो निरूपितेषुकर्म स्विममेव सूत्रार्थ यथाव प्रतिसन्धाय परं निर्धेदमेष्यति, यमेनं श्रतिराह - "परीक्षचछोकान कर्मचितान ब्राह्मणो निर्वेदमाया नास्त्यकृतः कृतेने " ति । तथाच शारीरकाद्यभाष्ये - " तब कर्मविधिस्वरूपे निरूपिते कर्मणा - मल्पास्थिरफलत्वं दृष्टे ” दि । केचित् - " इदं सूत्र, कर्मा बान्तार भेदविषयं, कोपासनयोः फलविवेकस्तु शारीरका विशिष्ट शास्त्रारम्भ हेत्वेकदेशानुभवेशेन साधनीय” इति वर्णयन्ति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतो निरूपितेषुकर्म स्विममेव सूत्रार्थ यथाव प्रतिसन्धाय परं निर्धेदमेष्यति, यमेनं श्रतिराह - "परीक्षचछोकान कर्मचितान ब्राह्मणो निर्वेदमाया नास्त्यकृतः कृतेने " ति । तथाच शारीरकाद्यभाष्ये - " तब कर्मविधिस्वरूपे निरूपिते कर्मणा - मल्पास्थिरफलत्वं दृष्टे ” दि । केचित् - " इदं सूत्र, कर्मा बान्तार भेदविषयं, कोपासनयोः फलविवेकस्तु शारीरका विशिष्ट शास्त्रारम्भ हेत्वेकदेशानुभवेशेन साधनीय” इति वर्णयन्ति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तमाप चपक्षं तत्रैव स्थापयिष्यामः । यैः पुन रिदं सूचं फलान्यारोहणा न्या नर्थक्यपरिहारपरमिव नीतं, तेः स्वतन्त्र कर्मफल निर्देशमूल मन्यानर्थक्यं कथं परिहतं? । निरूपितकर्मस्वरूपतारतम्यस्पतु पश्चा द्वयक्ति भवि. व्यति, अस्मिन् पक्षे 'कर्मविधिस्वरूप' इत्यादि भाष्यम प्पविरुखमिति । अथाभागि प्रतिषेध चोद्य स्योत्तरमाह -
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तमाप चपक्षं तत्रैव स्थापयिष्यामः । यैः पुन रिदं सूचं फलान्यारोहणा न्या नर्थक्यपरिहारपरमिव नीतं, तेः स्वतन्त्र कर्मफल निर्देशमूल मन्यानर्थक्यं कथं परिहतं? । निरूपितकर्मस्वरूपतारतम्यस्पतु पश्चा द्वयक्ति भवि. व्यति, अस्मिन् पक्षे 'कर्मविधिस्वरूप' इत्यादि भाष्यम प्पविरुखमिति । अथाभागि प्रतिषेध चोद्य स्योत्तरमाह -
 </details>
 
 </details>
@@ -8784,14 +20142,88 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शास्त्रमुक्तावली । मित्यस्य विध शेषत्वं, तथा तच्छषत्व मित्यर्थः । एतदुक्तं भवति ।। केवल पृथिवीचयन निषेधो हिरण्यस्तुत्यर्थ इति स्पष्टएव, अन्यथा वयनस्यैवा सम्भव प्रसङ्गात् । तद दन्तरिक्षादि चयन निषेधोपि ।। प्रसक्तेनदि प्रसक्तं सहनिषेध्यं । केवल पृथिवी चयनेन प्रस क्तेना प्रसक्तं समीकृत्य निन्दति लेन हिरण्यं स्तुतं भवतीति । "यक्ति” मित्यत्र वाङ्मनस निन्दनं यथोक्तं हिरण्यस्तुत्यर्थ मिति, तथेत्येके । अनित्यसंयोगस्तु यदा प्रागुक्तएव प्रकृतोपष्टंभकत्वेनानु पक्तः, तदा प्रकृतसमाधाने प्रागुक्तमेवोत्तरं, यदातु प्रयुक्तिभि रनित्य कोटी निशितै रर्थवादवाक्यै स्संयोगा द्विध्युदेशभागे प्यनाश्वासइति योजना. लदा प्रयुक्तीनां परिहारेणार्थवादानामनित्यत्व प्रसंगाभावा तसं योगमूला विध्युदेशस्था नित्यत्वशङ्का स्वय मेव विदीयत इति नोत्तर पृथक्सूत्रितं । यदापुन रर्थवाद विध्युद्देशयो रसम्बन्ध चोय मिदं, तदा त्यानर्थक्य परिहाराय प्रवृत्तेन सिद्धान्तायसूत्रेणेष विध्यर्थवादयो रेकवाक्यतया दत्तमुत्तरमिति तदेव प्रयोजनमिति सत्यार्थाभिधाना त्सवें 5 र्थवादाः प्रमाणमिति सिद्ध ।
+शास्त्रमुक्तावली ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-शास्त्रमुक्तावली । मित्यस्य विध शेषत्वं, तथा तच्छषत्व मित्यर्थः । एतदुक्तं भवति ।। केवल पृथिवीचयन निषेधो हिरण्यस्तुत्यर्थ इति स्पष्टएव, अन्यथा वयनस्यैवा सम्भव प्रसङ्गात् । तद दन्तरिक्षादि चयन निषेधोपि ।। प्रसक्तेनदि प्रसक्तं सहनिषेध्यं । केवल पृथिवी चयनेन प्रस क्तेना प्रसक्तं समीकृत्य निन्दति लेन हिरण्यं स्तुतं भवतीति । "यक्ति” मित्यत्र वाङ्मनस निन्दनं यथोक्तं हिरण्यस्तुत्यर्थ मिति, तथेत्येके । अनित्यसंयोगस्तु यदा प्रागुक्तएव प्रकृतोपष्टंभकत्वेनानु पक्तः, तदा प्रकृतसमाधाने प्रागुक्तमेवोत्तरं, यदातु प्रयुक्तिभि रनित्य कोटी निशितै रर्थवादवाक्यै स्संयोगा द्विध्युदेशभागे प्यनाश्वासइति योजना. लदा प्रयुक्तीनां परिहारेणार्थवादानामनित्यत्व प्रसंगाभावा तसं योगमूला विध्युदेशस्था नित्यत्वशङ्का स्वय मेव विदीयत इति नोत्तर पृथक्सूत्रितं । यदापुन रर्थवाद विध्युद्देशयो रसम्बन्ध चोय मिदं, तदा त्यानर्थक्य परिहाराय प्रवृत्तेन सिद्धान्तायसूत्रेणेष विध्यर्थवादयो रेकवाक्यतया दत्तमुत्तरमिति तदेव प्रयोजनमिति सत्यार्थाभिधाना त्सवें 5 र्थवादाः प्रमाणमिति सिद्ध ।
+शास्त्रमुक्तावली ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मित्यस्य विध शेषत्वं, तथा तच्छषत्व मित्यर्थः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+मित्यस्य विध शेषत्वं, तथा तच्छषत्व मित्यर्थः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एतदुक्तं भवति ।। केवल पृथिवीचयन निषेधो हिरण्यस्तुत्यर्थ इति स्पष्टएव, अन्यथा वयनस्यैवा सम्भव प्रसङ्गात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एतदुक्तं भवति ।। केवल पृथिवीचयन निषेधो हिरण्यस्तुत्यर्थ इति स्पष्टएव, अन्यथा वयनस्यैवा सम्भव प्रसङ्गात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तद दन्तरिक्षादि चयन निषेधोपि ।। प्रसक्तेनदि प्रसक्तं सहनिषेध्यं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तद दन्तरिक्षादि चयन निषेधोपि ।। प्रसक्तेनदि प्रसक्तं सहनिषेध्यं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+केवल पृथिवी चयनेन प्रस क्तेना प्रसक्तं समीकृत्य निन्दति लेन हिरण्यं स्तुतं भवतीति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+केवल पृथिवी चयनेन प्रस क्तेना प्रसक्तं समीकृत्य निन्दति लेन हिरण्यं स्तुतं भवतीति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+"यक्ति” मित्यत्र वाङ्मनस निन्दनं यथोक्तं हिरण्यस्तुत्यर्थ मिति, तथेत्येके ।
+
+अनित्यसंयोगस्तु यदा प्रागुक्तएव प्रकृतोपष्टंभकत्वेनानु पक्तः, तदा प्रकृतसमाधाने प्रागुक्तमेवोत्तरं, यदातु प्रयुक्तिभि रनित्य कोटी निशितै रर्थवादवाक्यै स्संयोगा द्विध्युदेशभागे प्यनाश्वासइति योजना. लदा प्रयुक्तीनां परिहारेणार्थवादानामनित्यत्व प्रसंगाभावा तसं योगमूला विध्युदेशस्था नित्यत्वशङ्का स्वय मेव विदीयत इति नोत्तर पृथक्सूत्रितं । यदापुन रर्थवाद विध्युद्देशयो रसम्बन्ध चोय मिदं, तदा त्यानर्थक्य परिहाराय प्रवृत्तेन सिद्धान्तायसूत्रेणेष विध्यर्थवादयो रेकवाक्यतया दत्तमुत्तरमिति तदेव प्रयोजनमिति सत्यार्थाभिधाना त्सवें 5 र्थवादाः प्रमाणमिति सिद्ध ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+"यक्ति” मित्यत्र वाङ्मनस निन्दनं यथोक्तं हिरण्यस्तुत्यर्थ मिति, तथेत्येके ।
+
+अनित्यसंयोगस्तु यदा प्रागुक्तएव प्रकृतोपष्टंभकत्वेनानु पक्तः, तदा प्रकृतसमाधाने प्रागुक्तमेवोत्तरं, यदातु प्रयुक्तिभि रनित्य कोटी निशितै रर्थवादवाक्यै स्संयोगा द्विध्युदेशभागे प्यनाश्वासइति योजना. लदा प्रयुक्तीनां परिहारेणार्थवादानामनित्यत्व प्रसंगाभावा तसं योगमूला विध्युदेशस्था नित्यत्वशङ्का स्वय मेव विदीयत इति नोत्तर पृथक्सूत्रितं । यदापुन रर्थवाद विध्युद्देशयो रसम्बन्ध चोय मिदं, तदा त्यानर्थक्य परिहाराय प्रवृत्तेन सिद्धान्तायसूत्रेणेष विध्यर्थवादयो रेकवाक्यतया दत्तमुत्तरमिति तदेव प्रयोजनमिति सत्यार्थाभिधाना त्सवें 5 र्थवादाः प्रमाणमिति सिद्ध ।
 </details>
 
 </details>
@@ -8840,14 +20272,92 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सेश्वर मीमांसा । यत्रचस्तुतिनिन्दादौ तात्पर्य तदपेक्षणात् । मुख्योमुख्योपियाकश्चि दर्थस्सत्योविवक्षितः ॥ असतास्तुतिनिन्देत नादर्तव्येपरीक्षकैः । उपच्छन्दननीतेर प्यत्र नूनमसम्भवात ॥ अतोलोकायतिकै रसतास्तुतिकल्पना । अप्रमाणाविवर्णा महंकारायकल्पते ॥ अजैमिनीयेयर्थेषु भाषितेषु प्रतारकैः । गतानुगतिकान्मन्दान् किङ्करिण्यामहेवयं ॥१८॥ इति अर्थवादप्रामाण्याधिकरणम् ॥१॥
+सेश्वर मीमांसा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-सेश्वर मीमांसा । यत्रचस्तुतिनिन्दादौ तात्पर्य तदपेक्षणात् । मुख्योमुख्योपियाकश्चि दर्थस्सत्योविवक्षितः ॥ असतास्तुतिनिन्देत नादर्तव्येपरीक्षकैः । उपच्छन्दननीतेर प्यत्र नूनमसम्भवात ॥ अतोलोकायतिकै रसतास्तुतिकल्पना । अप्रमाणाविवर्णा महंकारायकल्पते ॥ अजैमिनीयेयर्थेषु भाषितेषु प्रतारकैः । गतानुगतिकान्मन्दान् किङ्करिण्यामहेवयं ॥१८॥ इति अर्थवादप्रामाण्याधिकरणम् ॥१॥
+सेश्वर मीमांसा ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यत्रचस्तुतिनिन्दादौ तात्पर्य तदपेक्षणात् ।  
+मुख्योमुख्योपियाकश्चि दर्थस्सत्योविवक्षितः ॥  
+असतास्तुतिनिन्देत नादर्तव्येपरीक्षकैः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यत्रचस्तुतिनिन्दादौ तात्पर्य तदपेक्षणात् ।  
+मुख्योमुख्योपियाकश्चि दर्थस्सत्योविवक्षितः ॥  
+असतास्तुतिनिन्देत नादर्तव्येपरीक्षकैः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उपच्छन्दननीतेर प्यत्र नूनमसम्भवात ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+उपच्छन्दननीतेर प्यत्र नूनमसम्भवात ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतोलोकायतिकै रसतास्तुतिकल्पना ।  
+अप्रमाणाविवर्णा महंकारायकल्पते ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतोलोकायतिकै रसतास्तुतिकल्पना ।  
+अप्रमाणाविवर्णा महंकारायकल्पते ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अजैमिनीयेयर्थेषु भाषितेषु प्रतारकैः ।  
+गतानुगतिकान्मन्दान् किङ्करिण्यामहेवयं ॥१८॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अजैमिनीयेयर्थेषु भाषितेषु प्रतारकैः ।  
+गतानुगतिकान्मन्दान् किङ्करिण्यामहेवयं ॥१८॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इति अर्थवादप्रामाण्याधिकरणम् ॥१॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+इति अर्थवादप्रामाण्याधिकरणम् ॥१॥
 </details>
 
 </details>
@@ -8882,28 +20392,128 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यदुक्तं " विधिना बेकवाक्यत्वात स्तुत्यर्थेन विधिनांस्यु" रिस्पर्थवादानां प्रामाण्याय विध्येकवाक्यत्वं स्तुत्य वंच । तत केषु चि दर्थवादिषु न सम्भवती त्याशय परिहिपते । इह विध्यमि व्यक्ति रहित वाक्यान्तर संबन्धिनो र्थवादा उदाहरणं । यथा - " मोदुम्बरो यूपोभवती” त्यादिवाक्ये संवध्यमानाः “ऊवा उदुम्बर अर्क पशव ऊर्ज पानाप्नोति उजावरुथ्या"इत्यादयः । ते किस्वार्थमात्रंविदधति, उत विहित मन्य रोचयन्ती ति बिचायते । किं प्राप्त स्वार्थमेव विदधतीति । कुतः? " अपूर्वत्वात् " - तदर्थस्य प्रमाणान्तरामाप्त स्यात् , नाष मनुवादः, अपि त्वज्ञात ज्ञापनरूपो विधि रेव स्या दित्यर्थः । ततः किं ? " वादमा हानर्थक" - अक्रियार्थ वस्तुस्वरूपवादमात्रं हानर्थक मिति पूर्वाधिकरण एवो क्तम् । पदिह परै भाषितं, - " इतरधा स्तुतिवादमा अनर्थकं स्था” दिति । तत्त दर्थकशब्दप्रत्यभिज्ञानाननुरूपम् । स्तुतिचे ऽयंशत्यत्वोक्ति निधयोजनत्वोक्विच नववा, प्रागेवोभयमतिषेधात् । रवरूपविधिविषयं________________
+यदुक्तं " विधिना बेकवाक्यत्वात स्तुत्यर्थेन विधिनांस्यु" रिस्पर्थवादानां प्रामाण्याय विध्येकवाक्यत्वं स्तुत्य वंच ।  
+तत केषु चि दर्थवादिषु न सम्भवती त्याशय परिहिपते ।  
+इह विध्यमि व्यक्ति रहित वाक्यान्तर संबन्धिनो र्थवादा उदाहरणं ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-यदुक्तं " विधिना बेकवाक्यत्वात स्तुत्यर्थेन विधिनांस्यु" रिस्पर्थवादानां प्रामाण्याय विध्येकवाक्यत्वं स्तुत्य वंच । तत केषु चि दर्थवादिषु न सम्भवती त्याशय परिहिपते । इह विध्यमि व्यक्ति रहित वाक्यान्तर संबन्धिनो र्थवादा उदाहरणं । यथा - " मोदुम्बरो यूपोभवती” त्यादिवाक्ये संवध्यमानाः “ऊवा उदुम्बर अर्क पशव ऊर्ज पानाप्नोति उजावरुथ्या"इत्यादयः । ते किस्वार्थमात्रंविदधति, उत विहित मन्य रोचयन्ती ति बिचायते । किं प्राप्त स्वार्थमेव विदधतीति । कुतः? " अपूर्वत्वात् " - तदर्थस्य प्रमाणान्तरामाप्त स्यात् , नाष मनुवादः, अपि त्वज्ञात ज्ञापनरूपो विधि रेव स्या दित्यर्थः । ततः किं ? " वादमा हानर्थक" - अक्रियार्थ वस्तुस्वरूपवादमात्रं हानर्थक मिति पूर्वाधिकरण एवो क्तम् । पदिह परै भाषितं, - " इतरधा स्तुतिवादमा अनर्थकं स्था” दिति । तत्त दर्थकशब्दप्रत्यभिज्ञानाननुरूपम् । स्तुतिचे ऽयंशत्यत्वोक्ति निधयोजनत्वोक्विच नववा, प्रागेवोभयमतिषेधात् । रवरूपविधिविषयं________________
+यदुक्तं " विधिना बेकवाक्यत्वात स्तुत्यर्थेन विधिनांस्यु" रिस्पर्थवादानां प्रामाण्याय विध्येकवाक्यत्वं स्तुत्य वंच ।  
+तत केषु चि दर्थवादिषु न सम्भवती त्याशय परिहिपते ।  
+इह विध्यमि व्यक्ति रहित वाक्यान्तर संबन्धिनो र्थवादा उदाहरणं ।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शास्त्रमुक्तावली । चानर्थस्यं नप्रतिक्षिप्त मिति तत्प्रत्यभिज्ञान मुचितम् । यद्यपि व्यास सूत्रे स्वरूपविधाव प्यानर्थक्यं केषुचि द्वाक्येषु परिहरिष्यते, तथा प्यपवरकनिहितनिधिसत्तादिवाक्यव स्वतःपुरुषार्थभूतवस्तुविषयेषु वाक्येष्वेव तदिति प्रस्तुते प्वन्येषु चानुयोगावकाशः । ननु पश्वादि रूपोपि पुरुषार्थों लोकसिद्धः? सत्यं, न पश्वादि रूपः पुरुषार्थोस्ती त्युपदिश्यते, तल्लोकसिद्धमेव । अलौकि केपि स्वर्गादौ ब्रह्म समाधिसम्भवेन न दोषः । पश्वादिरूपं पुरुषार्थ मौदुम्चरेण प्राप्नोतीत्युक्तेतु लोकिके तदसम्भवा देदे तद्विध्यदर्शना त्पश्चादिकच औदुम्बरेण यूपेन प्राप्नोतीति वाङ्मात्रमेवस्यात्, तथानर्थकमिति सम्प गनुयोगः । सिद्धान्तिच्छायया पुनराशंक्य परिहरति -
+यथा - " मोदुम्बरो यूपोभवती” त्यादिवाक्ये संवध्यमानाः “ऊवा उदुम्बर अर्क पशव ऊर्ज पानाप्नोति उजावरुथ्या"इत्यादयः । ते किस्वार्थमात्रंविदधति, उत विहित मन्य रोचयन्ती ति बिचायते । किं प्राप्त स्वार्थमेव विदधतीति । कुतः? " अपूर्वत्वात् " - तदर्थस्य प्रमाणान्तरामाप्त स्यात् , नाष मनुवादः, अपि त्वज्ञात ज्ञापनरूपो विधि रेव स्या दित्यर्थः । ततः किं ? " वादमा हानर्थक" - अक्रियार्थ वस्तुस्वरूपवादमात्रं हानर्थक मिति पूर्वाधिकरण एवो क्तम् । पदिह परै भाषितं, - " इतरधा स्तुतिवादमा अनर्थकं स्था” दिति ।
+
+तत्त दर्थकशब्दप्रत्यभिज्ञानाननुरूपम् ।
+
+स्तुतिचे ऽयंशत्यत्वोक्ति निधयोजनत्वोक्विच नववा, प्रागेवोभयमतिषेधात् । रवरूपविधिविषयं________________
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-शास्त्रमुक्तावली । चानर्थस्यं नप्रतिक्षिप्त मिति तत्प्रत्यभिज्ञान मुचितम् । यद्यपि व्यास सूत्रे स्वरूपविधाव प्यानर्थक्यं केषुचि द्वाक्येषु परिहरिष्यते, तथा प्यपवरकनिहितनिधिसत्तादिवाक्यव स्वतःपुरुषार्थभूतवस्तुविषयेषु वाक्येष्वेव तदिति प्रस्तुते प्वन्येषु चानुयोगावकाशः । ननु पश्वादि रूपोपि पुरुषार्थों लोकसिद्धः? सत्यं, न पश्वादि रूपः पुरुषार्थोस्ती त्युपदिश्यते, तल्लोकसिद्धमेव । अलौकि केपि स्वर्गादौ ब्रह्म समाधिसम्भवेन न दोषः । पश्वादिरूपं पुरुषार्थ मौदुम्चरेण प्राप्नोतीत्युक्तेतु लोकिके तदसम्भवा देदे तद्विध्यदर्शना त्पश्चादिकच औदुम्बरेण यूपेन प्राप्नोतीति वाङ्मात्रमेवस्यात्, तथानर्थकमिति सम्प गनुयोगः । सिद्धान्तिच्छायया पुनराशंक्य परिहरति -
+यथा - " मोदुम्बरो यूपोभवती” त्यादिवाक्ये संवध्यमानाः “ऊवा उदुम्बर अर्क पशव ऊर्ज पानाप्नोति उजावरुथ्या"इत्यादयः । ते किस्वार्थमात्रंविदधति, उत विहित मन्य रोचयन्ती ति बिचायते । किं प्राप्त स्वार्थमेव विदधतीति । कुतः? " अपूर्वत्वात् " - तदर्थस्य प्रमाणान्तरामाप्त स्यात् , नाष मनुवादः, अपि त्वज्ञात ज्ञापनरूपो विधि रेव स्या दित्यर्थः । ततः किं ? " वादमा हानर्थक" - अक्रियार्थ वस्तुस्वरूपवादमात्रं हानर्थक मिति पूर्वाधिकरण एवो क्तम् । पदिह परै भाषितं, - " इतरधा स्तुतिवादमा अनर्थकं स्था” दिति ।
+
+तत्त दर्थकशब्दप्रत्यभिज्ञानाननुरूपम् ।
+
+स्तुतिचे ऽयंशत्यत्वोक्ति निधयोजनत्वोक्विच नववा, प्रागेवोभयमतिषेधात् । रवरूपविधिविषयं________________
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+शास्त्रमुक्तावली ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+शास्त्रमुक्तावली ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+चानर्थस्यं नप्रतिक्षिप्त मिति तत्प्रत्यभिज्ञान मुचितम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+चानर्थस्यं नप्रतिक्षिप्त मिति तत्प्रत्यभिज्ञान मुचितम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यद्यपि व्यास सूत्रे स्वरूपविधाव प्यानर्थक्यं केषुचि द्वाक्येषु परिहरिष्यते, तथा प्यपवरकनिहितनिधिसत्तादिवाक्यव स्वतःपुरुषार्थभूतवस्तुविषयेषु वाक्येष्वेव तदिति प्रस्तुते प्वन्येषु चानुयोगावकाशः ।  
+ननु पश्वादि रूपोपि पुरुषार्थों लोकसिद्धः?  
+सत्यं, न पश्वादि रूपः पुरुषार्थोस्ती त्युपदिश्यते, तल्लोकसिद्धमेव ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यद्यपि व्यास सूत्रे स्वरूपविधाव प्यानर्थक्यं केषुचि द्वाक्येषु परिहरिष्यते, तथा प्यपवरकनिहितनिधिसत्तादिवाक्यव स्वतःपुरुषार्थभूतवस्तुविषयेषु वाक्येष्वेव तदिति प्रस्तुते प्वन्येषु चानुयोगावकाशः ।  
+ननु पश्वादि रूपोपि पुरुषार्थों लोकसिद्धः?  
+सत्यं, न पश्वादि रूपः पुरुषार्थोस्ती त्युपदिश्यते, तल्लोकसिद्धमेव ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अलौकि केपि स्वर्गादौ ब्रह्म समाधिसम्भवेन न दोषः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अलौकि केपि स्वर्गादौ ब्रह्म समाधिसम्भवेन न दोषः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पश्वादिरूपं पुरुषार्थ मौदुम्चरेण प्राप्नोतीत्युक्तेतु लोकिके तदसम्भवा देदे तद्विध्यदर्शना त्पश्चादिकच औदुम्बरेण यूपेन प्राप्नोतीति वाङ्मात्रमेवस्यात्, तथानर्थकमिति सम्प गनुयोगः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+पश्वादिरूपं पुरुषार्थ मौदुम्चरेण प्राप्नोतीत्युक्तेतु लोकिके तदसम्भवा देदे तद्विध्यदर्शना त्पश्चादिकच औदुम्बरेण यूपेन प्राप्नोतीति वाङ्मात्रमेवस्यात्, तथानर्थकमिति सम्प गनुयोगः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सिद्धान्तिच्छायया पुनराशंक्य परिहरति -
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सिद्धान्तिच्छायया पुनराशंक्य परिहरति -
 </details>
 
 </details>
@@ -8966,14 +20576,64 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-यत्त परे लोकवदिति च'दिति सूत्रं भिन्दन्त इति चेदिति पूर्वोक्तानुवादेन कोकवदिति सिद्धान्तिच्छायया परिहार माशशंकिरे । तदसत । स्वारस्या देकवाक्यताप्रतीतो सूत्रभेदानौचित्यात । भनुवादपरिहारयो व्युंरक्रमान्वयात् । इतिचे दित्यनुवादस्य मन्द प्रयोजनत्वाच्च । नचैवं सौत्री शैली भज्येत, शारीरके तावत् “ छन्दोभिधानान्नेतिचेन्न तथा चेतार्पणनिगमा तथाहि दर्शनं " " उपदेशभेदान्नेतिचेन्नो भयस्मि तप्यविरोधात् " "म वक्तु रात्मो पदेशादितिचे दध्यात्मसम्बन्धभूमास्मिन् " " जीवमुख्य प्राणलिङ्गान्नेतिचेन्नो पासात्रैविध्या दाश्रितत्वादिह तद्योगात्" इत्या दिषु बहुषु प्रदेशे वितिचेदित्यन्त नेत्यादिनोत्तरेणैकसूत्रतया ध्याख्यायि । नचान्यादृशी जैमिनीयसूबशैलीति शास्त्र मस्ति । उपरि चैवंविधेषूचितं व्याख्यास्यामः ।
+यत्त परे लोकवदिति च'दिति सूत्रं भिन्दन्त इति चेदिति पूर्वोक्तानुवादेन कोकवदिति सिद्धान्तिच्छायया परिहार माशशंकिरे । तदसत ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-यत्त परे लोकवदिति च'दिति सूत्रं भिन्दन्त इति चेदिति पूर्वोक्तानुवादेन कोकवदिति सिद्धान्तिच्छायया परिहार माशशंकिरे । तदसत । स्वारस्या देकवाक्यताप्रतीतो सूत्रभेदानौचित्यात । भनुवादपरिहारयो व्युंरक्रमान्वयात् । इतिचे दित्यनुवादस्य मन्द प्रयोजनत्वाच्च । नचैवं सौत्री शैली भज्येत, शारीरके तावत् “ छन्दोभिधानान्नेतिचेन्न तथा चेतार्पणनिगमा तथाहि दर्शनं " " उपदेशभेदान्नेतिचेन्नो भयस्मि तप्यविरोधात् " "म वक्तु रात्मो पदेशादितिचे दध्यात्मसम्बन्धभूमास्मिन् " " जीवमुख्य प्राणलिङ्गान्नेतिचेन्नो पासात्रैविध्या दाश्रितत्वादिह तद्योगात्" इत्या दिषु बहुषु प्रदेशे वितिचेदित्यन्त नेत्यादिनोत्तरेणैकसूत्रतया ध्याख्यायि । नचान्यादृशी जैमिनीयसूबशैलीति शास्त्र मस्ति । उपरि चैवंविधेषूचितं व्याख्यास्यामः ।
+यत्त परे लोकवदिति च'दिति सूत्रं भिन्दन्त इति चेदिति पूर्वोक्तानुवादेन कोकवदिति सिद्धान्तिच्छायया परिहार माशशंकिरे । तदसत ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्वारस्या देकवाक्यताप्रतीतो सूत्रभेदानौचित्यात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+स्वारस्या देकवाक्यताप्रतीतो सूत्रभेदानौचित्यात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भनुवादपरिहारयो व्युंरक्रमान्वयात् ।  
+इतिचे दित्यनुवादस्य मन्द प्रयोजनत्वाच्च ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+भनुवादपरिहारयो व्युंरक्रमान्वयात् ।  
+इतिचे दित्यनुवादस्य मन्द प्रयोजनत्वाच्च ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचैवं सौत्री शैली भज्येत, शारीरके तावत् “ छन्दोभिधानान्नेतिचेन्न तथा चेतार्पणनिगमा तथाहि दर्शनं " " उपदेशभेदान्नेतिचेन्नो भयस्मि तप्यविरोधात् " "म वक्तु रात्मो पदेशादितिचे दध्यात्मसम्बन्धभूमास्मिन् " " जीवमुख्य प्राणलिङ्गान्नेतिचेन्नो पासात्रैविध्या दाश्रितत्वादिह तद्योगात्" इत्या दिषु बहुषु प्रदेशे वितिचेदित्यन्त नेत्यादिनोत्तरेणैकसूत्रतया ध्याख्यायि ।
+
+नचान्यादृशी जैमिनीयसूबशैलीति शास्त्र मस्ति ।  
+उपरि चैवंविधेषूचितं व्याख्यास्यामः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नचैवं सौत्री शैली भज्येत, शारीरके तावत् “ छन्दोभिधानान्नेतिचेन्न तथा चेतार्पणनिगमा तथाहि दर्शनं " " उपदेशभेदान्नेतिचेन्नो भयस्मि तप्यविरोधात् " "म वक्तु रात्मो पदेशादितिचे दध्यात्मसम्बन्धभूमास्मिन् " " जीवमुख्य प्राणलिङ्गान्नेतिचेन्नो पासात्रैविध्या दाश्रितत्वादिह तद्योगात्" इत्या दिषु बहुषु प्रदेशे वितिचेदित्यन्त नेत्यादिनोत्तरेणैकसूत्रतया ध्याख्यायि ।
+
+नचान्यादृशी जैमिनीयसूबशैलीति शास्त्र मस्ति ।  
+उपरि चैवंविधेषूचितं व्याख्यास्यामः ।
 </details>
 
 </details>
@@ -9050,14 +20710,130 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-उक्त मस्माभिः “ विधिनात्वेकवाक्यत्वा " दिपर्थवादानां वि. धिवाक्यशेषत्वं, इहतु विधिसविधिमात्रं प्रदर्शनीयम् । तंत्र तावत् " औदुम्बरी यूपो भवती” त्यस्य वाक्यस्य शेषतया “ ऊर्धा उद्म्बर” इत्यादिकं प्रतीयत एव, अन्यथा कस्यायं फलविधि रिति शंक्येत, सौत्रान्तिकादेशव दित्थं फलं भमिष्यतीत्याह औनम्बरेण पश्चादिकमिति । । नचाविहितः कश्चि दौदुम्बरो यूपो भवति प्रशस्तः । यूपस्य ऋतुसम्बन्धा व्यभिचारा दौदुम्बरतायाश्च तद्धिशेषणत्वात् । नचायं प्रकृतानुवादः, अनुपदेशात् । अतोबगच्छामो बैंकृते प्रकृतिय प्राप्त स्यौदुम्बरताविधि रिति । अतो यद्यप्यन्न विधि प्रत्ययो न श्रयते, तथापि विधि रेव। अपूर्वत्वात्, अन्यथानुपपत्तेश्च । किये लेडिति पंचमो वा लकारो विध्यर्थः । एवं विधिसन्निधौ प्रागुक्तनयेन स्तुत्यादिमुखेने कवाक्यत्वं सुगमम् । फयत्ता साव पछाब्दी, ततः प्रशस्ति स्सिध्येत् । यथालोक मर्थवरवा लक्षणा न दोष इति चोक्तम् । यदपि च वेदे व्यक्त मसंवाद' इत्युक्तं, तदपि गुणवादेन सामान्यतः प्रागेव परिहतम् । आलम्बनमात्रन्तु प्रदर्शनीयम् । ऊर्दू सादृश्या दूर्वा उदुम्बर इति । दृश्यते यथा तस्य प्रीतिसाधनत्वं, एव मोदुम्बरताया यूपद्वारकानुप्रवेशेन प्रीति साधनत्वं । प्रीतिसाधनान्तरे वस त्स्वन्नत्वेनोपचारोपं फलानुरूपेण पचेलिमै रंशै रुदुम्बरस्या व्रताध्यवसानार्थत्वात् । ऊपशव इत्यपि परिणामविशेषादेवोपपद्यते, अन्नविकारभूता एव हि प्राणिन अयन्ते ।________________
+उक्त मस्माभिः “ विधिनात्वेकवाक्यत्वा " दिपर्थवादानां वि. धिवाक्यशेषत्वं, इहतु विधिसविधिमात्रं प्रदर्शनीयम् । तंत्र तावत् " औदुम्बरी यूपो भवती” त्यस्य वाक्यस्य शेषतया “ ऊर्धा उद्म्बर” इत्यादिकं प्रतीयत एव, अन्यथा कस्यायं फलविधि रिति शंक्येत, सौत्रान्तिकादेशव दित्थं फलं भमिष्यतीत्याह औनम्बरेण पश्चादिकमिति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-उक्त मस्माभिः “ विधिनात्वेकवाक्यत्वा " दिपर्थवादानां वि. धिवाक्यशेषत्वं, इहतु विधिसविधिमात्रं प्रदर्शनीयम् । तंत्र तावत् " औदुम्बरी यूपो भवती” त्यस्य वाक्यस्य शेषतया “ ऊर्धा उद्म्बर” इत्यादिकं प्रतीयत एव, अन्यथा कस्यायं फलविधि रिति शंक्येत, सौत्रान्तिकादेशव दित्थं फलं भमिष्यतीत्याह औनम्बरेण पश्चादिकमिति । । नचाविहितः कश्चि दौदुम्बरो यूपो भवति प्रशस्तः । यूपस्य ऋतुसम्बन्धा व्यभिचारा दौदुम्बरतायाश्च तद्धिशेषणत्वात् । नचायं प्रकृतानुवादः, अनुपदेशात् । अतोबगच्छामो बैंकृते प्रकृतिय प्राप्त स्यौदुम्बरताविधि रिति । अतो यद्यप्यन्न विधि प्रत्ययो न श्रयते, तथापि विधि रेव। अपूर्वत्वात्, अन्यथानुपपत्तेश्च । किये लेडिति पंचमो वा लकारो विध्यर्थः । एवं विधिसन्निधौ प्रागुक्तनयेन स्तुत्यादिमुखेने कवाक्यत्वं सुगमम् । फयत्ता साव पछाब्दी, ततः प्रशस्ति स्सिध्येत् । यथालोक मर्थवरवा लक्षणा न दोष इति चोक्तम् । यदपि च वेदे व्यक्त मसंवाद' इत्युक्तं, तदपि गुणवादेन सामान्यतः प्रागेव परिहतम् । आलम्बनमात्रन्तु प्रदर्शनीयम् । ऊर्दू सादृश्या दूर्वा उदुम्बर इति । दृश्यते यथा तस्य प्रीतिसाधनत्वं, एव मोदुम्बरताया यूपद्वारकानुप्रवेशेन प्रीति साधनत्वं । प्रीतिसाधनान्तरे वस त्स्वन्नत्वेनोपचारोपं फलानुरूपेण पचेलिमै रंशै रुदुम्बरस्या व्रताध्यवसानार्थत्वात् । ऊपशव इत्यपि परिणामविशेषादेवोपपद्यते, अन्नविकारभूता एव हि प्राणिन अयन्ते ।________________
+उक्त मस्माभिः “ विधिनात्वेकवाक्यत्वा " दिपर्थवादानां वि. धिवाक्यशेषत्वं, इहतु विधिसविधिमात्रं प्रदर्शनीयम् । तंत्र तावत् " औदुम्बरी यूपो भवती” त्यस्य वाक्यस्य शेषतया “ ऊर्धा उद्म्बर” इत्यादिकं प्रतीयत एव, अन्यथा कस्यायं फलविधि रिति शंक्येत, सौत्रान्तिकादेशव दित्थं फलं भमिष्यतीत्याह औनम्बरेण पश्चादिकमिति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+। नचाविहितः कश्चि दौदुम्बरो यूपो भवति प्रशस्तः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+। नचाविहितः कश्चि दौदुम्बरो यूपो भवति प्रशस्तः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यूपस्य ऋतुसम्बन्धा व्यभिचारा दौदुम्बरतायाश्च तद्धिशेषणत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यूपस्य ऋतुसम्बन्धा व्यभिचारा दौदुम्बरतायाश्च तद्धिशेषणत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नचायं प्रकृतानुवादः, अनुपदेशात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नचायं प्रकृतानुवादः, अनुपदेशात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतोबगच्छामो बैंकृते प्रकृतिय प्राप्त स्यौदुम्बरताविधि रिति ।  
+अतो यद्यप्यन्न विधि प्रत्ययो न श्रयते, तथापि विधि रेव।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतोबगच्छामो बैंकृते प्रकृतिय प्राप्त स्यौदुम्बरताविधि रिति ।  
+अतो यद्यप्यन्न विधि प्रत्ययो न श्रयते, तथापि विधि रेव।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अपूर्वत्वात्, अन्यथानुपपत्तेश्च ।  
+किये लेडिति पंचमो वा लकारो विध्यर्थः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अपूर्वत्वात्, अन्यथानुपपत्तेश्च ।  
+किये लेडिति पंचमो वा लकारो विध्यर्थः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं विधिसन्निधौ प्रागुक्तनयेन स्तुत्यादिमुखेने कवाक्यत्वं सुगमम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एवं विधिसन्निधौ प्रागुक्तनयेन स्तुत्यादिमुखेने कवाक्यत्वं सुगमम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+फयत्ता साव पछाब्दी, ततः प्रशस्ति स्सिध्येत् ।  
+यथालोक मर्थवरवा लक्षणा न दोष इति चोक्तम् ।  
+यदपि च वेदे व्यक्त मसंवाद' इत्युक्तं, तदपि गुणवादेन सामान्यतः प्रागेव परिहतम् ।  
+आलम्बनमात्रन्तु प्रदर्शनीयम् ।  
+ऊर्दू सादृश्या दूर्वा उदुम्बर इति ।  
+दृश्यते यथा तस्य प्रीतिसाधनत्वं, एव मोदुम्बरताया यूपद्वारकानुप्रवेशेन प्रीति साधनत्वं ।  
+प्रीतिसाधनान्तरे वस त्स्वन्नत्वेनोपचारोपं फलानुरूपेण पचेलिमै रंशै रुदुम्बरस्या व्रताध्यवसानार्थत्वात् ।  
+ऊपशव इत्यपि परिणामविशेषादेवोपपद्यते, अन्नविकारभूता एव हि प्राणिन अयन्ते ।________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+फयत्ता साव पछाब्दी, ततः प्रशस्ति स्सिध्येत् ।  
+यथालोक मर्थवरवा लक्षणा न दोष इति चोक्तम् ।  
+यदपि च वेदे व्यक्त मसंवाद' इत्युक्तं, तदपि गुणवादेन सामान्यतः प्रागेव परिहतम् ।  
+आलम्बनमात्रन्तु प्रदर्शनीयम् ।  
+ऊर्दू सादृश्या दूर्वा उदुम्बर इति ।  
+दृश्यते यथा तस्य प्रीतिसाधनत्वं, एव मोदुम्बरताया यूपद्वारकानुप्रवेशेन प्रीति साधनत्वं ।  
+प्रीतिसाधनान्तरे वस त्स्वन्नत्वेनोपचारोपं फलानुरूपेण पचेलिमै रंशै रुदुम्बरस्या व्रताध्यवसानार्थत्वात् ।  
+ऊपशव इत्यपि परिणामविशेषादेवोपपद्यते, अन्नविकारभूता एव हि प्राणिन अयन्ते ।________________
 </details>
 
 </details>
@@ -9162,14 +20938,48 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-"अविदहताश्रपयितव्य " इत्येतत्प्रकरणे व्यतिरेक बिन्दामुखेना विदग्धश्रपण स्तुतिपर्यवसायितया सम्भव विदग्धादि स्तत्प्रकरणा दपकर्षोंन कल्प्येत, अपकृष्यत इत्यपकर्षः। “ विध्यानर्थक्यहितंप्रति :विदग्धादिकं प्रति नैतादि विध्यानर्थक्यं स्यात् । नपत्रप्रकरणे f ग्धोदेशेन नैर्ऋतादि विधि स्सम्भवति, उत्पत्तिगुणावरुद्ध नयात् ।। न्यत्रोत्कर्षः, प्रकृतोपयोग सम्भवादेव प्रकरणबाधायोगात् । नचा नैर्ऋतोद्देशेन विदग्धत्वविधिः, अमकृतत्वात, प्रकृतानुपयोगाच्च । । स्तमप्रकृष्टं प्रति विध्यानर्थक्पमितिवायोजन। । यद्धा - प्रकरणेस्तुत्यादि परतयासम्भवद्गत्यन्तर मर्थ प्रत्यभ्युदितष्टयादिव नैमित्तिकविधरानर्थक्यं तबाद(विद्धयानर्थक्यमिति) आनर्थक्य परिहारायैव प्रकरणोपयुक्तस्तुत्या दिपर्यवसायित्वमेष्टव्य मिति । यद्य प्येतदुदाहरणं पूर्वस्मिन्नधिकरणे चिन्तयितुं युक्तं, तथापि वितया विध्येकवाक्यत्वा सम्भवाशंका ऽ स्पष्टत्वेन प्रकृतसारूप्या ५. विचारितमिति
+"अविदहताश्रपयितव्य " इत्येतत्प्रकरणे व्यतिरेक बिन्दामुखेना विदग्धश्रपण स्तुतिपर्यवसायितया सम्भव विदग्धादि स्तत्प्रकरणा दपकर्षोंन कल्प्येत, अपकृष्यत इत्यपकर्षः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-"अविदहताश्रपयितव्य " इत्येतत्प्रकरणे व्यतिरेक बिन्दामुखेना विदग्धश्रपण स्तुतिपर्यवसायितया सम्भव विदग्धादि स्तत्प्रकरणा दपकर्षोंन कल्प्येत, अपकृष्यत इत्यपकर्षः। “ विध्यानर्थक्यहितंप्रति :विदग्धादिकं प्रति नैतादि विध्यानर्थक्यं स्यात् । नपत्रप्रकरणे f ग्धोदेशेन नैर्ऋतादि विधि स्सम्भवति, उत्पत्तिगुणावरुद्ध नयात् ।। न्यत्रोत्कर्षः, प्रकृतोपयोग सम्भवादेव प्रकरणबाधायोगात् । नचा नैर्ऋतोद्देशेन विदग्धत्वविधिः, अमकृतत्वात, प्रकृतानुपयोगाच्च । । स्तमप्रकृष्टं प्रति विध्यानर्थक्पमितिवायोजन। । यद्धा - प्रकरणेस्तुत्यादि परतयासम्भवद्गत्यन्तर मर्थ प्रत्यभ्युदितष्टयादिव नैमित्तिकविधरानर्थक्यं तबाद(विद्धयानर्थक्यमिति) आनर्थक्य परिहारायैव प्रकरणोपयुक्तस्तुत्या दिपर्यवसायित्वमेष्टव्य मिति । यद्य प्येतदुदाहरणं पूर्वस्मिन्नधिकरणे चिन्तयितुं युक्तं, तथापि वितया विध्येकवाक्यत्वा सम्भवाशंका ऽ स्पष्टत्वेन प्रकृतसारूप्या ५. विचारितमिति
+"अविदहताश्रपयितव्य " इत्येतत्प्रकरणे व्यतिरेक बिन्दामुखेना विदग्धश्रपण स्तुतिपर्यवसायितया सम्भव विदग्धादि स्तत्प्रकरणा दपकर्षोंन कल्प्येत, अपकृष्यत इत्यपकर्षः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+“ विध्यानर्थक्यहितंप्रति :विदग्धादिकं प्रति नैतादि विध्यानर्थक्यं स्यात् ।
+
+नपत्रप्रकरणे f ग्धोदेशेन नैर्ऋतादि विधि स्सम्भवति, उत्पत्तिगुणावरुद्ध नयात् ।। न्यत्रोत्कर्षः, प्रकृतोपयोग सम्भवादेव प्रकरणबाधायोगात् ।
+
+नचा नैर्ऋतोद्देशेन विदग्धत्वविधिः, अमकृतत्वात, प्रकृतानुपयोगाच्च ।
+
+। स्तमप्रकृष्टं प्रति विध्यानर्थक्पमितिवायोजन।
+
+। यद्धा - प्रकरणेस्तुत्यादि परतयासम्भवद्गत्यन्तर मर्थ प्रत्यभ्युदितष्टयादिव नैमित्तिकविधरानर्थक्यं तबाद(विद्धयानर्थक्यमिति) आनर्थक्य परिहारायैव प्रकरणोपयुक्तस्तुत्या दिपर्यवसायित्वमेष्टव्य मिति ।
+
+यद्य प्येतदुदाहरणं पूर्वस्मिन्नधिकरणे चिन्तयितुं युक्तं, तथापि वितया विध्येकवाक्यत्वा सम्भवाशंका ऽ स्पष्टत्वेन प्रकृतसारूप्या ५. विचारितमिति
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+“ विध्यानर्थक्यहितंप्रति :विदग्धादिकं प्रति नैतादि विध्यानर्थक्यं स्यात् ।
+
+नपत्रप्रकरणे f ग्धोदेशेन नैर्ऋतादि विधि स्सम्भवति, उत्पत्तिगुणावरुद्ध नयात् ।। न्यत्रोत्कर्षः, प्रकृतोपयोग सम्भवादेव प्रकरणबाधायोगात् ।
+
+नचा नैर्ऋतोद्देशेन विदग्धत्वविधिः, अमकृतत्वात, प्रकृतानुपयोगाच्च ।
+
+। स्तमप्रकृष्टं प्रति विध्यानर्थक्पमितिवायोजन।
+
+। यद्धा - प्रकरणेस्तुत्यादि परतयासम्भवद्गत्यन्तर मर्थ प्रत्यभ्युदितष्टयादिव नैमित्तिकविधरानर्थक्यं तबाद(विद्धयानर्थक्यमिति) आनर्थक्य परिहारायैव प्रकरणोपयुक्तस्तुत्या दिपर्यवसायित्वमेष्टव्य मिति ।
+
+यद्य प्येतदुदाहरणं पूर्वस्मिन्नधिकरणे चिन्तयितुं युक्तं, तथापि वितया विध्येकवाक्यत्वा सम्भवाशंका ऽ स्पष्टत्वेन प्रकृतसारूप्या ५. विचारितमिति
 </details>
 
 </details>
@@ -9218,14 +21028,54 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ननु - " खादिरं वीर्यकामस्य यूपं कुर्या "दिस्यादिविष गुण फकसम्बन्धविधि स्यात् । अत एव च न वाक्यभेददोषः। न घेवं कामशब्देन फल मुपादेय मित्यस्ति नियमः, सदभावेपि रात्रिखत्रादि वार्थवादिकफलस्वीकारात् । तत्रतु “य एता रात्री रुप यन्ति ते प्रतितिष्ठन्तीति न साक्षात् फलसाधनयो स्सम्बन्ध श्रवः , इह पुनः करणवत्यैव प्रकृतस्यौदुम्बरस्य फलेन सम्बन्ध स्वाक्षा प्रतीयत इति विशेषः । एव मपि च प्रामाण्ये सुवचे किम शाब्दस्तुत्या श्रयणे नेति चेत् ? सत्य, तथापि वैकृतत्वादेव विशेषफलाकांक्षारहिते तस्य फलखम्बन्धविध्यनुपपत्तिः । स्तुति स्तु तत्रापि युक्तेति तन्मुखेन प्रामाण्यं प्रत्यविवाद मेव।।
+ननु - " खादिरं वीर्यकामस्य यूपं कुर्या "दिस्यादिविष गुण फकसम्बन्धविधि स्यात् । अत एव च न वाक्यभेददोषः।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-ननु - " खादिरं वीर्यकामस्य यूपं कुर्या "दिस्यादिविष गुण फकसम्बन्धविधि स्यात् । अत एव च न वाक्यभेददोषः। न घेवं कामशब्देन फल मुपादेय मित्यस्ति नियमः, सदभावेपि रात्रिखत्रादि वार्थवादिकफलस्वीकारात् । तत्रतु “य एता रात्री रुप यन्ति ते प्रतितिष्ठन्तीति न साक्षात् फलसाधनयो स्सम्बन्ध श्रवः , इह पुनः करणवत्यैव प्रकृतस्यौदुम्बरस्य फलेन सम्बन्ध स्वाक्षा प्रतीयत इति विशेषः । एव मपि च प्रामाण्ये सुवचे किम शाब्दस्तुत्या श्रयणे नेति चेत् ? सत्य, तथापि वैकृतत्वादेव विशेषफलाकांक्षारहिते तस्य फलखम्बन्धविध्यनुपपत्तिः । स्तुति स्तु तत्रापि युक्तेति तन्मुखेन प्रामाण्यं प्रत्यविवाद मेव।।
+ननु - " खादिरं वीर्यकामस्य यूपं कुर्या "दिस्यादिविष गुण फकसम्बन्धविधि स्यात् । अत एव च न वाक्यभेददोषः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न घेवं कामशब्देन फल मुपादेय मित्यस्ति नियमः, सदभावेपि रात्रिखत्रादि वार्थवादिकफलस्वीकारात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+न घेवं कामशब्देन फल मुपादेय मित्यस्ति नियमः, सदभावेपि रात्रिखत्रादि वार्थवादिकफलस्वीकारात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्रतु “य एता रात्री रुप यन्ति ते प्रतितिष्ठन्तीति न साक्षात् फलसाधनयो स्सम्बन्ध श्रवः , इह पुनः करणवत्यैव प्रकृतस्यौदुम्बरस्य फलेन सम्बन्ध स्वाक्षा प्रतीयत इति विशेषः ।
+
+एव मपि च प्रामाण्ये सुवचे किम शाब्दस्तुत्या श्रयणे नेति चेत् ?
+
+सत्य, तथापि वैकृतत्वादेव विशेषफलाकांक्षारहिते तस्य फलखम्बन्धविध्यनुपपत्तिः ।
+
+स्तुति स्तु तत्रापि युक्तेति तन्मुखेन प्रामाण्यं प्रत्यविवाद मेव।।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तत्रतु “य एता रात्री रुप यन्ति ते प्रतितिष्ठन्तीति न साक्षात् फलसाधनयो स्सम्बन्ध श्रवः , इह पुनः करणवत्यैव प्रकृतस्यौदुम्बरस्य फलेन सम्बन्ध स्वाक्षा प्रतीयत इति विशेषः ।
+
+एव मपि च प्रामाण्ये सुवचे किम शाब्दस्तुत्या श्रयणे नेति चेत् ?
+
+सत्य, तथापि वैकृतत्वादेव विशेषफलाकांक्षारहिते तस्य फलखम्बन्धविध्यनुपपत्तिः ।
+
+स्तुति स्तु तत्रापि युक्तेति तन्मुखेन प्रामाण्यं प्रत्यविवाद मेव।।
 </details>
 
 </details>
@@ -9344,14 +21194,118 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पुन रप्यर्थवादविशेषे वप्रामाण्यशंका परिष्टियते । तत्र पूर्व पक्षी मन्यते, भवतु सर्वत्रार्थवादानां विध्येकवाक्यता, तथापि केधुचि दर्थवादेषु प्रामाण्यं दुष्प्रतिपादम् । तथादि- ये पुन रेते हेतुन्निगदाः “शूर्पण जुहोती” त्यादी " ते नह्यन्नं कियत" इत्यादयः, कि ते प्रतिज्ञातस्य कर्तव्यस्य हेतु मभिदधति; उत्त प्रीसामिति विचारणीयम् । नताव प्रशंसन्ति, अशाब्दत्वा प्रशंसायाः। हिशब्दा दिश्रुत्यैव हेतुस्वस्य स्पष्टाभिधानात् । श्रुतहानाश्रुत कल्पत्यो श्वान्याय्यत्वात् । तदेत दुच्यते " हेतु वै" ति । ईशाना. मर्थधादानां तु रभिषय स्वात् । कुतः? " अर्थवत्योपपत्तिभ्यां - हिशब्दार्थवत्त्वान् । अन्यथा श्रुतहान मित्यर्थः ।
+पुन रप्यर्थवादविशेषे वप्रामाण्यशंका परिष्टियते ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-पुन रप्यर्थवादविशेषे वप्रामाण्यशंका परिष्टियते । तत्र पूर्व पक्षी मन्यते, भवतु सर्वत्रार्थवादानां विध्येकवाक्यता, तथापि केधुचि दर्थवादेषु प्रामाण्यं दुष्प्रतिपादम् । तथादि- ये पुन रेते हेतुन्निगदाः “शूर्पण जुहोती” त्यादी " ते नह्यन्नं कियत" इत्यादयः, कि ते प्रतिज्ञातस्य कर्तव्यस्य हेतु मभिदधति; उत्त प्रीसामिति विचारणीयम् । नताव प्रशंसन्ति, अशाब्दत्वा प्रशंसायाः। हिशब्दा दिश्रुत्यैव हेतुस्वस्य स्पष्टाभिधानात् । श्रुतहानाश्रुत कल्पत्यो श्वान्याय्यत्वात् । तदेत दुच्यते " हेतु वै" ति । ईशाना. मर्थधादानां तु रभिषय स्वात् । कुतः? " अर्थवत्योपपत्तिभ्यां - हिशब्दार्थवत्त्वान् । अन्यथा श्रुतहान मित्यर्थः ।
+पुन रप्यर्थवादविशेषे वप्रामाण्यशंका परिष्टियते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्र पूर्व पक्षी मन्यते, भवतु सर्वत्रार्थवादानां विध्येकवाक्यता, तथापि केधुचि दर्थवादेषु प्रामाण्यं दुष्प्रतिपादम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तत्र पूर्व पक्षी मन्यते, भवतु सर्वत्रार्थवादानां विध्येकवाक्यता, तथापि केधुचि दर्थवादेषु प्रामाण्यं दुष्प्रतिपादम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथादि- ये पुन रेते हेतुन्निगदाः “शूर्पण जुहोती” त्यादी " ते नह्यन्नं कियत" इत्यादयः, कि ते प्रतिज्ञातस्य कर्तव्यस्य हेतु मभिदधति;
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तथादि- ये पुन रेते हेतुन्निगदाः “शूर्पण जुहोती” त्यादी " ते नह्यन्नं कियत" इत्यादयः, कि ते प्रतिज्ञातस्य कर्तव्यस्य हेतु मभिदधति;
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उत्त प्रीसामिति विचारणीयम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+उत्त प्रीसामिति विचारणीयम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नताव प्रशंसन्ति, अशाब्दत्वा प्रशंसायाः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नताव प्रशंसन्ति, अशाब्दत्वा प्रशंसायाः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+हिशब्दा दिश्रुत्यैव हेतुस्वस्य स्पष्टाभिधानात् ।  
+श्रुतहानाश्रुत कल्पत्यो श्वान्याय्यत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+हिशब्दा दिश्रुत्यैव हेतुस्वस्य स्पष्टाभिधानात् ।  
+श्रुतहानाश्रुत कल्पत्यो श्वान्याय्यत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदेत दुच्यते " हेतु वै" ति ।  
+ईशाना. मर्थधादानां तु रभिषय स्वात् । कुतः?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तदेत दुच्यते " हेतु वै" ति ।  
+ईशाना. मर्थधादानां तु रभिषय स्वात् । कुतः?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+" अर्थवत्योपपत्तिभ्यां - हिशब्दार्थवत्त्वान् ।  
+अन्यथा श्रुतहान मित्यर्थः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+" अर्थवत्योपपत्तिभ्यां - हिशब्दार्थवत्त्वान् ।  
+अन्यथा श्रुतहान मित्यर्थः ।
 </details>
 
 </details>
@@ -9470,14 +21424,236 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-॥१.२.२८॥ (सि -२) " तेनानं क्रियत" इत्यादी, " व्यर्थं - अर्थरहितेवाक्ये, स्तुतिरन्याय्या असतास्तुते रयुक्तत्वस्थापनात , होमसाधनदशायाँ क्रियतइति वर्तमानतया निर्दिष्टस्थान्न करणत्वस्या सत्त्वादिचेत ? नैवं व्यर्थत्वं, अर्थस्तुस्यादेव । कुतः? विधिशेयत्वात "। " यथालोके " । नासौविधिः, अपितु तच्छेषः, तेनपरशब्दार्थ स्वीकारोयुक्तः । हेतुविधौत्वयं दोषः, विधस्त्वत्यन्ता प्रतिपन्नविषयतया यथा श्रसान्मात्रया प्यन्यथा करणाभावात् । अन्नकरणदशायर्याच होम करणता सम्भवात् । विध्यर्थंचास्मि बनुवाद परिशेषाद्यथा प्रसिद्धयब्रकरणत्वं शब्देनैवानज्ञातमिति न व्यवहितकरणत्वादि चोयावकाशः। पाकनिष्ठंच साधकतमत्वं शर्प उपचर्यते । विवक्षातः कारकाणि भवन्ति । " तेन ह्यन्नं क्रियत" इति नेतर व्यवच्छेदार्थ, अपितु प्रकृष्टकरणत्व विवक्षया । प्रकर्षश्चापेक्षा तो निकृष्टापेक्षया मन्तव्यः । इदमपि च नलोकिकं, यथा वाणिज्येन वर्तेत तेनच धनवान्भवतीति । अत्रच भूतम्भविष्यद्धानकरणत्वं स्तुत्यर्थं वर्तमानतया ध्यपदिश्यते । अवर्तमानादपि वर्तमानस्येष्ट प्रीत्यतिशय हेतुस्वाद । शक्तेर्वा वर्व मानत्वं व्यापार निवेश्य निर्दिष्टम् । तदवस्थायां तस्यां हि पुरुषाणां भीति रतिशयिनी, न पुनस्स्वरूप सत्याम् । “घर्तमानसामीप्ये वर्तमानवहे" स्यनुशासनं वानुसतव्यमिति । इह परै“ रिति चे" दिति सूत्रं भिन्दानैः " इति पुनर्यदुक्तं तत्परिहर्तव्यं ” इत्यापभाषान्तं सूत्र मिह भाषितम् । तदयुक्तम्, एकवाक्यता प्रतीतिभंगात । अध्याहारादेव निमित्तत्वात् । एवमुत्तरयोरपि सूत्रयोः परस्परनिरपेक्षशं कोत्तरक्रमेण प्रस्पष्टविभागयो रेकतयोपादान मकारणकमनुसन्धेयं ॥ ३ ॥ एवं हेतुपरत्वं दूषितम् । अथान्वारुह्य वदति॥ ४ ॥ सू - यदिच हेतुरवतिष्ठेत निर्देशात् ॥ १.२.२९॥ (सि-३)________________
+॥१.२.२८॥ (सि -२)
+
+" तेनानं क्रियत" इत्यादी, " व्यर्थं - अर्थरहितेवाक्ये, स्तुतिरन्याय्या असतास्तुते रयुक्तत्वस्थापनात , होमसाधनदशायाँ क्रियतइति वर्तमानतया निर्दिष्टस्थान्न करणत्वस्या सत्त्वादिचेत ? नैवं व्यर्थत्वं, अर्थस्तुस्यादेव । कुतः? विधिशेयत्वात "।
+" यथालोके " ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-॥१.२.२८॥ (सि -२) " तेनानं क्रियत" इत्यादी, " व्यर्थं - अर्थरहितेवाक्ये, स्तुतिरन्याय्या असतास्तुते रयुक्तत्वस्थापनात , होमसाधनदशायाँ क्रियतइति वर्तमानतया निर्दिष्टस्थान्न करणत्वस्या सत्त्वादिचेत ? नैवं व्यर्थत्वं, अर्थस्तुस्यादेव । कुतः? विधिशेयत्वात "। " यथालोके " । नासौविधिः, अपितु तच्छेषः, तेनपरशब्दार्थ स्वीकारोयुक्तः । हेतुविधौत्वयं दोषः, विधस्त्वत्यन्ता प्रतिपन्नविषयतया यथा श्रसान्मात्रया प्यन्यथा करणाभावात् । अन्नकरणदशायर्याच होम करणता सम्भवात् । विध्यर्थंचास्मि बनुवाद परिशेषाद्यथा प्रसिद्धयब्रकरणत्वं शब्देनैवानज्ञातमिति न व्यवहितकरणत्वादि चोयावकाशः। पाकनिष्ठंच साधकतमत्वं शर्प उपचर्यते । विवक्षातः कारकाणि भवन्ति । " तेन ह्यन्नं क्रियत" इति नेतर व्यवच्छेदार्थ, अपितु प्रकृष्टकरणत्व विवक्षया । प्रकर्षश्चापेक्षा तो निकृष्टापेक्षया मन्तव्यः । इदमपि च नलोकिकं, यथा वाणिज्येन वर्तेत तेनच धनवान्भवतीति । अत्रच भूतम्भविष्यद्धानकरणत्वं स्तुत्यर्थं वर्तमानतया ध्यपदिश्यते । अवर्तमानादपि वर्तमानस्येष्ट प्रीत्यतिशय हेतुस्वाद । शक्तेर्वा वर्व मानत्वं व्यापार निवेश्य निर्दिष्टम् । तदवस्थायां तस्यां हि पुरुषाणां भीति रतिशयिनी, न पुनस्स्वरूप सत्याम् । “घर्तमानसामीप्ये वर्तमानवहे" स्यनुशासनं वानुसतव्यमिति । इह परै“ रिति चे" दिति सूत्रं भिन्दानैः " इति पुनर्यदुक्तं तत्परिहर्तव्यं ” इत्यापभाषान्तं सूत्र मिह भाषितम् । तदयुक्तम्, एकवाक्यता प्रतीतिभंगात । अध्याहारादेव निमित्तत्वात् । एवमुत्तरयोरपि सूत्रयोः परस्परनिरपेक्षशं कोत्तरक्रमेण प्रस्पष्टविभागयो रेकतयोपादान मकारणकमनुसन्धेयं ॥ ३ ॥ एवं हेतुपरत्वं दूषितम् । अथान्वारुह्य वदति॥ ४ ॥ सू - यदिच हेतुरवतिष्ठेत निर्देशात् ॥ १.२.२९॥ (सि-३)________________
+॥१.२.२८॥ (सि -२)
+
+" तेनानं क्रियत" इत्यादी, " व्यर्थं - अर्थरहितेवाक्ये, स्तुतिरन्याय्या असतास्तुते रयुक्तत्वस्थापनात , होमसाधनदशायाँ क्रियतइति वर्तमानतया निर्दिष्टस्थान्न करणत्वस्या सत्त्वादिचेत ? नैवं व्यर्थत्वं, अर्थस्तुस्यादेव । कुतः? विधिशेयत्वात "।
+" यथालोके " ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नासौविधिः, अपितु तच्छेषः, तेनपरशब्दार्थ स्वीकारोयुक्तः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नासौविधिः, अपितु तच्छेषः, तेनपरशब्दार्थ स्वीकारोयुक्तः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+हेतुविधौत्वयं दोषः, विधस्त्वत्यन्ता प्रतिपन्नविषयतया यथा श्रसान्मात्रया प्यन्यथा करणाभावात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+हेतुविधौत्वयं दोषः, विधस्त्वत्यन्ता प्रतिपन्नविषयतया यथा श्रसान्मात्रया प्यन्यथा करणाभावात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अन्नकरणदशायर्याच होम करणता सम्भवात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अन्नकरणदशायर्याच होम करणता सम्भवात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विध्यर्थंचास्मि बनुवाद परिशेषाद्यथा प्रसिद्धयब्रकरणत्वं शब्देनैवानज्ञातमिति न व्यवहितकरणत्वादि चोयावकाशः।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+विध्यर्थंचास्मि बनुवाद परिशेषाद्यथा प्रसिद्धयब्रकरणत्वं शब्देनैवानज्ञातमिति न व्यवहितकरणत्वादि चोयावकाशः।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पाकनिष्ठंच साधकतमत्वं शर्प उपचर्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+पाकनिष्ठंच साधकतमत्वं शर्प उपचर्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विवक्षातः कारकाणि भवन्ति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+विवक्षातः कारकाणि भवन्ति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+" तेन ह्यन्नं क्रियत" इति नेतर व्यवच्छेदार्थ, अपितु प्रकृष्टकरणत्व विवक्षया ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+" तेन ह्यन्नं क्रियत" इति नेतर व्यवच्छेदार्थ, अपितु प्रकृष्टकरणत्व विवक्षया ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रकर्षश्चापेक्षा तो निकृष्टापेक्षया मन्तव्यः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+प्रकर्षश्चापेक्षा तो निकृष्टापेक्षया मन्तव्यः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इदमपि च नलोकिकं, यथा वाणिज्येन वर्तेत तेनच धनवान्भवतीति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+इदमपि च नलोकिकं, यथा वाणिज्येन वर्तेत तेनच धनवान्भवतीति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत्रच भूतम्भविष्यद्धानकरणत्वं स्तुत्यर्थं वर्तमानतया ध्यपदिश्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अत्रच भूतम्भविष्यद्धानकरणत्वं स्तुत्यर्थं वर्तमानतया ध्यपदिश्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अवर्तमानादपि वर्तमानस्येष्ट प्रीत्यतिशय हेतुस्वाद ।  
+शक्तेर्वा वर्व मानत्वं व्यापार निवेश्य निर्दिष्टम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अवर्तमानादपि वर्तमानस्येष्ट प्रीत्यतिशय हेतुस्वाद ।  
+शक्तेर्वा वर्व मानत्वं व्यापार निवेश्य निर्दिष्टम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदवस्थायां तस्यां हि पुरुषाणां भीति रतिशयिनी, न पुनस्स्वरूप सत्याम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तदवस्थायां तस्यां हि पुरुषाणां भीति रतिशयिनी, न पुनस्स्वरूप सत्याम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+“घर्तमानसामीप्ये वर्तमानवहे" स्यनुशासनं वानुसतव्यमिति । इह परै“ रिति चे" दिति सूत्रं भिन्दानैः " इति पुनर्यदुक्तं तत्परिहर्तव्यं ” इत्यापभाषान्तं सूत्र मिह भाषितम् ।
+
+तदयुक्तम्, एकवाक्यता प्रतीतिभंगात ।  
+अध्याहारादेव निमित्तत्वात् ।
+
+एवमुत्तरयोरपि सूत्रयोः परस्परनिरपेक्षशं कोत्तरक्रमेण प्रस्पष्टविभागयो रेकतयोपादान मकारणकमनुसन्धेयं ॥ ३ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+“घर्तमानसामीप्ये वर्तमानवहे" स्यनुशासनं वानुसतव्यमिति । इह परै“ रिति चे" दिति सूत्रं भिन्दानैः " इति पुनर्यदुक्तं तत्परिहर्तव्यं ” इत्यापभाषान्तं सूत्र मिह भाषितम् ।
+
+तदयुक्तम्, एकवाक्यता प्रतीतिभंगात ।  
+अध्याहारादेव निमित्तत्वात् ।
+
+एवमुत्तरयोरपि सूत्रयोः परस्परनिरपेक्षशं कोत्तरक्रमेण प्रस्पष्टविभागयो रेकतयोपादान मकारणकमनुसन्धेयं ॥ ३ ॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं हेतुपरत्वं दूषितम् ।
+
+अथान्वारुह्य वदति॥ ४ ॥
+
+सू - यदिच हेतुरवतिष्ठेत निर्देशात् ॥ १.२.२९॥ (सि-३) ________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एवं हेतुपरत्वं दूषितम् ।
+
+अथान्वारुह्य वदति॥ ४ ॥
+
+सू - यदिच हेतुरवतिष्ठेत निर्देशात् ॥ १.२.२९॥ (सि-३) ________________
 </details>
 
 </details>
@@ -9498,14 +21674,82 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एतदुक्तं भवति । हिन्दादे हेतुरेवार्थइति नायनियमः, नाना थंधप्रसिद्धः । अतः प्रामाण्यानुगुण एवार्थःस्वीकार्यः । प्रसिद्धि प्रकर्षमात्रात्त यपि हेतुरंगीक्रियेत, तथापि शूर्पगसमेवान्नकरणत्वं हेतुरवतिष्ठेत, “तेनह्यन्त्रक्रियत" इत्येवं निर्दिश्यमानत्वात् । शब्द प्रमाणकेचाथै यथाशब्दं व्यवस्थानात् । क्लप्तकल्प्यविरोधेच क्ल तस्वीकारस्यैवयुक्तस्यात् । नचात्र व्याप्तधादिपरामर्शापेक्षा, ज्ञापकहे तोरविधक्षितत्वात् । कारकेपिविरोधात । बीजादंकरंजन्यते तद्धिक्षिति जलादिसापेक्षमिति व्यवस्थितमितिवत् । नच तावताशिलाश कलादिष्वपि प्रसंगः, तेवदर्शनादा, प्रकृते पि क्षिति जलादेः कारणत्वं निवर्तते । एव मिहापि करणभूतस्य शूर्पस्यानकरणसा. मर्थ्य मविशेषकं भवति । नहि शूर्पस्य विशेषण मश्रतानां तद्धिशेषणयोगिनां संग्रहार्थ, अपितु शूर्पस्य तद्विशेषणयोगाव्यवच्छेदार्थम् । तथाभूते च करणे तद्विशेषणरहित शूर्पान्तरं व्यवच्छिद्यते । नच विशिष्टस्य करणत्वे विधीयमाने विशेषणहेतुत्वग्रहाय प्रमाणान्तर मन्वेषणीयं, अरुणैकहायन्यादिवत् । अतोन्नकरणसमर्थन शूर्पण होतव्य मिति विध्युद्देशान्तःपातेन केवलार्थवादता मेव प्रविक्षिपन्नयं हेतुशब्दः कथ मर्थवादतां प्रसंजयेदिति ॥४॥
+एतदुक्तं भवति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-एतदुक्तं भवति । हिन्दादे हेतुरेवार्थइति नायनियमः, नाना थंधप्रसिद्धः । अतः प्रामाण्यानुगुण एवार्थःस्वीकार्यः । प्रसिद्धि प्रकर्षमात्रात्त यपि हेतुरंगीक्रियेत, तथापि शूर्पगसमेवान्नकरणत्वं हेतुरवतिष्ठेत, “तेनह्यन्त्रक्रियत" इत्येवं निर्दिश्यमानत्वात् । शब्द प्रमाणकेचाथै यथाशब्दं व्यवस्थानात् । क्लप्तकल्प्यविरोधेच क्ल तस्वीकारस्यैवयुक्तस्यात् । नचात्र व्याप्तधादिपरामर्शापेक्षा, ज्ञापकहे तोरविधक्षितत्वात् । कारकेपिविरोधात । बीजादंकरंजन्यते तद्धिक्षिति जलादिसापेक्षमिति व्यवस्थितमितिवत् । नच तावताशिलाश कलादिष्वपि प्रसंगः, तेवदर्शनादा, प्रकृते पि क्षिति जलादेः कारणत्वं निवर्तते । एव मिहापि करणभूतस्य शूर्पस्यानकरणसा. मर्थ्य मविशेषकं भवति । नहि शूर्पस्य विशेषण मश्रतानां तद्धिशेषणयोगिनां संग्रहार्थ, अपितु शूर्पस्य तद्विशेषणयोगाव्यवच्छेदार्थम् । तथाभूते च करणे तद्विशेषणरहित शूर्पान्तरं व्यवच्छिद्यते । नच विशिष्टस्य करणत्वे विधीयमाने विशेषणहेतुत्वग्रहाय प्रमाणान्तर मन्वेषणीयं, अरुणैकहायन्यादिवत् । अतोन्नकरणसमर्थन शूर्पण होतव्य मिति विध्युद्देशान्तःपातेन केवलार्थवादता मेव प्रविक्षिपन्नयं हेतुशब्दः कथ मर्थवादतां प्रसंजयेदिति ॥४॥
+एतदुक्तं भवति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+हिन्दादे हेतुरेवार्थइति नायनियमः, नाना थंधप्रसिद्धः ।  
+अतः प्रामाण्यानुगुण एवार्थःस्वीकार्यः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+हिन्दादे हेतुरेवार्थइति नायनियमः, नाना थंधप्रसिद्धः ।  
+अतः प्रामाण्यानुगुण एवार्थःस्वीकार्यः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+प्रसिद्धि प्रकर्षमात्रात्त यपि हेतुरंगीक्रियेत, तथापि शूर्पगसमेवान्नकरणत्वं हेतुरवतिष्ठेत, “तेनह्यन्त्रक्रियत" इत्येवं निर्दिश्यमानत्वात् ।
+
+शब्द प्रमाणकेचाथै यथाशब्दं व्यवस्थानात् ।  
+क्लप्तकल्प्यविरोधेच क्ल तस्वीकारस्यैवयुक्तस्यात् ।
+
+नचात्र व्याप्तधादिपरामर्शापेक्षा, ज्ञापकहे तोरविधक्षितत्वात् । कारकेपिविरोधात ।
+
+बीजादंकरंजन्यते तद्धिक्षिति जलादिसापेक्षमिति व्यवस्थितमितिवत् ।
+
+नच तावताशिलाश कलादिष्वपि प्रसंगः, तेवदर्शनादा, प्रकृते पि क्षिति जलादेः कारणत्वं निवर्तते ।
+
+एव मिहापि करणभूतस्य शूर्पस्यानकरणसा. मर्थ्य मविशेषकं भवति ।
+
+नहि शूर्पस्य विशेषण मश्रतानां तद्धिशेषणयोगिनां संग्रहार्थ, अपितु शूर्पस्य तद्विशेषणयोगाव्यवच्छेदार्थम् ।
+
+तथाभूते च करणे तद्विशेषणरहित शूर्पान्तरं व्यवच्छिद्यते ।
+
+नच विशिष्टस्य करणत्वे विधीयमाने विशेषणहेतुत्वग्रहाय प्रमाणान्तर मन्वेषणीयं, अरुणैकहायन्यादिवत् ।
+
+अतोन्नकरणसमर्थन शूर्पण होतव्य मिति विध्युद्देशान्तःपातेन केवलार्थवादता मेव प्रविक्षिपन्नयं हेतुशब्दः कथ मर्थवादतां प्रसंजयेदिति ॥४॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+प्रसिद्धि प्रकर्षमात्रात्त यपि हेतुरंगीक्रियेत, तथापि शूर्पगसमेवान्नकरणत्वं हेतुरवतिष्ठेत, “तेनह्यन्त्रक्रियत" इत्येवं निर्दिश्यमानत्वात् ।
+
+शब्द प्रमाणकेचाथै यथाशब्दं व्यवस्थानात् ।  
+क्लप्तकल्प्यविरोधेच क्ल तस्वीकारस्यैवयुक्तस्यात् ।
+
+नचात्र व्याप्तधादिपरामर्शापेक्षा, ज्ञापकहे तोरविधक्षितत्वात् । कारकेपिविरोधात ।
+
+बीजादंकरंजन्यते तद्धिक्षिति जलादिसापेक्षमिति व्यवस्थितमितिवत् ।
+
+नच तावताशिलाश कलादिष्वपि प्रसंगः, तेवदर्शनादा, प्रकृते पि क्षिति जलादेः कारणत्वं निवर्तते ।
+
+एव मिहापि करणभूतस्य शूर्पस्यानकरणसा. मर्थ्य मविशेषकं भवति ।
+
+नहि शूर्पस्य विशेषण मश्रतानां तद्धिशेषणयोगिनां संग्रहार्थ, अपितु शूर्पस्य तद्विशेषणयोगाव्यवच्छेदार्थम् ।
+
+तथाभूते च करणे तद्विशेषणरहित शूर्पान्तरं व्यवच्छिद्यते ।
+
+नच विशिष्टस्य करणत्वे विधीयमाने विशेषणहेतुत्वग्रहाय प्रमाणान्तर मन्वेषणीयं, अरुणैकहायन्यादिवत् ।
+
+अतोन्नकरणसमर्थन शूर्पण होतव्य मिति विध्युद्देशान्तःपातेन केवलार्थवादता मेव प्रविक्षिपन्नयं हेतुशब्दः कथ मर्थवादतां प्रसंजयेदिति ॥४॥
 </details>
 
 </details>
@@ -9680,14 +21924,104 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-पदसमुदायविशेषो वाक्यं, तम्य, नियमः - पदानां नियत कमयोगित्वम् । भय मभिसन्धिः । नतावत्पदाना क्रमनियमोर्थ प्रत्यायनांगं, व्युत्क्रमेणाप्यर्थप्रवीतेः । उच्चारणार्थत्वे क्रमनियमार्थवान् । नियतक्रमै रुच्चारित रदृश्योपकारसम्भवात् । यद्यपि विध्युद्देशेपि व्युत्क्रमेप्यर्थप्रतीति स्यात, तथापि नियसक्रमस्या प्यक्षरराशेः स्वा ध्यायशब्दवाच्यत्वा तथैवाध्ययनं वैधम् । अर्थप्रतीते स्तु व्युत्क्रम भतिसंहिते रपि पदै स्साधनवं को वारयेत् । नहापितथा, व्युत्क्रमेणोच्चारणस्या शास्त्रार्थत्वात् । अनुच्च्चारणावस्थाभाविन्यार्थ प्रतीत्यानुष्ठानानुपकारात । मञ्च नियतकमार्थप्रत्यायनेना दृष्टमिति नियन्तुं युक्तं, तादृशोच्चारणेना वर्जनीयेन तत्सम्भवे तदधीनाति रिक्तोपादागौरवात् । यत्रत्वानुशासनिक प्रकृतिप्रत्ययसमासादिषु क्रमनियमः, सब क्रमभंगेपशब्दत्वान्यार्थत्व निरर्थकत्वादिप्रसंगा सथैव कमेण नियतेन भवितव्यम् । इहनु न तथानुशिष्ट मिति युरक्रमेणार्थप्रत्यायनं को निहन्ध्यात् । क्रमभंगे कथं मन्नत्वमिति खेत ? माभून्मन्त्रत्वम् । नहोतदर्थपतीते रंगम् । अर्थप्रतीतिसाधनत्वे तदपेक्षामाचमेष संरक्षणीयम् । अतो मन्नत्यपरिरक्षणायार्थ प्रत्यायकमपि व्युत्क्रमपाठं [] पौरुषेयं या पाक्यं ध्यानादिकरणान्तरं खानाहत्य क्रमविशेषवरस्वप्रकरणस्थ वाक्यनियमाय मर्था भिसन्धि प्रतिबध्नाति ॥२॥
+पदसमुदायविशेषो वाक्यं, तम्य, नियमः - पदानां नियत कमयोगित्वम् । भय मभिसन्धिः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-पदसमुदायविशेषो वाक्यं, तम्य, नियमः - पदानां नियत कमयोगित्वम् । भय मभिसन्धिः । नतावत्पदाना क्रमनियमोर्थ प्रत्यायनांगं, व्युत्क्रमेणाप्यर्थप्रवीतेः । उच्चारणार्थत्वे क्रमनियमार्थवान् । नियतक्रमै रुच्चारित रदृश्योपकारसम्भवात् । यद्यपि विध्युद्देशेपि व्युत्क्रमेप्यर्थप्रतीति स्यात, तथापि नियसक्रमस्या प्यक्षरराशेः स्वा ध्यायशब्दवाच्यत्वा तथैवाध्ययनं वैधम् । अर्थप्रतीते स्तु व्युत्क्रम भतिसंहिते रपि पदै स्साधनवं को वारयेत् । नहापितथा, व्युत्क्रमेणोच्चारणस्या शास्त्रार्थत्वात् । अनुच्च्चारणावस्थाभाविन्यार्थ प्रतीत्यानुष्ठानानुपकारात । मञ्च नियतकमार्थप्रत्यायनेना दृष्टमिति नियन्तुं युक्तं, तादृशोच्चारणेना वर्जनीयेन तत्सम्भवे तदधीनाति रिक्तोपादागौरवात् । यत्रत्वानुशासनिक प्रकृतिप्रत्ययसमासादिषु क्रमनियमः, सब क्रमभंगेपशब्दत्वान्यार्थत्व निरर्थकत्वादिप्रसंगा सथैव कमेण नियतेन भवितव्यम् । इहनु न तथानुशिष्ट मिति युरक्रमेणार्थप्रत्यायनं को निहन्ध्यात् । क्रमभंगे कथं मन्नत्वमिति खेत ? माभून्मन्त्रत्वम् । नहोतदर्थपतीते रंगम् । अर्थप्रतीतिसाधनत्वे तदपेक्षामाचमेष संरक्षणीयम् । अतो मन्नत्यपरिरक्षणायार्थ प्रत्यायकमपि व्युत्क्रमपाठं [] पौरुषेयं या पाक्यं ध्यानादिकरणान्तरं खानाहत्य क्रमविशेषवरस्वप्रकरणस्थ वाक्यनियमाय मर्था भिसन्धि प्रतिबध्नाति ॥२॥
+पदसमुदायविशेषो वाक्यं, तम्य, नियमः - पदानां नियत कमयोगित्वम् । भय मभिसन्धिः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नतावत्पदाना क्रमनियमोर्थ प्रत्यायनांगं, व्युत्क्रमेणाप्यर्थप्रवीतेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नतावत्पदाना क्रमनियमोर्थ प्रत्यायनांगं, व्युत्क्रमेणाप्यर्थप्रवीतेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उच्चारणार्थत्वे क्रमनियमार्थवान् ।  
+नियतक्रमै रुच्चारित रदृश्योपकारसम्भवात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+उच्चारणार्थत्वे क्रमनियमार्थवान् ।  
+नियतक्रमै रुच्चारित रदृश्योपकारसम्भवात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यद्यपि विध्युद्देशेपि व्युत्क्रमेप्यर्थप्रतीति स्यात, तथापि नियसक्रमस्या प्यक्षरराशेः स्वा ध्यायशब्दवाच्यत्वा तथैवाध्ययनं वैधम् । अर्थप्रतीते स्तु व्युत्क्रम भतिसंहिते रपि पदै स्साधनवं को वारयेत् । नहापितथा, व्युत्क्रमेणोच्चारणस्या शास्त्रार्थत्वात् । अनुच्च्चारणावस्थाभाविन्यार्थ प्रतीत्यानुष्ठानानुपकारात । मञ्च नियतकमार्थप्रत्यायनेना दृष्टमिति नियन्तुं युक्तं, तादृशोच्चारणेना वर्जनीयेन तत्सम्भवे तदधीनाति रिक्तोपादागौरवात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यद्यपि विध्युद्देशेपि व्युत्क्रमेप्यर्थप्रतीति स्यात, तथापि नियसक्रमस्या प्यक्षरराशेः स्वा ध्यायशब्दवाच्यत्वा तथैवाध्ययनं वैधम् । अर्थप्रतीते स्तु व्युत्क्रम भतिसंहिते रपि पदै स्साधनवं को वारयेत् । नहापितथा, व्युत्क्रमेणोच्चारणस्या शास्त्रार्थत्वात् । अनुच्च्चारणावस्थाभाविन्यार्थ प्रतीत्यानुष्ठानानुपकारात । मञ्च नियतकमार्थप्रत्यायनेना दृष्टमिति नियन्तुं युक्तं, तादृशोच्चारणेना वर्जनीयेन तत्सम्भवे तदधीनाति रिक्तोपादागौरवात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यत्रत्वानुशासनिक प्रकृतिप्रत्ययसमासादिषु क्रमनियमः, सब क्रमभंगेपशब्दत्वान्यार्थत्व निरर्थकत्वादिप्रसंगा सथैव कमेण नियतेन भवितव्यम् ।  
+इहनु न तथानुशिष्ट मिति युरक्रमेणार्थप्रत्यायनं को निहन्ध्यात् ।  
+क्रमभंगे कथं मन्नत्वमिति खेत ? माभून्मन्त्रत्वम् । नहोतदर्थपतीते रंगम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यत्रत्वानुशासनिक प्रकृतिप्रत्ययसमासादिषु क्रमनियमः, सब क्रमभंगेपशब्दत्वान्यार्थत्व निरर्थकत्वादिप्रसंगा सथैव कमेण नियतेन भवितव्यम् ।  
+इहनु न तथानुशिष्ट मिति युरक्रमेणार्थप्रत्यायनं को निहन्ध्यात् ।  
+क्रमभंगे कथं मन्नत्वमिति खेत ? माभून्मन्त्रत्वम् । नहोतदर्थपतीते रंगम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अर्थप्रतीतिसाधनत्वे तदपेक्षामाचमेष संरक्षणीयम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अर्थप्रतीतिसाधनत्वे तदपेक्षामाचमेष संरक्षणीयम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो मन्नत्यपरिरक्षणायार्थ प्रत्यायकमपि व्युत्क्रमपाठं [] पौरुषेयं या पाक्यं ध्यानादिकरणान्तरं खानाहत्य क्रमविशेषवरस्वप्रकरणस्थ वाक्यनियमाय मर्था भिसन्धि प्रतिबध्नाति ॥२॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतो मन्नत्यपरिरक्षणायार्थ प्रत्यायकमपि व्युत्क्रमपाठं [] पौरुषेयं या पाक्यं ध्यानादिकरणान्तरं खानाहत्य क्रमविशेषवरस्वप्रकरणस्थ वाक्यनियमाय मर्था भिसन्धि प्रतिबध्नाति ॥२॥
 </details>
 
 </details>
@@ -9708,14 +22042,50 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-शास्त्रमुक्तावली । अपिच केचि न्मन्त्राः कर्ममध्ये प्रयुज्यमानाः परप्रेषणवन्निगदाः प्रतिपन्ना साधनरूपादृश्यन्ते:- यथा “ अग्नीदग्नीन्धिहर " इत्येव मादयः । प्रतिपन्नोह्ययमर्थः पाठमात्रेण । नानधीतवेदो ऽविद्धः न्कर्मणि नियुज्यते । अतःक्रमात्मागेव शिक्षितात्मीय पदार्थमा सीधम्प्रति प्रैषोयमनर्थकः । अथ निश्चितात्मीय पदार्थस्यानुष्ठान कास्मरणार्थः प्रैषइतिचेन्न:- सादरपटुतर शिक्षित ब्राह्मणार्थ विक्षा नाभ्यास महिमसंजनित संस्कारविशेषादेव तत्प्रसिद्धेः । संस्कारो दोधोपि निरन्तरेश्चात्मीयपदार्थेषु पूर्वसमाप्तिमात्रा ब्राह्मणवाक्यादेव सिद्धचेत । नच बुद्ध बोधन मर्थवत् । बुद्धेप्युच्चारण मदृष्ट द्वारेणोपकुरुते, बोधनन्तु दृष्टं सिद्धं चेति न साधन मर्हति ।
+शास्त्रमुक्तावली ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-शास्त्रमुक्तावली । अपिच केचि न्मन्त्राः कर्ममध्ये प्रयुज्यमानाः परप्रेषणवन्निगदाः प्रतिपन्ना साधनरूपादृश्यन्ते:- यथा “ अग्नीदग्नीन्धिहर " इत्येव मादयः । प्रतिपन्नोह्ययमर्थः पाठमात्रेण । नानधीतवेदो ऽविद्धः न्कर्मणि नियुज्यते । अतःक्रमात्मागेव शिक्षितात्मीय पदार्थमा सीधम्प्रति प्रैषोयमनर्थकः । अथ निश्चितात्मीय पदार्थस्यानुष्ठान कास्मरणार्थः प्रैषइतिचेन्न:- सादरपटुतर शिक्षित ब्राह्मणार्थ विक्षा नाभ्यास महिमसंजनित संस्कारविशेषादेव तत्प्रसिद्धेः । संस्कारो दोधोपि निरन्तरेश्चात्मीयपदार्थेषु पूर्वसमाप्तिमात्रा ब्राह्मणवाक्यादेव सिद्धचेत । नच बुद्ध बोधन मर्थवत् । बुद्धेप्युच्चारण मदृष्ट द्वारेणोपकुरुते, बोधनन्तु दृष्टं सिद्धं चेति न साधन मर्हति ।
+शास्त्रमुक्तावली ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अपिच केचि न्मन्त्राः कर्ममध्ये प्रयुज्यमानाः परप्रेषणवन्निगदाः प्रतिपन्ना साधनरूपादृश्यन्ते:- यथा “ अग्नीदग्नीन्धिहर " इत्येव मादयः ।
+
+प्रतिपन्नोह्ययमर्थः पाठमात्रेण ।  
+नानधीतवेदो ऽविद्धः न्कर्मणि नियुज्यते ।
+
+अतःक्रमात्मागेव शिक्षितात्मीय पदार्थमा सीधम्प्रति प्रैषोयमनर्थकः ।
+
+अथ निश्चितात्मीय पदार्थस्यानुष्ठान कास्मरणार्थः प्रैषइतिचेन्न:- सादरपटुतर शिक्षित ब्राह्मणार्थ विक्षा नाभ्यास महिमसंजनित संस्कारविशेषादेव तत्प्रसिद्धेः ।
+
+संस्कारो दोधोपि निरन्तरेश्चात्मीयपदार्थेषु पूर्वसमाप्तिमात्रा ब्राह्मणवाक्यादेव सिद्धचेत । नच बुद्ध बोधन मर्थवत् ।
+
+बुद्धेप्युच्चारण मदृष्ट द्वारेणोपकुरुते, बोधनन्तु दृष्टं सिद्धं चेति न साधन मर्हति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अपिच केचि न्मन्त्राः कर्ममध्ये प्रयुज्यमानाः परप्रेषणवन्निगदाः प्रतिपन्ना साधनरूपादृश्यन्ते:- यथा “ अग्नीदग्नीन्धिहर " इत्येव मादयः ।
+
+प्रतिपन्नोह्ययमर्थः पाठमात्रेण ।  
+नानधीतवेदो ऽविद्धः न्कर्मणि नियुज्यते ।
+
+अतःक्रमात्मागेव शिक्षितात्मीय पदार्थमा सीधम्प्रति प्रैषोयमनर्थकः ।
+
+अथ निश्चितात्मीय पदार्थस्यानुष्ठान कास्मरणार्थः प्रैषइतिचेन्न:- सादरपटुतर शिक्षित ब्राह्मणार्थ विक्षा नाभ्यास महिमसंजनित संस्कारविशेषादेव तत्प्रसिद्धेः ।
+
+संस्कारो दोधोपि निरन्तरेश्चात्मीयपदार्थेषु पूर्वसमाप्तिमात्रा ब्राह्मणवाक्यादेव सिद्धचेत । नच बुद्ध बोधन मर्थवत् ।
+
+बुद्धेप्युच्चारण मदृष्ट द्वारेणोपकुरुते, बोधनन्तु दृष्टं सिद्धं चेति न साधन मर्हति ।
 </details>
 
 </details>
@@ -9750,14 +22120,42 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अविद्यमान मर्थ केचि मन्त्रा पदन्ति - " चत्वारि श्रृंगा त्रयो अस्य पादा द्वे शीर्षे सप्तहस्ता सो अस्य । विधा बद्धो वृषभोरो रवीति महो देवो मायाँ आविवेश " इति । नह्येवं विधः कश्चित् वृषभ स्तम्भाव्यते । यद्यपि लोकोत्तर मथै शब्दः प्रतिपादयेदिति साधितं; तथापि यत्रासो यज्ञे मन्त्रः न तत्र प्रकृती या चतुश्रृंगत्वादिविशिष्टं कर्म तत्सम्बन्धिया किंचि दुपलभामहे, यदभिधानेन प्रमाण मसौ मन्त्रः स्यात् । यदिच यज्ञानुवन्धिनि कस्मिंश्चिदर्थे मन्त्रस्यास्य विवक्षा स्यात् । स कथं समस्त शब्दार्थषित भगवान्________________
+अविद्यमान मर्थ केचि मन्त्रा पदन्ति - " चत्वारि श्रृंगा त्रयो अस्य पादा द्वे शीर्षे सप्तहस्ता सो अस्य । विधा बद्धो वृषभोरो रवीति महो देवो मायाँ आविवेश " इति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-अविद्यमान मर्थ केचि मन्त्रा पदन्ति - " चत्वारि श्रृंगा त्रयो अस्य पादा द्वे शीर्षे सप्तहस्ता सो अस्य । विधा बद्धो वृषभोरो रवीति महो देवो मायाँ आविवेश " इति । नह्येवं विधः कश्चित् वृषभ स्तम्भाव्यते । यद्यपि लोकोत्तर मथै शब्दः प्रतिपादयेदिति साधितं; तथापि यत्रासो यज्ञे मन्त्रः न तत्र प्रकृती या चतुश्रृंगत्वादिविशिष्टं कर्म तत्सम्बन्धिया किंचि दुपलभामहे, यदभिधानेन प्रमाण मसौ मन्त्रः स्यात् । यदिच यज्ञानुवन्धिनि कस्मिंश्चिदर्थे मन्त्रस्यास्य विवक्षा स्यात् । स कथं समस्त शब्दार्थषित भगवान्________________
+अविद्यमान मर्थ केचि मन्त्रा पदन्ति - " चत्वारि श्रृंगा त्रयो अस्य पादा द्वे शीर्षे सप्तहस्ता सो अस्य । विधा बद्धो वृषभोरो रवीति महो देवो मायाँ आविवेश " इति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नह्येवं विधः कश्चित् वृषभ स्तम्भाव्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नह्येवं विधः कश्चित् वृषभ स्तम्भाव्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यद्यपि लोकोत्तर मथै शब्दः प्रतिपादयेदिति साधितं; तथापि यत्रासो यज्ञे मन्त्रः न तत्र प्रकृती या चतुश्रृंगत्वादिविशिष्टं कर्म तत्सम्बन्धिया किंचि दुपलभामहे, यदभिधानेन प्रमाण मसौ मन्त्रः स्यात् । यदिच यज्ञानुवन्धिनि कस्मिंश्चिदर्थे मन्त्रस्यास्य विवक्षा स्यात् । स कथं समस्त शब्दार्थषित भगवान्________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यद्यपि लोकोत्तर मथै शब्दः प्रतिपादयेदिति साधितं; तथापि यत्रासो यज्ञे मन्त्रः न तत्र प्रकृती या चतुश्रृंगत्वादिविशिष्टं कर्म तत्सम्बन्धिया किंचि दुपलभामहे, यदभिधानेन प्रमाण मसौ मन्त्रः स्यात् । यदिच यज्ञानुवन्धिनि कस्मिंश्चिदर्थे मन्त्रस्यास्य विवक्षा स्यात् । स कथं समस्त शब्दार्थषित भगवान्________________
 </details>
 
 </details>
@@ -9890,14 +22288,44 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-विध्यर्थवादयो रपि साधारण मिदं चोद्यम् । तयोरपि हाक्षरग्रहणपूर्व वृद्धाः प्रवर्तयन्ति । यदा पुन भुसिता थाना मन्ते वासिनां विध्यर्थवादयो रथं व्याकुर्वते तदापि न मन्त्र भागार्थ परिसंख्याय व्याचक्षते । ततोक्षरग्रहणदशाया मावचन मात्रेण यदि मन्त्राणा मविवक्षितार्थता, तुल्य विध्यर्थवादयोरपीति शाखार [ म्भ एवो ] म्भे त्रिपाद्यारम्भे चोपक्षिप्य परिहर्तव्य मिदं चोचं किम्मन्त्रेषु विशिष्पेदानी मभिधीयते । एकदेशद्धारा कृत्स्न वेदामामाण्य मुपपिपादयिपितमिति तदभिव्यक्त्यर्थ मिदं सूर्य [गुरु नये ] संगच्छत इति चेत् ? तथाप्येकदेशद्वारिकाणामेव पूर्वपक्ष युक्तीना मिहीपक्षप्तव्यत्वम् । तथेह न चास्ति । अध्ययनविधे रथग्रहण पर्यन्तत्वेषि स्वशक्ते रक्षरग्रहणमात्र विश्रान्तावा पूर्वमर्थानभ्यासः, नत्वर्था नादरात् । अतइदं सूत्र मसंगतम । मैवं, एकदेशद्वारिकाया एवयुक्तरिहाभिप्रेतत्त्वात् । अध्ययनदशाया मेव जप्तव्यास्तन्तिकेचिन्मन्त्राः, यथा "शन्नोमित्ररशंवरुणः" " सहनाव ववि"त्यादयः, यथाच ब्रह्मचारिकर्तव्येष्वपि धर्मेष्वनुप्रविशन्तो मन्त्राः । नाहितोप तदानीमर्थत शिक्ष्यन्ते, अपित्व स्खलितमात्रादिना स्वरूपेणैध । यदि तेषु मन्त्रषु विवक्षितार्थतयार्थोपि ते रनुसन्धेयः तदा कथं विद्धांसो वृद्धाः तत्तन्मत्र स्वरूपभिव तन्तमर्थमपि शिष्यानशिक्षयेयुः । अत आरम्भे मन्त्राणां उच्चारणार्थत्वे वसिते सर्वत्रैच मिति सूत्राभि प्रायः ।________________
+विध्यर्थवादयो रपि साधारण मिदं चोद्यम् ।  
+तयोरपि हाक्षरग्रहणपूर्व वृद्धाः प्रवर्तयन्ति ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-विध्यर्थवादयो रपि साधारण मिदं चोद्यम् । तयोरपि हाक्षरग्रहणपूर्व वृद्धाः प्रवर्तयन्ति । यदा पुन भुसिता थाना मन्ते वासिनां विध्यर्थवादयो रथं व्याकुर्वते तदापि न मन्त्र भागार्थ परिसंख्याय व्याचक्षते । ततोक्षरग्रहणदशाया मावचन मात्रेण यदि मन्त्राणा मविवक्षितार्थता, तुल्य विध्यर्थवादयोरपीति शाखार [ म्भ एवो ] म्भे त्रिपाद्यारम्भे चोपक्षिप्य परिहर्तव्य मिदं चोचं किम्मन्त्रेषु विशिष्पेदानी मभिधीयते । एकदेशद्धारा कृत्स्न वेदामामाण्य मुपपिपादयिपितमिति तदभिव्यक्त्यर्थ मिदं सूर्य [गुरु नये ] संगच्छत इति चेत् ? तथाप्येकदेशद्वारिकाणामेव पूर्वपक्ष युक्तीना मिहीपक्षप्तव्यत्वम् । तथेह न चास्ति । अध्ययनविधे रथग्रहण पर्यन्तत्वेषि स्वशक्ते रक्षरग्रहणमात्र विश्रान्तावा पूर्वमर्थानभ्यासः, नत्वर्था नादरात् । अतइदं सूत्र मसंगतम । मैवं, एकदेशद्वारिकाया एवयुक्तरिहाभिप्रेतत्त्वात् । अध्ययनदशाया मेव जप्तव्यास्तन्तिकेचिन्मन्त्राः, यथा "शन्नोमित्ररशंवरुणः" " सहनाव ववि"त्यादयः, यथाच ब्रह्मचारिकर्तव्येष्वपि धर्मेष्वनुप्रविशन्तो मन्त्राः । नाहितोप तदानीमर्थत शिक्ष्यन्ते, अपित्व स्खलितमात्रादिना स्वरूपेणैध । यदि तेषु मन्त्रषु विवक्षितार्थतयार्थोपि ते रनुसन्धेयः तदा कथं विद्धांसो वृद्धाः तत्तन्मत्र स्वरूपभिव तन्तमर्थमपि शिष्यानशिक्षयेयुः । अत आरम्भे मन्त्राणां उच्चारणार्थत्वे वसिते सर्वत्रैच मिति सूत्राभि प्रायः ।________________
+विध्यर्थवादयो रपि साधारण मिदं चोद्यम् ।  
+तयोरपि हाक्षरग्रहणपूर्व वृद्धाः प्रवर्तयन्ति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+यदा पुन भुसिता थाना मन्ते वासिनां विध्यर्थवादयो रथं व्याकुर्वते तदापि न मन्त्र भागार्थ परिसंख्याय व्याचक्षते । ततोक्षरग्रहणदशाया मावचन मात्रेण यदि मन्त्राणा मविवक्षितार्थता, तुल्य विध्यर्थवादयोरपीति शाखार [ म्भ एवो ] म्भे त्रिपाद्यारम्भे चोपक्षिप्य परिहर्तव्य मिदं चोचं किम्मन्त्रेषु विशिष्पेदानी मभिधीयते । एकदेशद्धारा कृत्स्न वेदामामाण्य मुपपिपादयिपितमिति तदभिव्यक्त्यर्थ मिदं सूर्य [गुरु नये ] संगच्छत इति चेत् ? तथाप्येकदेशद्वारिकाणामेव पूर्वपक्ष युक्तीना मिहीपक्षप्तव्यत्वम् । तथेह न चास्ति । अध्ययनविधे रथग्रहण पर्यन्तत्वेषि स्वशक्ते रक्षरग्रहणमात्र विश्रान्तावा पूर्वमर्थानभ्यासः, नत्वर्था नादरात् । अतइदं सूत्र मसंगतम । मैवं, एकदेशद्वारिकाया एवयुक्तरिहाभिप्रेतत्त्वात् । अध्ययनदशाया मेव जप्तव्यास्तन्तिकेचिन्मन्त्राः, यथा "शन्नोमित्ररशंवरुणः" " सहनाव ववि"त्यादयः, यथाच ब्रह्मचारिकर्तव्येष्वपि धर्मेष्वनुप्रविशन्तो मन्त्राः । नाहितोप तदानीमर्थत शिक्ष्यन्ते, अपित्व स्खलितमात्रादिना स्वरूपेणैध । यदि तेषु मन्त्रषु विवक्षितार्थतयार्थोपि ते रनुसन्धेयः तदा कथं विद्धांसो वृद्धाः तत्तन्मत्र स्वरूपभिव तन्तमर्थमपि शिष्यानशिक्षयेयुः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+यदा पुन भुसिता थाना मन्ते वासिनां विध्यर्थवादयो रथं व्याकुर्वते तदापि न मन्त्र भागार्थ परिसंख्याय व्याचक्षते । ततोक्षरग्रहणदशाया मावचन मात्रेण यदि मन्त्राणा मविवक्षितार्थता, तुल्य विध्यर्थवादयोरपीति शाखार [ म्भ एवो ] म्भे त्रिपाद्यारम्भे चोपक्षिप्य परिहर्तव्य मिदं चोचं किम्मन्त्रेषु विशिष्पेदानी मभिधीयते । एकदेशद्धारा कृत्स्न वेदामामाण्य मुपपिपादयिपितमिति तदभिव्यक्त्यर्थ मिदं सूर्य [गुरु नये ] संगच्छत इति चेत् ? तथाप्येकदेशद्वारिकाणामेव पूर्वपक्ष युक्तीना मिहीपक्षप्तव्यत्वम् । तथेह न चास्ति । अध्ययनविधे रथग्रहण पर्यन्तत्वेषि स्वशक्ते रक्षरग्रहणमात्र विश्रान्तावा पूर्वमर्थानभ्यासः, नत्वर्था नादरात् । अतइदं सूत्र मसंगतम । मैवं, एकदेशद्वारिकाया एवयुक्तरिहाभिप्रेतत्त्वात् । अध्ययनदशाया मेव जप्तव्यास्तन्तिकेचिन्मन्त्राः, यथा "शन्नोमित्ररशंवरुणः" " सहनाव ववि"त्यादयः, यथाच ब्रह्मचारिकर्तव्येष्वपि धर्मेष्वनुप्रविशन्तो मन्त्राः । नाहितोप तदानीमर्थत शिक्ष्यन्ते, अपित्व स्खलितमात्रादिना स्वरूपेणैध । यदि तेषु मन्त्रषु विवक्षितार्थतयार्थोपि ते रनुसन्धेयः तदा कथं विद्धांसो वृद्धाः तत्तन्मत्र स्वरूपभिव तन्तमर्थमपि शिष्यानशिक्षयेयुः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत आरम्भे मन्त्राणां उच्चारणार्थत्वे वसिते सर्वत्रैच मिति सूत्राभि प्रायः ।________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अत आरम्भे मन्त्राणां उच्चारणार्थत्वे वसिते सर्वत्रैच मिति सूत्राभि प्रायः ।________________
 </details>
 
 </details>
@@ -9946,14 +22374,68 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अविज्ञानादित्यर्थः 1 अविज्ञेयत्वादित्तिवा । अर्थस्येतिशेषः । अर्थप्रीती जायमानायां प्रमाण मप्रमाणं चेति चिन्तावकाशः, नपुनः समुद्रघोषादिषु वर्णक्रमपाठादिषु वा । कतिचन मन्त्रा नकथंचि दर्थ बोधयन्ति । यथा-" अम्पक्सात इन्द्र ऋष्टि रस्मे " इति, “सण्येव जभरी तुफरीतू " म इन्द्रस्लोमस्य कानुका " इति । एवम विदितपदार्थ वाक्पार्थाना मेषां मन्त्राणां कम्मिन्न प्रामाण्यम् , प्रतिपिपन्मदे । उच्चारणार्थत्वेतु हुमादिवदविदिदार्थैरपि ते स्तरिसद्धिः । वस्तुत स्तेषा मप्यर्थवत्तपा वर्णक्रमाद हुमादेश्च विशेषइति चेत् ? वणेवर्थ मनधिगमयासु कथं भवां स्तेषा मर्थवत्तो प्रत्यवादीः । नार्थवन्त इमे मन्त्राइत्यनु णुमः । नाप्यनुमिमि महे, योग्पानुपलम्भवाधात् । हुमादिभिरनेकान्याच्च । अत ईशानां मन्त्राणा मुच्चारणमात्रार्थत्वे तुल्यन्यायतया उन्येषामपि मंत्राणां तादर्य युक्त मिति ॥७॥
+अविज्ञानादित्यर्थः 1 अविज्ञेयत्वादित्तिवा । अर्थस्येतिशेषः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-अविज्ञानादित्यर्थः 1 अविज्ञेयत्वादित्तिवा । अर्थस्येतिशेषः । अर्थप्रीती जायमानायां प्रमाण मप्रमाणं चेति चिन्तावकाशः, नपुनः समुद्रघोषादिषु वर्णक्रमपाठादिषु वा । कतिचन मन्त्रा नकथंचि दर्थ बोधयन्ति । यथा-" अम्पक्सात इन्द्र ऋष्टि रस्मे " इति, “सण्येव जभरी तुफरीतू " म इन्द्रस्लोमस्य कानुका " इति । एवम विदितपदार्थ वाक्पार्थाना मेषां मन्त्राणां कम्मिन्न प्रामाण्यम् , प्रतिपिपन्मदे । उच्चारणार्थत्वेतु हुमादिवदविदिदार्थैरपि ते स्तरिसद्धिः । वस्तुत स्तेषा मप्यर्थवत्तपा वर्णक्रमाद हुमादेश्च विशेषइति चेत् ? वणेवर्थ मनधिगमयासु कथं भवां स्तेषा मर्थवत्तो प्रत्यवादीः । नार्थवन्त इमे मन्त्राइत्यनु णुमः । नाप्यनुमिमि महे, योग्पानुपलम्भवाधात् । हुमादिभिरनेकान्याच्च । अत ईशानां मन्त्राणा मुच्चारणमात्रार्थत्वे तुल्यन्यायतया उन्येषामपि मंत्राणां तादर्य युक्त मिति ॥७॥
+अविज्ञानादित्यर्थः 1 अविज्ञेयत्वादित्तिवा । अर्थस्येतिशेषः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अर्थप्रीती जायमानायां प्रमाण मप्रमाणं चेति चिन्तावकाशः, नपुनः समुद्रघोषादिषु वर्णक्रमपाठादिषु वा ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अर्थप्रीती जायमानायां प्रमाण मप्रमाणं चेति चिन्तावकाशः, नपुनः समुद्रघोषादिषु वर्णक्रमपाठादिषु वा ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+कतिचन मन्त्रा नकथंचि दर्थ बोधयन्ति ।  
+यथा-" अम्पक्सात इन्द्र ऋष्टि रस्मे " इति, “सण्येव जभरी तुफरीतू " म इन्द्रस्लोमस्य कानुका " इति ।  
+एवम विदितपदार्थ वाक्पार्थाना मेषां मन्त्राणां कम्मिन्न प्रामाण्यम् , प्रतिपिपन्मदे ।  
+उच्चारणार्थत्वेतु हुमादिवदविदिदार्थैरपि ते स्तरिसद्धिः ।  
+वस्तुत स्तेषा मप्यर्थवत्तपा वर्णक्रमाद हुमादेश्च विशेषइति चेत् ?
+
+वणेवर्थ मनधिगमयासु कथं भवां स्तेषा मर्थवत्तो प्रत्यवादीः ।
+
+नार्थवन्त इमे मन्त्राइत्यनु णुमः ।
+
+नाप्यनुमिमि महे, योग्पानुपलम्भवाधात् ।  
+हुमादिभिरनेकान्याच्च ।
+
+अत ईशानां मन्त्राणा मुच्चारणमात्रार्थत्वे तुल्यन्यायतया उन्येषामपि मंत्राणां तादर्य युक्त मिति ॥७॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+कतिचन मन्त्रा नकथंचि दर्थ बोधयन्ति ।  
+यथा-" अम्पक्सात इन्द्र ऋष्टि रस्मे " इति, “सण्येव जभरी तुफरीतू " म इन्द्रस्लोमस्य कानुका " इति ।  
+एवम विदितपदार्थ वाक्पार्थाना मेषां मन्त्राणां कम्मिन्न प्रामाण्यम् , प्रतिपिपन्मदे ।  
+उच्चारणार्थत्वेतु हुमादिवदविदिदार्थैरपि ते स्तरिसद्धिः ।  
+वस्तुत स्तेषा मप्यर्थवत्तपा वर्णक्रमाद हुमादेश्च विशेषइति चेत् ?
+
+वणेवर्थ मनधिगमयासु कथं भवां स्तेषा मर्थवत्तो प्रत्यवादीः ।
+
+नार्थवन्त इमे मन्त्राइत्यनु णुमः ।
+
+नाप्यनुमिमि महे, योग्पानुपलम्भवाधात् ।  
+हुमादिभिरनेकान्याच्च ।
+
+अत ईशानां मन्त्राणा मुच्चारणमात्रार्थत्वे तुल्यन्यायतया उन्येषामपि मंत्राणां तादर्य युक्त मिति ॥७॥
 </details>
 
 </details>
@@ -10016,14 +22498,80 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ईशार्थस्य प्रवाहयुक्त्या प्रागेव परिहतत्वात् बरं.. नारोडितमर्थ मभिदध्महे । मन्त्राणां स्व प्रतिपाचै रथैः, अनित्य संयोगात् - अनियतसंयोगादित्यर्थः । एकैक एव हि मन्त्री विनियोगभेदेन तत्त दनुरूपान्नानार्थी प्रतिपादयन्तीति निरुच्यते नरुक्तकैः । तत् कस्य हेतोः १ ऋते मन्त्राणामविवक्षितार्थत्वाव । विवक्षितार्थत्वेवा कथं स्वार्थ जह्यात् , अन्यद्धा कथं वदेत । एवं “मैंयागाईपत्यमुपतिष्ठत " इत्यादिविनियोगवला दिन्द्रादिरूपान् स्वार्थान् - परित्यज्य स्वकार्यसामयादिनिमित्त निर्वचनादिमुखेन गार्हपत्यादीना मन्त्राः प्रतिपादयन्तीतिव्याचक्षते । अतोयमनित्य संयोगप्रभेदः । तदेवं सदर्थ शास्त्रादिभि पिकैः प्रत्यायकैश्च युक्तिभेदै रविशेषा सर्वत्र मोघञ्चारणमेव विवक्षितं नार्थज्ञानमित्यविवक्षितार्थत्वा मंत्रा नप्रमाणमिति ॥ ८॥
+ईशार्थस्य प्रवाहयुक्त्या प्रागेव परिहतत्वात् बरं.. नारोडितमर्थ मभिदध्महे ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-ईशार्थस्य प्रवाहयुक्त्या प्रागेव परिहतत्वात् बरं.. नारोडितमर्थ मभिदध्महे । मन्त्राणां स्व प्रतिपाचै रथैः, अनित्य संयोगात् - अनियतसंयोगादित्यर्थः । एकैक एव हि मन्त्री विनियोगभेदेन तत्त दनुरूपान्नानार्थी प्रतिपादयन्तीति निरुच्यते नरुक्तकैः । तत् कस्य हेतोः १ ऋते मन्त्राणामविवक्षितार्थत्वाव । विवक्षितार्थत्वेवा कथं स्वार्थ जह्यात् , अन्यद्धा कथं वदेत । एवं “मैंयागाईपत्यमुपतिष्ठत " इत्यादिविनियोगवला दिन्द्रादिरूपान् स्वार्थान् - परित्यज्य स्वकार्यसामयादिनिमित्त निर्वचनादिमुखेन गार्हपत्यादीना मन्त्राः प्रतिपादयन्तीतिव्याचक्षते । अतोयमनित्य संयोगप्रभेदः । तदेवं सदर्थ शास्त्रादिभि पिकैः प्रत्यायकैश्च युक्तिभेदै रविशेषा सर्वत्र मोघञ्चारणमेव विवक्षितं नार्थज्ञानमित्यविवक्षितार्थत्वा मंत्रा नप्रमाणमिति ॥ ८॥
+ईशार्थस्य प्रवाहयुक्त्या प्रागेव परिहतत्वात् बरं.. नारोडितमर्थ मभिदध्महे ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मन्त्राणां स्व प्रतिपाचै रथैः, अनित्य संयोगात् - अनियतसंयोगादित्यर्थः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+मन्त्राणां स्व प्रतिपाचै रथैः, अनित्य संयोगात् - अनियतसंयोगादित्यर्थः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एकैक एव हि मन्त्री विनियोगभेदेन तत्त दनुरूपान्नानार्थी प्रतिपादयन्तीति निरुच्यते नरुक्तकैः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एकैक एव हि मन्त्री विनियोगभेदेन तत्त दनुरूपान्नानार्थी प्रतिपादयन्तीति निरुच्यते नरुक्तकैः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत् कस्य हेतोः १ ऋते मन्त्राणामविवक्षितार्थत्वाव ।  
+विवक्षितार्थत्वेवा कथं स्वार्थ जह्यात् , अन्यद्धा कथं वदेत ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तत् कस्य हेतोः १ ऋते मन्त्राणामविवक्षितार्थत्वाव ।  
+विवक्षितार्थत्वेवा कथं स्वार्थ जह्यात् , अन्यद्धा कथं वदेत ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+एवं “मैंयागाईपत्यमुपतिष्ठत " इत्यादिविनियोगवला दिन्द्रादिरूपान् स्वार्थान् - परित्यज्य स्वकार्यसामयादिनिमित्त निर्वचनादिमुखेन गार्हपत्यादीना मन्त्राः प्रतिपादयन्तीतिव्याचक्षते ।
+
+अतोयमनित्य संयोगप्रभेदः ।
+
+तदेवं सदर्थ शास्त्रादिभि पिकैः प्रत्यायकैश्च युक्तिभेदै रविशेषा सर्वत्र मोघञ्चारणमेव विवक्षितं नार्थज्ञानमित्यविवक्षितार्थत्वा मंत्रा नप्रमाणमिति ॥ ८॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+एवं “मैंयागाईपत्यमुपतिष्ठत " इत्यादिविनियोगवला दिन्द्रादिरूपान् स्वार्थान् - परित्यज्य स्वकार्यसामयादिनिमित्त निर्वचनादिमुखेन गार्हपत्यादीना मन्त्राः प्रतिपादयन्तीतिव्याचक्षते ।
+
+अतोयमनित्य संयोगप्रभेदः ।
+
+तदेवं सदर्थ शास्त्रादिभि पिकैः प्रत्यायकैश्च युक्तिभेदै रविशेषा सर्वत्र मोघञ्चारणमेव विवक्षितं नार्थज्ञानमित्यविवक्षितार्थत्वा मंत्रा नप्रमाणमिति ॥ ८॥
 </details>
 
 </details>
@@ -10044,42 +22592,342 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-॥९॥ सू- अविशिष्टस्तु वाक्यार्थः ॥ १ - १ - ३९ ॥ (सि-१) तुशब्दः पूर्वपक्षव्यावृत्त्यर्थः । व्युत्पन्नः पदैरवगम्यमानो वाक्या थों वेदेवोकेच समानः । तान्येवच पदानि संहत्य, लोकोत्तरमर्थनतिपादयितुं लोकवदेव वेदे व्युत्पत्त्यनुसारेण शक्नुवन्ती त्युक्तम् । स्वतः प्रामाण्यश्च मागेव साधितम् । कारणदोषाशंकाच परिहता। येपुनस्तदर्थशास्त्रादयः क्षुद्रोपद्वाः, ते कारणदोष चाधकप्रत्ययरहित प्रतीतिजन्मनैव प्रत्युक्तप्रायाः । मान्त्रवर्णिकप्रतीतिः प्रमाण, कारण दोषवाधक प्रत्ययरहित प्रतीतित्वात , आप्तवाक्यजन्य प्रतीतिवत् । विध्युद्देशादि वाक्यार्थ प्रत्ययवत् । इति । इदमप्य विशिष्ट इत्यनेनैव सूचितं । असिद्धचन्यथा सिद्धयादि परिवार स्तदर्थ शास्त्रादि प्रत्युत्तरेणैव सेत्स्यति ।________________
+॥९॥ सू- अविशिष्टस्तु वाक्यार्थः ॥ १ - १ - ३९ ॥ (सि-१)
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-॥९॥ सू- अविशिष्टस्तु वाक्यार्थः ॥ १ - १ - ३९ ॥ (सि-१) तुशब्दः पूर्वपक्षव्यावृत्त्यर्थः । व्युत्पन्नः पदैरवगम्यमानो वाक्या थों वेदेवोकेच समानः । तान्येवच पदानि संहत्य, लोकोत्तरमर्थनतिपादयितुं लोकवदेव वेदे व्युत्पत्त्यनुसारेण शक्नुवन्ती त्युक्तम् । स्वतः प्रामाण्यश्च मागेव साधितम् । कारणदोषाशंकाच परिहता। येपुनस्तदर्थशास्त्रादयः क्षुद्रोपद्वाः, ते कारणदोष चाधकप्रत्ययरहित प्रतीतिजन्मनैव प्रत्युक्तप्रायाः । मान्त्रवर्णिकप्रतीतिः प्रमाण, कारण दोषवाधक प्रत्ययरहित प्रतीतित्वात , आप्तवाक्यजन्य प्रतीतिवत् । विध्युद्देशादि वाक्यार्थ प्रत्ययवत् । इति । इदमप्य विशिष्ट इत्यनेनैव सूचितं । असिद्धचन्यथा सिद्धयादि परिवार स्तदर्थ शास्त्रादि प्रत्युत्तरेणैव सेत्स्यति ।________________
+॥९॥ सू- अविशिष्टस्तु वाक्यार्थः ॥ १ - १ - ३९ ॥ (सि-१)
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सेश्वर मीमांसा । एतदुक्तं भवति । तदर्थ शास्त्रेणापि कर्म सु विनियुक्त मन्त्रै स्त पछेषतया तत्र तत्र किंचि स्कर्तव्यं, कर्मणांचानुष्ठाने ऽर्थप्रकाशन मपेक्षितं, मन्त्रैश्चा बिहत स्वाभाविक शक्तिभि रर्थपकाशी जायमानो दृश्यते । अतोनुष्ठानोपयुक्तार्थ प्रकाशनेनोप कुर्वत इति युक्तमाश्रयितुं दृष्टे सम्भवस्य दृष्टकल्पनस्या न्याय्यत्वात् । नियममात्रस्य च दृष्टा विरोधेन सिद्धेः। शत्यनुसारेण च विनियोगोपपतेः । सन्निहित स्यच वाक्यार्थप्रत्ययस्या कृतार्थप्रयोगेनुप्रवेशयितुं युक्तत्वात । उच्चारण पदार्थज्ञानादे स्त्वेवमपि चरितार्थत्वात् । अचेतनसम्बोधनाद्यनुपकार्यर्थ प्रकाशनस्यच परिहरिष्यमाणत्वात् । अतो " बर्हि देव सदनं दामी" त्यादि मन्त्राणां तावद विहतार्थ प्राधान्याना मनाकुलं प्रामाण्यमिति ॥९॥
+तुशब्दः पूर्वपक्षव्यावृत्त्यर्थः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-सेश्वर मीमांसा । एतदुक्तं भवति । तदर्थ शास्त्रेणापि कर्म सु विनियुक्त मन्त्रै स्त पछेषतया तत्र तत्र किंचि स्कर्तव्यं, कर्मणांचानुष्ठाने ऽर्थप्रकाशन मपेक्षितं, मन्त्रैश्चा बिहत स्वाभाविक शक्तिभि रर्थपकाशी जायमानो दृश्यते । अतोनुष्ठानोपयुक्तार्थ प्रकाशनेनोप कुर्वत इति युक्तमाश्रयितुं दृष्टे सम्भवस्य दृष्टकल्पनस्या न्याय्यत्वात् । नियममात्रस्य च दृष्टा विरोधेन सिद्धेः। शत्यनुसारेण च विनियोगोपपतेः । सन्निहित स्यच वाक्यार्थप्रत्ययस्या कृतार्थप्रयोगेनुप्रवेशयितुं युक्तत्वात । उच्चारण पदार्थज्ञानादे स्त्वेवमपि चरितार्थत्वात् । अचेतनसम्बोधनाद्यनुपकार्यर्थ प्रकाशनस्यच परिहरिष्यमाणत्वात् । अतो " बर्हि देव सदनं दामी" त्यादि मन्त्राणां तावद विहतार्थ प्राधान्याना मनाकुलं प्रामाण्यमिति ॥९॥
+तुशब्दः पूर्वपक्षव्यावृत्त्यर्थः ।
 </details>
 
 </details>
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-अत स्त्रिभिस्सू रुदाहरण विशेषेषु पुनःश्रीत प्रकारान्तरेण परिहरति । "चतुर्भिरादत्त"इत्यत्र चतुणी मंत्राणां रूपादेवाचयादाने विनियोगः प्राप्यत इति न पुनर्विधानमर्हति । न ह्येत संख्याविशेषार्थ पुनःश्रवणम् , चतुष्वस्यापि तेषु सिद्धत्वात् । नच निक्रियत्वा क्रियांगतया विशेष्टुमलम्। नापि समुच्चयः, चतुष्टोक्ति प्रत्येक सामयां प्राप्ते विकल्पे समुच्चयस्था न्याय्यत्वात् । समुच्चयाभिधायिन श्चशब्दस्था दर्शनाच्च । अतोर्थपरवे निरर्थकमिदं पुनर्वचनम । पक्षान्तरेत्वनवादाने प्राप्तानामेव तत्र विनि योगः प्रमाणान्तरेणा प्राप्त श्चतुष्ट्रमप्य दृष्टार्थ गमयतीति युक्तः समुच्चय इति । तत्राह
+व्युत्पन्नः पदैरवगम्यमानो वाक्या थों वेदेवोकेच समानः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-अत स्त्रिभिस्सू रुदाहरण विशेषेषु पुनःश्रीत प्रकारान्तरेण परिहरति । "चतुर्भिरादत्त"इत्यत्र चतुणी मंत्राणां रूपादेवाचयादाने विनियोगः प्राप्यत इति न पुनर्विधानमर्हति । न ह्येत संख्याविशेषार्थ पुनःश्रवणम् , चतुष्वस्यापि तेषु सिद्धत्वात् । नच निक्रियत्वा क्रियांगतया विशेष्टुमलम्। नापि समुच्चयः, चतुष्टोक्ति प्रत्येक सामयां प्राप्ते विकल्पे समुच्चयस्था न्याय्यत्वात् । समुच्चयाभिधायिन श्चशब्दस्था दर्शनाच्च । अतोर्थपरवे निरर्थकमिदं पुनर्वचनम । पक्षान्तरेत्वनवादाने प्राप्तानामेव तत्र विनि योगः प्रमाणान्तरेणा प्राप्त श्चतुष्ट्रमप्य दृष्टार्थ गमयतीति युक्तः समुच्चय इति । तत्राह
+व्युत्पन्नः पदैरवगम्यमानो वाक्या थों वेदेवोकेच समानः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तान्येवच पदानि संहत्य, लोकोत्तरमर्थनतिपादयितुं लोकवदेव वेदे व्युत्पत्त्यनुसारेण शक्नुवन्ती त्युक्तम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तान्येवच पदानि संहत्य, लोकोत्तरमर्थनतिपादयितुं लोकवदेव वेदे व्युत्पत्त्यनुसारेण शक्नुवन्ती त्युक्तम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+स्वतः प्रामाण्यश्च मागेव साधितम् । कारणदोषाशंकाच परिहता।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+स्वतः प्रामाण्यश्च मागेव साधितम् । कारणदोषाशंकाच परिहता।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+येपुनस्तदर्थशास्त्रादयः क्षुद्रोपद्वाः, ते कारणदोष चाधकप्रत्ययरहित प्रतीतिजन्मनैव प्रत्युक्तप्रायाः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+येपुनस्तदर्थशास्त्रादयः क्षुद्रोपद्वाः, ते कारणदोष चाधकप्रत्ययरहित प्रतीतिजन्मनैव प्रत्युक्तप्रायाः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मान्त्रवर्णिकप्रतीतिः प्रमाण, कारण दोषवाधक प्रत्ययरहित प्रतीतित्वात , आप्तवाक्यजन्य प्रतीतिवत् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+मान्त्रवर्णिकप्रतीतिः प्रमाण, कारण दोषवाधक प्रत्ययरहित प्रतीतित्वात , आप्तवाक्यजन्य प्रतीतिवत् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+विध्युद्देशादि वाक्यार्थ प्रत्ययवत् । इति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+विध्युद्देशादि वाक्यार्थ प्रत्ययवत् । इति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इदमप्य विशिष्ट इत्यनेनैव सूचितं ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+इदमप्य विशिष्ट इत्यनेनैव सूचितं ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+असिद्धचन्यथा सिद्धयादि परिवार स्तदर्थ शास्त्रादि प्रत्युत्तरेणैव सेत्स्यति ।________________
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+असिद्धचन्यथा सिद्धयादि परिवार स्तदर्थ शास्त्रादि प्रत्युत्तरेणैव सेत्स्यति ।________________
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सेश्वर मीमांसा । एतदुक्तं भवति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सेश्वर मीमांसा । एतदुक्तं भवति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तदर्थ शास्त्रेणापि कर्म सु विनियुक्त मन्त्रै स्त पछेषतया तत्र तत्र किंचि स्कर्तव्यं, कर्मणांचानुष्ठाने ऽर्थप्रकाशन मपेक्षितं, मन्त्रैश्चा बिहत स्वाभाविक शक्तिभि रर्थपकाशी जायमानो दृश्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तदर्थ शास्त्रेणापि कर्म सु विनियुक्त मन्त्रै स्त पछेषतया तत्र तत्र किंचि स्कर्तव्यं, कर्मणांचानुष्ठाने ऽर्थप्रकाशन मपेक्षितं, मन्त्रैश्चा बिहत स्वाभाविक शक्तिभि रर्थपकाशी जायमानो दृश्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतोनुष्ठानोपयुक्तार्थ प्रकाशनेनोप कुर्वत इति युक्तमाश्रयितुं दृष्टे सम्भवस्य दृष्टकल्पनस्या न्याय्यत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतोनुष्ठानोपयुक्तार्थ प्रकाशनेनोप कुर्वत इति युक्तमाश्रयितुं दृष्टे सम्भवस्य दृष्टकल्पनस्या न्याय्यत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नियममात्रस्य च दृष्टा विरोधेन सिद्धेः।  
+शत्यनुसारेण च विनियोगोपपतेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नियममात्रस्य च दृष्टा विरोधेन सिद्धेः।  
+शत्यनुसारेण च विनियोगोपपतेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सन्निहित स्यच वाक्यार्थप्रत्ययस्या कृतार्थप्रयोगेनुप्रवेशयितुं युक्तत्वात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सन्निहित स्यच वाक्यार्थप्रत्ययस्या कृतार्थप्रयोगेनुप्रवेशयितुं युक्तत्वात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उच्चारण पदार्थज्ञानादे स्त्वेवमपि चरितार्थत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+उच्चारण पदार्थज्ञानादे स्त्वेवमपि चरितार्थत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अचेतनसम्बोधनाद्यनुपकार्यर्थ प्रकाशनस्यच परिहरिष्यमाणत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अचेतनसम्बोधनाद्यनुपकार्यर्थ प्रकाशनस्यच परिहरिष्यमाणत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतो " बर्हि देव सदनं दामी" त्यादि मन्त्राणां तावद विहतार्थ प्राधान्याना मनाकुलं प्रामाण्यमिति ॥९॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतो " बर्हि देव सदनं दामी" त्यादि मन्त्राणां तावद विहतार्थ प्राधान्याना मनाकुलं प्रामाण्यमिति ॥९॥
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत स्त्रिभिस्सू रुदाहरण विशेषेषु पुनःश्रीत प्रकारान्तरेण परिहरति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अत स्त्रिभिस्सू रुदाहरण विशेषेषु पुनःश्रीत प्रकारान्तरेण परिहरति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+"चतुर्भिरादत्त"इत्यत्र चतुणी मंत्राणां रूपादेवाचयादाने विनियोगः प्राप्यत इति न पुनर्विधानमर्हति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+"चतुर्भिरादत्त"इत्यत्र चतुणी मंत्राणां रूपादेवाचयादाने विनियोगः प्राप्यत इति न पुनर्विधानमर्हति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+न ह्येत संख्याविशेषार्थ पुनःश्रवणम् , चतुष्वस्यापि तेषु सिद्धत्वात् ।  
+नच निक्रियत्वा क्रियांगतया विशेष्टुमलम्।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+न ह्येत संख्याविशेषार्थ पुनःश्रवणम् , चतुष्वस्यापि तेषु सिद्धत्वात् ।  
+नच निक्रियत्वा क्रियांगतया विशेष्टुमलम्।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नापि समुच्चयः, चतुष्टोक्ति प्रत्येक सामयां प्राप्ते विकल्पे समुच्चयस्था न्याय्यत्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नापि समुच्चयः, चतुष्टोक्ति प्रत्येक सामयां प्राप्ते विकल्पे समुच्चयस्था न्याय्यत्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+समुच्चयाभिधायिन श्चशब्दस्था दर्शनाच्च ।  
+अतोर्थपरवे निरर्थकमिदं पुनर्वचनम ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+समुच्चयाभिधायिन श्चशब्दस्था दर्शनाच्च ।  
+अतोर्थपरवे निरर्थकमिदं पुनर्वचनम ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पक्षान्तरेत्वनवादाने प्राप्तानामेव तत्र विनि योगः प्रमाणान्तरेणा प्राप्त श्चतुष्ट्रमप्य दृष्टार्थ गमयतीति युक्तः समुच्चय इति । तत्राह
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+पक्षान्तरेत्वनवादाने प्राप्तानामेव तत्र विनि योगः प्रमाणान्तरेणा प्राप्त श्चतुष्ट्रमप्य दृष्टार्थ गमयतीति युक्तः समुच्चय इति । तत्राह
 </details>
 
 </details>
@@ -10142,14 +22990,100 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-सत्य मत्यन्तामाप्ते विधिः । नत्वसौ करिष्यते, अपितु परिसंख्पा । सातु सामान्यतः प्राप्ति मपेक्षेतवेति मन्त्रस्पार्थविवक्षा तदुपकारिका । अतोत्राश्वाभिधानी विधानं गर्दभरशनावर्जन रूप बोधनार्थमिति न पुन २श्रुतिः । नन्वेवं स्वार्थप्रहाणं परार्धकल्पनं प्राप्तबाध ति दोषत्रयं स्यात? किमतः, गत्यन्तराभावे सोढव्य स्वात् । अत्यन्ताप्राप्तविषयविधिवत् , अपुष्कलविष पनियमवत्, पुका कप्राप्तकदेशलक्षणायाः परिसंख्पाया अपि लोकव्युत्पत्ति सिद्धत्वात । टोकेहि विशेषविधि रेवकारादिवनिषेधं गमपति, विशेषनिषेधः शेषानुज्ञानंकिंचि प्रामाण्य मकतः, परिसंख्यादोषत्रय मेकतः, तत्र कतरधीय इति निपुणः निरूप्यताम् ॥ ११ ॥
+सत्य मत्यन्तामाप्ते विधिः ।  
+नत्वसौ करिष्यते, अपितु परिसंख्पा ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-सत्य मत्यन्तामाप्ते विधिः । नत्वसौ करिष्यते, अपितु परिसंख्पा । सातु सामान्यतः प्राप्ति मपेक्षेतवेति मन्त्रस्पार्थविवक्षा तदुपकारिका । अतोत्राश्वाभिधानी विधानं गर्दभरशनावर्जन रूप बोधनार्थमिति न पुन २श्रुतिः । नन्वेवं स्वार्थप्रहाणं परार्धकल्पनं प्राप्तबाध ति दोषत्रयं स्यात? किमतः, गत्यन्तराभावे सोढव्य स्वात् । अत्यन्ताप्राप्तविषयविधिवत् , अपुष्कलविष पनियमवत्, पुका कप्राप्तकदेशलक्षणायाः परिसंख्पाया अपि लोकव्युत्पत्ति सिद्धत्वात । टोकेहि विशेषविधि रेवकारादिवनिषेधं गमपति, विशेषनिषेधः शेषानुज्ञानंकिंचि प्रामाण्य मकतः, परिसंख्यादोषत्रय मेकतः, तत्र कतरधीय इति निपुणः निरूप्यताम् ॥ ११ ॥
+सत्य मत्यन्तामाप्ते विधिः ।  
+नत्वसौ करिष्यते, अपितु परिसंख्पा ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+सातु सामान्यतः प्राप्ति मपेक्षेतवेति मन्त्रस्पार्थविवक्षा तदुपकारिका ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+सातु सामान्यतः प्राप्ति मपेक्षेतवेति मन्त्रस्पार्थविवक्षा तदुपकारिका ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतोत्राश्वाभिधानी विधानं गर्दभरशनावर्जन रूप बोधनार्थमिति न पुन २श्रुतिः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतोत्राश्वाभिधानी विधानं गर्दभरशनावर्जन रूप बोधनार्थमिति न पुन २श्रुतिः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नन्वेवं स्वार्थप्रहाणं परार्धकल्पनं प्राप्तबाध ति दोषत्रयं स्यात?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नन्वेवं स्वार्थप्रहाणं परार्धकल्पनं प्राप्तबाध ति दोषत्रयं स्यात?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+किमतः, गत्यन्तराभावे सोढव्य स्वात् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+किमतः, गत्यन्तराभावे सोढव्य स्वात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत्यन्ताप्राप्तविषयविधिवत् , अपुष्कलविष पनियमवत्, पुका कप्राप्तकदेशलक्षणायाः परिसंख्पाया अपि लोकव्युत्पत्ति सिद्धत्वात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अत्यन्ताप्राप्तविषयविधिवत् , अपुष्कलविष पनियमवत्, पुका कप्राप्तकदेशलक्षणायाः परिसंख्पाया अपि लोकव्युत्पत्ति सिद्धत्वात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+टोकेहि विशेषविधि रेवकारादिवनिषेधं गमपति, विशेषनिषेधः शेषानुज्ञानंकिंचि प्रामाण्य मकतः, परिसंख्यादोषत्रय मेकतः, तत्र कतरधीय इति निपुणः निरूप्यताम् ॥ ११ ॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+टोकेहि विशेषविधि रेवकारादिवनिषेधं गमपति, विशेषनिषेधः शेषानुज्ञानंकिंचि प्रामाण्य मकतः, परिसंख्यादोषत्रय मेकतः, तत्र कतरधीय इति निपुणः निरूप्यताम् ॥ ११ ॥
 </details>
 
 </details>
@@ -10198,14 +23132,116 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-एत दुक्तं भवति । अमाप्तं पुरोडाशप्रथन मेवात्र विधेयम् । नत मन्त्र स्तत्र चिनियुज्यते, सामदेिव प्राप्त स्समधनस्तुत्यर्थ पुन विधीयते । " यज्ञपति मेव प्रजया पशुभिः प्रथयती " ति प्रथनं स्तूयते । तत्रैव मा शंकेमहि - कथं पुरोडाशः प्रथन्यज भानं प्रयतीति । सेषा शंका मन्त्रलिंगप्रधानप्रकाशनेन निवय॑ते । " उरुप्रथस्वोरुते यज्ञपतिः प्रथता" मिति यज्ञपतिपथनाशिषाहि मन्त्रेण प्रथनं क्रियते । अत इदं प्रथन मनेन मन्त्रेण क्रियमाणं यज्ञपतिप्रथनकारणं भवतीति । नव मसता स्तुतिः, मन्त्रीदि तस्यहि फलस्यां [ग] शविषयस्यापि प्रधानाविरोधिन स्तुत्यर्थ पुरस्कृतस्यापि तदपेक्षितत्वेनैव परित्यागायोगात । उक्तं च भाष्य कार श्रीमद्गीताभाष्ये - " बहुशाखा ह्यनन्ताश्च बुद्धयो व्यवसायिना" मित्येतद्ध्याचक्षाणैःप्रधानाविरोधिनांमन्वोदितफलानांविधक्षितत्वम् ॥१२॥
+एत दुक्तं भवति ।  
+अमाप्तं पुरोडाशप्रथन मेवात्र विधेयम् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-एत दुक्तं भवति । अमाप्तं पुरोडाशप्रथन मेवात्र विधेयम् । नत मन्त्र स्तत्र चिनियुज्यते, सामदेिव प्राप्त स्समधनस्तुत्यर्थ पुन विधीयते । " यज्ञपति मेव प्रजया पशुभिः प्रथयती " ति प्रथनं स्तूयते । तत्रैव मा शंकेमहि - कथं पुरोडाशः प्रथन्यज भानं प्रयतीति । सेषा शंका मन्त्रलिंगप्रधानप्रकाशनेन निवय॑ते । " उरुप्रथस्वोरुते यज्ञपतिः प्रथता" मिति यज्ञपतिपथनाशिषाहि मन्त्रेण प्रथनं क्रियते । अत इदं प्रथन मनेन मन्त्रेण क्रियमाणं यज्ञपतिप्रथनकारणं भवतीति । नव मसता स्तुतिः, मन्त्रीदि तस्यहि फलस्यां [ग] शविषयस्यापि प्रधानाविरोधिन स्तुत्यर्थ पुरस्कृतस्यापि तदपेक्षितत्वेनैव परित्यागायोगात । उक्तं च भाष्य कार श्रीमद्गीताभाष्ये - " बहुशाखा ह्यनन्ताश्च बुद्धयो व्यवसायिना" मित्येतद्ध्याचक्षाणैःप्रधानाविरोधिनांमन्वोदितफलानांविधक्षितत्वम् ॥१२॥
+एत दुक्तं भवति ।  
+अमाप्तं पुरोडाशप्रथन मेवात्र विधेयम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नत मन्त्र स्तत्र चिनियुज्यते, सामदेिव प्राप्त स्समधनस्तुत्यर्थ पुन विधीयते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नत मन्त्र स्तत्र चिनियुज्यते, सामदेिव प्राप्त स्समधनस्तुत्यर्थ पुन विधीयते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+" यज्ञपति मेव प्रजया पशुभिः प्रथयती " ति प्रथनं स्तूयते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+" यज्ञपति मेव प्रजया पशुभिः प्रथयती " ति प्रथनं स्तूयते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तत्रैव मा शंकेमहि - कथं पुरोडाशः प्रथन्यज भानं प्रयतीति ।  
+सेषा शंका मन्त्रलिंगप्रधानप्रकाशनेन निवय॑ते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तत्रैव मा शंकेमहि - कथं पुरोडाशः प्रथन्यज भानं प्रयतीति ।  
+सेषा शंका मन्त्रलिंगप्रधानप्रकाशनेन निवय॑ते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+" उरुप्रथस्वोरुते यज्ञपतिः प्रथता" मिति यज्ञपतिपथनाशिषाहि मन्त्रेण प्रथनं क्रियते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+" उरुप्रथस्वोरुते यज्ञपतिः प्रथता" मिति यज्ञपतिपथनाशिषाहि मन्त्रेण प्रथनं क्रियते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अत इदं प्रथन मनेन मन्त्रेण क्रियमाणं यज्ञपतिप्रथनकारणं भवतीति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अत इदं प्रथन मनेन मन्त्रेण क्रियमाणं यज्ञपतिप्रथनकारणं भवतीति ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नव मसता स्तुतिः, मन्त्रीदि तस्यहि फलस्यां [ग] शविषयस्यापि प्रधानाविरोधिन स्तुत्यर्थ पुरस्कृतस्यापि तदपेक्षितत्वेनैव परित्यागायोगात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नव मसता स्तुतिः, मन्त्रीदि तस्यहि फलस्यां [ग] शविषयस्यापि प्रधानाविरोधिन स्तुत्यर्थ पुरस्कृतस्यापि तदपेक्षितत्वेनैव परित्यागायोगात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+उक्तं च भाष्य कार श्रीमद्गीताभाष्ये - " बहुशाखा ह्यनन्ताश्च बुद्धयो व्यवसायिना" मित्येतद्ध्याचक्षाणैःप्रधानाविरोधिनांमन्वोदितफलानांविधक्षितत्वम् ॥१२॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+उक्तं च भाष्य कार श्रीमद्गीताभाष्ये - " बहुशाखा ह्यनन्ताश्च बुद्धयो व्यवसायिना" मित्येतद्ध्याचक्षाणैःप्रधानाविरोधिनांमन्वोदितफलानांविधक्षितत्वम् ॥१२॥
 </details>
 
 </details>
@@ -10268,14 +23304,100 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-" अग्नीदग्नीन्विहरे" स्यादिसम्प्रेषे बुद्ध बोधनरूपस्य कर्मणो गहों या पूर्व मुक्ता, तस्याः, भत्रानुलम्भः-पुन बाँधनगहीरूप उपलम्भी वन कर्तुं शक्पत इत्यर्थः । पुन बोधनस्य नैरर्थक्यप्रसंगेहि मन्त्रस्याविवक्षितार्थता क्लूप्तिः, तत्त सार्थकम् । तथाहि - स्वा ध्यापकाले बुद्धस्पेदानी बोधनं तावन्ननिरर्थक, तदातनधियां क्षणिकतया यावत्प्रयोगकाल मनवस्थानात । तासां संस्कार मात्राविशिष्टत्वात, प्रयोगस्य च तदानींतन प्रयोक्तव्यधीसाकांक्षरवात । अथ केनचि प्रत्ययमार्गादिना प्रयोगकाकेपि स्मृति स्तम्भवतीति पुन बाँधननैरर्थक्यं शक्येत, तदपि न, नियमार्थत्वात । अनेनोपायान्तरेण वा प्राप्ता स्मृति रनेनैवोपायेनेति नियम्यते । संस्कारत्वा दित्यस्य पुन स्स्कृतिसंस्कारार्थत्वा दित्यर्थः ॥१४॥ ( अविद्यमानवचनं परिहरति
+" अग्नीदग्नीन्विहरे" स्यादिसम्प्रेषे बुद्ध बोधनरूपस्य कर्मणो गहों या पूर्व मुक्ता, तस्याः, भत्रानुलम्भः-पुन बाँधनगहीरूप उपलम्भी वन कर्तुं शक्पत इत्यर्थः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-" अग्नीदग्नीन्विहरे" स्यादिसम्प्रेषे बुद्ध बोधनरूपस्य कर्मणो गहों या पूर्व मुक्ता, तस्याः, भत्रानुलम्भः-पुन बाँधनगहीरूप उपलम्भी वन कर्तुं शक्पत इत्यर्थः । पुन बोधनस्य नैरर्थक्यप्रसंगेहि मन्त्रस्याविवक्षितार्थता क्लूप्तिः, तत्त सार्थकम् । तथाहि - स्वा ध्यापकाले बुद्धस्पेदानी बोधनं तावन्ननिरर्थक, तदातनधियां क्षणिकतया यावत्प्रयोगकाल मनवस्थानात । तासां संस्कार मात्राविशिष्टत्वात, प्रयोगस्य च तदानींतन प्रयोक्तव्यधीसाकांक्षरवात । अथ केनचि प्रत्ययमार्गादिना प्रयोगकाकेपि स्मृति स्तम्भवतीति पुन बाँधननैरर्थक्यं शक्येत, तदपि न, नियमार्थत्वात । अनेनोपायान्तरेण वा प्राप्ता स्मृति रनेनैवोपायेनेति नियम्यते । संस्कारत्वा दित्यस्य पुन स्स्कृतिसंस्कारार्थत्वा दित्यर्थः ॥१४॥ ( अविद्यमानवचनं परिहरति
+" अग्नीदग्नीन्विहरे" स्यादिसम्प्रेषे बुद्ध बोधनरूपस्य कर्मणो गहों या पूर्व मुक्ता, तस्याः, भत्रानुलम्भः-पुन बाँधनगहीरूप उपलम्भी वन कर्तुं शक्पत इत्यर्थः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पुन बोधनस्य नैरर्थक्यप्रसंगेहि मन्त्रस्याविवक्षितार्थता क्लूप्तिः, तत्त सार्थकम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+पुन बोधनस्य नैरर्थक्यप्रसंगेहि मन्त्रस्याविवक्षितार्थता क्लूप्तिः, तत्त सार्थकम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाहि - स्वा ध्यापकाले बुद्धस्पेदानी बोधनं तावन्ननिरर्थक, तदातनधियां क्षणिकतया यावत्प्रयोगकाल मनवस्थानात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तथाहि - स्वा ध्यापकाले बुद्धस्पेदानी बोधनं तावन्ननिरर्थक, तदातनधियां क्षणिकतया यावत्प्रयोगकाल मनवस्थानात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तासां संस्कार मात्राविशिष्टत्वात, प्रयोगस्य च तदानींतन प्रयोक्तव्यधीसाकांक्षरवात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तासां संस्कार मात्राविशिष्टत्वात, प्रयोगस्य च तदानींतन प्रयोक्तव्यधीसाकांक्षरवात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथ केनचि प्रत्ययमार्गादिना प्रयोगकाकेपि स्मृति स्तम्भवतीति पुन बाँधननैरर्थक्यं शक्येत, तदपि न, नियमार्थत्वात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अथ केनचि प्रत्ययमार्गादिना प्रयोगकाकेपि स्मृति स्तम्भवतीति पुन बाँधननैरर्थक्यं शक्येत, तदपि न, नियमार्थत्वात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अनेनोपायान्तरेण वा प्राप्ता स्मृति रनेनैवोपायेनेति नियम्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अनेनोपायान्तरेण वा प्राप्ता स्मृति रनेनैवोपायेनेति नियम्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+संस्कारत्वा दित्यस्य पुन स्स्कृतिसंस्कारार्थत्वा दित्यर्थः ॥१४॥
+( अविद्यमानवचनं परिहरति
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+संस्कारत्वा दित्यस्य पुन स्स्कृतिसंस्कारार्थत्वा दित्यर्थः ॥१४॥
+( अविद्यमानवचनं परिहरति
 </details>
 
 </details>
@@ -10324,14 +23446,68 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-।११९ स्या यथाकथंचि सारूप्या त्तद्पत्वमारोप्यार्थवाद इत्यर्थकः । अतपवाद भगवानपतंजलिस्स्वाभिमतं शब्दतत्वंस्तुबानोनामाख्यातोपसर्ग निपातादिमुखेन संख्यानिवेशा सारूप्यारोपणे नेममेषमन्त्र मनुसन्द धानः पुनरस्य विवक्षितं स्वेष्टमर्थ कल्पयामास । अस्यच मन्त्रस्या यमर्थः । “ यज्वभि यज्ञपुरुषो वासुदेवश्च सात्वते " रित्यादि प्रसिद्धो योसौ यज्ञपुरुषः, अस्यचाग्नेये पुरुरूपे चत्वारिशृंगाणि, बयः पादाः, 'देशी, सप्तहस्ताश्च । बिधाबद्धः-अग्निवधरूपेणयायजकैद्धः । क्रियादिरूपेणवा विधावस्थितः । वृषभः - वृषभ समानावयव स्वात् । नसिंह महा वराहादिवत् । अर्थिनां पुरुषार्थान्व र्षतीतिवा। रोरवीति - श्रुतिमुखर मुख स्वात् । तथा च श्रयते - * तस्य हवा पतस्य महतोभूतस्य निश्चसितमेत पहग्वेद " इति । महाभारते यज्ञानुवन्धिरूपान्तर प्रदुर्भावे पठ्यते - “ओंकारमुदिरम्वका सावित्रींच तदन्वया” दिति । महोदेवः - महान् - सर्वातिशायी महनीय इति वा, यद्वा - मह उत्सवः - यज्ञरूप शास्त्रीयोत्सवाधि देवतत्वात् , देवः - जगद्व्यापारादिभि शास्त्रीयैश्च स्वाराधनरूपैः कर्मभि दीव्यन् । मान् - यज्ञाधिकारिणः पुरुषान् । आविवेश - "ब्र. झार्पर्ण ब्रह्महविः ब्रह्मानी ब्रह्मणाहुत " मितिन्यापेन परिकरानध्यतिष्ठदिति ।
+। ११९ स्या यथाकथंचि सारूप्या त्तद्पत्वमारोप्यार्थवाद इत्यर्थकः ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-।११९ स्या यथाकथंचि सारूप्या त्तद्पत्वमारोप्यार्थवाद इत्यर्थकः । अतपवाद भगवानपतंजलिस्स्वाभिमतं शब्दतत्वंस्तुबानोनामाख्यातोपसर्ग निपातादिमुखेन संख्यानिवेशा सारूप्यारोपणे नेममेषमन्त्र मनुसन्द धानः पुनरस्य विवक्षितं स्वेष्टमर्थ कल्पयामास । अस्यच मन्त्रस्या यमर्थः । “ यज्वभि यज्ञपुरुषो वासुदेवश्च सात्वते " रित्यादि प्रसिद्धो योसौ यज्ञपुरुषः, अस्यचाग्नेये पुरुरूपे चत्वारिशृंगाणि, बयः पादाः, 'देशी, सप्तहस्ताश्च । बिधाबद्धः-अग्निवधरूपेणयायजकैद्धः । क्रियादिरूपेणवा विधावस्थितः । वृषभः - वृषभ समानावयव स्वात् । नसिंह महा वराहादिवत् । अर्थिनां पुरुषार्थान्व र्षतीतिवा। रोरवीति - श्रुतिमुखर मुख स्वात् । तथा च श्रयते - * तस्य हवा पतस्य महतोभूतस्य निश्चसितमेत पहग्वेद " इति । महाभारते यज्ञानुवन्धिरूपान्तर प्रदुर्भावे पठ्यते - “ओंकारमुदिरम्वका सावित्रींच तदन्वया” दिति । महोदेवः - महान् - सर्वातिशायी महनीय इति वा, यद्वा - मह उत्सवः - यज्ञरूप शास्त्रीयोत्सवाधि देवतत्वात् , देवः - जगद्व्यापारादिभि शास्त्रीयैश्च स्वाराधनरूपैः कर्मभि दीव्यन् । मान् - यज्ञाधिकारिणः पुरुषान् । आविवेश - "ब्र. झार्पर्ण ब्रह्महविः ब्रह्मानी ब्रह्मणाहुत " मितिन्यापेन परिकरानध्यतिष्ठदिति ।
+। ११९ स्या यथाकथंचि सारूप्या त्तद्पत्वमारोप्यार्थवाद इत्यर्थकः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतपवाद भगवानपतंजलिस्स्वाभिमतं शब्दतत्वंस्तुबानोनामाख्यातोपसर्ग निपातादिमुखेन संख्यानिवेशा सारूप्यारोपणे नेममेषमन्त्र मनुसन्द धानः पुनरस्य विवक्षितं स्वेष्टमर्थ कल्पयामास ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतपवाद भगवानपतंजलिस्स्वाभिमतं शब्दतत्वंस्तुबानोनामाख्यातोपसर्ग निपातादिमुखेन संख्यानिवेशा सारूप्यारोपणे नेममेषमन्त्र मनुसन्द धानः पुनरस्य विवक्षितं स्वेष्टमर्थ कल्पयामास ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अस्यच मन्त्रस्या यमर्थः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अस्यच मन्त्रस्या यमर्थः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+“ यज्वभि यज्ञपुरुषो वासुदेवश्च सात्वते " रित्यादि प्रसिद्धो योसौ यज्ञपुरुषः, अस्यचाग्नेये पुरुरूपे चत्वारिशृंगाणि, बयः पादाः, 'देशी, सप्तहस्ताश्च । बिधाबद्धः-अग्निवधरूपेणयायजकैद्धः । क्रियादिरूपेणवा विधावस्थितः । वृषभः - वृषभ समानावयव स्वात् । नसिंह महा वराहादिवत् । अर्थिनां पुरुषार्थान्व र्षतीतिवा। रोरवीति - श्रुतिमुखर मुख स्वात् । तथा च श्रयते - * तस्य हवा पतस्य महतोभूतस्य निश्चसितमेत पहग्वेद " इति । महाभारते यज्ञानुवन्धिरूपान्तर प्रदुर्भावे पठ्यते - “ओंकारमुदिरम्वका सावित्रींच तदन्वया” दिति ।
+
+महोदेवः - महान् - सर्वातिशायी महनीय इति वा, यद्वा - मह उत्सवः - यज्ञरूप शास्त्रीयोत्सवाधि देवतत्वात् , देवः - जगद्व्यापारादिभि शास्त्रीयैश्च स्वाराधनरूपैः कर्मभि दीव्यन् ।
+
+मान् - यज्ञाधिकारिणः पुरुषान् ।
+
+आविवेश - "ब्र. झार्पर्ण ब्रह्महविः ब्रह्मानी ब्रह्मणाहुत " मितिन्यापेन परिकरानध्यतिष्ठदिति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+“ यज्वभि यज्ञपुरुषो वासुदेवश्च सात्वते " रित्यादि प्रसिद्धो योसौ यज्ञपुरुषः, अस्यचाग्नेये पुरुरूपे चत्वारिशृंगाणि, बयः पादाः, 'देशी, सप्तहस्ताश्च । बिधाबद्धः-अग्निवधरूपेणयायजकैद्धः । क्रियादिरूपेणवा विधावस्थितः । वृषभः - वृषभ समानावयव स्वात् । नसिंह महा वराहादिवत् । अर्थिनां पुरुषार्थान्व र्षतीतिवा। रोरवीति - श्रुतिमुखर मुख स्वात् । तथा च श्रयते - * तस्य हवा पतस्य महतोभूतस्य निश्चसितमेत पहग्वेद " इति । महाभारते यज्ञानुवन्धिरूपान्तर प्रदुर्भावे पठ्यते - “ओंकारमुदिरम्वका सावित्रींच तदन्वया” दिति ।
+
+महोदेवः - महान् - सर्वातिशायी महनीय इति वा, यद्वा - मह उत्सवः - यज्ञरूप शास्त्रीयोत्सवाधि देवतत्वात् , देवः - जगद्व्यापारादिभि शास्त्रीयैश्च स्वाराधनरूपैः कर्मभि दीव्यन् ।
+
+मान् - यज्ञाधिकारिणः पुरुषान् ।
+
+आविवेश - "ब्र. झार्पर्ण ब्रह्महविः ब्रह्मानी ब्रह्मणाहुत " मितिन्यापेन परिकरानध्यतिष्ठदिति ।
 </details>
 
 </details>
@@ -10450,14 +23626,112 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-स्वाध्यायग्रहणकाले ऽर्थज्ञानाकरणं तदानों कर्मभिरसंयोगात् । नह्य श्ययन दशायामेव ज्योतिष्टोमादीनि कर्माण्यनुष्ठय दशापन्नानि , येन तदानीमेव तत्तन्मन्त्रै रर्थप्रकाशने प्रयतेमहि । पश्चात्त मोमांसमानैः भाष्पनुष्ठानोपकाराया र्थज्ञानं सम्पाद्यते । नच तत्पूर्व शक्यमिति शास्त्रादी दर्शितम् । अथ तदानीमपि किमर्थ मर्थज्ञानं नाभ्यस्यन्तीतिचेत् ? पटुतर ज्ञानाभावा दितिवदामः । भवादृशैस्तु पटुतर प्रज्ञ रर्थज्ञानवत् स्वायायोपि सकृदेवगृह्यत इति किं तत्र नचोदयसि ? भतो विषयानुरूप मधिकारानुरूपं च द्वयोरपि सम्भवएवेति ॥ १७॥
+स्वाध्यायग्रहणकाले ऽर्थज्ञानाकरणं तदानों कर्मभिरसंयोगात् ।
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-स्वाध्यायग्रहणकाले ऽर्थज्ञानाकरणं तदानों कर्मभिरसंयोगात् । नह्य श्ययन दशायामेव ज्योतिष्टोमादीनि कर्माण्यनुष्ठय दशापन्नानि , येन तदानीमेव तत्तन्मन्त्रै रर्थप्रकाशने प्रयतेमहि । पश्चात्त मोमांसमानैः भाष्पनुष्ठानोपकाराया र्थज्ञानं सम्पाद्यते । नच तत्पूर्व शक्यमिति शास्त्रादी दर्शितम् । अथ तदानीमपि किमर्थ मर्थज्ञानं नाभ्यस्यन्तीतिचेत् ? पटुतर ज्ञानाभावा दितिवदामः । भवादृशैस्तु पटुतर प्रज्ञ रर्थज्ञानवत् स्वायायोपि सकृदेवगृह्यत इति किं तत्र नचोदयसि ? भतो विषयानुरूप मधिकारानुरूपं च द्वयोरपि सम्भवएवेति ॥ १७॥
+स्वाध्यायग्रहणकाले ऽर्थज्ञानाकरणं तदानों कर्मभिरसंयोगात् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नह्य श्ययन दशायामेव ज्योतिष्टोमादीनि कर्माण्यनुष्ठय दशापन्नानि , येन तदानीमेव तत्तन्मन्त्रै रर्थप्रकाशने प्रयतेमहि ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नह्य श्ययन दशायामेव ज्योतिष्टोमादीनि कर्माण्यनुष्ठय दशापन्नानि , येन तदानीमेव तत्तन्मन्त्रै रर्थप्रकाशने प्रयतेमहि ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पश्चात्त मोमांसमानैः भाष्पनुष्ठानोपकाराया र्थज्ञानं सम्पाद्यते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+पश्चात्त मोमांसमानैः भाष्पनुष्ठानोपकाराया र्थज्ञानं सम्पाद्यते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+नच तत्पूर्व शक्यमिति शास्त्रादी दर्शितम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+नच तत्पूर्व शक्यमिति शास्त्रादी दर्शितम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अथ तदानीमपि किमर्थ मर्थज्ञानं नाभ्यस्यन्तीतिचेत् ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अथ तदानीमपि किमर्थ मर्थज्ञानं नाभ्यस्यन्तीतिचेत् ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+पटुतर ज्ञानाभावा दितिवदामः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+पटुतर ज्ञानाभावा दितिवदामः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भवादृशैस्तु पटुतर प्रज्ञ रर्थज्ञानवत् स्वायायोपि सकृदेवगृह्यत इति किं तत्र नचोदयसि ?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+भवादृशैस्तु पटुतर प्रज्ञ रर्थज्ञानवत् स्वायायोपि सकृदेवगृह्यत इति किं तत्र नचोदयसि ?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+भतो विषयानुरूप मधिकारानुरूपं च द्वयोरपि सम्भवएवेति ॥ १७॥
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+भतो विषयानुरूप मधिकारानुरूपं च द्वयोरपि सम्भवएवेति ॥ १७॥
 </details>
 
 </details>
@@ -10674,14 +23948,98 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 
 <details open><summary>विश्वास-प्रस्तुतिः</summary>
 
-ननु ऊहविधायकं न किंचि द्वाक्यं दृश्यते, न्यायेन चे साध्येत? मन्त्राणां विवक्षितार्थत्वे न्यायेनोहः, न्यायसिद्धाहयला सच विवक्षितार्थते त्यन्योन्याश्रयणम् । मैवं, श्रत्येवोभयप्राप्तेः । तथाहि" न माता वर्धते न पिते" त्यूह प्रतिषधस्ताव प्रसक्ति मन्तरेण न बटते, विशेषनिषेधस्य शेषाभ्यनुज्ञाविषयत्वात, अन्यत्रोहोवगम्यते । कथ मप मूहप्रतिषेधः? इत्थं, नाच भावादीना मर्थाना मवयवपुष्टया दिरूपा वृद्धि निषिध्यते, प्रत्यक्षविरोधात । अतः प्रकृतमन्त्रस्थानां मात्रादिशब्दानां द्विवचन बहुवचनयोः सम्भवन्ती वृद्धि रूहात्मा निषि जयते । अयंचाहो मन्त्रस्य विवक्षितार्थतया सर्ववस्तु विशेषणभूत मातापित्राद्यपादित्सायां प्रसक्तस्सन् प्रतिषेधमर्हति ।
+ननु ऊहविधायकं न किंचि द्वाक्यं दृश्यते, न्यायेन चे साध्येत?
 </details>
 
 <details><summary>सर्वाष् टीकाः</summary>
 
 <details><summary>मूलम्</summary>
 
-ननु ऊहविधायकं न किंचि द्वाक्यं दृश्यते, न्यायेन चे साध्येत? मन्त्राणां विवक्षितार्थत्वे न्यायेनोहः, न्यायसिद्धाहयला सच विवक्षितार्थते त्यन्योन्याश्रयणम् । मैवं, श्रत्येवोभयप्राप्तेः । तथाहि" न माता वर्धते न पिते" त्यूह प्रतिषधस्ताव प्रसक्ति मन्तरेण न बटते, विशेषनिषेधस्य शेषाभ्यनुज्ञाविषयत्वात, अन्यत्रोहोवगम्यते । कथ मप मूहप्रतिषेधः? इत्थं, नाच भावादीना मर्थाना मवयवपुष्टया दिरूपा वृद्धि निषिध्यते, प्रत्यक्षविरोधात । अतः प्रकृतमन्त्रस्थानां मात्रादिशब्दानां द्विवचन बहुवचनयोः सम्भवन्ती वृद्धि रूहात्मा निषि जयते । अयंचाहो मन्त्रस्य विवक्षितार्थतया सर्ववस्तु विशेषणभूत मातापित्राद्यपादित्सायां प्रसक्तस्सन् प्रतिषेधमर्हति ।
+ननु ऊहविधायकं न किंचि द्वाक्यं दृश्यते, न्यायेन चे साध्येत?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मन्त्राणां विवक्षितार्थत्वे न्यायेनोहः, न्यायसिद्धाहयला सच विवक्षितार्थते त्यन्योन्याश्रयणम् ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+मन्त्राणां विवक्षितार्थत्वे न्यायेनोहः, न्यायसिद्धाहयला सच विवक्षितार्थते त्यन्योन्याश्रयणम् ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+मैवं, श्रत्येवोभयप्राप्तेः ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+मैवं, श्रत्येवोभयप्राप्तेः ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+तथाहि" न माता वर्धते न पिते" त्यूह प्रतिषधस्ताव प्रसक्ति मन्तरेण न बटते, विशेषनिषेधस्य शेषाभ्यनुज्ञाविषयत्वात, अन्यत्रोहोवगम्यते । कथ मप मूहप्रतिषेधः?
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+तथाहि" न माता वर्धते न पिते" त्यूह प्रतिषधस्ताव प्रसक्ति मन्तरेण न बटते, विशेषनिषेधस्य शेषाभ्यनुज्ञाविषयत्वात, अन्यत्रोहोवगम्यते । कथ मप मूहप्रतिषेधः?
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+इत्थं, नाच भावादीना मर्थाना मवयवपुष्टया दिरूपा वृद्धि निषिध्यते, प्रत्यक्षविरोधात ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+इत्थं, नाच भावादीना मर्थाना मवयवपुष्टया दिरूपा वृद्धि निषिध्यते, प्रत्यक्षविरोधात ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अतः प्रकृतमन्त्रस्थानां मात्रादिशब्दानां द्विवचन बहुवचनयोः सम्भवन्ती वृद्धि रूहात्मा निषि जयते ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अतः प्रकृतमन्त्रस्थानां मात्रादिशब्दानां द्विवचन बहुवचनयोः सम्भवन्ती वृद्धि रूहात्मा निषि जयते ।
+</details>
+
+</details>
+
+<details open><summary>विश्वास-प्रस्तुतिः</summary>
+
+अयंचाहो मन्त्रस्य विवक्षितार्थतया सर्ववस्तु विशेषणभूत मातापित्राद्यपादित्सायां प्रसक्तस्सन् प्रतिषेधमर्हति ।
+</details>
+
+<details><summary>सर्वाष् टीकाः</summary>
+
+<details><summary>मूलम्</summary>
+
+अयंचाहो मन्त्रस्य विवक्षितार्थतया सर्ववस्तु विशेषणभूत मातापित्राद्यपादित्सायां प्रसक्तस्सन् प्रतिषेधमर्हति ।
 </details>
 
 </details>
@@ -10881,6 +24239,7 @@ a अथ शास्त्रदृष्टविरोधः - " नचै �
 </details>
 
 </details>
+
 द्वितीयः पादः॥२॥
 
 भधिकरणानि - ४ ॥ सूत्राणि - ५२ ॥
