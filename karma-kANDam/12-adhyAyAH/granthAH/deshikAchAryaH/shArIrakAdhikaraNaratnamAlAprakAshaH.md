@@ -20,7 +20,231 @@ source_url = "https://www.ebharatisampat.in/read_chapter.php?bookid=NDM3NzIzNzE2
 
 
 
- \[प्रथमाध्यायस्य प्रथमपादः नोपलब्धः\]  
+ ## Title & Dedication
+
+WITH A FOREWORD BY  
+Prof. P. N. SRINIVASACHARI, M.A.
+
+EDITED BY  
+A. SRINIVASA RAGHAVAN, M.A.  
+[[Pudukatak|Pudukkottai]]. 1938.  
+Price Rupees Three.  
+[[Bights|Rights]] reserved.
+
+श्रीनिवासो विजयते ।
+
+श्री-रामानुज-सिद्धान्त-विजय-ध्वजैः महामहोपाध्यायैः [[कलापपूर्णः|कला-प्रपूर्ण-]]श्री-[[averi|कपिस्थल-]]देशिकाचार्यैर् अनुगृहीता  
+सप्रकाशा अधिकरण-रत्न-माला  
+तच्-चरणारविन्द-चञ्चरीकेण [[असे|??]] लिखिता  
+[[पुदुको|पुदुक्कोट्टै-]]श्रीनिवास-राघवेण [[परिशोषिता|परिशोधिता]] [[Preferrerateता|??]]  
+तद्-आज्ञया तेन अनन्तेन [[खार्जितैरेवार्थे|स्वार्जितैर् एवार्थैः]]  
+स्टेट् [[यन्त्रालयै|यन्त्रालये]]  
+मुद्रापयित्वा प्रकाशिता च विजयते ।
+
+[[तद्रह्म|तद्-ब्रह्म]] श्रीनिवास-नाम भजे
+
+TO LORD SRINIVASA OF HOLY TIRUPATI.
+
+## Editor's Preface
+
+It is a great satisfaction to me that I am privileged to edit and publish another work of Mahamahopadhyaya [[Kela- propurna|Kalaprapurna]] Kapistalam Desikacarya who was one of the few great scholars in recent times. The Sariraka Adhikarana Ratnamala is the result of the constant study of the pramana, the Sri Bhashya, and of the constant meditation on the [[promcya|prameya]] Lord Srinivasa, by the author for over sixty years and the discerning reader will [[fad|find]] the value of the book. This is based on Sri Ramanuja's Sri Bhashya which interprets the Sastra Sutra by Sutra. He introduces every Sutra with a preliminary objection, comments on it and explains how the Sutra meets the objection. From this it is not possible for a layman—a scholar in Sanskrit, but not the master of any Sastra—to find out the central theme of that Adhikarana. Sri Vedanta Desika's Adhikarana [[Saracoli|Saravali]] does it no doubt, but its majestically marching verses in the long drawn [[Srøgdhara|Sragdhara]] metre and words pregnant with ideas help more the scholar than the layman, and the latter, therefore, still wanted either a commentary or an easier rendering of the same suited to his standard.
+
+"The Adhikarana Ratna Mala" fulfils that need. Our author has picked out the central idea in each Adhikarana and presents it in simple, melodious and [[easy-lowing|easy-flowing]] verses in the short and crisp Arya metre. He shows how a particular Adhikarana speaks about and adds one auspicious quality to the Para Brahman, i.e., Srinivasa, to whom, he says, he resorts for protection.
+
+"That Brahman whose name is Srinivasa, I resort to for protection"—is the refrain of every one of these verses.
+
+[[Pxiv]] The following is his manner of dealing with the topic in every Adhikarana. First he introduces the adhikarana with a word as to how it takes its position after the preceding one and how it is a development from the former, [[ie,,|i.e.,]] which doubts arising from the previous sections are to be cleared by it. Then he states the adhikarana sutra and gives its meaning. Next comes the sloka which gives the siddhanta of the adhikarana which adduces one argument to the greatness of Srinivasa and which thus adds one more gem to the necklace which the devoted Author is making for his Lord Srinivasa. This is followed by the author's explanation of the verse. The section then ends with [[purvapeksha|purvapaksha]] and siddhanta, each in a short paragraph.
+
+It is here that this work has struck a new path, which is different from the one followed by Ramanuja and is very useful to the present generation. The author keeps before his mind's eye all the sutras in the [[adhukamna|adhikarana]], finds out the place of each in that setting and the objection or [[abjections|objections]] it refutes. Then in [[has innatably|his inimitably]] lucid language, he presents in a cogent manner all these objections in a paragraph styled [[puroopaksha|purvapaksha]]; these are answered in the succeeding paragraph—the [[siddhante|siddhanta]], so that one has only to see the purvapaksha to know all the arguments set forth by [[purcapokshin|purvapakshin]] in a particular [[adhukarana|adhikarana]] and see the siddhanta to know the reply of the siddhantin. He has so strung together these arguments, both in the purvapaksha and siddhanta—that with some thought [[one con|one can]] easily pick out the meaning of the sutras, [[pnmary|primary]] and secondary, in the [[Adhikarans|Adhikarana]]. To help the reader and give a completeness to the work, I have printed the secondary [[aphonsms|aphorisms]] or [[guna sutros|guna sutras]] also within brackets.
+
+There are 156 such adhikaranas in the [["Sanraka Sastra”|"Sariraka Sastra"]] and the author has generally written one [[slaka|sloka]] to each adhikarana and occasionally two. On the whole there are 188 slokas in which 156 [[qushues|qualities]] are predicated of the Lord [[Sonivasa|Srinivasa]].
+
+The printing of this book was undertaken by me in October, 1936, but due to [[seasons|reasons]] beyond my control the work progressed rather slowly. In spite of my earnest desire and endeavour to bring out the book while the author was still in our [[ridet|midst]], it could not be done. It was, probably, the Will of [[Sunwasa|Srinivasa]] that the [[bool|book]] must be a posthumous publication.
+
+I have [[thed|tried]] to make the book complete in every way. Besides the index of the Slokas and the quotations with their sources, I have added an index of the [[Thuty-two Brahms. Vidyas|Thirty-two Brahma-Vidyas]] and another of the Vishaya vakyas (Upanishadic Texts discussed in the [[vanous|various]] adhikaranas). I have also given a Bibliography of [[Sn|Sri]] Bhashya and other books based on it. I should be thankful to [[kand|kind]] friends who will acquaint me with other editions, if any, that may have [[becaʼleft|been left]] out.
+
+I am much indebted to my master [[Sr|Sri]] Saumyanarayana Acarya of [[Geshuhuprzam|Goshthipuram]] who, from the very beginning helped me in bringing out this book, and has finally crowned it with a [[Bhumka|Bhumika]] Sanskrit and has thus blessed my task. [[f|I]] am grateful to Prof. P. N. [[Senivasachan, M A,|Srinivasachari, M.A.,]] who readily agreed to [[wnte|write]] a Foreword to this book. My thanks are due to the Superintendent, State Press, [[Pudukkotta|Pudukkottai]], and to [[Sn S|Sri S.]] Kalyanasundaram of [[Sn|Sri]] Janardana [[Punting works, Lid,|Printing Works, Ltd.,]] Kumbakonam. I must not fail to thank [[Suman|Sriman]] Anantacarya of [[??]]
+
+## Contents
+
+1. Dedication — p. ...
+2. Editor's Preface — p. ix
+3. Bhumika (by Goshthipuram Sri. Saumyanarayanacarya) — p. xix
+4. Foreword (by Prof. P. N. Srinivasachari, M.A.) — p. xxi
+5. [[aftexerci|Sastrasangraha]] — p. xxvi
+6. [[Adhikaraga-Ratna-mala|Adhikarana-Ratna-mala]] (Text):
+   - Chapter I: Pada i (1), Pada ii (42), Pada iii (69), Pada iv (105)
+   - Chapter II: Pada i (143), Pada ii (170), Pada iii (203), Pada iv (234)
+   - Chapter III: Pada i (248), Pada ii (267), Pada iii (293), Pada iv (376)
+   - Chapter IV: Pada i (1), Pada ii (21), Pada iii (37), Pada iv (54)
+7. Indexes:
+   - i. Index of the slokas of the Text — p. 1
+   - ii. Index of the Slokas of Prakasa — p. vi
+   - iii. Index of the Sutras — p. 1
+   - iv. Index of Quotations with their sources — p. 14
+   - v. Index of the names mentioned in the Sutras — p. 25
+   - vi. Index of the Vishayavakyas — p. 60
+   - vii. Index of the Thirty-two Brahma-Vidyas — p. 62
+   - viii. Index of the Kamya vidyas — p. 67
+   - Bibliography of [[Sn|Sri]] Bhashya — p. 74–75
+
+## भूमिका
+
+श्रीः  
+श्रीमते रामानुजाय नमः ॥
+
+> जयन्ति सन्तो जगताम् अयन्त्रित-मनीषया ।  
+> नयन्ति हृदि [[येऽवलं|ये ऽमलं]] नयं तिमिर-भास्करम् ॥
+
+इह तावद् [[अदिमासकस्य|??]] आदित्यस्य [[दीपाचनाय|दीपार्चनाय]] [[प्रकम्यते|प्रक्रम्यते]] ।  
+अथ को ऽयम् आदित्यः !  
+का [[या|वा]] सा [[दीपाचना|दीपार्चना]] !  
+[[नम्वेतग्रन्थकृत,|नन्व् एतद्-ग्रन्थ-कृत्,]] एष ग्रन्थ एव वा ।  
+इयम् एव च तत्-[[सभूमिका|सद्-भूमिका]] [[दीपाचना|दीपार्चना]] ।  
+तथा हि —
+
+[[तान्याचार्याः|??]] [[वाल्य|बाल्य]] एव [[सदाचा सकाशादभिगतशारीरक- समीचीनतात्पर्याः|सदाचार्य-सकाशाद् अधिगत-शारीरक-समीचीन-तात्पर्याः]],  
+[[शालान्तरेष्वपि|शास्त्रान्तरेष्व् अपि]] [[सुशिक्षितचुद्धयः|सुशिक्षित-बुद्धयः]], वादाहव-नासीर-वीराः,  
+[[बहुनामन्तवासिनां|बहूनाम् अन्तेवासिनां]] हृदयेषु समीचीनार्थ-संक्रान्ति-संपादने [[परगया|परमया]] नैपुण्या प्रख्याताः  
+[[परमशिलतत्वहितनिष्कर्षे|??-तत्त्व-हित-निष्कर्षे]] [[शिष्ट स्थेयभूताः|शिष्ट-स्थेय-भूताः]]  
+श्रीनिवास-पादारविन्दे निरतिशय-[[भक्तियुक्ता,|भक्ति-युक्ताः,]]  
+[[श्रीकादिसविध|??]] एव चिरं विशिष्टाद्वैत-सिद्धान्त-[[स नृपसिरिशिवरप्रतिष्ठितविजयध्वजा|सन्नृप-गिरि-शिखर-प्रतिष्ठित-विजय-ध्वजा]] इवावसन्न् इति  
+[[विदितमेवैतद्विस्य|विदितम् एवैतद् विश्वस्य]] ।  
+एतद्-अनुगृहीत-[[मन्याश्च|ग्रन्थाश् च]] नाना-विध-[[शालानुबन्धिनो|शास्त्रानुबन्धिनो]]  
+ऽन्यादृश्या [[नितीनामपि|नीतीनाम् अपि]] [[विशदतपादनप्रकिया|विशद-प्रतिपादन-प्रक्रियया]]  
+[[सिद्धान्ततम|सिद्धान्त-रत्नं]] साक्षाद् इव कारयन्तः सहृदय-हृदयानि सन्तोषतः ताण्डवयन्तीति च  
+न चात्र [[केवलार्थचादशोत्पतुमलं|केवलार्थ-वाद-शङ्कोत्पत्तुम् अलम्]] अनसूयानां शास्त्र-संस्कृत-बुद्धीनाम् [[एतन्यावलोकिनाम्|एतद्-ग्रन्थावलोकिनाम्]] ।  
+यद्यप्य् एतैर् आचार्यैर् बहवः सिद्धान्त-ग्रन्था [[अन्वगृपन्त|अन्वगृह्यन्त]],  
+तथा ऽपि [[तेम्बियमधिकरणरमाला|तेष्व् इयम् अधिकरण-रत्न-माला]] स-व्याख्या सैद्धान्तिकानाम् अत्यन्तोपकारिणी ।  
+यद्यपि वक्तव्यास् सर्व एव [[सुलानुबन्धिनो|सूत्रानुबन्धिनो]] विषयाः [[प्रापश्चिपत|प्रापञ्चिषत]] [[श्रीभाप्ययुतप्रकाशिकयोरेव|श्री-भाष्य-श्रुत-प्रकाशिकयोर् एव]],  
+तथैव च [[Pxvii]] [[आचार्थैरपि|आचार्यैर् अपि]] सत्-सन्ताप-प्रशमन-सुधाकरैर् अन्तेवासिनाम् उपस्थिति-सौकर्याय  
+[[श्रीमाम्यादिषु|श्री-भाष्यादिषु]] [[विशद्वाविशदसर्वार्थरत्नान्युद्रमयितुं|विशदाविशद-सर्वार्थ-रत्नान्य् उद्गमयितुं]]  
+[[तचदविकरणतरहैः|तत्-तद्-अधिकरण-तरङ्गैः]] [[सवरादुम्भराशिप|??]] सम्यग् अभिवर्धितः,  
+तथा [[st arrot|??]] वस्तुनि माया-ऽविद्यादि-[[संवन्धमैिच|सम्बन्धम् इव]] स्पष्ट-प्रकाशमानेष्व् अपि तेषु तेषु  
+[[मुमुक्ष्यश्यज्ञेयेष्वर्थेषु|मुमुक्षुभ्यो ऽवश्य-ज्ञेयेष्व् अर्थेषु]] [[सदायविपर्ययतिमिरमैन्द्रजालिका|संशय-विपर्यय-तिमिरम् ऐन्द्र-जालिका]] [[इच कयान्तिः|इव कल्पयन्तो]] वादिनः  
+कालोचितया [[प्रक्रिया|प्रक्रियया]] प्रकाशम् उत्पाद्य तेषु तेषु कालेषु निराकरणीया एव लोक-[[रक्षण|रक्षणाय]] ।  
+तथा [[भगवन्नियुतैश्च|भगवन्-नियुक्तैश् च]] [[तनत्समयावतीर्णैरपरैरप्याचार्यैः:|तत्-तत्-समयावतीर्णैर् अपरैर् अप्य् आचार्यैः ।]]  
+दुग्ध-राशि-मथनाक्षमाश् च दुग्ध-राश्य्-उत्पन्न-सन्तान-माल्या [[सुपास्यन्दिन्या|सुधा-स्यन्दिन्या]] [[सुर्वेच्य|सुसेव्य]] सन्तोषयितव्याः ;  
+स्व-न्यस्त-स्व-प्रिय-वशीकरणार्थ-स्तुत्य्-अन्तर-संपादन-प्रयासश् च कारयितव्यः ।  
+प्राचीनत्व-भावेन च पूर्व-ग्रन्थान् उपेक्षमाणास् तस्य तत्रानधिकारं व्यपदिशन्तो  
+नव-ग्रन्थ-कुतूहलिनश् च केचन ग्रन्थ-व्यपदेशेन प्राचीन-ग्रन्थ-सिद्धेषु अनवधिकानन्द-जननेष्व् अप्य् अवतारयितव्याः ।  
+[[Faकाक्षा|??]] अध्यात्म-वित्-सूर्यम् अस्तमितं मन्यमाना [[जयद्रयमात्मानं|जयद्रथम् आत्मानं]] वृथा प्रकाशयन्तो विकत्थनाश् च  
+हस्त-गृहीत-सुदर्शनानन्तमय-सूर्याविष्कृत-[[चन्याभिधानेन|सन्ध्याभिधानेन]] आतपेनावपतित-शिरो-मारा रचयितव्याः ।  
+वाग्-यज्ञेन च वाग्मि-रचयितव्यो वारिराशि-कन्या-लभ्य इति सफल एवायं प्रयास  
+[[एतद्रन्याचार्याणा,|एतद्-ग्रन्थाचार्याणां,]] [[एतत्प्रकाशकाना,|एतत्-प्रकाशकानां,]] एतत्-पठितॄणां च ।
+
+[[अनसूय आपदमनुमय|अनसूयव आमोदम् अनुमन्य]], [[अपनतेन|अवनतेन]] शिरसेमां [[माला|मालां]] [[परिगृक्ष|परिगृह्य]] [[अरुड्टतोरमान|??]],  
+[[ऊर्ध्वमुष्ठितविधिया चितावस्थाय|??]] सन्तुष्यन्तु सन्तोषयन्तु च सैद्धान्तिकान् इति सप्रणामं प्रार्थयति —
+
+श्री-गोष्ठीपुराभिजन-सौम्य-नारायणाचार्यः श्री-वैष्णव-दास्यामृत-रसिकः  
+[[सद्धर्मानुमोदन|सद्-धर्मानुमोदने]] आत्मानं चरितार्थयति च ॥
+
+[[चहुपान्य|बहुधान्य]], मिथुन, शुक्ल [...]
+
+## Foreword
+
+Sri.
+
+Mahamahopadhyaya Kapistalam [[Desikacharyn Srami|Desikacharya Svami]], one of the most distinguished exponents of Visishtadvaita School of Philosophy in recent times, [[bolonged|belonged]] to a class of Pandits which is unfortunately becoming rare. He was born in Tirupati on the 15th [[Octobor|October]], 1855 and was in his boyhood noted for his precocious intellect, at once subtle and comprehensive. Before he was 18 years of age he had obtained complete mastery in Grammar and Logic (Vyakarana and Tarka) [[undor|under]] the [[ablo|able]] guidance of [[Sef|Sri]] Purisai Srirangacharya Svami and then received instruction in Sampradaya works from Sriman Ladapuram Gopalacharya Svami. Then he came under the inspiring influence of Sri Rangaramanuja Svami of Kotandapatti [[aud|and]] was initiated into the inner truths of Visishtadvaita contained in its four [[alassionl toxts|classical texts]], Sri Bhashya, [[Cita|Gita]] Bhashya, Rahasyatrayasara and Bhagavat Vishaya. At the age of 27, he was invited to participate in the Vedantic discussions held in traditional style by the Maharaja of Travancore in his [[palaco|palace]]; and there he easily established the truths of Visishtadvaita by refuting the arguments of rival schools of thought. It was due to his persistent [[offorts|efforts]] that the Sanskrit College at Tirupati was organised in 1886 by the then Mahant, and the Svami who was its first Principal rendered distinguished service to the institution in that capacity for forty years. In 1892 Sir S. Subramania [[Alyar|Aiyar]] sought the Svami as his Advaitic teacher and expressed his admiration of his unique powers of intuiting the foundational tenets of each system of Philosophy and expounding them with unsurpassed lucidity. During the years 1911-1918, the Svami visited Benares thrice at the invitation of distinguished men and by his supreme dialectic skill in Vedantic disputations sustained the [[Pxxii]] claim of [[Visishtadvaits|Visishtadvaita]] to be the only system that satisfied the tests of Scripture and Reason. In 1917, the title of Mahamahopadhyaya was conferred on him by the Government. In 1927, he delivered before a distinguished and appreciative audience Lectures on Vedanta about fifty in number in Sri Srinivasa Perumal temple at Mylapore and it was at that time that I had the privilege of sitting at his feet and studying Sri Bhashya and the important Upanishads. In 1931 he delivered the Rukmini Lectures. His masterly survey of Indian systems of thought in a logical and lucid style and the synthetic genius exhibited in their comparison were felt to be a marvel of metaphysical exposition.
+
+Owing to his overpowering devotion to the Lord of the Tirupati Hills, the Svami declined many offers of appointment from different parts of India. He presided over many conferences in the Province and wrote works of lasting merit of which the following have already been published: Vyasa Siddhanta [[Marianda|Martanda]] (1925) and Siddhanta Traya Sangraha ([[1984|1934]]). [[Hia mtellectual|His intellectual]] vigour and the zest with which he threw himself into the discussions of different schools of Vedantic thought were never impaired by age, physical [[mfirmities|infirmities]] or failing eyesight; and in his 81st year he began to dictate the present work [[SARIRĀKA|SARIRAKA]] ADHIKARANA RATNAMALA as the expression of his life long devotion to the deity of his intimate worship. The remaining years witnessed his defiance of approaching death; he dictated his meditations on the [[Narayano Anuraka|Narayana Anuvaka]] in the form of a Bhashya or commentary on it and was absorbed in ceaseless *[[Gati-Centana|Gati-Chintana]]* or meditation on the Path to Perfection as [[outlmed|outlined]] in the Fourth Chapter of the Sutras. With the concluding Mangala Sloka on the Narayana Anuvaka Bhashya on his lips, he shed his mortal frame on 7—1—38.
+
+[[Pxxiii]] SARIRAKA ADHIKARANA RATNAMALA is the logical conclusion of the philosophy of religion developed in VYASA SIDDHANTA MARTANDA and reveals a rare insight into the heart of Vedantic reality enshrined in the Brahma Sutras. The Svami's view or vision that what is metaphysically determined as the ultimate ground of all existence is also the supreme end of man's spiritual quest is as profound as it is inspiring. The unique value of the Svami's method of exposition consists in the co-ordination of truths of Sruti and The Vedanta *Sutras* by an appeal to experience in all its levels and the exhibition of the synthetic unity of the [[motaphysical|metaphysical]] (Tatva), moral (*Hita*) and spiritual (*Purushartha*) aspects of Vedanta. The author of the Sutras with his synoptic genius [[devates|devotes]] the first two [[chap- tors|chapters]] of the Sutras to determine the nature of Brahman as the metaphysical explanation of the finite centres (Cit) and objects of experience (Acit) and the remaining two chapters to the formulation of the means and the end of spiritual endeavour. The Svami's intellectual acuteness in marshalling the pros and cons of an argument and his peculiarly lucid style of exposition make his work at once impart to the abstract discussions of metaphysical thought the [[beanty|beauty]] and charm of a work of art.
+
+In his [[Fyasa Siddhanta Marlianda|Vyasa Siddhanta Martanda]] the philosophic import of each section (Adhikarana) as an [[attributo|attribute]] of Narayana and its value as a [[spintual|spiritual]] experience or Anubhava is succinctly developed with masterly clearness. The [[Svamï's|Svami's]] interpretation of each topic as defining a specific attribute of Brahman or Narayana and indicating it as a specific way of devotional experience is an original contribution to the study of the Sutras in the light of Sri Bhashya. For example, the topic known as Ikshati Adhikarana establishes the nature of Brahman or Narayana as the Cosmic Ground. The Sat evolves into the manifold of Cit and Acit [[Pxxv]] thereby becomes its source. From the point of view of spiritual experience or *Anubhava* the creative act is shown to be an expression of the divine redemptive impulse. The present work ADHIKARANA RATNAMALA of SARIRAKA SASTRA establishes the devotional identity of Narayana with Lord Srinivasa. The Sutras consisting of [[166|156]] sections or [[adkikaranas|adhikaranas]] are [[150|156]] gems of the Lord's Kalyana Gunas or [[suspi cious|auspicious]] attributes strung together by devotional art and dedicated to Him. The Absolute of the Upanishad, the Sat without a second, the [[cosmie|cosmic]] "that which is the All-Self" is equated with the God of religion, the Supreme Narayana who sustains all Beings as their Sariri (Soul) and finally with Lord Srinivasa the Cosmic Ruler swayed by the redemptive love of Sri. The logical intellect that seeks the first cause is now changed into the reason of the heart that yearns for the inner Self. The seeker after salvation (the mumukshu of the Upanishads) who renounces the world of Samsara and [[socks|seeks]] freedom from its fetters is one with the Prapanna in whose life devotional endeavour is perfectly identified with the divine end of universal salvation. This work is a beautiful poem radiating the light of Vedantic thought and is the life sketch of a soul incarnated here, in the Lower Tirupati of Lila—ascending the seven stages (hills) of Sadhana and attaining the Bliss of "Yonder"—from which there is no return.
+
+It is earnestly hoped that this book, which is the expression of the ripe wisdom of the great scholar, will find its way into the hands of every student who is interested in the things of the mind and spirit.
+
+Sri Krishna Library,  
+*Mylapore*, 31-7-1938.  
+P. N. SRINIVASACHARI
+
+## शास्त्रसंग्रहः
+
+शारीरक-शास्त्रम् ([[चतुरध्यायि|चतुरध्यायी]])
+
+- [[rah|सिद्धि-द्विक]] (विषय-द्विक):
+  - प्रथमाध्यायः (समन्वयाध्यायः)
+  - द्वितीयाध्यायः (अविरोधाध्यायः)
+- [[साव्यदिक|साध्य-द्विक]] ([[विपयिदिक|विषयि-द्विक]]):
+  - तृतीयाध्यायः ([[साधनाध्याय|साधनाध्यायः]])
+  - चतुर्थाध्यायः (फलाध्यायः)
+
+> [[माता|??]] मति-योगैः संराधनं तस्य फलोपभोगः ।  
+> [[पतानि|एतानि]] सम्यक् परिचिन्तितानि शास्त्रे [[विद्याध्यायचतुष्टयेन|त्वाद्याध्याय-चतुष्टयेन]] ॥
+
+> [[अस्तर अस्पस्प लागानुसारि|??]] च ।  
+> [[freeread: आदी वाक्यात|??]] विचारितम् ॥
+
+> स्मृति-न्याय-[[विरोवा"|विरोध-]] पर-पक्ष-पराहतिः ।  
+> [[ardar fararatnit क्षादेव"|??]] द्वितीयतः ॥
+
+> [[सदीप" श्रोपल"|??]] जीवस्य च परस्य च ।  
+> तृतीयेन [[परोपान्तिः"|परोपास्तिर्]] इति-कर्तव्यता ऽपि च ॥
+
+> उपास्त्य्-अनुष्ठान-[[विधा" गम|विधौ ??]] एव च ।  
+> [[गतिमार्गप्रकार" फ"|गति-मार्ग-प्रकारश् च फल-]]चतुर्थः ॥
+
+सेश्वराचार्य-विरचिते न्याय-कलाप-संग्रहे उपोद्घात-प्रकरणम् ।
+
+Cf. the above slokas of Nyayakalapasangraha by [[Senesvaracarya|Sesvaracarya]] which give the substance of the sixteen padas of the four Adhyayas. The index numbers give the numbers of the [[pads|padas]]. (Vide p. 81 of the Indexes).
+
+[[Pxxvi]]
+
+### प्रथमाध्यायः
+
+- १. प्रथमः पादः — अयोग-व्यवच्छेद-पादः ([[अस्पष्टतरजीवादिलिकः|अस्पष्टतर-जीवादि-लिङ्गः]]) — अधिकरणानि ११, सूत्राणि ३२
+- २. अन्य-योग-व्यवच्छेद-पादः ([[अस्पष्टजीवादिलिकः|अस्पष्ट-जीवादि-लिङ्गः]]) — अधिकरणानि ६, सूत्राणि ३३
+- ३. स्पष्ट-जीवादि-[[लिकः|लिङ्गः]] — अधिकरणानि १०, सूत्राणि ४४
+- ४. स्पष्टतर-जीवादि-[[लिकः|लिङ्गः]] — अधिकरणानि ८, सूत्राणि २९
+
+### द्वितीयाध्यायः
+
+- १. प्रथमः (स्मृति-पादः) स्व-पक्ष-स्थापनं — अधिकरणानि १०, सूत्राणि ३६
+- २. द्वितीयः (तर्क-पादः) पर-पक्ष-प्रतिक्षेपः — अधिकरणानि ८, सूत्राणि ४२
+- ३. तृतीयः ([[forcपादः|??]]) वियदादीनां कार्यता — अधिकरणानि ५२? (`52`)
+- ४. चतुर्थः (प्राण-पादः) अक्षादेः कार्यता — अधिकरणानि ८, सूत्राणि १९ (समुदित-सूत्राणि १४९?)
+
+### तृतीयाध्यायः
+
+- १. [[श्रमः|प्रथमः]] (वैराग्य-पादः) जीव-गत-दोषाः — अधिकरणानि ६, सूत्राणि २७
+- २. द्वितीयः ([[ममकिपादः|??]]) परमात्म-गुणाः — अधिकरणानि ८, सूत्राणि ४०
+- ३. तृतीयः (गुणोपसंहार-पादः) — अधिकरणानि ३? / सूत्राणि ६०? (`6 / 27 / 40 / 90 / 604`)
+- ४. चतुर्थः पादः — अधिकरणानि १५, सूत्राणि ५१
+
+### चतुर्थाध्यायः
+
+- १. [[मधम:|प्रथमः]] (आवृत्ति-पादः) — अधिकरणानि ११, सूत्राणि १०?
+- २. द्वितीयः (कान्ति-पादः / उत्क्रान्ति-पादः) — अधिकरणानि ११, सूत्राणि २०
+- ३. तृतीयः (गति-पादः) — अधिकरणानि ५, सूत्राणि १५
+- ४. चतुर्थः (मुक्ति-पादः) — अधिकरणानि ६, सूत्राणि २२ (योगः ३३ / ७६)
+
+अधिकरण-संख्या १५६  
+समुदित-सूत्र-संख्या ५४५
+
+## अधिकरणसूची
+
+१. [[ममाध्यायः समन्वयाख्यः|प्रथमाध्यायः समन्वयाख्यः]]
+
+[जगत्-कारणत्व-लक्षणस्य असंभवः [[परिहियते|परिह्रियते]] प्रथमे पादे । अनन्तराभ्यां लक्षणस्य चेतने ऽचेतने च अतिव्याप्तिः [[परिहियते|परिह्रियते]] ।]
+
+१. प्रथमः पादः — ([[अल्पमतरजीवादिलिकः|अस्पष्टतर-जीवादि-लिङ्गः]]) चतुर्-अधिकरण-शास्त्रारम्भ-समर्थन-परा ।
+
+- (१) १. [[विज्ञासापिकरणम्|जिज्ञासाधिकरणम्]] — [[aareeramani feared fir|??]] [[वद्विचारशास्त्रमारमणीये|तद्-विचार-शास्त्रम् आरम्भणीयम्]] । [[tarave founपर|??]]
+- (२) २. जन्माद्यधिकरणम् ([[ते. मृगुवली|तै. भृगुवल्ली]]) — जन्मादि-कारण-रूप-लक्षणेन ब्रह्म प्रतिपत्तुं शक्यम् ।
+- (३) ३. [[शादयोनिलाधिकरणम्|शास्त्र-योनित्वाधिकरणम्]] — ११ [[Arrange|??]]
+- (४) ४. समन्वयाधिकरणं — १४ — [[व्रणः|ब्रह्मणः]] शास्त्रेण निरतिशय-पुरुषार्थतया [[प्रतिपाद्यमानलं|प्रतिपाद्यमानत्वम्]] ।
+- (५) ५. ईक्षत्यधिकरणं ([[ह्या. ६-२०१३|छा. ६-२-१]]) — १६ — सच्-छब्द-निर्दिष्टं जगत्-कारणं न प्रधानं, अपि तु ...
+- (६) ६. [[जानन्दमयाधिकरण|आनन्दमयाधिकरणं]] ([[ते.|तै.]] आन. २-५) — आनन्दमयः परमात्मा
+- [[Pxxviii]] (७) ७. अन्तरधिकरणं (छा. १-६-६) — २९ — आदित्य-पुरुषः श्रीनिवास एव ।
+- (८) ८. [[आकाणाधिकरणं|आकाशाधिकरणं]] (छा. १-१-१) — [[आकाशब्दवाच्यं|आकाश-शब्द-वाच्यं]] वस्तु [[पर ही|??]] ।
+- (९) ९. [[प्राणाधिकरण|प्राणाधिकरणं]] (छा. १-११-५) — [[पाणस्य प्रत्वम्|प्राणस्य परत्वम्]] ।
+- (१०) १०. [[ज्योतिरधिकरण|ज्योतिरधिकरणं]] ([[डा.|छा.]] ३-१३-७) — [[ज्योतिक्शब्दनिदिएं|ज्योतिः-शब्द-निर्दिष्टं]] [[श्रीनिवासामधानं वा|श्रीनिवासाभिधानं ब्रह्म]] ।
+- (११) ११. [[इन्द्राणाधिकरण|इन्द्र-प्राणाधिकरणं]] ([[कौपी, १-२|कौषी. ३-२]]) — [[nirnayafaर्दिष्ट.|??]] न जीव-मात्रम्, अपि तु [[Threat पर ही|??]]
+
+## मूलग्रन्थः
+
+\[प्रथमाध्यायस्य प्रथमपादः नोपलब्धः\]  
 अथ प्रथमाध्यायस्य द्वितीयः पादः ॥  
 12 ॥ सर्वत्र प्रसिद्ध्यधिकरणम् ॥ 1 ॥  
 प्रथमे पादे \`सद्विद्यादिषु अचिद्वस्तु चेतनो वा जगत्कारणत्वेन प्रतिपाद्यते, अतस्तदेव जगत्कारणं, न तदतिरिक्तं किञ्चित् जगत्कारणं' इत्याक्षेपपरिहारेण जगत्कारणं चेतनाचेतनविलक्षणं श्रीनिवासाभिधानं परं ब्रह्मैवेति समर्थितम् । तेन चिदचिद्विलक्षणत्वेन स्वाभिमते ब्रह्मणि जगत्कारणत्वलक्षणक्यासंभवः परिहृतः । इदानीं अनन्तरपादत्रयेण लक्षणस्य चेतनेऽचेतने चातिव्याप्तिः परिह्रियते ॥  
