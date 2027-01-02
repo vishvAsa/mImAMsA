@@ -57,7 +57,7 @@ jobs:
       id: hugo_build
       if: steps.clean_build.conclusion == 'success'
       run: |
-        hugo --config config_offline_android.toml
+        hugo --minify --config config_offline_android.toml
     - name: Deploy
       id: deploy
       if: ${{ github.event_name != 'pull_request' && steps.hugo_build.conclusion == 'success'}}
